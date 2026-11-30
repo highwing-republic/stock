@@ -10,10 +10,7 @@
   "id": "9064-2026-11-04",
   "overextended": true,
   "setupType": "TREND",
-  "setups": [
-   "TREND",
-   "RECOVERY"
-  ],
+  "setups": [],
   "startedAt": "2026-11-04",
   "status": "REACTED",
   "statusHistory": [
@@ -61,24 +58,25 @@
   }
  ],
  "margin": {
-  "asOf": "2026-11-26",
-  "buyBalance": 71500,
-  "buyChangePct": -16.8,
+  "asOf": "2026-11-27",
+  "buyBalance": 70000,
+  "buyChangePct": -28.9,
   "labels": [
-   "信用買残減少"
+   "信用買残減少",
+   "信用倍率改善"
   ],
-  "ratio": 0.85,
-  "sellBalance": 83800,
-  "sellChangePct": -12.7
+  "ratio": 0.88,
+  "sellBalance": 80000,
+  "sellChangePct": -10.0
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -4.7,
-  "currentPrice": 2310.5,
+  "benchReturn": -1.5,
+  "currentPrice": 2219.5,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 5,
+   "pendingDays": 3,
    "stockReturn": null
   },
   "d5": {
@@ -90,37 +88,35 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 45,
+   "pendingDays": 43,
    "stockReturn": null
   },
-  "excessReturn": 10.0,
+  "excessReturn": 2.6,
   "initialDate": "2026-11-04",
   "initialPrice": 2194.5,
-  "stockReturn": 5.3
+  "stockReturn": 1.1
  },
  "priceSetup": {
-  "asOf": "2026-11-26",
+  "asOf": "2026-11-30",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.03,
+  "distFrom52wHigh": 0.07,
   "labels": [
-   "20日線の上",
-   "60日レンジ上位15%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2239.8,
-  "ma200": 1902.4,
-  "ma60": 2073.5,
-  "rangePos60": 0.85,
-  "rel20": 21.4,
-  "rel60": 27.3,
-  "volumeRatio20": 0.49
+  "ma20": 2266.8,
+  "ma200": 1904.9,
+  "ma60": 2083.7,
+  "rangePos60": 0.67,
+  "rel20": 16.2,
+  "rel60": 20.7,
+  "volumeRatio20": 0.78
  },
  "reasons": [
   "新規大量保有 5%（Ｆａｒａｌｌｏｎ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ，　Ｌ．Ｌ．Ｃ．）",
-  "60日レンジ上位15%",
-  "20日線上向き",
-  "TOPIX連動ETF比 +21.4pt（20日）"
+  "TOPIX連動ETF比 +16.2pt（20日）",
+  "52週高値まで7%",
+  "信用買残 -29%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -207,7 +203,14 @@
    "kind": "STATUS",
    "label": "REACTED",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-11-27",
+   "detail": "TREND → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-11-28T03:47:00+09:00"
+ "updatedAt": "2026-11-30T17:56:20+09:00"
 }

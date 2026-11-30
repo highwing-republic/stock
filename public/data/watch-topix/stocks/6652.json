@@ -51,18 +51,18 @@
   }
  ],
  "margin": {
-  "asOf": "2026-11-26",
-  "buyBalance": 107000,
-  "buyChangePct": 1.9,
+  "asOf": "2026-11-27",
+  "buyBalance": 105000,
+  "buyChangePct": -3.8,
   "labels": [],
-  "ratio": 18.14,
-  "sellBalance": 5900,
-  "sellChangePct": -7.8
+  "ratio": 19.09,
+  "sellBalance": 5500,
+  "sellChangePct": -12.7
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -6.9,
-  "currentPrice": 2904.0,
+  "benchReturn": -3.8,
+  "currentPrice": 3150.0,
   "d20": {
    "benchReturn": -0.5,
    "excessReturn": 2.9,
@@ -78,29 +78,33 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 15,
+   "pendingDays": 13,
    "stockReturn": null
   },
-  "excessReturn": -12.8,
+  "excessReturn": -9.1,
   "initialDate": "2026-09-16",
   "initialPrice": 3617.5,
-  "stockReturn": -19.7
+  "stockReturn": -12.9
  },
  "priceSetup": {
-  "asOf": "2026-11-26",
+  "asOf": "2026-11-30",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.31,
-  "labels": [],
-  "ma20": 3120.6,
-  "ma200": 3309.8,
-  "ma60": 3519.1,
-  "rangePos60": 0.01,
-  "rel20": -12.4,
-  "rel60": -9.5,
-  "volumeRatio20": 0.77
+  "distFrom52wHigh": 0.25,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 3077.6,
+  "ma200": 3313.1,
+  "ma60": 3506.2,
+  "rangePos60": 0.2,
+  "rel20": -5.6,
+  "rel60": -2.9,
+  "volumeRatio20": 0.93
  },
  "reasons": [
-  "新規大量保有 5.1%（三井住友トラスト・アセットマネジメント株式会社）"
+  "新規大量保有 5.1%（三井住友トラスト・アセットマネジメント株式会社）",
+  "20日線を回復",
+  "信用買残 -4%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -187,7 +191,14 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-11-30",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-11-28T03:47:00+09:00"
+ "updatedAt": "2026-11-30T17:56:20+09:00"
 }

@@ -46,13 +46,16 @@
   }
  ],
  "margin": {
-  "asOf": "2026-11-26",
-  "buyBalance": 73800,
-  "buyChangePct": 2.9,
-  "labels": [],
-  "ratio": 24.6,
-  "sellBalance": 3000,
-  "sellChangePct": 3.4
+  "asOf": "2026-11-27",
+  "buyBalance": 72400,
+  "buyChangePct": 1.0,
+  "labels": [
+   "信用倍率改善",
+   "売残増加"
+  ],
+  "ratio": 22.62,
+  "sellBalance": 3200,
+  "sellChangePct": 33.3
  },
  "pastEpisodes": [
   {
@@ -65,20 +68,23 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-11-26",
+  "asOf": "2026-11-30",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.42,
-  "labels": [],
-  "ma20": 19589.5,
-  "ma200": 22832.0,
-  "ma60": 22200.3,
-  "rangePos60": 0.06,
-  "rel20": -16.5,
-  "rel60": -18.7,
-  "volumeRatio20": 0.87
+  "distFrom52wHigh": 0.35,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 19189.8,
+  "ma200": 22840.0,
+  "ma60": 22045.6,
+  "rangePos60": 0.26,
+  "rel20": -12.4,
+  "rel60": -11.7,
+  "volumeRatio20": 1.15
  },
  "reasons": [
-  "1.1pt買い増し 5.3%→6.4%"
+  "1.1pt買い増し 5.3%→6.4%",
+  "20日線を回復"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -102,7 +108,14 @@
    "kind": "STATUS",
    "label": "CLOSED",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-11-30",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-11-28T03:47:00+09:00"
+ "updatedAt": "2026-11-30T17:56:20+09:00"
 }

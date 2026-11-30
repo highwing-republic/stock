@@ -62,9 +62,9 @@
   {
    "d1": 12.0,
    "d20": null,
-   "d5": null,
+   "d5": 24.2,
    "eventId": "edinet:S100ZI1W",
-   "excess5": null
+   "excess5": 18.6
   },
   {
    "d1": -4.4,
@@ -75,16 +75,16 @@
   }
  ],
  "margin": {
-  "asOf": "2026-11-26",
-  "buyBalance": 622600,
-  "buyChangePct": 7.1,
+  "asOf": "2026-11-27",
+  "buyBalance": 624800,
+  "buyChangePct": 14.0,
   "labels": [
    "信用倍率改善",
    "売残増加"
   ],
-  "ratio": 21.4,
-  "sellBalance": 29100,
-  "sellChangePct": 22.3
+  "ratio": 21.62,
+  "sellBalance": 28900,
+  "sellChangePct": 30.2
  },
  "pastEpisodes": [
   {
@@ -97,24 +97,24 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-11-26",
-  "atrState": "高ボラ",
-  "distFrom52wHigh": 0.39,
+  "asOf": "2026-11-30",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.33,
   "labels": [
    "20日線の上"
   ],
-  "ma20": 6686.0,
-  "ma200": 8559.1,
-  "ma60": 7802.7,
-  "rangePos60": 0.33,
-  "rel20": -3.7,
-  "rel60": -4.1,
-  "volumeRatio20": 0.81
+  "ma20": 6647.5,
+  "ma200": 8575.7,
+  "ma60": 7785.6,
+  "rangePos60": 0.47,
+  "rel20": 1.4,
+  "rel60": 3.7,
+  "volumeRatio20": 0.85
  },
  "reasons": [
   "1.5pt買い増し 6.6%→8%",
   "30日以内に2回買い増し",
-  "20日線を回復"
+  "TOPIX連動ETF比 +1.4pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -180,7 +180,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-11-30",
+   "detail": "8.04% → 10.64%（エフィッシモ　キャピタル　マネージメント　ピーティーイー　エルティーディー（Ｅｆｆｉｓｓｉｍｏ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ　Ｐｔｅ　Ｌｔｄ））",
+   "kind": "EVENT",
+   "label": "連続の買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZJGL"
+  },
+  {
+   "date": "2026-11-30",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-11-28T03:47:00+09:00"
+ "updatedAt": "2026-11-30T17:56:20+09:00"
 }

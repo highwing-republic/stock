@@ -236,13 +236,16 @@
   }
  ],
  "margin": {
-  "asOf": "2026-11-26",
-  "buyBalance": 3590100,
-  "buyChangePct": -6.4,
-  "labels": [],
-  "ratio": 6.11,
-  "sellBalance": 587200,
-  "sellChangePct": -16.5
+  "asOf": "2026-11-27",
+  "buyBalance": 3440000,
+  "buyChangePct": -9.8,
+  "labels": [
+   "信用倍率改善",
+   "売残増加"
+  ],
+  "ratio": 4.81,
+  "sellBalance": 715200,
+  "sellChangePct": 40.4
  },
  "pastEpisodes": [
   {
@@ -255,22 +258,25 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-11-26",
-  "atrState": "高ボラ",
-  "distFrom52wHigh": 0.74,
-  "labels": [],
-  "ma20": 7119.6,
-  "ma200": 9033.3,
-  "ma60": 8699.8,
-  "rangePos60": 0.06,
-  "rel20": -22.4,
-  "rel60": -24.2,
-  "volumeRatio20": 0.98
+  "asOf": "2026-11-30",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.7,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 6890.7,
+  "ma200": 9070.5,
+  "ma60": 8629.8,
+  "rangePos60": 0.22,
+  "rel20": -18.9,
+  "rel60": -16.2,
+  "volumeRatio20": 0.83
  },
  "reasons": [
   "1.6pt買い増し 13.7%→15.3%",
   "30日以内に2回買い増し",
-  "信用買残 -6%"
+  "20日線を回復",
+  "信用買残 -10%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -490,7 +496,14 @@
    "kind": "EVENT",
    "label": "新規大量保有",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZB8M"
+  },
+  {
+   "date": "2026-11-30",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-11-28T03:47:00+09:00"
+ "updatedAt": "2026-11-30T17:56:20+09:00"
 }

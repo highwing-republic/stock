@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T03:45:48+09:00",
+  "updatedAt": "2026-11-30T17:55:32+09:00",
   "company": {
     "securityCode": "149A",
     "ticker": "149A.T",
@@ -20,19 +20,21 @@
       "purpose": "純投資",
       "importantProposal": false,
       "priceChange": null,
-      "volumeRatio": null,
+      "volumeRatio": 4.52,
       "marketExcessReturn": null,
-      "signalScore": 30,
+      "signalScore": 45,
       "signalReasons": [
-        "新規大量保有"
+        "新規大量保有",
+        "出来高2倍以上",
+        "出来高3倍以上"
       ],
       "stockUnreacted": false,
       "metrics": {
-        "return1d": null,
+        "return1d": 5.49,
         "return5d": null,
         "return20d": null,
-        "returnCurrent": 0.0,
-        "volumeRatio": null,
+        "returnCurrent": 5.49,
+        "volumeRatio": 4.52,
         "marketExcessReturn": null
       }
     },
@@ -60,8 +62,8 @@
       "metrics": {
         "return1d": -1.55,
         "return5d": -5.01,
-        "return20d": null,
-        "returnCurrent": -13.11,
+        "return20d": -14.18,
+        "returnCurrent": -8.34,
         "volumeRatio": 0.44,
         "marketExcessReturn": -3.82
       }
@@ -91,7 +93,7 @@
         "return1d": -3.15,
         "return5d": 0.13,
         "return20d": 5.52,
-        "returnCurrent": -4.2,
+        "returnCurrent": 1.05,
         "volumeRatio": 0.31,
         "marketExcessReturn": 2.93
       }
@@ -123,7 +125,7 @@
         "return1d": 0.0,
         "return5d": 0.0,
         "return20d": -2.38,
-        "returnCurrent": -3.57,
+        "returnCurrent": 1.72,
         "volumeRatio": 0.42,
         "marketExcessReturn": -0.68
       }
@@ -3186,9 +3188,19 @@
       "open": 714.0,
       "high": 723.0,
       "low": 708.0,
-      "close": null,
-      "adj_close": null,
+      "close": 720.0,
+      "adj_close": 720.0,
       "volume": 2500
+    },
+    {
+      "ticker": "149A.T",
+      "trade_date": "2026-11-30",
+      "open": 735.0,
+      "high": 823.0,
+      "low": 734.0,
+      "close": 769.0,
+      "adj_close": 769.0,
+      "volume": 19400
     }
   ],
   "benchmark": [
@@ -7328,9 +7340,19 @@
       "open": 397.0,
       "high": 402.3999938964844,
       "low": 397.0,
-      "close": null,
-      "adj_close": null,
+      "close": 401.3999938964844,
+      "adj_close": 401.3999938964844,
       "volume": 14016470
+    },
+    {
+      "ticker": "1306.T",
+      "trade_date": "2026-11-30",
+      "open": 407.29998779296875,
+      "high": 409.20001220703125,
+      "low": 405.5,
+      "close": 407.8999938964844,
+      "adj_close": 407.8999938964844,
+      "volume": 17958220
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"

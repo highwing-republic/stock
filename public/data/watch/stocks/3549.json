@@ -10,9 +10,7 @@
   "id": "3549-2026-09-17",
   "overextended": true,
   "setupType": "TREND",
-  "setups": [
-   "TREND"
-  ],
+  "setups": [],
   "startedAt": "2026-09-17",
   "status": "REACTED",
   "statusHistory": [
@@ -60,20 +58,20 @@
   }
  ],
  "margin": {
-  "asOf": "2026-11-26",
-  "buyBalance": 16600,
-  "buyChangePct": 6.4,
+  "asOf": "2026-11-27",
+  "buyBalance": 15500,
+  "buyChangePct": 6.2,
   "labels": [
    "信用倍率悪化"
   ],
-  "ratio": 2.34,
-  "sellBalance": 7100,
-  "sellChangePct": -28.3
+  "ratio": 2.35,
+  "sellBalance": 6600,
+  "sellChangePct": -32.0
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -8.3,
-  "currentPrice": 4857.0,
+  "benchReturn": -5.2,
+  "currentPrice": 4784.0,
   "d20": {
    "benchReturn": -4.0,
    "excessReturn": 6.1,
@@ -89,37 +87,34 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 24,
+   "pendingDays": 22,
    "stockReturn": null
   },
-  "excessReturn": 19.1,
+  "excessReturn": 14.4,
   "initialDate": "2026-10-02",
   "initialPrice": 4382.5,
-  "stockReturn": 10.8
+  "stockReturn": 9.2
  },
  "priceSetup": {
-  "asOf": "2026-11-26",
+  "asOf": "2026-11-30",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.09,
+  "distFrom52wHigh": 0.1,
   "labels": [
-   "20日線の上",
-   "60日レンジ上位28%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 4825.0,
-  "ma200": 3951.8,
-  "ma60": 4337.7,
-  "rangePos60": 0.72,
-  "rel20": 18.3,
-  "rel60": 24.9,
-  "volumeRatio20": 0.53
+  "ma20": 4885.0,
+  "ma200": 3960.1,
+  "ma60": 4359.9,
+  "rangePos60": 0.68,
+  "rel20": 17.7,
+  "rel60": 20.3,
+  "volumeRatio20": 0.59
  },
  "reasons": [
   "1pt買い増し 15.1%→16.1%",
   "30日以内に2回買い増し",
-  "60日レンジ上位28%",
-  "20日線上向き"
+  "TOPIX連動ETF比 +17.7pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -332,7 +327,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-11-27",
+   "detail": "TREND → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-11-28T03:46:03+09:00"
+ "updatedAt": "2026-11-30T17:55:43+09:00"
 }

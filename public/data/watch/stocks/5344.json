@@ -1,0 +1,130 @@
+{
+ "company": {
+  "name": "MARUWA",
+  "securityCode": "5344",
+  "tradingViewSymbol": "TSE:5344"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "5344-2026-11-30",
+  "overextended": false,
+  "setupType": null,
+  "setups": [],
+  "startedAt": "2026-11-30",
+  "status": "CANDIDATE",
+  "statusHistory": [
+   {
+    "date": "2026-11-30",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   }
+  ],
+  "watchStartedAt": null
+ },
+ "eventReactions": [
+  {
+   "d1": 1.0,
+   "d20": -21.6,
+   "d5": -1.6,
+   "eventId": "edinet:S100YFF0",
+   "excess5": 0.6
+  },
+  {
+   "d1": -12.7,
+   "d20": -16.3,
+   "d5": -11.8,
+   "eventId": "edinet:S100YONI",
+   "excess5": -9.6
+  },
+  {
+   "d1": -2.9,
+   "d20": -31.3,
+   "d5": -9.3,
+   "eventId": "edinet:S100Z631",
+   "excess5": -7.2
+  },
+  {
+   "d1": 14.2,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZKRZ",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-11-27",
+  "buyBalance": 61400,
+  "buyChangePct": -18.8,
+  "labels": [
+   "信用買残減少",
+   "信用倍率改善",
+   "売残増加"
+  ],
+  "ratio": 6.33,
+  "sellBalance": 9700,
+  "sellChangePct": 193.9
+ },
+ "pastEpisodes": [],
+ "performance": null,
+ "priceSetup": {
+  "asOf": "2026-11-30",
+  "atrState": "高ボラ",
+  "distFrom52wHigh": 0.45,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 42711.5,
+  "ma200": 58960.7,
+  "ma60": 50295.6,
+  "rangePos60": 0.45,
+  "rel20": -12.6,
+  "rel60": -5.0,
+  "volumeRatio20": 2.05
+ },
+ "reasons": [
+  "新規大量保有 6.3%（ＶａｌｕｅＡｃｔ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ，　Ｌ．Ｐ．）",
+  "20日線を回復",
+  "信用買残 -19%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-06-22",
+   "detail": "5.16% → 4.01%（アセットマネジメントＯｎｅ株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YFF0"
+  },
+  {
+   "date": "2026-07-07",
+   "detail": "6.88% → 5.74%（キャピタル・リサーチ・アンド・マネージメント・カンパニー）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YONI"
+  },
+  {
+   "date": "2026-10-07",
+   "detail": "5.74% → 5.36%（キャピタル・リサーチ・アンド・マネージメント・カンパニー）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z631"
+  },
+  {
+   "date": "2026-11-30",
+   "detail": "保有割合 6.33%（ＶａｌｕｅＡｃｔ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ，　Ｌ．Ｐ．）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKRZ"
+  },
+  {
+   "date": "2026-11-30",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-11-30T17:55:43+09:00"
+}

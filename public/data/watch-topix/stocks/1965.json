@@ -1,6 +1,6 @@
 {
  "company": {
-  "name": "株式会社テクノ菱和",
+  "name": "テクノ菱和",
   "securityCode": "1965",
   "tradingViewSymbol": "TSE:1965"
  },
@@ -33,35 +33,36 @@
   }
  ],
  "margin": {
-  "asOf": "2026-11-26",
-  "buyBalance": 153600,
-  "buyChangePct": -6.2,
+  "asOf": "2026-11-27",
+  "buyBalance": 152400,
+  "buyChangePct": -2.7,
   "labels": [
-   "信用倍率改善",
-   "売残増加"
+   "信用倍率改善"
   ],
-  "ratio": 5.57,
-  "sellBalance": 27600,
-  "sellChangePct": 46.8
+  "ratio": 6.43,
+  "sellBalance": 23700,
+  "sellChangePct": 16.7
  },
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-11-26",
+  "asOf": "2026-11-30",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.43,
-  "labels": [],
-  "ma20": 1789.6,
-  "ma200": 2083.4,
-  "ma60": 2080.4,
-  "rangePos60": 0.16,
-  "rel20": -15.4,
-  "rel60": -16.4,
-  "volumeRatio20": 0.28
+  "distFrom52wHigh": 0.39,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 1755.0,
+  "ma200": 2076.9,
+  "ma60": 2066.4,
+  "rangePos60": 0.29,
+  "rel20": -13.0,
+  "rel60": -13.4,
+  "volumeRatio20": 0.65
  },
  "reasons": [
   "1.5pt買い増し 5.1%→6.6%",
-  "信用買残 -6%"
+  "信用買残 -3%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -71,7 +72,14 @@
    "kind": "EVENT",
    "label": "大幅な買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZEWS"
+  },
+  {
+   "date": "2026-11-27",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-11-28T03:47:00+09:00"
+ "updatedAt": "2026-11-30T17:56:20+09:00"
 }

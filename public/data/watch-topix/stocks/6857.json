@@ -1,0 +1,134 @@
+{
+ "company": {
+  "name": "アドバンテスト",
+  "securityCode": "6857",
+  "tradingViewSymbol": "TSE:6857"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "6857-2026-11-30",
+  "overextended": false,
+  "setupType": null,
+  "setups": [],
+  "startedAt": "2026-11-30",
+  "status": "CANDIDATE",
+  "statusHistory": [
+   {
+    "date": "2026-11-30",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   }
+  ],
+  "watchStartedAt": null
+ },
+ "eventReactions": [
+  {
+   "d1": -2.2,
+   "d20": 4.9,
+   "d5": -2.5,
+   "eventId": "edinet:S100YOVO",
+   "excess5": -0.3
+  },
+  {
+   "d1": 2.5,
+   "d20": 29.6,
+   "d5": 5.1,
+   "eventId": "edinet:S100YZWG",
+   "excess5": 6.2
+  },
+  {
+   "d1": -0.2,
+   "d20": -21.2,
+   "d5": -6.3,
+   "eventId": "edinet:S100Z7YC",
+   "excess5": -3.5
+  },
+  {
+   "d1": 0.6,
+   "d20": -10.9,
+   "d5": -5.7,
+   "eventId": "edinet:S100Z8I0",
+   "excess5": -5.6
+  },
+  {
+   "d1": 6.0,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZJTM",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-11-27",
+  "buyBalance": 3414200,
+  "buyChangePct": -12.3,
+  "labels": [
+   "信用買残減少",
+   "信用倍率改善",
+   "売残増加"
+  ],
+  "ratio": 1.95,
+  "sellBalance": 1753500,
+  "sellChangePct": 22.9
+ },
+ "pastEpisodes": [],
+ "performance": null,
+ "priceSetup": {
+  "asOf": "2026-11-30",
+  "atrState": "高ボラ",
+  "distFrom52wHigh": 0.33,
+  "labels": [],
+  "ma20": 28756.2,
+  "ma200": 29493.6,
+  "ma60": 32771.4,
+  "rangePos60": 0.26,
+  "rel20": -20.7,
+  "rel60": -14.5,
+  "volumeRatio20": 0.81
+ },
+ "reasons": [
+  "新規大量保有 5.1%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
+  "信用買残 -12%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-07-06",
+   "detail": "10.41% → 9.32%（ブラックロック・ジャパン株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YOVO"
+  },
+  {
+   "date": "2026-09-04",
+   "detail": "9.31% → 8.24%（三井住友トラスト・アセットマネジメント株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YZWG"
+  },
+  {
+   "date": "2026-10-15",
+   "detail": "12.53% → 11.52%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z8I0"
+  },
+  {
+   "date": "2026-10-19",
+   "detail": "6.07% → 4.94%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z7YC"
+  },
+  {
+   "date": "2026-11-30",
+   "detail": "保有割合 5.11%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZJTM"
+  }
+ ],
+ "updatedAt": "2026-11-30T17:56:20+09:00"
+}

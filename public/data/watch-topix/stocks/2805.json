@@ -1,6 +1,6 @@
 {
  "company": {
-  "name": "ヱスビー食品株式会社",
+  "name": "ヱスビー食品",
   "securityCode": "2805",
   "tradingViewSymbol": "TSE:2805"
  },
@@ -48,18 +48,23 @@
    "d5": -5.2,
    "eventId": "edinet:S100ZEWT",
    "excess5": 1.9
+  },
+  {
+   "d1": -0.5,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZKQS",
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-11-26",
-  "buyBalance": 13600,
-  "buyChangePct": 27.1,
-  "labels": [
-   "信用買残急増"
-  ],
+  "asOf": "2026-11-27",
+  "buyBalance": 12100,
+  "buyChangePct": 18.6,
+  "labels": [],
   "ratio": null,
   "sellBalance": 0,
-  "sellChangePct": -100.0
+  "sellChangePct": null
  },
  "pastEpisodes": [],
  "performance": {
@@ -68,7 +73,7 @@
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 13,
+   "pendingDays": 11,
    "stockReturn": null
   },
   "d5": {
@@ -80,7 +85,7 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 53,
+   "pendingDays": 51,
    "stockReturn": null
   },
   "excessReturn": 5.7,
@@ -89,27 +94,28 @@
   "stockReturn": 1.8
  },
  "priceSetup": {
-  "asOf": "2026-11-26",
+  "asOf": "2026-11-30",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.09,
+  "distFrom52wHigh": 0.06,
   "labels": [
    "20日線の上",
+   "60日レンジ上位23%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 7143.5,
-  "ma200": 5751.6,
-  "ma60": 7037.8,
-  "rangePos60": 0.63,
-  "rel20": 11.9,
-  "rel60": 11.3,
-  "volumeRatio20": 0.42
+  "ma20": 7218.0,
+  "ma200": 5783.5,
+  "ma60": 7052.9,
+  "rangePos60": 0.77,
+  "rel20": 13.0,
+  "rel60": 11.2,
+  "volumeRatio20": 0.7
  },
  "reasons": [
   "新規大量保有 5.6%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
+  "60日レンジ上位23%",
   "20日線上向き",
-  "TOPIX連動ETF比 +11.9pt（20日）",
-  "52週高値まで9%"
+  "TOPIX連動ETF比 +13pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -168,7 +174,14 @@
    "kind": "STATUS",
    "label": "CLOSED",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-11-30",
+   "detail": "8.81% → 6.97%（山崎　由真子）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKQS"
   }
  ],
- "updatedAt": "2026-11-28T03:47:00+09:00"
+ "updatedAt": "2026-11-30T17:56:20+09:00"
 }

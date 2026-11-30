@@ -8,20 +8,28 @@
   "closeReason": null,
   "closedAt": null,
   "id": "4187-2026-11-16",
-  "overextended": false,
-  "setupType": null,
-  "setups": [],
+  "overextended": true,
+  "setupType": "RECOVERY",
+  "setups": [
+   "RECOVERY"
+  ],
   "startedAt": "2026-11-16",
-  "status": "CANDIDATE",
+  "status": "WATCH",
   "statusHistory": [
    {
     "date": "2026-11-16",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-11-27",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
    }
   ],
-  "watchStartedAt": null
+  "watchStartedAt": "2026-11-27"
  },
  "eventReactions": [
   {
@@ -30,42 +38,76 @@
    "d5": -1.8,
    "eventId": "edinet:S100ZDNG",
    "excess5": 5.3
+  },
+  {
+   "d1": 8.6,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZIX7",
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-11-26",
-  "buyBalance": 439100,
-  "buyChangePct": -6.2,
+  "asOf": "2026-11-27",
+  "buyBalance": 444700,
+  "buyChangePct": -3.9,
   "labels": [
-   "信用倍率改善",
-   "売残増加"
+   "信用倍率悪化"
   ],
-  "ratio": 4.23,
-  "sellBalance": 103700,
-  "sellChangePct": 107.8
+  "ratio": 12.02,
+  "sellBalance": 37000,
+  "sellChangePct": -27.7
  },
  "pastEpisodes": [],
- "performance": null,
+ "performance": {
+  "benchReturn": 1.6,
+  "currentPrice": 5100.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 19,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 4,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 59,
+   "stockReturn": null
+  },
+  "excessReturn": 3.2,
+  "initialDate": "2026-11-27",
+  "initialPrice": 4865.0,
+  "stockReturn": 4.8
+ },
  "priceSetup": {
-  "asOf": "2026-11-26",
+  "asOf": "2026-11-30",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.27,
+  "distFrom52wHigh": 0.17,
   "labels": [
    "20日線の上",
+   "60日レンジ上位12%",
+   "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 4237.5,
-  "ma200": 4594.7,
-  "ma60": 4341.1,
-  "rangePos60": 0.56,
-  "rel20": 9.0,
-  "rel60": 5.5,
-  "volumeRatio20": 1.16
+  "ma20": 4277.1,
+  "ma200": 4605.0,
+  "ma60": 4357.1,
+  "rangePos60": 0.88,
+  "rel20": 13.1,
+  "rel60": 20.3,
+  "volumeRatio20": 0.94
  },
  "reasons": [
-  "新規大量保有 5.1%（エフィッシモ　キャピタル　マネージメント　ピーティーイー　エルティーディー（Ｅｆｆｉｓｓｉｍｏ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ　Ｐｔｅ　Ｌｔｄ））",
-  "TOPIX連動ETF比 +9pt（20日）",
-  "信用買残 -6%"
+  "1.3pt買い増し 5.1%→6.4%",
+  "60日レンジ上位12%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +13.1pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -117,7 +159,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-11-27",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-27",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-11-28T03:47:00+09:00"
+ "updatedAt": "2026-11-30T17:56:20+09:00"
 }

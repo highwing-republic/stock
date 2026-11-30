@@ -97,9 +97,9 @@
   {
    "d1": -8.6,
    "d20": null,
-   "d5": null,
+   "d5": 6.2,
    "eventId": "edinet:S100ZHWZ",
-   "excess5": null
+   "excess5": 6.4
   },
   {
    "d1": 0.3,
@@ -121,18 +121,33 @@
    "d5": -5.8,
    "eventId": "edinet:S100ZIUJ",
    "excess5": -4.0
+  },
+  {
+   "d1": 13.1,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZJ0Y",
+   "excess5": null
+  },
+  {
+   "d1": 6.1,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZJ6B",
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-11-26",
-  "buyBalance": 597400,
-  "buyChangePct": -7.2,
+  "asOf": "2026-11-27",
+  "buyBalance": 594200,
+  "buyChangePct": -0.3,
   "labels": [
-   "信用倍率悪化"
+   "信用倍率改善",
+   "売残増加"
   ],
-  "ratio": 40.92,
-  "sellBalance": 14600,
-  "sellChangePct": -27.7
+  "ratio": 21.85,
+  "sellBalance": 27200,
+  "sellChangePct": 180.4
  },
  "pastEpisodes": [
   {
@@ -145,22 +160,25 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-11-26",
-  "atrState": "高ボラ",
-  "distFrom52wHigh": 0.46,
-  "labels": [],
-  "ma20": 5729.0,
-  "ma200": 6841.4,
-  "ma60": 6614.6,
-  "rangePos60": 0.27,
-  "rel20": -4.7,
-  "rel60": -5.7,
-  "volumeRatio20": 0.62
+  "asOf": "2026-11-30",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.35,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 5705.0,
+  "ma200": 6859.0,
+  "ma60": 6611.8,
+  "rangePos60": 0.5,
+  "rel20": 2.4,
+  "rel60": 8.1,
+  "volumeRatio20": 0.68
  },
  "reasons": [
-  "2.9pt買い増し 15.8%→18.6%",
+  "1.2pt買い増し 21.3%→22.5%",
   "30日以内に2回買い増し",
-  "信用買残 -7%"
+  "TOPIX連動ETF比 +2.4pt（20日）",
+  "信用買残 -0%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -289,7 +307,28 @@
    "kind": "EVENT",
    "label": "連続の買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZJ6B"
+  },
+  {
+   "date": "2026-11-27",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-30",
+   "detail": "22.48% → 24.59%（エフィッシモ　キャピタル　マネージメント　ピーティーイー　エルティーディー（Ｅｆｆｉｓｓｉｍｏ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ　Ｐｔｅ　Ｌｔｄ））",
+   "kind": "EVENT",
+   "label": "連続の買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZJFT"
+  },
+  {
+   "date": "2026-11-30",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-11-28T03:47:00+09:00"
+ "updatedAt": "2026-11-30T17:56:20+09:00"
 }

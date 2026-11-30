@@ -1,0 +1,125 @@
+{
+ "company": {
+  "name": "プレミアグループ",
+  "securityCode": "7199",
+  "tradingViewSymbol": "TSE:7199"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "7199-2026-11-30",
+  "overextended": false,
+  "setupType": null,
+  "setups": [],
+  "startedAt": "2026-11-30",
+  "status": "CANDIDATE",
+  "statusHistory": [
+   {
+    "date": "2026-11-30",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   }
+  ],
+  "watchStartedAt": null
+ },
+ "eventReactions": [
+  {
+   "d1": -2.3,
+   "d20": 3.6,
+   "d5": -1.4,
+   "eventId": "edinet:S100YRWR",
+   "excess5": -0.1
+  },
+  {
+   "d1": -0.1,
+   "d20": 3.3,
+   "d5": 0.9,
+   "eventId": "edinet:S100Z41U",
+   "excess5": -1.4
+  },
+  {
+   "d1": 7.6,
+   "d20": -8.6,
+   "d5": 8.6,
+   "eventId": "edinet:S100Z9MG",
+   "excess5": 9.6
+  },
+  {
+   "d1": 3.9,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZJT4",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-11-27",
+  "buyBalance": 490100,
+  "buyChangePct": 3.9,
+  "labels": [
+   "信用倍率改善"
+  ],
+  "ratio": 12.19,
+  "sellBalance": 40200,
+  "sellChangePct": 17.2
+ },
+ "pastEpisodes": [
+  {
+   "closeReason": "BROKEN",
+   "closedAt": "2026-11-12",
+   "id": "7199-2026-10-29",
+   "setupType": "TREND",
+   "startedAt": "2026-10-29"
+  }
+ ],
+ "performance": null,
+ "priceSetup": {
+  "asOf": "2026-11-30",
+  "atrState": "高ボラ",
+  "distFrom52wHigh": 0.15,
+  "labels": [],
+  "ma20": 2029.2,
+  "ma200": 1951.0,
+  "ma60": 2080.4,
+  "rangePos60": 0.35,
+  "rel20": -8.5,
+  "rel60": -0.9,
+  "volumeRatio20": 1.12
+ },
+ "reasons": [
+  "1.7pt買い増し 5%→6.7%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-07-23",
+   "detail": "6.5% → 5.12%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YRWR"
+  },
+  {
+   "date": "2026-09-25",
+   "detail": "5.12% → 4.09%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z41U"
+  },
+  {
+   "date": "2026-10-28",
+   "detail": "保有割合 5.05%（ダルトン　インベストメンツ　インク）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z9MG"
+  },
+  {
+   "date": "2026-11-27",
+   "detail": "5.05% → 6.74%（ダルトン　インベストメンツ　インク）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZJT4"
+  }
+ ],
+ "updatedAt": "2026-11-30T17:56:20+09:00"
+}

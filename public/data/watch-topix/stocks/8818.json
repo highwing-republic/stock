@@ -82,14 +82,14 @@
   },
   {
    "d1": 0.3,
-   "d20": null,
+   "d20": -7.3,
    "d5": 1.1,
    "eventId": "edinet:S100Z9LZ",
    "excess5": 2.1
   },
   {
    "d1": 0.3,
-   "d20": null,
+   "d20": -7.3,
    "d5": 1.1,
    "eventId": "edinet:S100Z9M0",
    "excess5": 2.1
@@ -100,19 +100,23 @@
    "d5": -1.6,
    "eventId": "edinet:S100ZI9D",
    "excess5": 0.8
+  },
+  {
+   "d1": -1.4,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZKEW",
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-11-26",
-  "buyBalance": 1278500,
-  "buyChangePct": 188.3,
-  "labels": [
-   "信用買残急増",
-   "信用倍率悪化"
-  ],
-  "ratio": 4.2,
-  "sellBalance": 304500,
-  "sellChangePct": -3.9
+  "asOf": "2026-11-27",
+  "buyBalance": 1274500,
+  "buyChangePct": -3.6,
+  "labels": [],
+  "ratio": 4.3,
+  "sellBalance": 296100,
+  "sellChangePct": -7.6
  },
  "pastEpisodes": [
   {
@@ -132,20 +136,21 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-11-26",
+  "asOf": "2026-11-30",
   "atrState": "通常",
-  "distFrom52wHigh": 0.26,
+  "distFrom52wHigh": 0.27,
   "labels": [],
-  "ma20": 908.4,
-  "ma200": 1012.4,
-  "ma60": 987.0,
-  "rangePos60": 0.03,
-  "rel20": -1.0,
-  "rel60": -13.9,
-  "volumeRatio20": 0.46
+  "ma20": 900.9,
+  "ma200": 1011.7,
+  "ma60": 978.6,
+  "rangePos60": 0.0,
+  "rel20": -5.7,
+  "rel60": -17.4,
+  "volumeRatio20": 1.22
  },
  "reasons": [
-  "1.2pt買い増し 5.1%→6.2%"
+  "1.2pt買い増し 5.1%→6.2%",
+  "信用買残 -4%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -225,7 +230,14 @@
    "kind": "EVENT",
    "label": "大幅な買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZI9D"
+  },
+  {
+   "date": "2026-11-30",
+   "detail": "9.62% → 7.56%（ＳＭＢＣ日興証券株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKEW"
   }
  ],
- "updatedAt": "2026-11-28T03:47:00+09:00"
+ "updatedAt": "2026-11-30T17:56:20+09:00"
 }
