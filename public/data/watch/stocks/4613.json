@@ -10,7 +10,9 @@
   "id": "4613-2026-09-25",
   "overextended": false,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND"
+  ],
   "startedAt": "2026-09-25",
   "status": "REACTED",
   "statusHistory": [
@@ -89,6 +91,13 @@
    "d5": 2.9,
    "eventId": "edinet:S100ZD3F",
    "excess5": 0.7
+  },
+  {
+   "d1": 2.1,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZL24",
+   "excess5": null
   }
  ],
  "margin": {
@@ -104,8 +113,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -5.2,
-  "currentPrice": 2926.0,
+  "benchReturn": -4.5,
+  "currentPrice": 2987.5,
   "d20": {
    "benchReturn": -2.8,
    "excessReturn": 7.5,
@@ -121,34 +130,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 17,
+   "pendingDays": 16,
    "stockReturn": null
   },
-  "excessReturn": 9.4,
+  "excessReturn": 10.9,
   "initialDate": "2026-09-25",
   "initialPrice": 2808.8,
-  "stockReturn": 4.2
+  "stockReturn": 6.4
  },
  "priceSetup": {
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.05,
+  "distFrom52wHigh": 0.03,
   "labels": [
+   "20日線の上",
+   "60日レンジ上位22%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2957.9,
-  "ma200": 2627.9,
-  "ma60": 2873.9,
-  "rangePos60": 0.6,
-  "rel20": 4.9,
-  "rel60": 10.0,
-  "volumeRatio20": 0.93
+  "ma20": 2961.9,
+  "ma200": 2630.8,
+  "ma60": 2876.6,
+  "rangePos60": 0.78,
+  "rel20": 4.0,
+  "rel60": 11.0,
+  "volumeRatio20": 0.95
  },
  "reasons": [
   "新規大量保有 5.1%（キャピタル・リサーチ・アンド・マネージメント・カンパニー）",
-  "TOPIX連動ETF比 +4.9pt（20日）",
-  "52週高値まで5%"
+  "60日レンジ上位22%",
+  "20日線を回復",
+  "TOPIX連動ETF比 +4pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -417,7 +429,21 @@
    "kind": "EVENT",
    "label": "保有割合の減少",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL24"
+  },
+  {
+   "date": "2026-12-01",
+   "detail": "なし → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-01",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-02T01:32:31+09:00"
+ "updatedAt": "2026-12-02T07:01:10+09:00"
 }

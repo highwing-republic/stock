@@ -9,8 +9,9 @@
   "closedAt": null,
   "id": "4307-2026-10-05",
   "overextended": true,
-  "setupType": "TREND",
+  "setupType": "BREAKOUT",
   "setups": [
+   "BREAKOUT",
    "TREND",
    "RECOVERY"
   ],
@@ -66,8 +67,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -5.0,
-  "currentPrice": 6689.0,
+  "benchReturn": -4.3,
+  "currentPrice": 6846.0,
   "d20": {
    "benchReturn": -6.4,
    "excessReturn": 19.8,
@@ -83,37 +84,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 26,
+   "pendingDays": 25,
    "stockReturn": null
   },
-  "excessReturn": 30.2,
+  "excessReturn": 32.5,
   "initialDate": "2026-10-08",
   "initialPrice": 5341.0,
-  "stockReturn": 25.2
+  "stockReturn": 28.2
  },
  "priceSetup": {
-  "asOf": "2026-11-30",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.01,
+  "asOf": "2026-12-01",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.0,
   "labels": [
    "20日線の上",
-   "60日レンジ上位4%",
+   "60日レンジ上位1%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 6153.2,
-  "ma200": 4878.1,
-  "ma60": 5632.0,
-  "rangePos60": 0.96,
-  "rel20": 14.8,
-  "rel60": 33.7,
-  "volumeRatio20": 1.03
+  "ma20": 6183.9,
+  "ma200": 4889.6,
+  "ma60": 5658.7,
+  "rangePos60": 0.99,
+  "rel20": 11.1,
+  "rel60": 35.7,
+  "volumeRatio20": 0.8
  },
  "reasons": [
   "1pt買い増し 26.8%→27.8%",
-  "60日レンジ上位4%",
+  "60日レンジ上位1%",
   "20日線上向き",
-  "TOPIX連動ETF比 +14.8pt（20日）"
+  "TOPIX連動ETF比 +11.1pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -284,7 +285,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-01",
+   "detail": "TREND → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup変化",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-01",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-02T01:32:31+09:00"
+ "updatedAt": "2026-12-02T07:01:10+09:00"
 }

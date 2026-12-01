@@ -111,9 +111,9 @@
   {
    "d1": -11.0,
    "d20": null,
-   "d5": null,
+   "d5": 17.6,
    "eventId": "edinet:S100ZIE6",
-   "excess5": null
+   "excess5": 13.8
   },
   {
    "d1": 0.3,
@@ -134,6 +134,13 @@
    "d20": null,
    "d5": null,
    "eventId": "edinet:S100ZJ6B",
+   "excess5": null
+  },
+  {
+   "d1": 3.8,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZJFT",
    "excess5": null
   }
  ],
@@ -160,24 +167,25 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "atrState": "通常",
-  "distFrom52wHigh": 0.35,
+  "distFrom52wHigh": 0.32,
   "labels": [
-   "20日線の上"
+   "20日線の上",
+   "60日線の上"
   ],
-  "ma20": 5705.0,
-  "ma200": 6859.0,
-  "ma60": 6611.8,
-  "rangePos60": 0.5,
-  "rel20": 2.4,
-  "rel60": 8.1,
-  "volumeRatio20": 0.68
+  "ma20": 5737.5,
+  "ma200": 6868.8,
+  "ma60": 6618.8,
+  "rangePos60": 0.55,
+  "rel20": 11.8,
+  "rel60": 11.8,
+  "volumeRatio20": 0.74
  },
  "reasons": [
-  "1.2pt買い増し 21.3%→22.5%",
+  "2.1pt買い増し 22.5%→24.6%",
   "30日以内に2回買い増し",
-  "TOPIX連動ETF比 +2.4pt（20日）"
+  "TOPIX連動ETF比 +11.8pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -327,7 +335,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-01",
+   "detail": "60日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-02T01:33:30+09:00"
+ "updatedAt": "2026-12-02T07:02:06+09:00"
 }

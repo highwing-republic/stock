@@ -1,0 +1,149 @@
+{
+ "company": {
+  "name": "ニッスイ",
+  "securityCode": "1332",
+  "tradingViewSymbol": "TSE:1332"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "1332-2026-12-01",
+  "overextended": false,
+  "setupType": null,
+  "setups": [],
+  "startedAt": "2026-12-01",
+  "status": "CANDIDATE",
+  "statusHistory": [
+   {
+    "date": "2026-12-01",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   }
+  ],
+  "watchStartedAt": null
+ },
+ "eventReactions": [
+  {
+   "d1": -2.0,
+   "d20": 2.7,
+   "d5": 0.2,
+   "eventId": "edinet:S100YTYX",
+   "excess5": -3.6
+  },
+  {
+   "d1": -0.6,
+   "d20": -4.3,
+   "d5": -2.4,
+   "eventId": "edinet:S100Z3FI",
+   "excess5": -3.6
+  },
+  {
+   "d1": 0.1,
+   "d20": -2.5,
+   "d5": -1.9,
+   "eventId": "edinet:S100Z3TF",
+   "excess5": -4.2
+  },
+  {
+   "d1": 0.2,
+   "d20": -0.7,
+   "d5": -1.0,
+   "eventId": "edinet:S100Z6HK",
+   "excess5": -0.1
+  },
+  {
+   "d1": 1.1,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZL57",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-11-30",
+  "buyBalance": 506300,
+  "buyChangePct": -0.1,
+  "labels": [],
+  "ratio": 8.25,
+  "sellBalance": 61400,
+  "sellChangePct": -5.1
+ },
+ "pastEpisodes": [
+  {
+   "closeReason": "NO_SETUP",
+   "closedAt": "2026-10-26",
+   "id": "1332-2026-09-24",
+   "setupType": null,
+   "startedAt": "2026-09-24"
+  }
+ ],
+ "performance": null,
+ "priceSetup": {
+  "asOf": "2026-12-01",
+  "atrState": "高ボラ",
+  "distFrom52wHigh": 0.28,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 1100.1,
+  "ma200": 1248.2,
+  "ma60": 1125.0,
+  "rangePos60": 0.33,
+  "rel20": 0.4,
+  "rel60": -7.2,
+  "volumeRatio20": 0.64
+ },
+ "reasons": [
+  "1pt買い増し 10.7%→11.7%",
+  "20日線を回復",
+  "TOPIX連動ETF比 +0.4pt（20日）",
+  "信用買残 -0%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-08-04",
+   "detail": "10.84% → 10.92%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YTYX"
+  },
+  {
+   "date": "2026-09-24",
+   "detail": "10.92% → 11.94%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z3FI"
+  },
+  {
+   "date": "2026-09-25",
+   "detail": "11.94% → 12.02%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "連続の買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z3TF"
+  },
+  {
+   "date": "2026-10-06",
+   "detail": "12.02% → 10.68%（野村アセットマネジメント株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z6HK"
+  },
+  {
+   "date": "2026-12-01",
+   "detail": "10.68% → 11.71%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL57"
+  },
+  {
+   "date": "2026-12-01",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-02T07:01:10+09:00"
+}
