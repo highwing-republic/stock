@@ -12,7 +12,7 @@
   "setupType": "RECOVERY",
   "setups": [],
   "startedAt": "2026-11-20",
-  "status": "WATCH",
+  "status": "BROKEN",
   "statusHistory": [
    {
     "date": "2026-11-20",
@@ -25,6 +25,12 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
+   },
+   {
+    "date": "2026-12-02",
+    "from": "WATCH",
+    "reason_code": "BELOW_MA20",
+    "to": "BROKEN"
    }
   ],
   "watchStartedAt": "2026-11-26"
@@ -58,49 +64,48 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 4.2,
-  "currentPrice": 1798.0,
+  "benchReturn": 5.0,
+  "currentPrice": 1789.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 17,
+   "pendingDays": 16,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 2,
+   "pendingDays": 1,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 57,
+   "pendingDays": 56,
    "stockReturn": null
   },
-  "excessReturn": -6.2,
+  "excessReturn": -7.5,
   "initialDate": "2026-11-26",
   "initialPrice": 1835.0,
-  "stockReturn": -2.0
+  "stockReturn": -2.5
  },
  "priceSetup": {
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.14,
+  "distFrom52wHigh": 0.15,
   "labels": [
    "20日線が上向き"
   ],
-  "ma20": 1832.7,
-  "ma200": 1815.1,
-  "ma60": 1838.8,
-  "rangePos60": 0.22,
-  "rel20": 2.0,
-  "rel60": -3.2,
-  "volumeRatio20": 1.1
+  "ma20": 1832.4,
+  "ma200": 1815.8,
+  "ma60": 1835.4,
+  "rangePos60": 0.19,
+  "rel20": -0.7,
+  "rel60": -5.1,
+  "volumeRatio20": 0.3
  },
  "reasons": [
-  "新規大量保有 5.1%（Ｆｉｄｅｌｉｔｙ　Ｍａｎａｇｅｍｅｎｔ　＆　Ｒｅｓｅａｒｃｈ　Ｃｏｍｐａｎｙ　ＬＬＣ）",
-  "TOPIX連動ETF比 +2pt（20日）"
+  "新規大量保有 5.1%（Ｆｉｄｅｌｉｔｙ　Ｍａｎａｇｅｍｅｎｔ　＆　Ｒｅｓｅａｒｃｈ　Ｃｏｍｐａｎｙ　ＬＬＣ）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -145,7 +150,14 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-02",
+   "detail": "20日線を連続で下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-02T07:01:10+09:00"
+ "updatedAt": "2026-12-02T12:28:01+09:00"
 }

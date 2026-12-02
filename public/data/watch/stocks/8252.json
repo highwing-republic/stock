@@ -12,7 +12,7 @@
   "setupType": "TREND",
   "setups": [],
   "startedAt": "2026-09-16",
-  "status": "STRENGTHENING",
+  "status": "BROKEN",
   "statusHistory": [
    {
     "date": "2026-09-16",
@@ -31,6 +31,12 @@
     "from": "WATCH",
     "reason_code": "SETUP_IMPROVED",
     "to": "STRENGTHENING"
+   },
+   {
+    "date": "2026-12-02",
+    "from": "STRENGTHENING",
+    "reason_code": "BELOW_MA20",
+    "to": "BROKEN"
    }
   ],
   "watchStartedAt": "2026-11-04"
@@ -101,7 +107,7 @@
   },
   {
    "d1": 0.2,
-   "d20": null,
+   "d20": 0.9,
    "d5": 1.9,
    "eventId": "edinet:S100ZBBF",
    "excess5": 2.5
@@ -146,12 +152,12 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -0.7,
-  "currentPrice": 2845.5,
+  "benchReturn": 0.1,
+  "currentPrice": 2806.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 2,
+   "pendingDays": 1,
    "stockReturn": null
   },
   "d5": {
@@ -163,35 +169,34 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 42,
+   "pendingDays": 41,
    "stockReturn": null
   },
-  "excessReturn": 2.8,
+  "excessReturn": 0.5,
   "initialDate": "2026-11-04",
   "initialPrice": 2788.0,
-  "stockReturn": 2.1
+  "stockReturn": 0.6
  },
  "priceSetup": {
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.09,
+  "distFrom52wHigh": 0.1,
   "labels": [
-   "20日線が上向き",
-   "60日線の上"
+   "20日線が上向き"
   ],
-  "ma20": 2874.4,
-  "ma200": 2867.2,
-  "ma60": 2819.1,
-  "rangePos60": 0.52,
-  "rel20": 3.1,
-  "rel60": 5.0,
-  "volumeRatio20": 0.84
+  "ma20": 2875.7,
+  "ma200": 2866.7,
+  "ma60": 2818.0,
+  "rangePos60": 0.36,
+  "rel20": 0.5,
+  "rel60": 2.8,
+  "volumeRatio20": 0.65
  },
  "reasons": [
   "0.1pt買い増し 11%→11.1%",
   "30日以内に2回買い増し",
-  "TOPIX連動ETF比 +3.1pt（20日）",
-  "52週高値まで9%"
+  "TOPIX連動ETF比 +0.5pt（20日）",
+  "信用買残 -6%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -418,7 +423,14 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-02",
+   "detail": "20日線を連続で下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-02T07:01:10+09:00"
+ "updatedAt": "2026-12-02T12:28:01+09:00"
 }

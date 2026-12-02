@@ -69,19 +69,19 @@
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 17,
+   "pendingDays": 16,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 2,
+   "pendingDays": 1,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 57,
+   "pendingDays": 56,
    "stockReturn": null
   },
   "excessReturn": -6.9,
@@ -90,20 +90,21 @@
   "stockReturn": -2.7
  },
  "priceSetup": {
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "atrState": "高ボラ",
   "distFrom52wHigh": 0.1,
   "labels": [],
-  "ma20": 3051.6,
-  "ma200": 2966.2,
-  "ma60": 3061.7,
+  "ma20": 3052.6,
+  "ma200": 2966.8,
+  "ma60": 3060.0,
   "rangePos60": 0.18,
-  "rel20": -0.5,
-  "rel60": 1.7,
-  "volumeRatio20": 1.26
+  "rel20": 0.4,
+  "rel60": 1.6,
+  "volumeRatio20": 0.26
  },
  "reasons": [
   "新規大量保有 5.1%（野村證券株式会社）",
+  "TOPIX連動ETF比 +0.4pt（20日）",
   "52週高値まで10%"
  ],
  "schemaVersion": 1,
@@ -163,7 +164,14 @@
    "kind": "STATUS",
    "label": "CLOSED",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-02",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-02T07:02:06+09:00"
+ "updatedAt": "2026-12-02T12:28:58+09:00"
 }

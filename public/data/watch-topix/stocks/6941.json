@@ -8,7 +8,7 @@
   "closeReason": null,
   "closedAt": null,
   "id": "6941-2026-11-17",
-  "overextended": false,
+  "overextended": true,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-11-17",
@@ -104,24 +104,25 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "atrState": "通常",
-  "distFrom52wHigh": 0.33,
+  "distFrom52wHigh": 0.3,
   "labels": [
-   "20日線の上"
+   "20日線の上",
+   "60日線の上"
   ],
-  "ma20": 6664.0,
-  "ma200": 8582.7,
-  "ma60": 7779.0,
-  "rangePos60": 0.47,
-  "rel20": 5.8,
-  "rel60": 0.2,
-  "volumeRatio20": 0.78
+  "ma20": 6700.5,
+  "ma200": 8589.4,
+  "ma60": 7781.0,
+  "rangePos60": 0.52,
+  "rel20": 9.8,
+  "rel60": 6.4,
+  "volumeRatio20": 0.46
  },
  "reasons": [
   "2.6pt買い増し 8%→10.6%",
   "30日以内に2回買い増し",
-  "TOPIX連動ETF比 +5.8pt（20日）"
+  "TOPIX連動ETF比 +9.8pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -201,7 +202,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-02",
+   "detail": "60日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-02T07:02:06+09:00"
+ "updatedAt": "2026-12-02T12:28:58+09:00"
 }

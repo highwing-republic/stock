@@ -1,0 +1,118 @@
+{
+ "company": {
+  "name": "イオンフィナンシャルサービス",
+  "securityCode": "8570",
+  "tradingViewSymbol": "TSE:8570"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "8570-2026-12-02",
+  "overextended": false,
+  "setupType": null,
+  "setups": [],
+  "startedAt": "2026-12-02",
+  "status": "CANDIDATE",
+  "statusHistory": [
+   {
+    "date": "2026-12-02",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   }
+  ],
+  "watchStartedAt": null
+ },
+ "eventReactions": [
+  {
+   "d1": 1.0,
+   "d20": -0.8,
+   "d5": 1.6,
+   "eventId": "edinet:S100YVIL",
+   "excess5": 5.0
+  },
+  {
+   "d1": 3.2,
+   "d20": 2.1,
+   "d5": 2.1,
+   "eventId": "edinet:S100Z8V7",
+   "excess5": 3.4
+  },
+  {
+   "d1": 2.4,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZKHQ",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-11-30",
+  "buyBalance": 1246500,
+  "buyChangePct": 3.0,
+  "labels": [
+   "信用倍率悪化"
+  ],
+  "ratio": 166.2,
+  "sellBalance": 7500,
+  "sellChangePct": -82.6
+ },
+ "pastEpisodes": [
+  {
+   "closeReason": "BROKEN",
+   "closedAt": "2026-09-08",
+   "id": "8570-2026-08-13",
+   "setupType": "TREND",
+   "startedAt": "2026-08-13"
+  },
+  {
+   "closeReason": "NO_SETUP",
+   "closedAt": "2026-11-20",
+   "id": "8570-2026-10-22",
+   "setupType": null,
+   "startedAt": "2026-10-22"
+  }
+ ],
+ "performance": null,
+ "priceSetup": {
+  "asOf": "2026-12-02",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.21,
+  "labels": [],
+  "ma20": 1433.8,
+  "ma200": 1543.7,
+  "ma60": 1501.6,
+  "rangePos60": 0.23,
+  "rel20": -0.4,
+  "rel60": -9.8,
+  "volumeRatio20": 0.61
+ },
+ "reasons": [
+  "1pt買い増し 11.8%→12.8%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-08-12",
+   "detail": "9.78% → 10.8%（Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ．）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YVIL"
+  },
+  {
+   "date": "2026-10-21",
+   "detail": "10.8% → 11.82%（Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ．）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z8V7"
+  },
+  {
+   "date": "2026-12-01",
+   "detail": "11.82% → 12.83%（Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ．）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKHQ"
+  }
+ ],
+ "updatedAt": "2026-12-02T12:28:58+09:00"
+}

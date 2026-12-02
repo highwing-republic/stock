@@ -10,7 +10,9 @@
   "id": "4565-2026-08-21",
   "overextended": true,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND"
+  ],
   "startedAt": "2026-08-21",
   "status": "REACTED",
   "statusHistory": [
@@ -100,9 +102,9 @@
   {
    "d1": 4.1,
    "d20": null,
-   "d5": null,
+   "d5": 14.3,
    "eventId": "edinet:S100ZJYB",
-   "excess5": null
+   "excess5": 9.3
   }
  ],
  "margin": {
@@ -119,8 +121,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -3.1,
-  "currentPrice": 2051.0,
+  "benchReturn": -2.3,
+  "currentPrice": 2130.0,
   "d20": {
    "benchReturn": 0.5,
    "excessReturn": 17.3,
@@ -139,34 +141,34 @@
    "pendingDays": 0,
    "stockReturn": 45.1
   },
-  "excessReturn": 89.0,
+  "excessReturn": 95.4,
   "initialDate": "2026-08-21",
   "initialPrice": 1103.0,
-  "stockReturn": 85.9
+  "stockReturn": 93.1
  },
  "priceSetup": {
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.02,
+  "distFrom52wHigh": 0.0,
   "labels": [
    "20日線の上",
-   "60日レンジ上位4%",
+   "60日レンジ上位1%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1774.8,
-  "ma200": 1111.2,
-  "ma60": 1423.5,
-  "rangePos60": 0.96,
-  "rel20": 43.7,
-  "rel60": 85.7,
-  "volumeRatio20": 0.55
+  "ma20": 1802.1,
+  "ma200": 1117.6,
+  "ma60": 1440.3,
+  "rangePos60": 0.99,
+  "rel20": 34.0,
+  "rel60": 94.2,
+  "volumeRatio20": 0.47
  },
  "reasons": [
   "新規大量保有 5.3%（Ｃｈｒｉｓｔｏｐｈｅｒ　Ｒｏｂｅｒｔ　Ｃａｒｇｉｌｌ）",
-  "60日レンジ上位4%",
+  "60日レンジ上位1%",
   "20日線上向き",
-  "TOPIX連動ETF比 +43.7pt（20日）"
+  "TOPIX連動ETF比 +34pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -519,7 +521,21 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-02",
+   "detail": "なし → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-02",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-02T07:02:06+09:00"
+ "updatedAt": "2026-12-02T12:28:58+09:00"
 }

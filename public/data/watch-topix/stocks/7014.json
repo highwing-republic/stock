@@ -106,8 +106,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -2.6,
-  "currentPrice": 3540.0,
+  "benchReturn": -1.8,
+  "currentPrice": 3650.0,
   "d20": {
    "benchReturn": 0.5,
    "excessReturn": 3.7,
@@ -126,26 +126,29 @@
    "pendingDays": 0,
    "stockReturn": -1.0
   },
-  "excessReturn": -13.4,
+  "excessReturn": -11.6,
   "initialDate": "2026-07-23",
   "initialPrice": 4213.4,
-  "stockReturn": -16.0
+  "stockReturn": -13.4
  },
  "priceSetup": {
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "atrState": "通常",
-  "distFrom52wHigh": 0.41,
-  "labels": [],
-  "ma20": 3542.5,
-  "ma200": 4250.5,
-  "ma60": 4234.3,
-  "rangePos60": 0.21,
-  "rel20": -9.6,
-  "rel60": -21.2,
-  "volumeRatio20": 0.62
+  "distFrom52wHigh": 0.39,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 3523.5,
+  "ma200": 4246.2,
+  "ma60": 4219.6,
+  "rangePos60": 0.27,
+  "rel20": -9.8,
+  "rel60": -14.7,
+  "volumeRatio20": 0.27
  },
  "reasons": [
   "新規大量保有 5.3%（野村證券株式会社）",
+  "20日線を回復",
   "信用買残 -4%"
  ],
  "schemaVersion": 1,
@@ -408,7 +411,14 @@
    "kind": "EVENT",
    "label": "買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZD8A"
+  },
+  {
+   "date": "2026-12-02",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-02T07:02:06+09:00"
+ "updatedAt": "2026-12-02T12:28:58+09:00"
 }
