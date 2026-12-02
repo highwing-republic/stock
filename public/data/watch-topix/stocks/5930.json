@@ -10,7 +10,9 @@
   "id": "5930-2026-11-24",
   "overextended": false,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND"
+  ],
   "startedAt": "2026-11-24",
   "status": "WATCH",
   "statusHistory": [
@@ -80,8 +82,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 4.7,
-  "currentPrice": 1877.0,
+  "benchReturn": 4.1,
+  "currentPrice": 1890.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
@@ -100,29 +102,32 @@
    "pendingDays": 54,
    "stockReturn": null
   },
-  "excessReturn": -5.3,
+  "excessReturn": -4.0,
   "initialDate": "2026-11-24",
   "initialPrice": 1889.0,
-  "stockReturn": -0.6
+  "stockReturn": 0.1
  },
  "priceSetup": {
   "asOf": "2026-12-02",
   "atrState": "高ボラ",
   "distFrom52wHigh": 0.09,
   "labels": [
+   "20日線の上",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1887.7,
-  "ma200": 1868.0,
-  "ma60": 1872.4,
-  "rangePos60": 0.54,
-  "rel20": -1.1,
-  "rel60": 4.4,
-  "volumeRatio20": 0.25
+  "ma20": 1888.3,
+  "ma200": 1868.1,
+  "ma60": 1872.6,
+  "rangePos60": 0.62,
+  "rel20": 0.2,
+  "rel60": 5.6,
+  "volumeRatio20": 0.52
  },
  "reasons": [
   "新規大量保有 19%（伊藤忠商事株式会社）",
+  "20日線上向き",
+  "TOPIX連動ETF比 +0.2pt（20日）",
   "52週高値まで9%"
  ],
  "schemaVersion": 1,
@@ -168,14 +173,7 @@
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-02",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-02T12:28:58+09:00"
+ "updatedAt": "2026-12-02T15:35:31+09:00"
 }
