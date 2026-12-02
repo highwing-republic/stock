@@ -68,7 +68,7 @@
   },
   {
    "d1": -1.8,
-   "d20": -7.4,
+   "d20": -7.1,
    "d5": 3.0,
    "eventId": "edinet:S100ZB7R",
    "excess5": 3.6
@@ -82,13 +82,15 @@
   }
  ],
  "margin": {
-  "asOf": "2026-11-30",
-  "buyBalance": 61600,
-  "buyChangePct": -2.8,
-  "labels": [],
-  "ratio": 3.19,
-  "sellBalance": 19300,
-  "sellChangePct": -4.0
+  "asOf": "2026-12-01",
+  "buyBalance": 55500,
+  "buyChangePct": 6.5,
+  "labels": [
+   "信用倍率悪化"
+  ],
+  "ratio": 3.07,
+  "sellBalance": 18100,
+  "sellChangePct": -11.7
  },
  "pastEpisodes": [],
  "performance": null,
@@ -96,18 +98,20 @@
   "asOf": "2026-12-02",
   "atrState": "高ボラ",
   "distFrom52wHigh": 0.13,
-  "labels": [],
-  "ma20": 3776.2,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 3776.8,
   "ma200": 3496.3,
-  "ma60": 3787.2,
-  "rangePos60": 0.44,
-  "rel20": -7.1,
-  "rel60": 6.1,
-  "volumeRatio20": 0.39
+  "ma60": 3787.4,
+  "rangePos60": 0.45,
+  "rel20": -6.9,
+  "rel60": 6.4,
+  "volumeRatio20": 0.59
  },
  "reasons": [
   "新規大量保有 5.2%（ゴールドマン・サックス証券株式会社）",
-  "信用買残 -3%"
+  "20日線を回復"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -173,7 +177,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-02",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-02T15:34:53+09:00"
+ "updatedAt": "2026-12-03T07:00:32+09:00"
 }
