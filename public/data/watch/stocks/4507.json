@@ -10,7 +10,10 @@
   "id": "4507-2026-11-06",
   "overextended": false,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND",
+   "RECOVERY"
+  ],
   "startedAt": "2026-11-06",
   "status": "STRENGTHENING",
   "statusHistory": [
@@ -55,12 +58,12 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 6.0,
-  "currentPrice": 3336.0,
+  "benchReturn": 7.5,
+  "currentPrice": 3421.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 3,
+   "pendingDays": 2,
    "stockReturn": null
   },
   "d5": {
@@ -72,37 +75,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 43,
+   "pendingDays": 42,
    "stockReturn": null
   },
-  "excessReturn": 5.9,
+  "excessReturn": 7.2,
   "initialDate": "2026-11-06",
   "initialPrice": 2981.5,
-  "stockReturn": 11.9
+  "stockReturn": 14.7
  },
  "priceSetup": {
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.1,
+  "distFrom52wHigh": 0.08,
   "labels": [
    "20日線の上",
-   "60日レンジ上位4%",
+   "60日レンジ上位2%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 3174.8,
-  "ma200": 3038.9,
-  "ma60": 2984.4,
-  "rangePos60": 0.96,
-  "rel20": 10.5,
-  "rel60": 20.0,
-  "volumeRatio20": 0.95
+  "ma20": 3194.4,
+  "ma200": 3039.2,
+  "ma60": 2992.4,
+  "rangePos60": 0.98,
+  "rel20": 12.1,
+  "rel60": 17.8,
+  "volumeRatio20": 0.27
  },
  "reasons": [
   "1.1pt買い増し 7.2%→8.3%",
-  "60日レンジ上位4%",
+  "60日レンジ上位2%",
   "20日線上向き",
-  "TOPIX連動ETF比 +10.5pt（20日）"
+  "TOPIX連動ETF比 +12.1pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -189,7 +192,21 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "なし → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-03T07:00:32+09:00"
+ "updatedAt": "2026-12-03T12:06:02+09:00"
 }

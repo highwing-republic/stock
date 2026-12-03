@@ -9,8 +9,10 @@
   "closedAt": null,
   "id": "2175-2026-08-07",
   "overextended": false,
-  "setupType": "BREAKOUT",
-  "setups": [],
+  "setupType": "RECOVERY",
+  "setups": [
+   "RECOVERY"
+  ],
   "startedAt": "2026-08-07",
   "status": "REACTED",
   "statusHistory": [
@@ -135,8 +137,8 @@
   }
  ],
  "performance": {
-  "benchReturn": -2.9,
-  "currentPrice": 2683.0,
+  "benchReturn": -1.5,
+  "currentPrice": 2691.0,
   "d20": {
    "benchReturn": 0.5,
    "excessReturn": 12.5,
@@ -155,33 +157,33 @@
    "pendingDays": 0,
    "stockReturn": 0.5
   },
-  "excessReturn": 16.3,
+  "excessReturn": 15.2,
   "initialDate": "2026-08-21",
   "initialPrice": 2366.0,
-  "stockReturn": 13.4
+  "stockReturn": 13.7
  },
  "priceSetup": {
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "atrState": "通常",
-  "distFrom52wHigh": 0.03,
+  "distFrom52wHigh": 0.02,
   "labels": [
    "20日線の上",
-   "60日レンジ上位14%",
+   "60日レンジ上位12%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2488.3,
-  "ma200": 2154.5,
-  "ma60": 2574.9,
-  "rangePos60": 0.86,
-  "rel20": 5.9,
-  "rel60": 13.8,
-  "volumeRatio20": 0.7
+  "ma20": 2498.3,
+  "ma200": 2159.1,
+  "ma60": 2578.1,
+  "rangePos60": 0.88,
+  "rel20": 7.1,
+  "rel60": 9.3,
+  "volumeRatio20": 0.21
  },
  "reasons": [
   "1pt買い増し 25.9%→27%",
   "30日以内に2回買い増し",
-  "60日レンジ上位14%",
+  "60日レンジ上位12%",
   "20日線上向き"
  ],
  "schemaVersion": 1,
@@ -430,7 +432,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-03T07:01:15+09:00"
+ "updatedAt": "2026-12-03T12:06:41+09:00"
 }

@@ -97,8 +97,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -3.2,
-  "currentPrice": 558.7,
+  "benchReturn": -1.9,
+  "currentPrice": 567.9,
   "d20": {
    "benchReturn": 2.9,
    "excessReturn": 8.8,
@@ -117,26 +117,29 @@
    "pendingDays": 0,
    "stockReturn": 8.0
   },
-  "excessReturn": -5.3,
+  "excessReturn": -5.0,
   "initialDate": "2026-07-15",
   "initialPrice": 610.3,
-  "stockReturn": -8.5
+  "stockReturn": -6.9
  },
  "priceSetup": {
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "atrState": "通常",
-  "distFrom52wHigh": 0.22,
-  "labels": [],
-  "ma20": 561.3,
-  "ma200": 588.6,
-  "ma60": 618.1,
-  "rangePos60": 0.28,
-  "rel20": -14.6,
-  "rel60": -13.2,
-  "volumeRatio20": 0.8
+  "distFrom52wHigh": 0.21,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 558.0,
+  "ma200": 588.2,
+  "ma60": 616.6,
+  "rangePos60": 0.33,
+  "rel20": -11.3,
+  "rel60": -12.1,
+  "volumeRatio20": 0.25
  },
  "reasons": [
   "新規大量保有 5.1%（野村證券株式会社）",
+  "20日線を回復",
   "信用買残 -0%"
  ],
  "schemaVersion": 1,
@@ -476,7 +479,14 @@
    "kind": "EVENT",
    "label": "保有割合の減少",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZBWS"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-03T07:01:15+09:00"
+ "updatedAt": "2026-12-03T12:06:41+09:00"
 }

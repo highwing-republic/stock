@@ -5,20 +5,26 @@
   "tradingViewSymbol": "TSE:4212"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "NO_SETUP",
+  "closedAt": "2026-12-03",
   "id": "4212-2026-11-04",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-11-04",
-  "status": "CANDIDATE",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-11-04",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-03",
+    "from": "CANDIDATE",
+    "reason_code": "NO_SETUP",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -87,23 +93,22 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "atrState": "通常",
   "distFrom52wHigh": 0.13,
   "labels": [
    "20日線の上"
   ],
-  "ma20": 2737.2,
-  "ma200": 2517.3,
-  "ma60": 2883.6,
-  "rangePos60": 0.27,
-  "rel20": 0.5,
-  "rel60": -0.3,
-  "volumeRatio20": 0.69
+  "ma20": 2738.3,
+  "ma200": 2520.6,
+  "ma60": 2881.9,
+  "rangePos60": 0.29,
+  "rel20": -0.1,
+  "rel60": -1.8,
+  "volumeRatio20": 0.23
  },
  "reasons": [
   "新規大量保有 5.1%（ニューバーガー・バーマン株式会社）",
-  "TOPIX連動ETF比 +0.5pt（20日）",
   "信用買残 -3%"
  ],
  "schemaVersion": 1,
@@ -163,7 +168,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "期限内にPrice Setupが成立しなかった",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-03T07:01:15+09:00"
+ "updatedAt": "2026-12-03T12:06:41+09:00"
 }

@@ -10,9 +10,7 @@
   "id": "3086-2026-10-27",
   "overextended": false,
   "setupType": "TREND",
-  "setups": [
-   "TREND"
-  ],
+  "setups": [],
   "startedAt": "2026-10-27",
   "status": "REACTED",
   "statusHistory": [
@@ -174,9 +172,9 @@
   {
    "d1": 0.4,
    "d20": null,
-   "d5": null,
+   "d5": -0.2,
    "eventId": "edinet:S100ZKB2",
-   "excess5": null
+   "excess5": -6.1
   }
  ],
  "margin": {
@@ -200,8 +198,8 @@
   }
  ],
  "performance": {
-  "benchReturn": -2.1,
-  "currentPrice": 3235.0,
+  "benchReturn": -0.7,
+  "currentPrice": 3213.0,
   "d20": {
    "benchReturn": -6.2,
    "excessReturn": 21.9,
@@ -217,36 +215,36 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 36,
+   "pendingDays": 35,
    "stockReturn": null
   },
-  "excessReturn": 18.3,
+  "excessReturn": 16.1,
   "initialDate": "2026-10-27",
   "initialPrice": 2784.0,
-  "stockReturn": 16.2
+  "stockReturn": 15.4
  },
  "priceSetup": {
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "atrState": "高ボラ",
   "distFrom52wHigh": 0.1,
   "labels": [
    "20日線の上",
-   "60日レンジ上位5%",
+   "60日レンジ上位8%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 3094.4,
-  "ma200": 2692.6,
-  "ma60": 2835.2,
-  "rangePos60": 0.95,
-  "rel20": 7.4,
-  "rel60": 15.8,
-  "volumeRatio20": 0.83
+  "ma20": 3112.4,
+  "ma200": 2695.8,
+  "ma60": 2842.2,
+  "rangePos60": 0.92,
+  "rel20": 11.8,
+  "rel60": 16.7,
+  "volumeRatio20": 0.22
  },
  "reasons": [
   "1pt買い増し 15%→16%",
   "30日以内に2回買い増し",
-  "60日レンジ上位5%",
+  "60日レンジ上位8%",
   "20日線上向き"
  ],
  "schemaVersion": 1,
@@ -453,7 +451,14 @@
    "kind": "SETUP",
    "label": "Price Setup改善",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "TREND → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-03T07:00:32+09:00"
+ "updatedAt": "2026-12-03T12:06:02+09:00"
 }
