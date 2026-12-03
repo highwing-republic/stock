@@ -10,7 +10,9 @@
   "id": "2432-2026-10-21",
   "overextended": false,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND"
+  ],
   "startedAt": "2026-10-21",
   "status": "REACTED",
   "statusHistory": [
@@ -92,16 +94,15 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-01",
-  "buyBalance": 1147500,
-  "buyChangePct": -5.1,
+  "asOf": "2026-12-02",
+  "buyBalance": 1140000,
+  "buyChangePct": -1.2,
   "labels": [
-   "信用倍率改善",
-   "売残増加"
+   "信用倍率改善"
   ],
-  "ratio": 20.94,
-  "sellBalance": 54800,
-  "sellChangePct": 35.6
+  "ratio": 18.21,
+  "sellBalance": 62600,
+  "sellChangePct": 17.7
  },
  "pastEpisodes": [
   {
@@ -113,8 +114,8 @@
   }
  ],
  "performance": {
-  "benchReturn": -1.9,
-  "currentPrice": 2590.0,
+  "benchReturn": -1.6,
+  "currentPrice": 2624.0,
   "d20": {
    "benchReturn": -5.5,
    "excessReturn": 9.1,
@@ -133,31 +134,33 @@
    "pendingDays": 31,
    "stockReturn": null
   },
-  "excessReturn": 3.6,
+  "excessReturn": 4.6,
   "initialDate": "2026-10-21",
   "initialPrice": 2547.0,
-  "stockReturn": 1.7
+  "stockReturn": 3.0
  },
  "priceSetup": {
   "asOf": "2026-12-03",
   "atrState": "通常",
-  "distFrom52wHigh": 0.07,
+  "distFrom52wHigh": 0.06,
   "labels": [
+   "20日線の上",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2608.7,
-  "ma200": 2562.8,
-  "ma60": 2565.1,
-  "rangePos60": 0.52,
-  "rel20": -0.4,
-  "rel60": 0.9,
-  "volumeRatio20": 0.26
+  "ma20": 2610.4,
+  "ma200": 2563.0,
+  "ma60": 2565.6,
+  "rangePos60": 0.66,
+  "rel20": 0.6,
+  "rel60": 1.9,
+  "volumeRatio20": 0.79
  },
  "reasons": [
   "新規大量保有 5.4%（野村アセットマネジメント株式会社）",
-  "52週高値まで7%",
-  "信用買残 -5%"
+  "20日線上向き",
+  "TOPIX連動ETF比 +0.6pt（20日）",
+  "52週高値まで6%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -335,14 +338,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-03",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-03T12:06:41+09:00"
+ "updatedAt": "2026-12-03T17:10:55+09:00"
 }

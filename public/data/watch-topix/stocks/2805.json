@@ -58,11 +58,13 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-01",
-  "buyBalance": 11500,
-  "buyChangePct": 0.0,
-  "labels": [],
-  "ratio": 1.4,
+  "asOf": "2026-12-02",
+  "buyBalance": 11600,
+  "buyChangePct": -14.1,
+  "labels": [
+   "信用買残減少"
+  ],
+  "ratio": 1.41,
   "sellBalance": 8200,
   "sellChangePct": null
  },
@@ -96,23 +98,26 @@
  "priceSetup": {
   "asOf": "2026-12-03",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.08,
+  "distFrom52wHigh": 0.07,
   "labels": [
+   "20日線の上",
+   "60日レンジ上位28%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 7319.0,
-  "ma200": 5828.9,
-  "ma60": 7073.1,
-  "rangePos60": 0.68,
-  "rel20": 3.2,
-  "rel60": 5.3,
-  "volumeRatio20": 0.21
+  "ma20": 7323.0,
+  "ma200": 5829.3,
+  "ma60": 7074.5,
+  "rangePos60": 0.72,
+  "rel20": 4.1,
+  "rel60": 6.1,
+  "volumeRatio20": 0.47
  },
  "reasons": [
   "新規大量保有 5.6%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
-  "TOPIX連動ETF比 +3.2pt（20日）",
-  "52週高値まで8%"
+  "60日レンジ上位28%",
+  "20日線を回復",
+  "TOPIX連動ETF比 +4.1pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -185,7 +190,21 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "なし → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-03T12:06:41+09:00"
+ "updatedAt": "2026-12-03T17:10:55+09:00"
 }

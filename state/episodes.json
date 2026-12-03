@@ -2725,7 +2725,9 @@
    "primary_trigger_event_id": "edinet:S100Z0PM",
    "security_code": "4686",
    "setup_type": "TREND",
-   "setups": [],
+   "setups": [
+    "TREND"
+   ],
    "started_at": "2026-09-08",
    "status": "REACTED",
    "status_history": [
@@ -6271,7 +6273,7 @@
     "edinet:S100ZIFI",
     "edinet:S100ZJ73"
    ],
-   "initial_bench": 417.70001220703125,
+   "initial_bench": 418.79998779296875,
    "initial_price": 989.0,
    "last_trigger_at": "2026-11-10",
    "overextended": false,
@@ -6408,8 +6410,7 @@
    "security_code": "4507",
    "setup_type": "TREND",
    "setups": [
-    "TREND",
-    "RECOVERY"
+    "TREND"
    ],
    "started_at": "2026-11-06",
    "status": "STRENGTHENING",
@@ -7018,25 +7019,33 @@
     "edinet:S100ZIW5",
     "edinet:S100ZLG1"
    ],
-   "initial_bench": null,
-   "initial_price": null,
+   "initial_bench": 418.79998779296875,
+   "initial_price": 1432.5,
    "last_trigger_at": "2026-11-20",
    "overextended": false,
    "primary_trigger_event_id": "edinet:S100ZIW5",
    "security_code": "1893",
-   "setup_type": null,
-   "setups": [],
+   "setup_type": "RECOVERY",
+   "setups": [
+    "RECOVERY"
+   ],
    "started_at": "2026-11-20",
-   "status": "CANDIDATE",
+   "status": "WATCH",
    "status_history": [
     {
      "date": "2026-11-20",
      "from": null,
      "reason_code": "TRIGGER_EVENT",
      "to": "CANDIDATE"
+    },
+    {
+     "date": "2026-12-03",
+     "from": "CANDIDATE",
+     "reason_code": "SETUP_OK",
+     "to": "WATCH"
     }
    ],
-   "watch_started_at": null
+   "watch_started_at": "2026-12-03"
   },
   {
    "base_close": 6318.0,
@@ -7450,25 +7459,33 @@
    "event_ids": [
     "edinet:S100ZLG4"
    ],
-   "initial_bench": null,
-   "initial_price": null,
+   "initial_bench": 418.79998779296875,
+   "initial_price": 8560.0,
    "last_trigger_at": "2026-12-03",
    "overextended": false,
    "primary_trigger_event_id": "edinet:S100ZLG4",
    "security_code": "6269",
-   "setup_type": null,
-   "setups": [],
+   "setup_type": "RECOVERY",
+   "setups": [
+    "RECOVERY"
+   ],
    "started_at": "2026-12-03",
-   "status": "CANDIDATE",
+   "status": "WATCH",
    "status_history": [
     {
      "date": "2026-12-03",
      "from": null,
      "reason_code": "TRIGGER_EVENT",
      "to": "CANDIDATE"
+    },
+    {
+     "date": "2026-12-03",
+     "from": "CANDIDATE",
+     "reason_code": "SETUP_OK",
+     "to": "WATCH"
     }
    ],
-   "watch_started_at": null
+   "watch_started_at": "2026-12-03"
   },
   {
    "base_close": 9066.0,
