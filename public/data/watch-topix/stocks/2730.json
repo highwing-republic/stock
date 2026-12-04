@@ -72,29 +72,29 @@
   {
    "d1": -2.2,
    "d20": null,
-   "d5": 0.9,
+   "d5": null,
    "eventId": "edinet:S100ZKD7",
-   "excess5": -2.5
+   "excess5": null
   },
   {
    "d1": -2.2,
    "d20": null,
-   "d5": 0.9,
+   "d5": null,
    "eventId": "edinet:S100ZKOR",
-   "excess5": -2.5
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-02",
-  "buyBalance": 39000,
-  "buyChangePct": 34.9,
+  "asOf": "2026-12-03",
+  "buyBalance": 39600,
+  "buyChangePct": 31.1,
   "labels": [
    "信用買残急増",
    "信用倍率悪化"
   ],
-  "ratio": 1.4,
-  "sellBalance": 27900,
-  "sellChangePct": -23.8
+  "ratio": 1.46,
+  "sellBalance": 27100,
+  "sellChangePct": -28.3
  },
  "pastEpisodes": [],
  "performance": {
@@ -103,19 +103,19 @@
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 15,
+   "pendingDays": 16,
    "stockReturn": null
   },
   "d5": {
-   "benchReturn": 3.4,
-   "excessReturn": -2.5,
-   "pendingDays": 0,
-   "stockReturn": 0.9
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 1,
+   "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 55,
+   "pendingDays": 56,
    "stockReturn": null
   },
   "excessReturn": -5.6,
@@ -124,28 +124,26 @@
   "stockReturn": -1.3
  },
  "priceSetup": {
-  "asOf": "2026-12-04",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.03,
+  "asOf": "2026-12-03",
+  "atrState": "高ボラ",
+  "distFrom52wHigh": 0.05,
   "labels": [
-   "20日線の上",
-   "60日レンジ上位20%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2581.4,
-  "ma200": 2336.5,
-  "ma60": 2467.0,
-  "rangePos60": 0.8,
-  "rel20": 4.2,
-  "rel60": 7.8,
-  "volumeRatio20": 0.44
+  "ma20": 2576.4,
+  "ma200": 2334.0,
+  "ma60": 2465.0,
+  "rangePos60": 0.67,
+  "rel20": 5.7,
+  "rel60": 4.6,
+  "volumeRatio20": 0.61
  },
  "reasons": [
   "0.1pt買い増し 5.1%→5.1%",
   "30日以内に2回買い増し",
-  "60日レンジ上位20%",
-  "20日線を回復"
+  "TOPIX連動ETF比 +5.7pt（20日）",
+  "52週高値まで5%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -218,21 +216,7 @@
    "kind": "STATUS",
    "label": "CLOSED",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-04",
-   "detail": "なし → TREND",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-04",
-   "detail": "20日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-04T13:51:46+09:00"
+ "updatedAt": "2026-12-05T00:23:11+09:00"
 }

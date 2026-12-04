@@ -11,7 +11,8 @@
   "overextended": true,
   "setupType": "TREND",
   "setups": [
-   "TREND"
+   "TREND",
+   "RECOVERY"
   ],
   "startedAt": "2026-06-18",
   "status": "REACTED",
@@ -137,21 +138,21 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-02",
-  "buyBalance": 252900,
-  "buyChangePct": 2.1,
+  "asOf": "2026-12-03",
+  "buyBalance": 266000,
+  "buyChangePct": 8.0,
   "labels": [
    "信用倍率改善",
    "売残増加"
   ],
-  "ratio": 0.48,
-  "sellBalance": 524000,
-  "sellChangePct": 77.3
+  "ratio": 0.5,
+  "sellBalance": 527100,
+  "sellChangePct": 54.3
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -0.7,
-  "currentPrice": 14855.0,
+  "benchReturn": 0.2,
+  "currentPrice": 14560.0,
   "d20": {
    "benchReturn": -1.2,
    "excessReturn": 17.8,
@@ -170,37 +171,44 @@
    "pendingDays": 0,
    "stockReturn": 23.3
   },
-  "excessReturn": 138.9,
+  "excessReturn": 133.3,
   "initialDate": "2026-07-01",
   "initialPrice": 6236.7,
-  "stockReturn": 138.2
+  "stockReturn": 133.5
  },
  "priceSetup": {
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-03",
   "atrState": "通常",
-  "distFrom52wHigh": 0.02,
+  "distFrom52wHigh": 0.0,
   "labels": [
    "20日線の上",
-   "60日レンジ上位4%",
+   "60日レンジ上位1%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 13123.0,
-  "ma200": 7122.8,
-  "ma60": 10438.7,
-  "rangePos60": 0.96,
-  "rel20": 21.2,
-  "rel60": 91.9,
-  "volumeRatio20": 1.24
+  "ma20": 12993.8,
+  "ma200": 7072.1,
+  "ma60": 10322.1,
+  "rangePos60": 0.99,
+  "rel20": 24.3,
+  "rel60": 86.0,
+  "volumeRatio20": 0.85
  },
  "reasons": [
   "0.8pt買い増し 7.4%→8.2%",
   "30日以内に2回買い増し",
-  "60日レンジ上位4%",
+  "60日レンジ上位1%",
   "20日線上向き"
  ],
  "schemaVersion": 1,
  "timeline": [
+  {
+   "date": "2026-06-18",
+   "detail": "6.33% → 7.36%（Ｆｉｄｅｌｉｔｙ　Ｍａｎａｇｅｍｅｎｔ　＆　Ｒｅｓｅａｒｃｈ　Ｃｏｍｐａｎｙ　ＬＬＣ）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YCTJ"
+  },
   {
    "date": "2026-06-18",
    "detail": "5.91% → 3.62%（ＦＭＲ　ＬＬＣ）",
@@ -613,14 +621,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-04",
-   "detail": "60日高値を更新",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-04T13:51:46+09:00"
+ "updatedAt": "2026-12-05T00:23:11+09:00"
 }

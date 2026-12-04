@@ -5,26 +5,20 @@
   "tradingViewSymbol": "TSE:6235"
  },
  "episode": {
-  "closeReason": "NO_SETUP",
-  "closedAt": "2026-12-04",
+  "closeReason": null,
+  "closedAt": null,
   "id": "6235-2026-10-20",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-10-20",
-  "status": "CLOSED",
+  "status": "CANDIDATE",
   "statusHistory": [
    {
     "date": "2026-10-20",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
-   },
-   {
-    "date": "2026-12-04",
-    "from": "CANDIDATE",
-    "reason_code": "NO_SETUP",
-    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -53,37 +47,37 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-02",
-  "buyBalance": 467900,
-  "buyChangePct": 6.0,
+  "asOf": "2026-12-03",
+  "buyBalance": 493400,
+  "buyChangePct": 11.6,
   "labels": [
    "信用倍率改善",
    "売残増加"
   ],
-  "ratio": 4.86,
-  "sellBalance": 96300,
-  "sellChangePct": 39.0
+  "ratio": 4.91,
+  "sellBalance": 100400,
+  "sellChangePct": 42.0
  },
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-04",
-  "atrState": "高ボラ",
-  "distFrom52wHigh": 0.55,
+  "asOf": "2026-12-03",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.53,
   "labels": [
    "20日線の上"
   ],
-  "ma20": 2055.6,
-  "ma200": 3022.1,
-  "ma60": 2336.2,
-  "rangePos60": 0.41,
-  "rel20": 14.6,
-  "rel60": -8.6,
-  "volumeRatio20": 0.53
+  "ma20": 2041.7,
+  "ma200": 3021.4,
+  "ma60": 2341.0,
+  "rangePos60": 0.5,
+  "rel20": 6.8,
+  "rel60": -5.6,
+  "volumeRatio20": 0.97
  },
  "reasons": [
   "1.5pt買い増し 5.3%→6.8%",
-  "TOPIX連動ETF比 +14.6pt（20日）"
+  "TOPIX連動ETF比 +6.8pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -128,14 +122,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-04",
-   "detail": "期限内にPrice Setupが成立しなかった",
-   "kind": "STATUS",
-   "label": "CLOSED",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-04T13:51:46+09:00"
+ "updatedAt": "2026-12-05T00:23:11+09:00"
 }

@@ -14,7 +14,7 @@
    "TREND"
   ],
   "startedAt": "2026-11-19",
-  "status": "STRENGTHENING",
+  "status": "WATCH",
   "statusHistory": [
    {
     "date": "2026-11-19",
@@ -27,12 +27,6 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
-   },
-   {
-    "date": "2026-12-04",
-    "from": "WATCH",
-    "reason_code": "INCREASE_EVENT",
-    "to": "STRENGTHENING"
    }
   ],
   "watchStartedAt": "2026-11-19"
@@ -51,26 +45,19 @@
    "d5": 2.6,
    "eventId": "edinet:S100ZI86",
    "excess5": 4.4
-  },
-  {
-   "d1": -0.3,
-   "d20": null,
-   "d5": null,
-   "eventId": "edinet:S100ZLDX",
-   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-02",
-  "buyBalance": 458100,
-  "buyChangePct": -11.4,
+  "asOf": "2026-12-03",
+  "buyBalance": 451100,
+  "buyChangePct": -12.8,
   "labels": [
    "信用買残減少",
    "信用倍率悪化"
   ],
-  "ratio": 6.93,
-  "sellBalance": 66100,
-  "sellChangePct": -44.5
+  "ratio": 6.26,
+  "sellBalance": 72100,
+  "sellChangePct": -41.1
  },
  "pastEpisodes": [
   {
@@ -82,12 +69,12 @@
   }
  ],
  "performance": {
-  "benchReturn": 3.2,
-  "currentPrice": 2192.5,
+  "benchReturn": 4.1,
+  "currentPrice": 2198.5,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 10,
+   "pendingDays": 11,
    "stockReturn": null
   },
   "d5": {
@@ -99,37 +86,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 50,
+   "pendingDays": 51,
    "stockReturn": null
   },
-  "excessReturn": -1.7,
+  "excessReturn": -2.3,
   "initialDate": "2026-11-19",
   "initialPrice": 2159.5,
-  "stockReturn": 1.5
+  "stockReturn": 1.8
  },
  "priceSetup": {
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-03",
   "atrState": "通常",
-  "distFrom52wHigh": 0.02,
+  "distFrom52wHigh": 0.01,
   "labels": [
    "20日線の上",
-   "60日レンジ上位7%",
+   "60日レンジ上位6%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2135.5,
-  "ma200": 1629.9,
-  "ma60": 1963.2,
-  "rangePos60": 0.93,
-  "rel20": 8.9,
-  "rel60": 20.4,
-  "volumeRatio20": 0.38
+  "ma20": 2126.7,
+  "ma200": 1626.2,
+  "ma60": 1957.8,
+  "rangePos60": 0.94,
+  "rel20": 11.9,
+  "rel60": 17.9,
+  "volumeRatio20": 0.85
  },
  "reasons": [
-  "1.1pt買い増し 5%→6.1%",
-  "60日レンジ上位7%",
+  "新規大量保有 5%（三井住友トラスト・アセットマネジメント株式会社）",
+  "60日レンジ上位6%",
   "20日線上向き",
-  "TOPIX連動ETF比 +8.9pt（20日）"
+  "TOPIX連動ETF比 +11.9pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -160,14 +147,7 @@
    "kind": "EVENT",
    "label": "大幅な買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLDX"
-  },
-  {
-   "date": "2026-12-04",
-   "detail": "大量保有の買い増しを確認",
-   "kind": "STATUS",
-   "label": "STRENGTHENING",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-04T13:51:46+09:00"
+ "updatedAt": "2026-12-05T00:23:11+09:00"
 }

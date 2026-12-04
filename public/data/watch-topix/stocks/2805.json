@@ -1,0 +1,210 @@
+{
+ "company": {
+  "name": "ヱスビー食品",
+  "securityCode": "2805",
+  "tradingViewSymbol": "TSE:2805"
+ },
+ "episode": {
+  "closeReason": "BROKEN",
+  "closedAt": "2026-11-25",
+  "id": "2805-2026-11-16",
+  "overextended": false,
+  "setupType": "RECOVERY",
+  "setups": [],
+  "startedAt": "2026-11-16",
+  "status": "CLOSED",
+  "statusHistory": [
+   {
+    "date": "2026-11-16",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-11-16",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
+   },
+   {
+    "date": "2026-11-24",
+    "from": "WATCH",
+    "reason_code": "BELOW_MA20",
+    "to": "BROKEN"
+   },
+   {
+    "date": "2026-11-25",
+    "from": "BROKEN",
+    "reason_code": "BROKEN",
+    "to": "CLOSED"
+   }
+  ],
+  "watchStartedAt": "2026-11-16"
+ },
+ "eventReactions": [
+  {
+   "d1": -3.1,
+   "d20": null,
+   "d5": -5.2,
+   "eventId": "edinet:S100ZEWT",
+   "excess5": 1.9
+  },
+  {
+   "d1": -0.5,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZKQS",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-03",
+  "buyBalance": 11100,
+  "buyChangePct": -18.4,
+  "labels": [
+   "信用買残減少"
+  ],
+  "ratio": 1.35,
+  "sellBalance": 8200,
+  "sellChangePct": null
+ },
+ "pastEpisodes": [],
+ "performance": {
+  "benchReturn": -3.9,
+  "currentPrice": 7340.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 8,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": -3.7,
+   "excessReturn": 1.5,
+   "pendingDays": 0,
+   "stockReturn": -2.2
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 48,
+   "stockReturn": null
+  },
+  "excessReturn": 5.7,
+  "initialDate": "2026-11-16",
+  "initialPrice": 7210.0,
+  "stockReturn": 1.8
+ },
+ "priceSetup": {
+  "asOf": "2026-12-03",
+  "atrState": "高ボラ",
+  "distFrom52wHigh": 0.07,
+  "labels": [
+   "20日線の上",
+   "60日レンジ上位28%",
+   "20日線が上向き",
+   "60日線の上"
+  ],
+  "ma20": 7323.0,
+  "ma200": 5829.3,
+  "ma60": 7074.5,
+  "rangePos60": 0.72,
+  "rel20": 4.1,
+  "rel60": 6.1,
+  "volumeRatio20": 0.47
+ },
+ "reasons": [
+  "新規大量保有 5.6%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
+  "60日レンジ上位28%",
+  "20日線を回復",
+  "TOPIX連動ETF比 +4.1pt（20日）"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-11-16",
+   "detail": "保有割合 5.61%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZEWT"
+  },
+  {
+   "date": "2026-11-16",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-19",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-20",
+   "detail": "60日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-24",
+   "detail": "20日線を連続で下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-25",
+   "detail": "なし → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-25",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-25",
+   "detail": "Price Setupが崩れた",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-30",
+   "detail": "8.81% → 6.97%（山崎　由真子）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKQS"
+  },
+  {
+   "date": "2026-12-02",
+   "detail": "TREND → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "なし → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-05T00:23:11+09:00"
+}

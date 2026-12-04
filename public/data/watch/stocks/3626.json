@@ -9,10 +9,8 @@
   "closedAt": null,
   "id": "3626-2026-09-04",
   "overextended": false,
-  "setupType": "RECOVERY",
-  "setups": [
-   "RECOVERY"
-  ],
+  "setupType": "BREAKOUT",
+  "setups": [],
   "startedAt": "2026-09-04",
   "status": "REACTED",
   "statusHistory": [
@@ -53,20 +51,20 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-02",
-  "buyBalance": 86400,
-  "buyChangePct": -10.7,
+  "asOf": "2026-12-03",
+  "buyBalance": 88800,
+  "buyChangePct": -9.5,
   "labels": [
-   "信用買残減少"
+   "信用倍率改善"
   ],
-  "ratio": 6.22,
-  "sellBalance": 13900,
-  "sellChangePct": -1.4
+  "ratio": 6.12,
+  "sellBalance": 14500,
+  "sellChangePct": 5.1
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -1.2,
-  "currentPrice": 4501.0,
+  "benchReturn": -0.2,
+  "currentPrice": 4389.0,
   "d20": {
    "benchReturn": 0.3,
    "excessReturn": 11.1,
@@ -82,37 +80,36 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 6,
+   "pendingDays": 7,
    "stockReturn": null
   },
-  "excessReturn": 18.5,
+  "excessReturn": 14.6,
   "initialDate": "2026-09-11",
   "initialPrice": 3837.8,
-  "stockReturn": 17.3
+  "stockReturn": 14.4
  },
  "priceSetup": {
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-03",
   "atrState": "通常",
-  "distFrom52wHigh": 0.14,
+  "distFrom52wHigh": 0.17,
   "labels": [
    "20日線の上",
-   "60日レンジ上位8%",
-   "20日線が上向き",
+   "60日レンジ上位21%",
    "60日線の上"
   ],
-  "ma20": 4299.4,
-  "ma200": 3639.0,
-  "ma60": 4189.6,
-  "rangePos60": 0.92,
-  "rel20": 5.1,
-  "rel60": 16.8,
-  "volumeRatio20": 0.68
+  "ma20": 4289.1,
+  "ma200": 3633.4,
+  "ma60": 4180.5,
+  "rangePos60": 0.79,
+  "rel20": 0.3,
+  "rel60": 14.7,
+  "volumeRatio20": 0.96
  },
  "reasons": [
   "新規大量保有 5.2%（ファースト・イーグル・インベストメント・マネジメント・エルエルシー）",
-  "60日レンジ上位8%",
-  "20日線上向き",
-  "TOPIX連動ETF比 +5.1pt（20日）"
+  "60日レンジ上位21%",
+  "TOPIX連動ETF比 +0.3pt（20日）",
+  "信用買残 -10%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -276,14 +273,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-04",
-   "detail": "なし → RECOVERY",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-04T13:50:46+09:00"
+ "updatedAt": "2026-12-05T00:22:13+09:00"
 }
