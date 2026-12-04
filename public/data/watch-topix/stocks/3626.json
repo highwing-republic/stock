@@ -9,8 +9,10 @@
   "closedAt": null,
   "id": "3626-2026-09-04",
   "overextended": false,
-  "setupType": "BREAKOUT",
-  "setups": [],
+  "setupType": "RECOVERY",
+  "setups": [
+   "RECOVERY"
+  ],
   "startedAt": "2026-09-04",
   "status": "REACTED",
   "statusHistory": [
@@ -63,8 +65,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -0.2,
-  "currentPrice": 4402.0,
+  "benchReturn": -1.1,
+  "currentPrice": 4502.0,
   "d20": {
    "benchReturn": 0.3,
    "excessReturn": 11.1,
@@ -83,34 +85,34 @@
    "pendingDays": 6,
    "stockReturn": null
   },
-  "excessReturn": 14.9,
+  "excessReturn": 18.4,
   "initialDate": "2026-09-11",
   "initialPrice": 3837.8,
-  "stockReturn": 14.7
+  "stockReturn": 17.3
  },
  "priceSetup": {
   "asOf": "2026-12-04",
   "atrState": "通常",
-  "distFrom52wHigh": 0.16,
+  "distFrom52wHigh": 0.14,
   "labels": [
    "20日線の上",
-   "60日レンジ上位20%",
+   "60日レンジ上位8%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 4294.5,
-  "ma200": 3638.5,
-  "ma60": 4188.0,
-  "rangePos60": 0.8,
-  "rel20": 1.7,
-  "rel60": 13.3,
-  "volumeRatio20": 0.3
+  "ma20": 4299.5,
+  "ma200": 3639.0,
+  "ma60": 4189.6,
+  "rangePos60": 0.92,
+  "rel20": 5.0,
+  "rel60": 16.8,
+  "volumeRatio20": 0.68
  },
  "reasons": [
   "新規大量保有 5.2%（ファースト・イーグル・インベストメント・マネジメント・エルエルシー）",
-  "60日レンジ上位20%",
+  "60日レンジ上位8%",
   "20日線上向き",
-  "TOPIX連動ETF比 +1.7pt（20日）"
+  "TOPIX連動ETF比 +5pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -274,7 +276,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-04T10:30:27+09:00"
+ "updatedAt": "2026-12-04T13:51:46+09:00"
 }

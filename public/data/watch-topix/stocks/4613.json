@@ -98,6 +98,13 @@
    "d5": null,
    "eventId": "edinet:S100ZL24",
    "excess5": null
+  },
+  {
+   "d1": 0.4,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZLIA",
+   "excess5": null
   }
  ],
  "margin": {
@@ -121,8 +128,8 @@
   }
  ],
  "performance": {
-  "benchReturn": -2.6,
-  "currentPrice": 2980.5,
+  "benchReturn": -3.6,
+  "currentPrice": 3009.0,
   "d20": {
    "benchReturn": -2.8,
    "excessReturn": 7.5,
@@ -141,34 +148,34 @@
    "pendingDays": 13,
    "stockReturn": null
   },
-  "excessReturn": 8.7,
+  "excessReturn": 10.7,
   "initialDate": "2026-09-25",
   "initialPrice": 2808.8,
-  "stockReturn": 6.1
+  "stockReturn": 7.1
  },
  "priceSetup": {
   "asOf": "2026-12-04",
   "atrState": "通常",
-  "distFrom52wHigh": 0.03,
+  "distFrom52wHigh": 0.02,
   "labels": [
    "20日線の上",
-   "60日レンジ上位24%",
+   "60日レンジ上位16%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2964.8,
-  "ma200": 2638.3,
-  "ma60": 2886.9,
-  "rangePos60": 0.76,
-  "rel20": -3.0,
-  "rel60": 9.9,
-  "volumeRatio20": 0.08
+  "ma20": 2966.2,
+  "ma200": 2638.4,
+  "ma60": 2887.3,
+  "rangePos60": 0.84,
+  "rel20": -1.1,
+  "rel60": 11.9,
+  "volumeRatio20": 0.26
  },
  "reasons": [
   "新規大量保有 5.1%（キャピタル・リサーチ・アンド・マネージメント・カンパニー）",
-  "60日レンジ上位24%",
+  "60日レンジ上位16%",
   "20日線上向き",
-  "52週高値まで3%"
+  "52週高値まで2%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -472,7 +479,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "8.66% → 8.92%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLIA"
   }
  ],
- "updatedAt": "2026-12-04T10:30:27+09:00"
+ "updatedAt": "2026-12-04T13:51:46+09:00"
 }

@@ -10,7 +10,9 @@
   "id": "2432-2026-10-21",
   "overextended": false,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND"
+  ],
   "startedAt": "2026-10-21",
   "status": "REACTED",
   "statusHistory": [
@@ -112,8 +114,8 @@
   }
  ],
  "performance": {
-  "benchReturn": -1.6,
-  "currentPrice": 2594.0,
+  "benchReturn": -2.5,
+  "currentPrice": 2635.5,
   "d20": {
    "benchReturn": -5.5,
    "excessReturn": 9.1,
@@ -132,30 +134,32 @@
    "pendingDays": 30,
    "stockReturn": null
   },
-  "excessReturn": 3.4,
+  "excessReturn": 6.0,
   "initialDate": "2026-10-21",
   "initialPrice": 2547.0,
-  "stockReturn": 1.8
+  "stockReturn": 3.5
  },
  "priceSetup": {
   "asOf": "2026-12-04",
   "atrState": "通常",
-  "distFrom52wHigh": 0.07,
+  "distFrom52wHigh": 0.06,
   "labels": [
+   "20日線の上",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2605.0,
-  "ma200": 2563.2,
-  "ma60": 2565.8,
-  "rangePos60": 0.54,
-  "rel20": -4.8,
-  "rel60": 2.3,
-  "volumeRatio20": 0.13
+  "ma20": 2607.1,
+  "ma200": 2563.4,
+  "ma60": 2566.5,
+  "rangePos60": 0.7,
+  "rel20": -2.3,
+  "rel60": 4.9,
+  "volumeRatio20": 0.35
  },
  "reasons": [
   "新規大量保有 5.4%（野村アセットマネジメント株式会社）",
-  "52週高値まで7%",
+  "20日線上向き",
+  "52週高値まで6%",
   "信用買残 -1%"
  ],
  "schemaVersion": 1,
@@ -334,14 +338,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-04",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-04T10:30:27+09:00"
+ "updatedAt": "2026-12-04T13:51:46+09:00"
 }

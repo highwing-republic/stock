@@ -5,26 +5,20 @@
   "tradingViewSymbol": "TSE:5726"
  },
  "episode": {
-  "closeReason": "NO_SETUP",
-  "closedAt": "2026-12-04",
+  "closeReason": null,
+  "closedAt": null,
   "id": "5726-2026-11-05",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-11-05",
-  "status": "CLOSED",
+  "status": "CANDIDATE",
   "statusHistory": [
    {
     "date": "2026-11-05",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
-   },
-   {
-    "date": "2026-12-04",
-    "from": "CANDIDATE",
-    "reason_code": "NO_SETUP",
-    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -85,6 +79,13 @@
    "d5": -10.4,
    "eventId": "edinet:S100ZIIS",
    "excess5": -8.0
+  },
+  {
+   "d1": -3.4,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZLMQ",
+   "excess5": null
   }
  ],
  "margin": {
@@ -101,18 +102,18 @@
  "priceSetup": {
   "asOf": "2026-12-04",
   "atrState": "通常",
-  "distFrom52wHigh": 0.45,
+  "distFrom52wHigh": 0.47,
   "labels": [],
-  "ma20": 2027.7,
-  "ma200": 2569.3,
-  "ma60": 2238.5,
-  "rangePos60": 0.04,
-  "rel20": -11.3,
-  "rel60": -29.9,
-  "volumeRatio20": 0.32
+  "ma20": 2024.5,
+  "ma200": 2569.0,
+  "ma60": 2237.5,
+  "rangePos60": 0.02,
+  "rel20": -13.3,
+  "rel60": -31.2,
+  "volumeRatio20": 0.99
  },
  "reasons": [
-  "1.2pt買い増し 12.4%→13.6%"
+  "1pt買い増し 6.8%→7.8%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -202,11 +203,11 @@
   },
   {
    "date": "2026-12-04",
-   "detail": "期限内にPrice Setupが成立しなかった",
-   "kind": "STATUS",
-   "label": "CLOSED",
-   "sourceUrl": null
+   "detail": "6.76% → 7.77%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLMQ"
   }
  ],
- "updatedAt": "2026-12-04T10:30:27+09:00"
+ "updatedAt": "2026-12-04T13:51:46+09:00"
 }

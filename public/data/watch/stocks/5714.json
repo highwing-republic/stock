@@ -30,6 +30,13 @@
    "d5": -10.5,
    "eventId": "edinet:S100ZI5Y",
    "excess5": -8.1
+  },
+  {
+   "d1": -1.9,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZLMP",
+   "excess5": null
   }
  ],
  "margin": {
@@ -48,24 +55,24 @@
  "performance": null,
  "priceSetup": {
   "asOf": "2026-12-04",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.34,
+  "atrState": "高ボラ",
+  "distFrom52wHigh": 0.36,
   "labels": [
    "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 7804.0,
-  "ma200": 9124.2,
-  "ma60": 8314.4,
-  "rangePos60": 0.44,
-  "rel20": 2.6,
-  "rel60": -11.4,
-  "volumeRatio20": 0.23
+  "ma20": 7792.4,
+  "ma200": 9123.1,
+  "ma60": 8310.5,
+  "rangePos60": 0.35,
+  "rel20": 0.7,
+  "rel60": -12.8,
+  "volumeRatio20": 0.56
  },
  "reasons": [
   "新規大量保有 5%（ブラックロック・ジャパン株式会社）",
   "20日線上向き",
-  "TOPIX連動ETF比 +2.6pt（20日）",
+  "TOPIX連動ETF比 +0.7pt（20日）",
   "信用買残 -8%"
  ],
  "schemaVersion": 1,
@@ -90,7 +97,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "7.49% → 6.46%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLMP"
   }
  ],
- "updatedAt": "2026-12-04T10:29:31+09:00"
+ "updatedAt": "2026-12-04T13:50:46+09:00"
 }

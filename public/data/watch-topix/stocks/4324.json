@@ -110,6 +110,13 @@
    "d5": -2.2,
    "eventId": "edinet:S100ZI83",
    "excess5": -0.4
+  },
+  {
+   "d1": -0.3,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZLI0",
+   "excess5": null
   }
  ],
  "margin": {
@@ -123,8 +130,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.2,
-  "currentPrice": 3525.0,
+  "benchReturn": -0.8,
+  "currentPrice": 3582.0,
   "d20": {
    "benchReturn": -0.3,
    "excessReturn": 14.5,
@@ -143,23 +150,23 @@
    "pendingDays": 0,
    "stockReturn": 14.8
   },
-  "excessReturn": 13.3,
+  "excessReturn": 16.2,
   "initialDate": "2026-07-02",
   "initialPrice": 3105.0,
-  "stockReturn": 13.5
+  "stockReturn": 15.4
  },
  "priceSetup": {
   "asOf": "2026-12-04",
-  "atrState": "高ボラ",
-  "distFrom52wHigh": 0.14,
+  "atrState": "通常",
+  "distFrom52wHigh": 0.13,
   "labels": [],
-  "ma20": 3756.9,
-  "ma200": 3307.0,
-  "ma60": 3700.0,
-  "rangePos60": 0.07,
-  "rel20": -14.9,
-  "rel60": -2.8,
-  "volumeRatio20": 0.11
+  "ma20": 3759.8,
+  "ma200": 3307.3,
+  "ma60": 3700.9,
+  "rangePos60": 0.16,
+  "rel20": -12.6,
+  "rel60": -0.3,
+  "volumeRatio20": 0.27
  },
  "reasons": [
   "0.1pt買い増し 7.7%→7.8%",
@@ -167,13 +174,6 @@
  ],
  "schemaVersion": 1,
  "timeline": [
-  {
-   "date": "2026-07-03",
-   "detail": "TOPIX連動ETFを上回りに転換",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
   {
    "date": "2026-07-03",
    "detail": "Price Setupが改善",
@@ -586,7 +586,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "8.41% → 7.08%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLI0"
   }
  ],
- "updatedAt": "2026-12-04T10:30:27+09:00"
+ "updatedAt": "2026-12-04T13:51:46+09:00"
 }
