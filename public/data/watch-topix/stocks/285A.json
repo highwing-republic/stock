@@ -1,0 +1,157 @@
+{
+ "company": {
+  "name": "キオクシアホールディングス",
+  "securityCode": "285A",
+  "tradingViewSymbol": "TSE:285A"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "285A-2026-12-04",
+  "overextended": false,
+  "setupType": null,
+  "setups": [],
+  "startedAt": "2026-12-04",
+  "status": "CANDIDATE",
+  "statusHistory": [
+   {
+    "date": "2026-12-04",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   }
+  ],
+  "watchStartedAt": null
+ },
+ "eventReactions": [
+  {
+   "d1": -9.5,
+   "d20": -12.2,
+   "d5": -36.2,
+   "eventId": "edinet:S100YS0I",
+   "excess5": -34.0
+  },
+  {
+   "d1": 3.9,
+   "d20": 19.6,
+   "d5": 19.0,
+   "eventId": "edinet:S100YVH4",
+   "excess5": 18.2
+  },
+  {
+   "d1": 2.3,
+   "d20": -20.7,
+   "d5": 7.9,
+   "eventId": "edinet:S100Z25L",
+   "excess5": 7.5
+  },
+  {
+   "d1": -2.2,
+   "d20": -53.6,
+   "d5": -25.3,
+   "eventId": "edinet:S100Z6ZB",
+   "excess5": -25.0
+  },
+  {
+   "d1": -13.1,
+   "d20": -3.4,
+   "d5": -10.8,
+   "eventId": "edinet:S100ZBL8",
+   "excess5": -10.8
+  },
+  {
+   "d1": 8.8,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZLDW",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-02",
+  "buyBalance": 46602700,
+  "buyChangePct": -8.1,
+  "labels": [
+   "信用倍率改善",
+   "売残増加"
+  ],
+  "ratio": 10.97,
+  "sellBalance": 4247100,
+  "sellChangePct": 101.9
+ },
+ "pastEpisodes": [],
+ "performance": null,
+ "priceSetup": {
+  "asOf": "2026-12-04",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.7,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 8761.0,
+  "ma200": 15428.3,
+  "ma60": 13588.1,
+  "rangePos60": 0.33,
+  "rel20": 20.2,
+  "rel60": -32.6,
+  "volumeRatio20": 0.39
+ },
+ "reasons": [
+  "新規大量保有 5.6%（ブラックロック・ジャパン株式会社）",
+  "TOPIX連動ETF比 +20.2pt（20日）",
+  "信用買残 -8%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-07-23",
+   "detail": "16.1% → 15.1%（株式会社　東芝）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YS0I"
+  },
+  {
+   "date": "2026-08-10",
+   "detail": "15.1% → 14.06%（株式会社　東芝）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YVH4"
+  },
+  {
+   "date": "2026-09-14",
+   "detail": "14.06% → 12.84%（株式会社　東芝）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z25L"
+  },
+  {
+   "date": "2026-10-08",
+   "detail": "12.84% → 11.8%（株式会社　東芝）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z6ZB"
+  },
+  {
+   "date": "2026-11-04",
+   "detail": "11.8% → 10.46%（株式会社　東芝）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZBL8"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "保有割合 5.62%（ブラックロック・ジャパン株式会社）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLDW"
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-04T10:30:27+09:00"
+}

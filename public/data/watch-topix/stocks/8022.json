@@ -10,10 +10,7 @@
   "id": "8022-2026-09-24",
   "overextended": false,
   "setupType": "TREND",
-  "setups": [
-   "TREND",
-   "RECOVERY"
-  ],
+  "setups": [],
   "startedAt": "2026-09-24",
   "status": "REACTED",
   "statusHistory": [
@@ -110,7 +107,7 @@
  ],
  "performance": {
   "benchReturn": -1.4,
-  "currentPrice": 4280.0,
+  "currentPrice": 4225.0,
   "d20": {
    "benchReturn": -2.0,
    "excessReturn": 9.7,
@@ -126,35 +123,30 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 13,
+   "pendingDays": 12,
    "stockReturn": null
   },
-  "excessReturn": 6.5,
+  "excessReturn": 5.1,
   "initialDate": "2026-09-24",
   "initialPrice": 4072.4,
-  "stockReturn": 5.1
+  "stockReturn": 3.7
  },
  "priceSetup": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.08,
-  "labels": [
-   "20日線の上",
-   "20日線が上向き",
-   "60日線の上"
-  ],
-  "ma20": 4265.0,
-  "ma200": 3764.2,
-  "ma60": 4228.5,
-  "rangePos60": 0.58,
-  "rel20": -1.9,
-  "rel60": 6.7,
-  "volumeRatio20": 0.41
+  "distFrom52wHigh": 0.09,
+  "labels": [],
+  "ma20": 4246.5,
+  "ma200": 3767.6,
+  "ma60": 4230.7,
+  "rangePos60": 0.51,
+  "rel20": -8.9,
+  "rel60": 5.2,
+  "volumeRatio20": 0.13
  },
  "reasons": [
   "1pt買い増し 10.5%→11.5%",
-  "20日線上向き",
-  "52週高値まで8%",
+  "52週高値まで9%",
   "信用買残 -4%"
  ],
  "schemaVersion": 1,
@@ -375,7 +367,14 @@
    "kind": "EVENT",
    "label": "大幅な買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLAG"
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "TREND → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-03T20:05:01+09:00"
+ "updatedAt": "2026-12-04T10:30:27+09:00"
 }

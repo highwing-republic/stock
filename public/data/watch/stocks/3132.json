@@ -82,6 +82,13 @@
    "d5": -8.1,
    "eventId": "edinet:S100Z79J",
    "excess5": -8.0
+  },
+  {
+   "d1": 11.0,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZLJ7",
+   "excess5": null
   }
  ],
  "margin": {
@@ -98,7 +105,7 @@
  "pastEpisodes": [],
  "performance": {
   "benchReturn": -2.6,
-  "currentPrice": 3363.0,
+  "currentPrice": 3734.0,
   "d20": {
    "benchReturn": -0.1,
    "excessReturn": 25.4,
@@ -114,31 +121,32 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 3,
+   "pendingDays": 2,
    "stockReturn": null
   },
-  "excessReturn": -4.4,
+  "excessReturn": 5.9,
   "initialDate": "2026-09-07",
   "initialPrice": 3614.4,
-  "stockReturn": -7.0
+  "stockReturn": 3.3
  },
  "priceSetup": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.34,
+  "distFrom52wHigh": 0.27,
   "labels": [
    "20日線の上"
   ],
-  "ma20": 3032.2,
-  "ma200": 3171.5,
-  "ma60": 3734.4,
-  "rangePos60": 0.28,
-  "rel20": -2.9,
-  "rel60": -2.9,
-  "volumeRatio20": 0.74
+  "ma20": 3064.3,
+  "ma200": 3177.8,
+  "ma60": 3738.8,
+  "rangePos60": 0.43,
+  "rel20": 20.0,
+  "rel60": 9.6,
+  "volumeRatio20": 0.69
  },
  "reasons": [
   "1.3pt買い増し 5.1%→6.4%",
+  "TOPIX連動ETF比 +20pt（20日）",
   "信用買残 -8%"
  ],
  "schemaVersion": 1,
@@ -352,7 +360,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "5.37% → 3.87%（Ｃｏｌｕｍｂｉａ　Ｍａｎａｇｅｍｅｎｔ　Ｉｎｖｅｓｔｍｅｎｔ　Ａｄｖｉｓｅｒｓ，　ＬＬＣ）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLJ7"
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-03T20:04:03+09:00"
+ "updatedAt": "2026-12-04T10:29:31+09:00"
 }

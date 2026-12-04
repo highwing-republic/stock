@@ -65,7 +65,7 @@
  "pastEpisodes": [],
  "performance": {
   "benchReturn": -1.2,
-  "currentPrice": 3260.0,
+  "currentPrice": 3230.0,
   "d20": {
    "benchReturn": -0.5,
    "excessReturn": 2.9,
@@ -81,31 +81,32 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 10,
+   "pendingDays": 9,
    "stockReturn": null
   },
-  "excessReturn": -8.7,
+  "excessReturn": -9.5,
   "initialDate": "2026-09-16",
   "initialPrice": 3617.5,
-  "stockReturn": -9.9
+  "stockReturn": -10.7
  },
  "priceSetup": {
-  "asOf": "2026-12-03",
-  "atrState": "高ボラ",
+  "asOf": "2026-12-04",
+  "atrState": "通常",
   "distFrom52wHigh": 0.23,
   "labels": [
    "20日線の上"
   ],
-  "ma20": 3058.3,
-  "ma200": 3318.9,
-  "ma60": 3483.4,
-  "rangePos60": 0.28,
-  "rel20": -1.5,
-  "rel60": -8.7,
-  "volumeRatio20": 0.52
+  "ma20": 3061.6,
+  "ma200": 3320.7,
+  "ma60": 3477.6,
+  "rangePos60": 0.26,
+  "rel20": 1.2,
+  "rel60": -7.8,
+  "volumeRatio20": 0.1
  },
  "reasons": [
   "新規大量保有 5.1%（三井住友トラスト・アセットマネジメント株式会社）",
+  "TOPIX連動ETF比 +1.2pt（20日）",
   "信用買残 -14%"
  ],
  "schemaVersion": 1,
@@ -200,7 +201,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-03T20:05:01+09:00"
+ "updatedAt": "2026-12-04T10:30:27+09:00"
 }

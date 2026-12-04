@@ -30,6 +30,13 @@
    "d5": -9.7,
    "eventId": "edinet:S100ZIK6",
    "excess5": -7.9
+  },
+  {
+   "d1": -0.1,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZL8W",
+   "excess5": null
   }
  ],
  "margin": {
@@ -44,22 +51,23 @@
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "atrState": "通常",
   "distFrom52wHigh": 0.36,
   "labels": [
    "20日線の上"
   ],
-  "ma20": 1826.1,
-  "ma200": 2159.3,
-  "ma60": 2173.4,
-  "rangePos60": 0.27,
-  "rel20": -5.6,
-  "rel60": -11.7,
-  "volumeRatio20": 0.91
+  "ma20": 1827.5,
+  "ma200": 2158.9,
+  "ma60": 2167.7,
+  "rangePos60": 0.26,
+  "rel20": 0.7,
+  "rel60": -13.2,
+  "volumeRatio20": 0.17
  },
  "reasons": [
-  "新規大量保有 5.1%（野村アセットマネジメント株式会社）",
+  "新規大量保有 5.1%（三井住友信託銀行株式会社）",
+  "TOPIX連動ETF比 +0.7pt（20日）",
   "信用買残 -3%"
  ],
  "schemaVersion": 1,
@@ -77,7 +85,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "保有割合 5.08%（三井住友信託銀行株式会社）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL8W"
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-03T20:04:03+09:00"
+ "updatedAt": "2026-12-04T10:29:31+09:00"
 }

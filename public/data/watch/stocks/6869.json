@@ -14,7 +14,7 @@
    "TREND"
   ],
   "startedAt": "2026-11-19",
-  "status": "WATCH",
+  "status": "STRENGTHENING",
   "statusHistory": [
    {
     "date": "2026-11-19",
@@ -27,6 +27,12 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
+   },
+   {
+    "date": "2026-12-04",
+    "from": "WATCH",
+    "reason_code": "INCREASE_EVENT",
+    "to": "STRENGTHENING"
    }
   ],
   "watchStartedAt": "2026-11-19"
@@ -45,6 +51,13 @@
    "d5": 2.6,
    "eventId": "edinet:S100ZI86",
    "excess5": 4.4
+  },
+  {
+   "d1": -1.8,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZLDX",
+   "excess5": null
   }
  ],
  "margin": {
@@ -69,12 +82,12 @@
   }
  ],
  "performance": {
-  "benchReturn": 4.1,
-  "currentPrice": 2198.5,
+  "benchReturn": 4.2,
+  "currentPrice": 2159.5,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 11,
+   "pendingDays": 10,
    "stockReturn": null
   },
   "d5": {
@@ -86,37 +99,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 51,
+   "pendingDays": 50,
    "stockReturn": null
   },
-  "excessReturn": -2.3,
+  "excessReturn": -4.2,
   "initialDate": "2026-11-19",
   "initialPrice": 2159.5,
-  "stockReturn": 1.8
+  "stockReturn": 0.0
  },
  "priceSetup": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "atrState": "通常",
-  "distFrom52wHigh": 0.01,
+  "distFrom52wHigh": 0.03,
   "labels": [
    "20日線の上",
-   "60日レンジ上位6%",
+   "60日レンジ上位13%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2126.7,
-  "ma200": 1626.2,
-  "ma60": 1957.8,
-  "rangePos60": 0.94,
-  "rel20": 11.9,
-  "rel60": 17.9,
-  "volumeRatio20": 0.85
+  "ma20": 2133.8,
+  "ma200": 1629.7,
+  "ma60": 1962.7,
+  "rangePos60": 0.87,
+  "rel20": 6.2,
+  "rel60": 17.7,
+  "volumeRatio20": 0.16
  },
  "reasons": [
-  "新規大量保有 5%（三井住友トラスト・アセットマネジメント株式会社）",
-  "60日レンジ上位6%",
+  "1.1pt買い増し 5%→6.1%",
+  "60日レンジ上位13%",
   "20日線上向き",
-  "TOPIX連動ETF比 +11.9pt（20日）"
+  "TOPIX連動ETF比 +6.2pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -147,7 +160,14 @@
    "kind": "EVENT",
    "label": "大幅な買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLDX"
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "大量保有の買い増しを確認",
+   "kind": "STATUS",
+   "label": "STRENGTHENING",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-03T20:04:03+09:00"
+ "updatedAt": "2026-12-04T10:29:31+09:00"
 }

@@ -1,0 +1,120 @@
+{
+ "company": {
+  "name": "川崎重工業",
+  "securityCode": "7012",
+  "tradingViewSymbol": "TSE:7012"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "7012-2026-12-04",
+  "overextended": false,
+  "setupType": null,
+  "setups": [],
+  "startedAt": "2026-12-04",
+  "status": "CANDIDATE",
+  "statusHistory": [
+   {
+    "date": "2026-12-04",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   }
+  ],
+  "watchStartedAt": null
+ },
+ "eventReactions": [
+  {
+   "d1": 1.6,
+   "d20": -2.3,
+   "d5": -2.3,
+   "eventId": "edinet:S100YRD0",
+   "excess5": -1.0
+  },
+  {
+   "d1": 1.6,
+   "d20": -2.3,
+   "d5": -2.3,
+   "eventId": "edinet:S100YRUK",
+   "excess5": -1.0
+  },
+  {
+   "d1": -2.6,
+   "d20": -9.4,
+   "d5": -1.7,
+   "eventId": "edinet:S100YXLK",
+   "excess5": -3.3
+  },
+  {
+   "d1": 1.2,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZLE0",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-02",
+  "buyBalance": 17643000,
+  "buyChangePct": -1.3,
+  "labels": [
+   "信用倍率悪化"
+  ],
+  "ratio": 37.93,
+  "sellBalance": 465200,
+  "sellChangePct": -31.5
+ },
+ "pastEpisodes": [],
+ "performance": null,
+ "priceSetup": {
+  "asOf": "2026-12-04",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.51,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 1746.1,
+  "ma200": 2729.7,
+  "ma60": 2104.7,
+  "rangePos60": 0.36,
+  "rel20": -12.5,
+  "rel60": -22.8,
+  "volumeRatio20": 0.3
+ },
+ "reasons": [
+  "1.1pt買い増し 5.3%→6.4%",
+  "信用買残 -1%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-07-23",
+   "detail": "5.28% → 4.76%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YRUK"
+  },
+  {
+   "date": "2026-07-23",
+   "detail": "7.99% → 6.46%（Ｆｉｄｅｌｉｔｙ　Ｍａｎａｇｅｍｅｎｔ　＆　Ｒｅｓｅａｒｃｈ　Ｃｏｍｐａｎｙ　ＬＬＣ）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YRD0"
+  },
+  {
+   "date": "2026-08-21",
+   "detail": "6.46% → 5.62%（Ｆｉｄｅｌｉｔｙ　Ｍａｎａｇｅｍｅｎｔ　＆　Ｒｅｓｅａｒｃｈ　Ｃｏｍｐａｎｙ　ＬＬＣ）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YXLK"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "5.29% → 6.4%（ブラックロック・ジャパン株式会社）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLE0"
+  }
+ ],
+ "updatedAt": "2026-12-04T10:29:31+09:00"
+}

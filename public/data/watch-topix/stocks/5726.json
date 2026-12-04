@@ -5,20 +5,26 @@
   "tradingViewSymbol": "TSE:5726"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "NO_SETUP",
+  "closedAt": "2026-12-04",
   "id": "5726-2026-11-05",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-11-05",
-  "status": "CANDIDATE",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-11-05",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-04",
+    "from": "CANDIDATE",
+    "reason_code": "NO_SETUP",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -93,17 +99,17 @@
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "atrState": "通常",
   "distFrom52wHigh": 0.45,
   "labels": [],
-  "ma20": 2038.7,
-  "ma200": 2572.4,
-  "ma60": 2253.1,
+  "ma20": 2027.7,
+  "ma200": 2569.3,
+  "ma60": 2238.5,
   "rangePos60": 0.04,
-  "rel20": -11.4,
-  "rel60": -29.7,
-  "volumeRatio20": 1.86
+  "rel20": -11.3,
+  "rel60": -29.9,
+  "volumeRatio20": 0.32
  },
  "reasons": [
   "1.2pt買い増し 12.4%→13.6%"
@@ -193,7 +199,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "期限内にPrice Setupが成立しなかった",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-03T20:05:01+09:00"
+ "updatedAt": "2026-12-04T10:30:27+09:00"
 }
