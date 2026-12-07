@@ -11,7 +11,8 @@
   "overextended": true,
   "setupType": "TREND",
   "setups": [
-   "TREND"
+   "TREND",
+   "RECOVERY"
   ],
   "startedAt": "2026-08-21",
   "status": "REACTED",
@@ -73,7 +74,7 @@
   },
   {
    "d1": 7.4,
-   "d20": null,
+   "d20": 39.1,
    "d5": 14.2,
    "eventId": "edinet:S100ZCD5",
    "excess5": 7.3
@@ -105,24 +106,31 @@
    "d5": 14.8,
    "eventId": "edinet:S100ZJYB",
    "excess5": 10.4
+  },
+  {
+   "d1": -1.2,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZLI6",
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-03",
-  "buyBalance": 8814000,
-  "buyChangePct": 2.8,
+  "asOf": "2026-12-04",
+  "buyBalance": 8843300,
+  "buyChangePct": 2.1,
   "labels": [
    "信用倍率改善",
    "売残増加"
   ],
-  "ratio": 33.46,
-  "sellBalance": 263400,
-  "sellChangePct": 28.7
+  "ratio": 36.68,
+  "sellBalance": 241100,
+  "sellChangePct": 22.9
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -1.2,
-  "currentPrice": 2210.0,
+  "benchReturn": -3.5,
+  "currentPrice": 2207.0,
   "d20": {
    "benchReturn": 0.5,
    "excessReturn": 17.3,
@@ -141,34 +149,34 @@
    "pendingDays": 0,
    "stockReturn": 45.1
   },
-  "excessReturn": 101.6,
+  "excessReturn": 103.6,
   "initialDate": "2026-08-21",
   "initialPrice": 1103.0,
-  "stockReturn": 100.4
+  "stockReturn": 100.1
  },
  "priceSetup": {
-  "asOf": "2026-12-03",
-  "atrState": "高ボラ",
-  "distFrom52wHigh": 0.02,
+  "asOf": "2026-12-07",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.04,
   "labels": [
    "20日線の上",
-   "60日レンジ上位4%",
+   "60日レンジ上位7%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1837.1,
-  "ma200": 1124.5,
-  "ma60": 1458.1,
-  "rangePos60": 0.96,
-  "rel20": 44.2,
-  "rel60": 93.5,
-  "volumeRatio20": 1.01
+  "ma20": 1890.8,
+  "ma200": 1138.0,
+  "ma60": 1492.6,
+  "rangePos60": 0.93,
+  "rel20": 33.8,
+  "rel60": 97.9,
+  "volumeRatio20": 0.86
  },
  "reasons": [
   "新規大量保有 5.3%（Ｃｈｒｉｓｔｏｐｈｅｒ　Ｒｏｂｅｒｔ　Ｃａｒｇｉｌｌ）",
-  "60日レンジ上位4%",
+  "60日レンジ上位7%",
   "20日線上向き",
-  "TOPIX連動ETF比 +44.2pt（20日）"
+  "TOPIX連動ETF比 +33.8pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -551,5 +559,5 @@
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLI6"
   }
  ],
- "updatedAt": "2026-12-05T02:50:19+09:00"
+ "updatedAt": "2026-12-07T17:54:24+09:00"
 }

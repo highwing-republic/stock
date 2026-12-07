@@ -50,23 +50,28 @@
    "d5": 3.2,
    "eventId": "edinet:S100Z9VH",
    "excess5": 3.2
+  },
+  {
+   "d1": 1.3,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZLEZ",
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-03",
-  "buyBalance": 49300,
-  "buyChangePct": -7.7,
-  "labels": [
-   "信用倍率悪化"
-  ],
-  "ratio": 4.88,
-  "sellBalance": 10100,
-  "sellChangePct": -75.4
+  "asOf": "2026-12-04",
+  "buyBalance": 50800,
+  "buyChangePct": 3.9,
+  "labels": [],
+  "ratio": 4.5,
+  "sellBalance": 11300,
+  "sellChangePct": -9.6
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.1,
-  "currentPrice": 2012.0,
+  "benchReturn": -2.2,
+  "currentPrice": 2062.0,
   "d20": {
    "benchReturn": -5.7,
    "excessReturn": 22.4,
@@ -82,37 +87,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 34,
+   "pendingDays": 32,
    "stockReturn": null
   },
-  "excessReturn": 14.6,
+  "excessReturn": 19.8,
   "initialDate": "2026-10-26",
   "initialPrice": 1753.5,
-  "stockReturn": 14.7
+  "stockReturn": 17.6
  },
  "priceSetup": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-07",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.1,
+  "distFrom52wHigh": 0.07,
   "labels": [
    "20日線の上",
-   "60日レンジ上位21%",
+   "60日レンジ上位11%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2005.0,
-  "ma200": 1826.4,
-  "ma60": 1818.1,
-  "rangePos60": 0.79,
-  "rel20": 10.9,
-  "rel60": 10.4,
-  "volumeRatio20": 1.05
+  "ma20": 2021.0,
+  "ma200": 1829.9,
+  "ma60": 1825.5,
+  "rangePos60": 0.89,
+  "rel20": 3.6,
+  "rel60": 18.4,
+  "volumeRatio20": 0.91
  },
  "reasons": [
   "1pt買い増し 9.2%→10.2%",
-  "60日レンジ上位21%",
+  "60日レンジ上位11%",
   "20日線上向き",
-  "TOPIX連動ETF比 +10.9pt（20日）"
+  "TOPIX連動ETF比 +3.6pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -227,7 +232,14 @@
    "kind": "SETUP",
    "label": "Price Setup改善",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "5.37% → 2.62%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLEZ"
   }
  ],
- "updatedAt": "2026-12-05T02:49:25+09:00"
+ "updatedAt": "2026-12-07T17:53:32+09:00"
 }

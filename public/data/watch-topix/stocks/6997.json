@@ -129,7 +129,7 @@
   },
   {
    "d1": 2.3,
-   "d20": null,
+   "d20": 7.1,
    "d5": 19.1,
    "eventId": "edinet:S100ZD85",
    "excess5": 12.2
@@ -154,24 +154,31 @@
    "d5": -3.4,
    "eventId": "edinet:S100ZJ7B",
    "excess5": -3.2
+  },
+  {
+   "d1": -3.4,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZMDH",
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-03",
-  "buyBalance": 1145100,
-  "buyChangePct": -4.9,
+  "asOf": "2026-12-04",
+  "buyBalance": 1135900,
+  "buyChangePct": -6.1,
   "labels": [
    "信用倍率改善",
    "売残増加"
   ],
-  "ratio": 26.26,
-  "sellBalance": 43600,
-  "sellChangePct": 45.3
+  "ratio": 27.57,
+  "sellBalance": 41200,
+  "sellChangePct": 33.8
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 1.7,
-  "currentPrice": 1579.0,
+  "benchReturn": -0.7,
+  "currentPrice": 1426.0,
   "d20": {
    "benchReturn": 2.5,
    "excessReturn": -41.1,
@@ -190,30 +197,28 @@
    "pendingDays": 0,
    "stockReturn": -48.0
   },
-  "excessReturn": -72.2,
+  "excessReturn": -72.7,
   "initialDate": "2026-06-24",
   "initialPrice": 5360.0,
-  "stockReturn": -70.5
+  "stockReturn": -73.4
  },
  "priceSetup": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-07",
   "atrState": "通常",
-  "distFrom52wHigh": 0.74,
-  "labels": [
-   "20日線の上"
-  ],
-  "ma20": 1430.8,
-  "ma200": 2683.4,
-  "ma60": 1974.8,
-  "rangePos60": 0.22,
-  "rel20": 1.2,
-  "rel60": -41.3,
-  "volumeRatio20": 0.6
+  "distFrom52wHigh": 0.77,
+  "labels": [],
+  "ma20": 1439.6,
+  "ma200": 2682.2,
+  "ma60": 1933.4,
+  "rangePos60": 0.14,
+  "rel20": 1.8,
+  "rel60": -43.7,
+  "volumeRatio20": 0.48
  },
  "reasons": [
   "1.7pt買い増し 5.1%→6.8%",
-  "TOPIX連動ETF比 +1.2pt（20日）",
-  "信用買残 -5%"
+  "TOPIX連動ETF比 +1.8pt（20日）",
+  "信用買残 -6%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -475,7 +480,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "5.36% → 4.7%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMDH"
   }
  ],
- "updatedAt": "2026-12-05T02:50:19+09:00"
+ "updatedAt": "2026-12-07T17:54:24+09:00"
 }

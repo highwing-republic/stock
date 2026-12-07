@@ -9,8 +9,9 @@
   "closedAt": null,
   "id": "6532-2026-06-18",
   "overextended": true,
-  "setupType": "TREND",
+  "setupType": "BREAKOUT",
   "setups": [
+   "BREAKOUT",
    "TREND",
    "RECOVERY"
   ],
@@ -138,21 +139,18 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-03",
-  "buyBalance": 266000,
-  "buyChangePct": 8.0,
-  "labels": [
-   "信用倍率改善",
-   "売残増加"
-  ],
-  "ratio": 0.5,
-  "sellBalance": 527100,
-  "sellChangePct": 54.3
+  "asOf": "2026-12-04",
+  "buyBalance": 274400,
+  "buyChangePct": 12.3,
+  "labels": [],
+  "ratio": 0.67,
+  "sellBalance": 410800,
+  "sellChangePct": 18.9
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.2,
-  "currentPrice": 14560.0,
+  "benchReturn": -2.1,
+  "currentPrice": 15035.0,
   "d20": {
    "benchReturn": -1.2,
    "excessReturn": 17.8,
@@ -171,28 +169,28 @@
    "pendingDays": 0,
    "stockReturn": 23.3
   },
-  "excessReturn": 133.3,
+  "excessReturn": 143.2,
   "initialDate": "2026-07-01",
   "initialPrice": 6236.7,
-  "stockReturn": 133.5
+  "stockReturn": 141.1
  },
  "priceSetup": {
-  "asOf": "2026-12-03",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.0,
+  "asOf": "2026-12-07",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.01,
   "labels": [
    "20日線の上",
    "60日レンジ上位1%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 12993.8,
-  "ma200": 7072.1,
-  "ma60": 10322.1,
+  "ma20": 13283.5,
+  "ma200": 7173.4,
+  "ma60": 10557.4,
   "rangePos60": 0.99,
-  "rel20": 24.3,
-  "rel60": 86.0,
-  "volumeRatio20": 0.85
+  "rel20": 22.8,
+  "rel60": 96.4,
+  "volumeRatio20": 0.94
  },
  "reasons": [
   "0.8pt買い増し 7.4%→8.2%",
@@ -202,20 +200,6 @@
  ],
  "schemaVersion": 1,
  "timeline": [
-  {
-   "date": "2026-06-18",
-   "detail": "6.33% → 7.36%（Ｆｉｄｅｌｉｔｙ　Ｍａｎａｇｅｍｅｎｔ　＆　Ｒｅｓｅａｒｃｈ　Ｃｏｍｐａｎｙ　ＬＬＣ）",
-   "kind": "EVENT",
-   "label": "大幅な買い増し",
-   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YCTJ"
-  },
-  {
-   "date": "2026-06-18",
-   "detail": "5.91% → 3.62%（ＦＭＲ　ＬＬＣ）",
-   "kind": "EVENT",
-   "label": "訂正報告",
-   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YCEG"
-  },
   {
    "date": "2026-06-18",
    "detail": "6.4% → 7.43%（ＦＭＲ　ＬＬＣ）",
@@ -621,7 +605,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "TREND → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup変化",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-05T02:50:19+09:00"
+ "updatedAt": "2026-12-07T17:54:24+09:00"
 }

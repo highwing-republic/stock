@@ -40,23 +40,30 @@
   },
   {
    "d1": 0.0,
-   "d20": null,
+   "d20": 2.2,
    "d5": 4.2,
    "eventId": "edinet:S100ZCJM",
    "excess5": -2.7
+  },
+  {
+   "d1": -1.5,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZM21",
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-03",
-  "buyBalance": 25400,
-  "buyChangePct": 33.7,
+  "asOf": "2026-12-04",
+  "buyBalance": 27600,
+  "buyChangePct": 35.3,
   "labels": [
    "信用買残急増",
    "信用倍率悪化"
   ],
-  "ratio": 2.95,
-  "sellBalance": 8600,
-  "sellChangePct": -12.2
+  "ratio": 2.76,
+  "sellBalance": 10000,
+  "sellChangePct": 0.0
  },
  "pastEpisodes": [
   {
@@ -76,23 +83,22 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-03",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.14,
+  "asOf": "2026-12-07",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.15,
   "labels": [
    "20日線の上"
   ],
-  "ma20": 3196.5,
-  "ma200": 3286.4,
-  "ma60": 3421.6,
-  "rangePos60": 0.31,
-  "rel20": -1.6,
-  "rel60": -9.4,
-  "volumeRatio20": 0.95
+  "ma20": 3193.5,
+  "ma200": 3285.5,
+  "ma60": 3408.1,
+  "rangePos60": 0.23,
+  "rel20": -3.1,
+  "rel60": -7.5,
+  "volumeRatio20": 1.19
  },
  "reasons": [
-  "1.9pt買い増し 5.8%→7.7%",
-  "20日線を回復"
+  "1.9pt買い増し 5.8%→7.7%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -123,7 +129,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "6.3% → 4.75%（ＳＭＢＣ日興証券株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM21"
   }
  ],
- "updatedAt": "2026-12-05T02:50:19+09:00"
+ "updatedAt": "2026-12-07T17:54:24+09:00"
 }

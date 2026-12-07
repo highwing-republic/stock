@@ -5,20 +5,26 @@
   "tradingViewSymbol": "TSE:6728"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "NO_SETUP",
+  "closedAt": "2026-12-04",
   "id": "6728-2026-11-05",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-11-05",
-  "status": "CANDIDATE",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-11-05",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-04",
+    "from": "CANDIDATE",
+    "reason_code": "NO_SETUP",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -89,23 +95,23 @@
   },
   {
    "d1": 3.6,
-   "d20": null,
+   "d20": 4.3,
    "d5": 9.2,
    "eventId": "edinet:S100ZD7C",
    "excess5": 2.3
   }
  ],
  "margin": {
-  "asOf": "2026-12-03",
-  "buyBalance": 155700,
-  "buyChangePct": 3.0,
+  "asOf": "2026-12-04",
+  "buyBalance": 153400,
+  "buyChangePct": 2.5,
   "labels": [
    "信用倍率改善",
    "売残増加"
   ],
-  "ratio": 15.12,
-  "sellBalance": 10300,
-  "sellChangePct": 33.8
+  "ratio": 10.51,
+  "sellBalance": 14600,
+  "sellChangePct": 131.7
  },
  "pastEpisodes": [
   {
@@ -118,19 +124,19 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-07",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.38,
+  "distFrom52wHigh": 0.4,
   "labels": [
    "20日線の上"
   ],
-  "ma20": 6687.4,
-  "ma200": 8686.3,
-  "ma60": 7332.5,
-  "rangePos60": 0.38,
-  "rel20": -4.9,
-  "rel60": 0.7,
-  "volumeRatio20": 0.58
+  "ma20": 6703.9,
+  "ma200": 8670.3,
+  "ma60": 7316.5,
+  "rangePos60": 0.27,
+  "rel20": -1.0,
+  "rel60": -2.6,
+  "volumeRatio20": 0.79
  },
  "reasons": [
   "1.3pt買い増し 6.5%→7.8%"
@@ -213,7 +219,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "期限内にPrice Setupが成立しなかった",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-05T02:50:19+09:00"
+ "updatedAt": "2026-12-07T17:54:24+09:00"
 }

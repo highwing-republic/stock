@@ -93,18 +93,18 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-03",
-  "buyBalance": 60500,
-  "buyChangePct": 6.5,
+  "asOf": "2026-12-04",
+  "buyBalance": 61500,
+  "buyChangePct": -0.6,
   "labels": [],
-  "ratio": 0.68,
-  "sellBalance": 88800,
-  "sellChangePct": -5.9
+  "ratio": 0.7,
+  "sellBalance": 87300,
+  "sellChangePct": -4.9
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.2,
-  "currentPrice": 1484.5,
+  "benchReturn": -2.1,
+  "currentPrice": 1535.0,
   "d20": {
    "benchReturn": -1.2,
    "excessReturn": 17.2,
@@ -123,26 +123,30 @@
    "pendingDays": 0,
    "stockReturn": 14.0
   },
-  "excessReturn": 5.5,
+  "excessReturn": 11.4,
   "initialDate": "2026-07-01",
   "initialPrice": 1404.5,
-  "stockReturn": 5.7
+  "stockReturn": 9.3
  },
  "priceSetup": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-07",
   "atrState": "通常",
-  "distFrom52wHigh": 0.2,
-  "labels": [],
-  "ma20": 1522.2,
-  "ma200": 1513.9,
-  "ma60": 1564.2,
-  "rangePos60": 0.23,
-  "rel20": -7.6,
-  "rel60": 0.4,
-  "volumeRatio20": 0.94
+  "distFrom52wHigh": 0.17,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 1513.5,
+  "ma200": 1512.5,
+  "ma60": 1564.8,
+  "rangePos60": 0.42,
+  "rel20": -7.2,
+  "rel60": 6.6,
+  "volumeRatio20": 0.65
  },
  "reasons": [
-  "新規大量保有 5.1%（ブラックロック・ジャパン株式会社）"
+  "新規大量保有 5.1%（ブラックロック・ジャパン株式会社）",
+  "20日線を回復",
+  "信用買残 -1%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -439,7 +443,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-05T02:50:19+09:00"
+ "updatedAt": "2026-12-07T17:54:24+09:00"
 }

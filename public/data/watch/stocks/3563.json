@@ -12,7 +12,7 @@
   "setupType": "TREND",
   "setups": [],
   "startedAt": "2026-11-20",
-  "status": "STRENGTHENING",
+  "status": "BROKEN",
   "statusHistory": [
    {
     "date": "2026-11-20",
@@ -31,6 +31,12 @@
     "from": "WATCH",
     "reason_code": "SETUP_IMPROVED",
     "to": "STRENGTHENING"
+   },
+   {
+    "date": "2026-12-07",
+    "from": "STRENGTHENING",
+    "reason_code": "BELOW_MA20",
+    "to": "BROKEN"
    }
   ],
   "watchStartedAt": "2026-11-20"
@@ -52,25 +58,25 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-03",
-  "buyBalance": 1202200,
-  "buyChangePct": 123.1,
+  "asOf": "2026-12-04",
+  "buyBalance": 1039000,
+  "buyChangePct": 61.4,
   "labels": [
    "信用買残急増",
    "信用倍率悪化"
   ],
-  "ratio": 4.99,
-  "sellBalance": 240700,
-  "sellChangePct": -3.8
+  "ratio": 4.45,
+  "sellBalance": 233600,
+  "sellChangePct": -3.6
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 8.4,
-  "currentPrice": 5624.0,
+  "benchReturn": 6.0,
+  "currentPrice": 5558.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 12,
+   "pendingDays": 10,
    "stockReturn": null
   },
   "d5": {
@@ -82,32 +88,32 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 52,
+   "pendingDays": 50,
    "stockReturn": null
   },
-  "excessReturn": -13.9,
+  "excessReturn": -12.6,
   "initialDate": "2026-11-20",
   "initialPrice": 5951.0,
-  "stockReturn": -5.5
+  "stockReturn": -6.6
  },
  "priceSetup": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-07",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.12,
+  "distFrom52wHigh": 0.13,
   "labels": [
-   "20日線が上向き",
-   "60日線の上"
+   "20日線が上向き"
   ],
-  "ma20": 5969.0,
-  "ma200": 5214.0,
-  "ma60": 5610.3,
-  "rangePos60": 0.55,
-  "rel20": -2.5,
-  "rel60": -4.6,
-  "volumeRatio20": 2.37
+  "ma20": 5977.9,
+  "ma200": 5223.7,
+  "ma60": 5599.5,
+  "rangePos60": 0.51,
+  "rel20": 3.9,
+  "rel60": -3.1,
+  "volumeRatio20": 1.42
  },
  "reasons": [
-  "新規大量保有 5%（ゴールドマン・サックス証券株式会社）"
+  "新規大量保有 5%（ゴールドマン・サックス証券株式会社）",
+  "TOPIX連動ETF比 +3.9pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -166,7 +172,21 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "20日線を連続で下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-05T02:49:25+09:00"
+ "updatedAt": "2026-12-07T17:53:32+09:00"
 }

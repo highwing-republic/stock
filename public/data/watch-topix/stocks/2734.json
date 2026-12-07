@@ -1,0 +1,119 @@
+{
+ "company": {
+  "name": "サーラコーポレーション",
+  "securityCode": "2734",
+  "tradingViewSymbol": "TSE:2734"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "2734-2026-12-07",
+  "overextended": false,
+  "setupType": null,
+  "setups": [],
+  "startedAt": "2026-12-07",
+  "status": "CANDIDATE",
+  "statusHistory": [
+   {
+    "date": "2026-12-07",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   }
+  ],
+  "watchStartedAt": null
+ },
+ "eventReactions": [
+  {
+   "d1": -4.2,
+   "d20": -8.0,
+   "d5": -2.5,
+   "eventId": "edinet:S100ZBAS",
+   "excess5": -2.2
+  },
+  {
+   "d1": 1.1,
+   "d20": null,
+   "d5": -1.9,
+   "eventId": "edinet:S100ZCYP",
+   "excess5": 1.0
+  },
+  {
+   "d1": -0.2,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZLEW",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-04",
+  "buyBalance": 49500,
+  "buyChangePct": 65.6,
+  "labels": [
+   "信用買残急増",
+   "信用倍率悪化"
+  ],
+  "ratio": 2.36,
+  "sellBalance": 21000,
+  "sellChangePct": -80.2
+ },
+ "pastEpisodes": [
+  {
+   "closeReason": "BROKEN",
+   "closedAt": "2026-11-11",
+   "id": "2734-2026-11-06",
+   "setupType": "RECOVERY",
+   "startedAt": "2026-11-06"
+  },
+  {
+   "closeReason": "BROKEN",
+   "closedAt": "2026-11-19",
+   "id": "2734-2026-11-12",
+   "setupType": "RECOVERY",
+   "startedAt": "2026-11-12"
+  }
+ ],
+ "performance": null,
+ "priceSetup": {
+  "asOf": "2026-12-07",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.14,
+  "labels": [],
+  "ma20": 1096.2,
+  "ma200": 1089.1,
+  "ma60": 1132.3,
+  "rangePos60": 0.14,
+  "rel20": -9.5,
+  "rel60": -5.4,
+  "volumeRatio20": 0.37
+ },
+ "reasons": [
+  "新規大量保有 5.1%（株式会社三菱ＵＦＪフィナンシャル・グループ）"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-11-06",
+   "detail": "保有割合 5.11%（三井住友信託銀行株式会社）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZBAS"
+  },
+  {
+   "date": "2026-11-11",
+   "detail": "5.01% → 6.01%（光通信株式会社）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZCYP"
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "保有割合 5.1%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLEW"
+  }
+ ],
+ "updatedAt": "2026-12-07T17:54:24+09:00"
+}

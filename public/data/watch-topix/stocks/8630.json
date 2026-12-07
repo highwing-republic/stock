@@ -1,0 +1,124 @@
+{
+ "company": {
+  "name": "SOMPOホールディングス",
+  "securityCode": "8630",
+  "tradingViewSymbol": "TSE:8630"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "8630-2026-12-04",
+  "overextended": false,
+  "setupType": "TREND",
+  "setups": [
+   "TREND"
+  ],
+  "startedAt": "2026-12-04",
+  "status": "WATCH",
+  "statusHistory": [
+   {
+    "date": "2026-12-04",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-04",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
+   }
+  ],
+  "watchStartedAt": "2026-12-04"
+ },
+ "eventReactions": [
+  {
+   "d1": 1.8,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZLE2",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-04",
+  "buyBalance": 261500,
+  "buyChangePct": -10.2,
+  "labels": [
+   "信用買残減少",
+   "信用倍率改善"
+  ],
+  "ratio": 4.77,
+  "sellBalance": 54800,
+  "sellChangePct": 5.8
+ },
+ "pastEpisodes": [],
+ "performance": {
+  "benchReturn": -0.5,
+  "currentPrice": 7299.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 19,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 4,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 59,
+   "stockReturn": null
+  },
+  "excessReturn": -0.4,
+  "initialDate": "2026-12-04",
+  "initialPrice": 7367.0,
+  "stockReturn": -0.9
+ },
+ "priceSetup": {
+  "asOf": "2026-12-07",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.02,
+  "labels": [
+   "20日線の上",
+   "60日レンジ上位12%",
+   "20日線が上向き",
+   "60日線の上"
+  ],
+  "ma20": 7184.8,
+  "ma200": 6386.4,
+  "ma60": 6929.9,
+  "rangePos60": 0.88,
+  "rel20": 2.5,
+  "rel60": 12.3,
+  "volumeRatio20": 0.65
+ },
+ "reasons": [
+  "1.2pt買い増し 7.4%→8.6%",
+  "60日レンジ上位12%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +2.5pt（20日）"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-12-03",
+   "detail": "7.37% → 8.55%（ブラックロック・ジャパン株式会社）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLE2"
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-07T17:54:24+09:00"
+}

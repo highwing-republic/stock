@@ -1,0 +1,131 @@
+{
+ "company": {
+  "name": "ダイダン",
+  "securityCode": "1980",
+  "tradingViewSymbol": "TSE:1980"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "1980-2026-12-04",
+  "overextended": false,
+  "setupType": "TREND",
+  "setups": [
+   "TREND",
+   "RECOVERY"
+  ],
+  "startedAt": "2026-12-04",
+  "status": "WATCH",
+  "statusHistory": [
+   {
+    "date": "2026-12-04",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-04",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
+   }
+  ],
+  "watchStartedAt": "2026-12-04"
+ },
+ "eventReactions": [
+  {
+   "d1": -2.3,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZL92",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-04",
+  "buyBalance": 197800,
+  "buyChangePct": -2.8,
+  "labels": [
+   "信用倍率改善"
+  ],
+  "ratio": 3.9,
+  "sellBalance": 50700,
+  "sellChangePct": 11.4
+ },
+ "pastEpisodes": [],
+ "performance": {
+  "benchReturn": -0.5,
+  "currentPrice": 3540.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 19,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 4,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 59,
+   "stockReturn": null
+  },
+  "excessReturn": -1.2,
+  "initialDate": "2026-12-04",
+  "initialPrice": 3600.0,
+  "stockReturn": -1.7
+ },
+ "priceSetup": {
+  "asOf": "2026-12-07",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.05,
+  "labels": [
+   "20日線の上",
+   "60日レンジ上位12%",
+   "20日線が上向き",
+   "60日線の上"
+  ],
+  "ma20": 3174.8,
+  "ma200": 2816.4,
+  "ma60": 2989.1,
+  "rangePos60": 0.88,
+  "rel20": 43.8,
+  "rel60": 35.5,
+  "volumeRatio20": 0.54
+ },
+ "reasons": [
+  "新規大量保有 5.4%（三井住友トラスト・アセットマネジメント株式会社）",
+  "60日レンジ上位12%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +43.8pt（20日）"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-12-04",
+   "detail": "保有割合 5.38%（三井住友トラスト・アセットマネジメント株式会社）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL92"
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "RECOVERY → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-07T17:53:32+09:00"
+}

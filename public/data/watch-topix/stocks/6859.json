@@ -5,20 +5,26 @@
   "tradingViewSymbol": "TSE:6859"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "NO_SETUP",
+  "closedAt": "2026-12-07",
   "id": "6859-2026-11-06",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-11-06",
-  "status": "CANDIDATE",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-11-06",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-07",
+    "from": "CANDIDATE",
+    "reason_code": "NO_SETUP",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -33,30 +39,29 @@
   },
   {
    "d1": -4.7,
-   "d20": null,
+   "d20": 4.6,
    "d5": -1.6,
    "eventId": "edinet:S100Z9O7",
    "excess5": -1.3
   },
   {
    "d1": -4.7,
-   "d20": null,
+   "d20": 4.6,
    "d5": -1.6,
    "eventId": "edinet:S100Z9SQ",
    "excess5": -1.3
   }
  ],
  "margin": {
-  "asOf": "2026-12-03",
-  "buyBalance": 98300,
-  "buyChangePct": 25.5,
+  "asOf": "2026-12-04",
+  "buyBalance": 100400,
+  "buyChangePct": 9.7,
   "labels": [
-   "信用買残急増",
    "信用倍率悪化"
   ],
-  "ratio": 5.46,
-  "sellBalance": 18000,
-  "sellChangePct": -29.7
+  "ratio": 5.91,
+  "sellBalance": 17000,
+  "sellChangePct": -24.8
  },
  "pastEpisodes": [
   {
@@ -69,23 +74,23 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-07",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.15,
+  "distFrom52wHigh": 0.19,
   "labels": [
-   "20日線の上",
-   "60日線の上"
+   "20日線の上"
   ],
-  "ma20": 3685.0,
-  "ma200": 3802.1,
-  "ma60": 4009.2,
-  "rangePos60": 0.48,
-  "rel20": -0.8,
-  "rel60": 7.9,
-  "volumeRatio20": 0.64
+  "ma20": 3709.0,
+  "ma200": 3804.0,
+  "ma60": 4012.5,
+  "rangePos60": 0.36,
+  "rel20": 3.4,
+  "rel60": 4.9,
+  "volumeRatio20": 0.58
  },
  "reasons": [
-  "新規大量保有 6.9%（杉山　友紀）"
+  "新規大量保有 6.9%（杉山　友紀）",
+  "TOPIX連動ETF比 +3.4pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -123,7 +128,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "期限内にPrice Setupが成立しなかった",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-05T02:50:19+09:00"
+ "updatedAt": "2026-12-07T17:54:24+09:00"
 }

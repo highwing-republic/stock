@@ -14,16 +14,28 @@
    "RECOVERY"
   ],
   "startedAt": "2026-11-17",
-  "status": "CANDIDATE",
+  "status": "BROKEN",
   "statusHistory": [
    {
     "date": "2026-11-17",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-04",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
+   },
+   {
+    "date": "2026-12-07",
+    "from": "WATCH",
+    "reason_code": "BELOW_MA60",
+    "to": "BROKEN"
    }
   ],
-  "watchStartedAt": null
+  "watchStartedAt": "2026-12-04"
  },
  "eventReactions": [
   {
@@ -49,7 +61,7 @@
   },
   {
    "d1": -4.2,
-   "d20": null,
+   "d20": 20.5,
    "d5": 11.6,
    "eventId": "edinet:S100ZBBC",
    "excess5": 11.9
@@ -78,9 +90,9 @@
   {
    "d1": 0.0,
    "d20": null,
-   "d5": null,
+   "d5": -6.0,
    "eventId": "edinet:S100ZJGL",
-   "excess5": null
+   "excess5": -6.3
   },
   {
    "d1": 4.7,
@@ -91,13 +103,13 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-03",
-  "buyBalance": 574800,
-  "buyChangePct": -7.7,
+  "asOf": "2026-12-04",
+  "buyBalance": 578500,
+  "buyChangePct": -7.4,
   "labels": [],
-  "ratio": 21.77,
-  "sellBalance": 26400,
-  "sellChangePct": -9.3
+  "ratio": 23.52,
+  "sellBalance": 24600,
+  "sellChangePct": -14.9
  },
  "pastEpisodes": [
   {
@@ -108,29 +120,53 @@
    "startedAt": "2026-08-21"
   }
  ],
- "performance": null,
+ "performance": {
+  "benchReturn": -0.5,
+  "currentPrice": 7180.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 19,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 4,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 59,
+   "stockReturn": null
+  },
+  "excessReturn": -0.3,
+  "initialDate": "2026-12-04",
+  "initialPrice": 7240.0,
+  "stockReturn": -0.8
+ },
  "priceSetup": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-07",
   "atrState": "通常",
-  "distFrom52wHigh": 0.31,
+  "distFrom52wHigh": 0.37,
   "labels": [
    "20日線の上",
-   "20日線が上向き",
-   "60日線の上"
+   "20日線が上向き"
   ],
-  "ma20": 6728.0,
-  "ma200": 8588.5,
-  "ma60": 7779.9,
-  "rangePos60": 0.51,
-  "rel20": 13.3,
-  "rel60": 6.4,
-  "volumeRatio20": 0.62
+  "ma20": 6860.5,
+  "ma200": 8574.1,
+  "ma60": 7773.5,
+  "rangePos60": 0.39,
+  "rel20": 19.4,
+  "rel60": 0.1,
+  "volumeRatio20": 0.85
  },
  "reasons": [
   "2pt買い増し 10.6%→12.6%",
   "30日以内に2回買い増し",
   "20日線上向き",
-  "TOPIX連動ETF比 +13.3pt（20日）"
+  "TOPIX連動ETF比 +19.4pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -231,7 +267,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "60日線を下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-05T02:50:19+09:00"
+ "updatedAt": "2026-12-07T17:54:24+09:00"
 }

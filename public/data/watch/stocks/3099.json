@@ -10,9 +10,7 @@
   "id": "3099-2026-09-18",
   "overextended": false,
   "setupType": "TREND",
-  "setups": [
-   "TREND"
-  ],
+  "setups": [],
   "startedAt": "2026-09-18",
   "status": "REACTED",
   "statusHistory": [
@@ -51,23 +49,31 @@
    "d5": -0.5,
    "eventId": "edinet:S100Z2WD",
    "excess5": 0.0
+  },
+  {
+   "d1": -3.3,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZLIU",
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-03",
-  "buyBalance": 430900,
-  "buyChangePct": -9.1,
+  "asOf": "2026-12-04",
+  "buyBalance": 441100,
+  "buyChangePct": -3.2,
   "labels": [
-   "信用倍率改善"
+   "信用倍率改善",
+   "売残増加"
   ],
-  "ratio": 0.99,
-  "sellBalance": 434700,
-  "sellChangePct": 16.4
+  "ratio": 1.01,
+  "sellBalance": 434800,
+  "sellChangePct": 34.1
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -4.2,
-  "currentPrice": 1892.0,
+  "benchReturn": -6.4,
+  "currentPrice": 1814.0,
   "d20": {
    "benchReturn": -11.1,
    "excessReturn": 4.4,
@@ -83,37 +89,34 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 22,
+   "pendingDays": 20,
    "stockReturn": null
   },
-  "excessReturn": 12.5,
+  "excessReturn": 10.2,
   "initialDate": "2026-10-07",
   "initialPrice": 1747.0,
-  "stockReturn": 8.3
+  "stockReturn": 3.8
  },
  "priceSetup": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-07",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.09,
+  "distFrom52wHigh": 0.12,
   "labels": [
-   "20日線の上",
-   "60日レンジ上位13%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1817.5,
-  "ma200": 1677.9,
-  "ma60": 1725.8,
-  "rangePos60": 0.87,
-  "rel20": 8.6,
-  "rel60": 17.1,
-  "volumeRatio20": 0.94
+  "ma20": 1829.2,
+  "ma200": 1681.3,
+  "ma60": 1733.8,
+  "rangePos60": 0.69,
+  "rel20": 6.0,
+  "rel60": 18.9,
+  "volumeRatio20": 0.67
  },
  "reasons": [
-  "新規大量保有 5.2%（ブラックロック・ジャパン株式会社）",
-  "60日レンジ上位13%",
-  "20日線上向き",
-  "TOPIX連動ETF比 +8.6pt（20日）"
+  "1.1pt買い増し 6.3%→7.4%",
+  "TOPIX連動ETF比 +6pt（20日）",
+  "信用買残 -3%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -284,7 +287,14 @@
    "kind": "EVENT",
    "label": "大幅な買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLIU"
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "TREND → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-05T02:49:25+09:00"
+ "updatedAt": "2026-12-07T17:53:32+09:00"
 }

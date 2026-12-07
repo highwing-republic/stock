@@ -1,0 +1,122 @@
+{
+ "company": {
+  "name": "日精エー・エス・ビー機械",
+  "securityCode": "6284",
+  "tradingViewSymbol": "TSE:6284"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "6284-2026-12-04",
+  "overextended": false,
+  "setupType": "RECOVERY",
+  "setups": [
+   "RECOVERY"
+  ],
+  "startedAt": "2026-12-04",
+  "status": "WATCH",
+  "statusHistory": [
+   {
+    "date": "2026-12-04",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-04",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
+   }
+  ],
+  "watchStartedAt": "2026-12-04"
+ },
+ "eventReactions": [
+  {
+   "d1": -4.3,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZLJU",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-04",
+  "buyBalance": 38100,
+  "buyChangePct": 15.1,
+  "labels": [
+   "信用倍率改善",
+   "売残増加"
+  ],
+  "ratio": 27.21,
+  "sellBalance": 1400,
+  "sellChangePct": 180.0
+ },
+ "pastEpisodes": [],
+ "performance": {
+  "benchReturn": -0.5,
+  "currentPrice": 8390.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 19,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 4,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 59,
+   "stockReturn": null
+  },
+  "excessReturn": 3.1,
+  "initialDate": "2026-12-04",
+  "initialPrice": 8180.0,
+  "stockReturn": 2.6
+ },
+ "priceSetup": {
+  "asOf": "2026-12-07",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.16,
+  "labels": [
+   "20日線の上",
+   "20日線が上向き",
+   "60日線の上"
+  ],
+  "ma20": 8035.5,
+  "ma200": 8406.5,
+  "ma60": 8150.0,
+  "rangePos60": 0.7,
+  "rel20": 8.2,
+  "rel60": 4.0,
+  "volumeRatio20": 1.16
+ },
+ "reasons": [
+  "1.1pt買い増し 5.1%→6.2%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +8.2pt（20日）"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-12-03",
+   "detail": "5.14% → 6.25%（スパークス・アセット・マネジメント株式会社）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLJU"
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-07T17:54:24+09:00"
+}

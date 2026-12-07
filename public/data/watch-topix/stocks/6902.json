@@ -1,0 +1,138 @@
+{
+ "company": {
+  "name": "デンソー",
+  "securityCode": "6902",
+  "tradingViewSymbol": "TSE:6902"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "6902-2026-12-04",
+  "overextended": false,
+  "setupType": "BREAKOUT",
+  "setups": [
+   "BREAKOUT"
+  ],
+  "startedAt": "2026-12-04",
+  "status": "WATCH",
+  "statusHistory": [
+   {
+    "date": "2026-12-04",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-04",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
+   }
+  ],
+  "watchStartedAt": "2026-12-04"
+ },
+ "eventReactions": [
+  {
+   "d1": 0.8,
+   "d20": 6.3,
+   "d5": 3.9,
+   "eventId": "edinet:S100YHFA",
+   "excess5": 3.8
+  },
+  {
+   "d1": -0.1,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZLDY",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-04",
+  "buyBalance": 1656100,
+  "buyChangePct": -7.9,
+  "labels": [
+   "信用倍率改善",
+   "売残増加"
+  ],
+  "ratio": 3.01,
+  "sellBalance": 550000,
+  "sellChangePct": 197.6
+ },
+ "pastEpisodes": [],
+ "performance": {
+  "benchReturn": -0.5,
+  "currentPrice": 1983.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 19,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 4,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 59,
+   "stockReturn": null
+  },
+  "excessReturn": 0.8,
+  "initialDate": "2026-12-04",
+  "initialPrice": 1977.0,
+  "stockReturn": 0.3
+ },
+ "priceSetup": {
+  "asOf": "2026-12-07",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.11,
+  "labels": [
+   "20日線の上",
+   "60日レンジ上位9%",
+   "20日線が上向き",
+   "60日線の上"
+  ],
+  "ma20": 1940.2,
+  "ma200": 1904.3,
+  "ma60": 1885.5,
+  "rangePos60": 0.91,
+  "rel20": 1.3,
+  "rel60": 9.8,
+  "volumeRatio20": 0.65
+ },
+ "reasons": [
+  "1.7pt買い増し 5%→6.7%",
+  "60日レンジ上位9%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +1.3pt（20日）"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-06-25",
+   "detail": "10.93% → 4.58%（株式会社豊田自動織機）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YHFA"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "5.04% → 6.71%（ブラックロック・ジャパン株式会社）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLDY"
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-07T17:54:24+09:00"
+}

@@ -30,46 +30,50 @@
    "d5": 6.8,
    "eventId": "edinet:S100ZI2Q",
    "excess5": 1.2
+  },
+  {
+   "d1": -1.2,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZMD8",
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-03",
-  "buyBalance": 14000,
-  "buyChangePct": -14.6,
+  "asOf": "2026-12-04",
+  "buyBalance": 14600,
+  "buyChangePct": 4.3,
   "labels": [
-   "信用買残減少",
    "信用倍率改善",
    "売残増加"
   ],
-  "ratio": 0.47,
-  "sellBalance": 29900,
-  "sellChangePct": 30.0
+  "ratio": 0.5,
+  "sellBalance": 29300,
+  "sellChangePct": 62.8
  },
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-07",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.02,
+  "distFrom52wHigh": 0.05,
   "labels": [
    "20日線の上",
-   "60日レンジ上位10%",
-   "20日線が上向き",
-   "60日線の上"
+   "20日線が上向き"
   ],
-  "ma20": 4904.8,
-  "ma200": 4446.0,
-  "ma60": 5006.0,
-  "rangePos60": 0.9,
-  "rel20": 5.1,
-  "rel60": 2.5,
-  "volumeRatio20": 0.7
+  "ma20": 4931.2,
+  "ma200": 4457.8,
+  "ma60": 5003.3,
+  "rangePos60": 0.68,
+  "rel20": 2.1,
+  "rel60": 2.7,
+  "volumeRatio20": 0.43
  },
  "reasons": [
-  "4.2pt買い増し 17.9%→22.1%",
-  "60日レンジ上位10%",
+  "新規大量保有 5.2%（モラント・ライト・マネジメント・リミテッド）",
   "20日線上向き",
-  "TOPIX連動ETF比 +5.1pt（20日）"
+  "TOPIX連動ETF比 +2.1pt（20日）",
+  "52週高値まで5%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -93,7 +97,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "保有割合 5.2%（モラント・ライト・マネジメント・リミテッド）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMD8"
   }
  ],
- "updatedAt": "2026-12-05T02:50:19+09:00"
+ "updatedAt": "2026-12-07T17:54:24+09:00"
 }

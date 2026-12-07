@@ -1,0 +1,161 @@
+{
+ "company": {
+  "name": "横浜ゴム",
+  "securityCode": "5101",
+  "tradingViewSymbol": "TSE:5101"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "5101-2026-12-07",
+  "overextended": false,
+  "setupType": null,
+  "setups": [],
+  "startedAt": "2026-12-07",
+  "status": "CANDIDATE",
+  "statusHistory": [
+   {
+    "date": "2026-12-07",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   }
+  ],
+  "watchStartedAt": null
+ },
+ "eventReactions": [
+  {
+   "d1": 1.9,
+   "d20": 5.6,
+   "d5": 9.0,
+   "eventId": "edinet:S100YNRC",
+   "excess5": 7.1
+  },
+  {
+   "d1": 1.1,
+   "d20": -6.4,
+   "d5": -3.4,
+   "eventId": "edinet:S100YO7S",
+   "excess5": -3.1
+  },
+  {
+   "d1": 0.9,
+   "d20": -1.8,
+   "d5": -0.7,
+   "eventId": "edinet:S100YRUF",
+   "excess5": 0.6
+  },
+  {
+   "d1": 1.6,
+   "d20": -7.5,
+   "d5": 2.3,
+   "eventId": "edinet:S100YUY4",
+   "excess5": -1.0
+  },
+  {
+   "d1": 11.6,
+   "d20": 9.7,
+   "d5": 9.1,
+   "eventId": "edinet:S100ZBIX",
+   "excess5": 9.1
+  },
+  {
+   "d1": 1.0,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZM1Y",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-04",
+  "buyBalance": 429400,
+  "buyChangePct": 5.5,
+  "labels": [],
+  "ratio": 13.55,
+  "sellBalance": 31700,
+  "sellChangePct": -9.2
+ },
+ "pastEpisodes": [
+  {
+   "closeReason": "BROKEN",
+   "closedAt": "2026-07-14",
+   "id": "5101-2026-07-01",
+   "setupType": "TREND",
+   "startedAt": "2026-07-01"
+  },
+  {
+   "closeReason": "BROKEN",
+   "closedAt": "2026-08-24",
+   "id": "5101-2026-08-07",
+   "setupType": "TREND",
+   "startedAt": "2026-08-07"
+  }
+ ],
+ "performance": null,
+ "priceSetup": {
+  "asOf": "2026-12-07",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.15,
+  "labels": [
+   "20日線が上向き",
+   "60日線の上"
+  ],
+  "ma20": 7134.9,
+  "ma200": 6952.7,
+  "ma60": 6958.7,
+  "rangePos60": 0.63,
+  "rel20": -1.1,
+  "rel60": 3.8,
+  "volumeRatio20": 0.66
+ },
+ "reasons": [
+  "1.1pt買い増し 5%→6.1%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-07-01",
+   "detail": "9.96% → 10.96%（野村アセットマネジメント株式会社）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YNRC"
+  },
+  {
+   "date": "2026-07-06",
+   "detail": "5.75% → 5.75%（三井住友トラスト・アセットマネジメント株式会社）",
+   "kind": "EVENT",
+   "label": "変更報告（増減不明）",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YO7S"
+  },
+  {
+   "date": "2026-07-23",
+   "detail": "5.63% → 4.84%（ＳＭＢＣ日興証券株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YRUF"
+  },
+  {
+   "date": "2026-08-07",
+   "detail": "保有割合 5.01%（三井住友ＤＳアセットマネジメント株式会社）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YUY4"
+  },
+  {
+   "date": "2026-11-05",
+   "detail": "13.01% → 11.98%（株式会社みずほ銀行）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZBIX"
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "5.01% → 6.14%（ＳＭＢＣ日興証券株式会社）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM1Y"
+  }
+ ],
+ "updatedAt": "2026-12-07T17:54:24+09:00"
+}

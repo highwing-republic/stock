@@ -57,24 +57,30 @@
    "d5": 18.2,
    "eventId": "edinet:S100ZB4F",
    "excess5": 18.8
+  },
+  {
+   "d1": -0.8,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZM4W",
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-03",
-  "buyBalance": 96000,
-  "buyChangePct": 34.3,
+  "asOf": "2026-12-04",
+  "buyBalance": 88300,
+  "buyChangePct": 26.1,
   "labels": [
-   "信用買残急増",
-   "信用倍率悪化"
+   "信用買残急増"
   ],
-  "ratio": 1.06,
-  "sellBalance": 90700,
-  "sellChangePct": 8.2
+  "ratio": 0.93,
+  "sellBalance": 95300,
+  "sellChangePct": 19.1
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 1.2,
-  "currentPrice": 2302.0,
+  "benchReturn": -1.2,
+  "currentPrice": 2340.5,
   "d20": {
    "benchReturn": 1.2,
    "excessReturn": 3.7,
@@ -90,37 +96,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 40,
+   "pendingDays": 38,
    "stockReturn": null
   },
-  "excessReturn": 3.7,
+  "excessReturn": 7.9,
   "initialDate": "2026-11-04",
   "initialPrice": 2194.5,
-  "stockReturn": 4.9
+  "stockReturn": 6.7
  },
  "priceSetup": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-07",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.03,
+  "distFrom52wHigh": 0.02,
   "labels": [
    "20日線の上",
-   "60日レンジ上位16%",
+   "60日レンジ上位9%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2301.0,
-  "ma200": 1911.3,
-  "ma60": 2101.2,
-  "rangePos60": 0.84,
-  "rel20": 3.7,
-  "rel60": 22.9,
-  "volumeRatio20": 0.5
+  "ma20": 2306.9,
+  "ma200": 1916.1,
+  "ma60": 2115.2,
+  "rangePos60": 0.91,
+  "rel20": 0.1,
+  "rel60": 24.8,
+  "volumeRatio20": 1.19
  },
  "reasons": [
   "新規大量保有 5%（Ｆａｒａｌｌｏｎ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ，　Ｌ．Ｌ．Ｃ．）",
-  "60日レンジ上位16%",
-  "20日線を回復",
-  "TOPIX連動ETF比 +3.7pt（20日）"
+  "60日レンジ上位9%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +0.1pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -228,7 +234,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "5.43% → 4.43%（野村アセットマネジメント株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4W"
   }
  ],
- "updatedAt": "2026-12-05T02:50:19+09:00"
+ "updatedAt": "2026-12-07T17:54:24+09:00"
 }

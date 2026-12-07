@@ -14,7 +14,7 @@
    "RECOVERY"
   ],
   "startedAt": "2026-11-17",
-  "status": "WATCH",
+  "status": "STRENGTHENING",
   "statusHistory": [
    {
     "date": "2026-11-17",
@@ -27,6 +27,12 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
+   },
+   {
+    "date": "2026-12-07",
+    "from": "WATCH",
+    "reason_code": "INCREASE_EVENT",
+    "to": "STRENGTHENING"
    }
   ],
   "watchStartedAt": "2026-12-01"
@@ -63,72 +69,78 @@
   {
    "d1": 0.7,
    "d20": null,
-   "d5": null,
+   "d5": -2.4,
    "eventId": "edinet:S100ZJEO",
+   "excess5": -2.7
+  },
+  {
+   "d1": 0.7,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZLW2",
    "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-03",
-  "buyBalance": 72800,
-  "buyChangePct": 27.1,
+  "asOf": "2026-12-04",
+  "buyBalance": 74700,
+  "buyChangePct": -1.5,
   "labels": [
-   "信用買残急増",
    "信用倍率悪化"
   ],
-  "ratio": 3.85,
-  "sellBalance": 18900,
-  "sellChangePct": -14.1
+  "ratio": 4.42,
+  "sellBalance": 16900,
+  "sellChangePct": -36.0
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 1.9,
-  "currentPrice": 11190.0,
+  "benchReturn": -0.4,
+  "currentPrice": 10480.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 18,
+   "pendingDays": 16,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 3,
+   "pendingDays": 1,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 58,
+   "pendingDays": 56,
    "stockReturn": null
   },
-  "excessReturn": 1.5,
+  "excessReturn": -2.7,
   "initialDate": "2026-12-01",
   "initialPrice": 10820.0,
-  "stockReturn": 3.4
+  "stockReturn": -3.1
  },
  "priceSetup": {
-  "asOf": "2026-12-03",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.14,
+  "asOf": "2026-12-07",
+  "atrState": "高ボラ",
+  "distFrom52wHigh": 0.2,
   "labels": [
    "20日線の上",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 9528.5,
-  "ma200": 9432.2,
-  "ma60": 10177.5,
-  "rangePos60": 0.68,
-  "rel20": 15.4,
-  "rel60": 21.7,
-  "volumeRatio20": 0.55
+  "ma20": 9729.5,
+  "ma200": 9470.0,
+  "ma60": 10210.7,
+  "rangePos60": 0.56,
+  "rel20": 20.5,
+  "rel60": 13.7,
+  "volumeRatio20": 0.71
  },
  "reasons": [
   "1.2pt買い増し 6.7%→7.9%",
   "30日以内に2回買い増し",
   "20日線上向き",
-  "TOPIX連動ETF比 +15.4pt（20日）"
+  "TOPIX連動ETF比 +20.5pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -208,7 +220,21 @@
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "保有割合 5.13%（ゴールドマン・サックス証券株式会社）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLW2"
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "大量保有の買い増しを確認",
+   "kind": "STATUS",
+   "label": "STRENGTHENING",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-05T02:50:19+09:00"
+ "updatedAt": "2026-12-07T17:54:24+09:00"
 }

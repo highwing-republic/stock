@@ -5,20 +5,26 @@
   "tradingViewSymbol": "TSE:6103"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "NO_SETUP",
+  "closedAt": "2026-12-07",
   "id": "6103-2026-11-06",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-11-06",
-  "status": "CANDIDATE",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-11-06",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-07",
+    "from": "CANDIDATE",
+    "reason_code": "NO_SETUP",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -54,22 +60,22 @@
   },
   {
    "d1": -4.4,
-   "d20": null,
+   "d20": 1.3,
    "d5": 9.0,
    "eventId": "edinet:S100ZBXJ",
    "excess5": 9.3
   }
  ],
  "margin": {
-  "asOf": "2026-12-03",
-  "buyBalance": 167800,
-  "buyChangePct": -10.0,
+  "asOf": "2026-12-04",
+  "buyBalance": 168700,
+  "buyChangePct": -10.6,
   "labels": [
    "信用買残減少"
   ],
-  "ratio": 6.24,
-  "sellBalance": 26900,
-  "sellChangePct": -7.2
+  "ratio": 5.84,
+  "sellBalance": 28900,
+  "sellChangePct": -0.7
  },
  "pastEpisodes": [
   {
@@ -82,23 +88,21 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-07",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.26,
-  "labels": [
-   "20日線の上"
-  ],
-  "ma20": 3970.8,
-  "ma200": 4405.8,
-  "ma60": 4390.8,
-  "rangePos60": 0.35,
-  "rel20": -7.6,
-  "rel60": -6.2,
-  "volumeRatio20": 0.52
+  "distFrom52wHigh": 0.3,
+  "labels": [],
+  "ma20": 3981.5,
+  "ma200": 4402.9,
+  "ma60": 4371.5,
+  "rangePos60": 0.22,
+  "rel20": -0.9,
+  "rel60": -9.5,
+  "volumeRatio20": 0.6
  },
  "reasons": [
   "1.1pt買い増し 7.2%→8.3%",
-  "信用買残 -10%"
+  "信用買残 -11%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -143,7 +147,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "期限内にPrice Setupが成立しなかった",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-05T02:50:19+09:00"
+ "updatedAt": "2026-12-07T17:54:24+09:00"
 }

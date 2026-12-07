@@ -82,24 +82,32 @@
    "d5": -8.1,
    "eventId": "edinet:S100Z79J",
    "excess5": -8.0
+  },
+  {
+   "d1": 5.3,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZLJ7",
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-03",
-  "buyBalance": 479800,
-  "buyChangePct": -12.2,
+  "asOf": "2026-12-04",
+  "buyBalance": 416600,
+  "buyChangePct": -23.2,
   "labels": [
    "信用買残減少",
-   "信用倍率改善"
+   "信用倍率改善",
+   "売残増加"
   ],
-  "ratio": 14.15,
-  "sellBalance": 33900,
-  "sellChangePct": 8.3
+  "ratio": 10.47,
+  "sellBalance": 39800,
+  "sellChangePct": 30.9
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -2.6,
-  "currentPrice": 3363.0,
+  "benchReturn": -4.9,
+  "currentPrice": 3453.0,
   "d20": {
    "benchReturn": -0.1,
    "excessReturn": 25.4,
@@ -115,32 +123,33 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 3,
+   "pendingDays": 1,
    "stockReturn": null
   },
-  "excessReturn": -4.4,
+  "excessReturn": 0.4,
   "initialDate": "2026-09-07",
   "initialPrice": 3614.4,
-  "stockReturn": -7.0
+  "stockReturn": -4.5
  },
  "priceSetup": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-07",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.34,
+  "distFrom52wHigh": 0.32,
   "labels": [
    "20日線の上"
   ],
-  "ma20": 3032.2,
-  "ma200": 3171.5,
-  "ma60": 3734.4,
-  "rangePos60": 0.28,
-  "rel20": -2.9,
-  "rel60": -2.9,
-  "volumeRatio20": 0.74
+  "ma20": 3084.4,
+  "ma200": 3181.6,
+  "ma60": 3734.6,
+  "rangePos60": 0.31,
+  "rel20": 15.5,
+  "rel60": 2.6,
+  "volumeRatio20": 1.17
  },
  "reasons": [
   "1.3pt買い増し 5.1%→6.4%",
-  "信用買残 -12%"
+  "TOPIX連動ETF比 +15.5pt（20日）",
+  "信用買残 -23%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -360,7 +369,14 @@
    "kind": "EVENT",
    "label": "保有割合の減少",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLJ7"
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-05T02:49:25+09:00"
+ "updatedAt": "2026-12-07T17:53:32+09:00"
 }

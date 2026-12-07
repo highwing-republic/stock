@@ -1,0 +1,97 @@
+{
+ "company": {
+  "name": "ナブテスコ",
+  "securityCode": "6268",
+  "tradingViewSymbol": "TSE:6268"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "6268-2026-12-04",
+  "overextended": false,
+  "setupType": null,
+  "setups": [],
+  "startedAt": "2026-12-04",
+  "status": "CANDIDATE",
+  "statusHistory": [
+   {
+    "date": "2026-12-04",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   }
+  ],
+  "watchStartedAt": null
+ },
+ "eventReactions": [
+  {
+   "d1": 3.6,
+   "d20": 12.4,
+   "d5": -0.4,
+   "eventId": "edinet:S100Z0PF",
+   "excess5": 1.4
+  },
+  {
+   "d1": -6.0,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZL36",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-04",
+  "buyBalance": 545800,
+  "buyChangePct": -7.9,
+  "labels": [
+   "信用倍率悪化"
+  ],
+  "ratio": 18.13,
+  "sellBalance": 30100,
+  "sellChangePct": -27.8
+ },
+ "pastEpisodes": [],
+ "performance": null,
+ "priceSetup": {
+  "asOf": "2026-12-07",
+  "atrState": "高ボラ",
+  "distFrom52wHigh": 0.41,
+  "labels": [],
+  "ma20": 3621.9,
+  "ma200": 4663.5,
+  "ma60": 4230.5,
+  "rangePos60": 0.26,
+  "rel20": -9.3,
+  "rel60": -15.4,
+  "volumeRatio20": 0.52
+ },
+ "reasons": [
+  "新規大量保有 5.5%（イーストスプリング・インベストメンツ（シンガポール）リミテッド）",
+  "信用買残 -8%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-09-07",
+   "detail": "5.41% → 4.27%（野村アセットマネジメント株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z0PF"
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "保有割合 5.46%（イーストスプリング・インベストメンツ（シンガポール）リミテッド）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL36"
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "保有割合 5.28%（ゴールドマン・サックス証券株式会社）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLW3"
+  }
+ ],
+ "updatedAt": "2026-12-07T17:54:24+09:00"
+}

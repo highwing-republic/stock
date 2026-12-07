@@ -9,19 +9,27 @@
   "closedAt": null,
   "id": "7745-2026-12-03",
   "overextended": false,
-  "setupType": null,
-  "setups": [],
+  "setupType": "RECOVERY",
+  "setups": [
+   "RECOVERY"
+  ],
   "startedAt": "2026-12-03",
-  "status": "CANDIDATE",
+  "status": "WATCH",
   "statusHistory": [
    {
     "date": "2026-12-03",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-04",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
    }
   ],
-  "watchStartedAt": null
+  "watchStartedAt": "2026-12-04"
  },
  "eventReactions": [
   {
@@ -124,7 +132,7 @@
   },
   {
    "d1": 11.3,
-   "d20": null,
+   "d20": 20.7,
    "d5": 8.5,
    "eventId": "edinet:S100ZD73",
    "excess5": 1.6
@@ -138,13 +146,13 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-03",
-  "buyBalance": 340200,
-  "buyChangePct": -1.3,
+  "asOf": "2026-12-04",
+  "buyBalance": 341000,
+  "buyChangePct": -0.4,
   "labels": [],
-  "ratio": 6.96,
+  "ratio": 6.97,
   "sellBalance": 48900,
-  "sellChangePct": -5.6
+  "sellChangePct": -2.4
  },
  "pastEpisodes": [
   {
@@ -169,29 +177,55 @@
    "startedAt": "2026-09-04"
   }
  ],
- "performance": null,
+ "performance": {
+  "benchReturn": -0.5,
+  "currentPrice": 2920.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 19,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 4,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 59,
+   "stockReturn": null
+  },
+  "excessReturn": 1.0,
+  "initialDate": "2026-12-04",
+  "initialPrice": 2905.0,
+  "stockReturn": 0.5
+ },
  "priceSetup": {
-  "asOf": "2026-12-03",
-  "atrState": "高ボラ",
-  "distFrom52wHigh": 0.09,
+  "asOf": "2026-12-07",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.13,
   "labels": [
    "20日線の上",
-   "60日レンジ上位3%",
+   "60日レンジ上位23%",
+   "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2658.8,
-  "ma200": 2784.5,
-  "ma60": 2821.3,
-  "rangePos60": 0.97,
-  "rel20": 10.4,
-  "rel60": 14.5,
-  "volumeRatio20": 0.79
+  "ma20": 2697.5,
+  "ma200": 2789.1,
+  "ma60": 2825.0,
+  "rangePos60": 0.77,
+  "rel20": 15.4,
+  "rel60": 8.3,
+  "volumeRatio20": 0.81
  },
  "reasons": [
   "1.7pt買い増し 17.8%→19.5%",
-  "60日レンジ上位3%",
-  "TOPIX連動ETF比 +10.4pt（20日）",
-  "52週高値まで9%"
+  "60日レンジ上位23%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +15.4pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -306,7 +340,21 @@
    "kind": "EVENT",
    "label": "大幅な買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK2L"
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-05T02:50:19+09:00"
+ "updatedAt": "2026-12-07T17:54:24+09:00"
 }

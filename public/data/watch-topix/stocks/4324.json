@@ -110,23 +110,38 @@
    "d5": -2.2,
    "eventId": "edinet:S100ZI83",
    "excess5": -0.4
+  },
+  {
+   "d1": -0.1,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZLI0",
+   "excess5": null
+  },
+  {
+   "d1": -1.9,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZM6H",
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-03",
-  "buyBalance": 127500,
-  "buyChangePct": 2.8,
+  "asOf": "2026-12-04",
+  "buyBalance": 126800,
+  "buyChangePct": -4.7,
   "labels": [
-   "信用倍率改善"
+   "信用倍率改善",
+   "売残増加"
   ],
   "ratio": 0.24,
-  "sellBalance": 529100,
-  "sellChangePct": 19.4
+  "sellBalance": 532200,
+  "sellChangePct": 20.6
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.1,
-  "currentPrice": 3592.0,
+  "benchReturn": -2.2,
+  "currentPrice": 3520.0,
   "d20": {
    "benchReturn": -0.3,
    "excessReturn": 14.5,
@@ -148,34 +163,28 @@
   "excessReturn": 15.6,
   "initialDate": "2026-07-02",
   "initialPrice": 3105.0,
-  "stockReturn": 15.7
+  "stockReturn": 13.4
  },
  "priceSetup": {
-  "asOf": "2026-12-03",
-  "atrState": "高ボラ",
-  "distFrom52wHigh": 0.13,
+  "asOf": "2026-12-07",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.14,
   "labels": [],
-  "ma20": 3785.9,
-  "ma200": 3303.5,
-  "ma60": 3702.9,
-  "rangePos60": 0.18,
-  "rel20": -8.1,
-  "rel60": -0.4,
-  "volumeRatio20": 0.7
+  "ma20": 3742.8,
+  "ma200": 3310.5,
+  "ma60": 3697.0,
+  "rangePos60": 0.06,
+  "rel20": -14.3,
+  "rel60": -2.1,
+  "volumeRatio20": 0.64
  },
  "reasons": [
   "0.1pt買い増し 7.7%→7.8%",
-  "30日以内に2回買い増し"
+  "30日以内に2回買い増し",
+  "信用買残 -5%"
  ],
  "schemaVersion": 1,
  "timeline": [
-  {
-   "date": "2026-07-03",
-   "detail": "Price Setupが改善",
-   "kind": "STATUS",
-   "label": "STRENGTHENING",
-   "sourceUrl": null
-  },
   {
    "date": "2026-07-06",
    "detail": "7.65% → 7.69%（野村證券株式会社）",
@@ -588,7 +597,14 @@
    "kind": "EVENT",
    "label": "保有割合の減少",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLI0"
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "5.49% → 3.76%（みずほ証券株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM6H"
   }
  ],
- "updatedAt": "2026-12-05T02:50:19+09:00"
+ "updatedAt": "2026-12-07T17:54:24+09:00"
 }

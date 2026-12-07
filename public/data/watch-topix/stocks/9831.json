@@ -8,7 +8,7 @@
   "closeReason": null,
   "closedAt": null,
   "id": "9831-2026-10-20",
-  "overextended": false,
+  "overextended": true,
   "setupType": "TREND",
   "setups": [
    "TREND"
@@ -81,13 +81,16 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-03",
-  "buyBalance": 727000,
-  "buyChangePct": 1.9,
-  "labels": [],
-  "ratio": 2.26,
-  "sellBalance": 322100,
-  "sellChangePct": -6.6
+  "asOf": "2026-12-04",
+  "buyBalance": 780000,
+  "buyChangePct": 3.6,
+  "labels": [
+   "信用倍率改善",
+   "売残増加"
+  ],
+  "ratio": 1.37,
+  "sellBalance": 570800,
+  "sellChangePct": 69.2
  },
  "pastEpisodes": [
   {
@@ -113,8 +116,8 @@
   }
  ],
  "performance": {
-  "benchReturn": -1.6,
-  "currentPrice": 828.8,
+  "benchReturn": -3.9,
+  "currentPrice": 879.5,
   "d20": {
    "benchReturn": -5.5,
    "excessReturn": 14.8,
@@ -130,37 +133,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 31,
+   "pendingDays": 29,
    "stockReturn": null
   },
-  "excessReturn": 13.9,
+  "excessReturn": 23.1,
   "initialDate": "2026-10-21",
   "initialPrice": 737.9,
-  "stockReturn": 12.3
+  "stockReturn": 19.2
  },
  "priceSetup": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-07",
   "atrState": "通常",
-  "distFrom52wHigh": 0.01,
+  "distFrom52wHigh": 0.0,
   "labels": [
    "20日線の上",
-   "60日レンジ上位5%",
+   "60日レンジ上位0%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 786.2,
-  "ma200": 649.8,
-  "ma60": 741.2,
-  "rangePos60": 0.95,
-  "rel20": 10.5,
-  "rel60": 19.0,
-  "volumeRatio20": 1.49
+  "ma20": 798.6,
+  "ma200": 653.3,
+  "ma60": 746.7,
+  "rangePos60": 1.0,
+  "rel20": 14.3,
+  "rel60": 28.3,
+  "volumeRatio20": 1.2
  },
  "reasons": [
   "1pt買い増し 8.4%→9.4%",
-  "60日レンジ上位5%",
+  "60日レンジ上位0%",
   "20日線上向き",
-  "TOPIX連動ETF比 +10.5pt（20日）"
+  "TOPIX連動ETF比 +14.3pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -296,7 +299,28 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "9.39% → 15.05%（株式会社シティインデックスイレブンス）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4N"
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-05T02:50:19+09:00"
+ "updatedAt": "2026-12-07T17:54:24+09:00"
 }

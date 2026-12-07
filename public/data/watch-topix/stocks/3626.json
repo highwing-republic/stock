@@ -10,7 +10,10 @@
   "id": "3626-2026-09-04",
   "overextended": false,
   "setupType": "BREAKOUT",
-  "setups": [],
+  "setups": [
+   "BREAKOUT",
+   "RECOVERY"
+  ],
   "startedAt": "2026-09-04",
   "status": "REACTED",
   "statusHistory": [
@@ -48,23 +51,32 @@
    "d5": -3.7,
    "eventId": "edinet:S100Z01Q",
    "excess5": -2.6
+  },
+  {
+   "d1": 2.6,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZLQG",
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-03",
-  "buyBalance": 88800,
-  "buyChangePct": -9.5,
+  "asOf": "2026-12-04",
+  "buyBalance": 71300,
+  "buyChangePct": -20.2,
   "labels": [
-   "信用倍率改善"
+   "信用買残減少",
+   "信用倍率改善",
+   "売残増加"
   ],
-  "ratio": 6.12,
-  "sellBalance": 14500,
-  "sellChangePct": 5.1
+  "ratio": 2.14,
+  "sellBalance": 33300,
+  "sellChangePct": 148.5
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -0.2,
-  "currentPrice": 4389.0,
+  "benchReturn": -2.5,
+  "currentPrice": 4608.0,
   "d20": {
    "benchReturn": 0.3,
    "excessReturn": 11.1,
@@ -80,36 +92,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 7,
+   "pendingDays": 5,
    "stockReturn": null
   },
-  "excessReturn": 14.6,
+  "excessReturn": 22.6,
   "initialDate": "2026-09-11",
   "initialPrice": 3837.8,
-  "stockReturn": 14.4
+  "stockReturn": 20.1
  },
  "priceSetup": {
-  "asOf": "2026-12-03",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.17,
+  "asOf": "2026-12-07",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.12,
   "labels": [
    "20日線の上",
-   "60日レンジ上位21%",
+   "60日レンジ上位0%",
+   "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 4289.1,
-  "ma200": 3633.4,
-  "ma60": 4180.5,
-  "rangePos60": 0.79,
-  "rel20": 0.3,
-  "rel60": 14.7,
-  "volumeRatio20": 0.96
+  "ma20": 4323.6,
+  "ma200": 3645.0,
+  "ma60": 4200.0,
+  "rangePos60": 1.0,
+  "rel20": 6.7,
+  "rel60": 20.2,
+  "volumeRatio20": 1.69
  },
  "reasons": [
-  "新規大量保有 5.2%（ファースト・イーグル・インベストメント・マネジメント・エルエルシー）",
-  "60日レンジ上位21%",
-  "TOPIX連動ETF比 +0.3pt（20日）",
-  "信用買残 -10%"
+  "新規大量保有 5.2%（Ｆｉｄｅｌｉｔｙ　Ｍａｎａｇｅｍｅｎｔ　＆　Ｒｅｓｅａｒｃｈ　Ｃｏｍｐａｎｙ　ＬＬＣ）",
+  "出来高 1.7倍で60日高値更新",
+  "60日レンジ上位0%",
+  "20日線上向き"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -273,7 +286,35 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "保有割合 5.23%（Ｆｉｄｅｌｉｔｙ　Ｍａｎａｇｅｍｅｎｔ　＆　Ｒｅｓｅａｒｃｈ　Ｃｏｍｐａｎｙ　ＬＬＣ）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLQG"
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "RECOVERY → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-05T02:50:19+09:00"
+ "updatedAt": "2026-12-07T17:54:24+09:00"
 }

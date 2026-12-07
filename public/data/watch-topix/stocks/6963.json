@@ -1,0 +1,144 @@
+{
+ "company": {
+  "name": "ローム",
+  "securityCode": "6963",
+  "tradingViewSymbol": "TSE:6963"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "6963-2026-12-04",
+  "overextended": false,
+  "setupType": null,
+  "setups": [],
+  "startedAt": "2026-12-04",
+  "status": "CANDIDATE",
+  "statusHistory": [
+   {
+    "date": "2026-12-04",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   }
+  ],
+  "watchStartedAt": null
+ },
+ "eventReactions": [
+  {
+   "d1": -2.8,
+   "d20": -27.3,
+   "d5": -5.9,
+   "eventId": "edinet:S100YO7X",
+   "excess5": -5.6
+  },
+  {
+   "d1": -2.8,
+   "d20": -27.3,
+   "d5": -5.9,
+   "eventId": "edinet:S100YOJM",
+   "excess5": -5.6
+  },
+  {
+   "d1": 0.5,
+   "d20": -39.3,
+   "d5": -14.3,
+   "eventId": "edinet:S100Z6M9",
+   "excess5": -12.2
+  },
+  {
+   "d1": -1.0,
+   "d20": null,
+   "d5": -5.9,
+   "eventId": "edinet:S100ZIQ3",
+   "excess5": -4.1
+  },
+  {
+   "d1": -5.6,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZLYT",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-04",
+  "buyBalance": 987100,
+  "buyChangePct": -3.3,
+  "labels": [
+   "信用倍率改善",
+   "売残増加"
+  ],
+  "ratio": 9.59,
+  "sellBalance": 102900,
+  "sellChangePct": 46.2
+ },
+ "pastEpisodes": [],
+ "performance": null,
+ "priceSetup": {
+  "asOf": "2026-12-07",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.52,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 2884.7,
+  "ma200": 4129.2,
+  "ma60": 3896.3,
+  "rangePos60": 0.13,
+  "rel20": 0.6,
+  "rel60": -35.7,
+  "volumeRatio20": 0.78
+ },
+ "reasons": [
+  "0.1pt買い増し 10.1%→10.2%",
+  "30日以内に2回買い増し",
+  "TOPIX連動ETF比 +0.6pt（20日）",
+  "信用買残 -3%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-07-06",
+   "detail": "6.15% → 5.1%（三井住友トラスト・アセットマネジメント株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YO7X"
+  },
+  {
+   "date": "2026-07-06",
+   "detail": "8.37% → 9.23%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YOJM"
+  },
+  {
+   "date": "2026-10-07",
+   "detail": "9.23% → 9.33%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z6M9"
+  },
+  {
+   "date": "2026-11-18",
+   "detail": "9.33% → 10.14%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZIQ3"
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "10.14% → 10.22%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "連続の買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLYT"
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-07T17:54:24+09:00"
+}

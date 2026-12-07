@@ -9,8 +9,9 @@
   "closedAt": null,
   "id": "2492-2026-07-03",
   "overextended": true,
-  "setupType": "RECOVERY",
+  "setupType": "TREND",
   "setups": [
+   "TREND",
    "RECOVERY"
   ],
   "startedAt": "2026-07-03",
@@ -207,27 +208,34 @@
   },
   {
    "d1": -4.6,
-   "d20": null,
+   "d20": -1.7,
    "d5": -2.7,
    "eventId": "edinet:S100ZBSA",
    "excess5": -2.4
+  },
+  {
+   "d1": 1.1,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZLI5",
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-03",
-  "buyBalance": 801400,
-  "buyChangePct": -18.3,
+  "asOf": "2026-12-04",
+  "buyBalance": 789300,
+  "buyChangePct": -9.4,
   "labels": [
-   "信用買残減少"
+   "信用倍率悪化"
   ],
-  "ratio": 1.67,
-  "sellBalance": 480100,
-  "sellChangePct": -26.7
+  "ratio": 1.64,
+  "sellBalance": 481000,
+  "sellChangePct": -29.4
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -1.1,
-  "currentPrice": 748.0,
+  "benchReturn": -3.4,
+  "currentPrice": 785.0,
   "d20": {
    "benchReturn": -2.8,
    "excessReturn": 11.8,
@@ -246,57 +254,36 @@
    "pendingDays": 0,
    "stockReturn": 54.1
   },
-  "excessReturn": 57.3,
+  "excessReturn": 67.3,
   "initialDate": "2026-07-03",
   "initialPrice": 479.0,
-  "stockReturn": 56.2
+  "stockReturn": 63.9
  },
  "priceSetup": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-07",
   "atrState": "通常",
-  "distFrom52wHigh": 0.11,
+  "distFrom52wHigh": 0.07,
   "labels": [
    "20日線の上",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 742.1,
-  "ma200": 534.1,
-  "ma60": 736.0,
-  "rangePos60": 0.5,
-  "rel20": 1.9,
-  "rel60": 14.7,
-  "volumeRatio20": 0.86
+  "ma20": 744.0,
+  "ma200": 538.0,
+  "ma60": 739.0,
+  "rangePos60": 0.67,
+  "rel20": 1.6,
+  "rel60": 16.4,
+  "volumeRatio20": 0.9
  },
  "reasons": [
   "1.1pt買い増し 23.6%→24.7%",
   "30日以内に2回買い増し",
-  "20日線を回復",
-  "TOPIX連動ETF比 +1.9pt（20日）"
+  "20日線上向き",
+  "TOPIX連動ETF比 +1.6pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
-  {
-   "date": "2026-07-06",
-   "detail": "60日高値を更新",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-06",
-   "detail": "60日高値を出来高増で更新",
-   "kind": "STATUS",
-   "label": "CONFIRMED",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-17",
-   "detail": "RECOVERY → TREND",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
-  },
   {
    "date": "2026-07-21",
    "detail": "60日高値を更新",
@@ -695,7 +682,28 @@
    "kind": "EVENT",
    "label": "買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLI5"
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "なし → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-05T02:50:19+09:00"
+ "updatedAt": "2026-12-07T17:54:24+09:00"
 }

@@ -9,19 +9,27 @@
   "closedAt": null,
   "id": "6436-2026-11-18",
   "overextended": false,
-  "setupType": null,
-  "setups": [],
+  "setupType": "RECOVERY",
+  "setups": [
+   "RECOVERY"
+  ],
   "startedAt": "2026-11-18",
-  "status": "CANDIDATE",
+  "status": "WATCH",
   "statusHistory": [
    {
     "date": "2026-11-18",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-07",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
    }
   ],
-  "watchStartedAt": null
+  "watchStartedAt": "2026-12-07"
  },
  "eventReactions": [
   {
@@ -40,15 +48,17 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-03",
-  "buyBalance": 44000,
-  "buyChangePct": -3.7,
+  "asOf": "2026-12-04",
+  "buyBalance": 41500,
+  "buyChangePct": -13.0,
   "labels": [
-   "信用倍率悪化"
+   "信用買残減少",
+   "信用倍率改善",
+   "売残増加"
   ],
-  "ratio": 2.17,
-  "sellBalance": 20300,
-  "sellChangePct": -20.7
+  "ratio": 1.47,
+  "sellBalance": 28200,
+  "sellChangePct": 51.6
  },
  "pastEpisodes": [
   {
@@ -59,25 +69,52 @@
    "startedAt": "2026-10-23"
   }
  ],
- "performance": null,
+ "performance": {
+  "benchReturn": 0.0,
+  "currentPrice": 3620.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 20,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 5,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 60,
+   "stockReturn": null
+  },
+  "excessReturn": 0.0,
+  "initialDate": "2026-12-07",
+  "initialPrice": 3620.0,
+  "stockReturn": 0.0
+ },
  "priceSetup": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-07",
   "atrState": "通常",
   "distFrom52wHigh": 0.13,
   "labels": [
-   "20日線の上"
+   "20日線の上",
+   "20日線が上向き"
   ],
-  "ma20": 3525.1,
-  "ma200": 3727.8,
-  "ma60": 3736.5,
-  "rangePos60": 0.27,
-  "rel20": -0.3,
-  "rel60": -6.6,
-  "volumeRatio20": 0.6
+  "ma20": 3530.3,
+  "ma200": 3725.1,
+  "ma60": 3725.8,
+  "rangePos60": 0.3,
+  "rel20": -0.4,
+  "rel60": -3.2,
+  "volumeRatio20": 0.57
  },
  "reasons": [
   "新規大量保有 5%（ブラックロック・ジャパン株式会社）",
-  "信用買残 -4%"
+  "20日線上向き",
+  "信用買残 -13%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -115,7 +152,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-05T02:49:25+09:00"
+ "updatedAt": "2026-12-07T17:53:32+09:00"
 }

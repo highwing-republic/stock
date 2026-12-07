@@ -1,0 +1,131 @@
+{
+ "company": {
+  "name": "沖電気工業",
+  "securityCode": "6703",
+  "tradingViewSymbol": "TSE:6703"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "6703-2026-12-07",
+  "overextended": false,
+  "setupType": null,
+  "setups": [],
+  "startedAt": "2026-12-07",
+  "status": "CANDIDATE",
+  "statusHistory": [
+   {
+    "date": "2026-12-07",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   }
+  ],
+  "watchStartedAt": null
+ },
+ "eventReactions": [
+  {
+   "d1": 3.6,
+   "d20": 1.9,
+   "d5": -4.7,
+   "eventId": "edinet:S100Z02O",
+   "excess5": -2.9
+  },
+  {
+   "d1": 3.6,
+   "d20": 1.9,
+   "d5": -4.7,
+   "eventId": "edinet:S100Z0K7",
+   "excess5": -2.9
+  },
+  {
+   "d1": -1.1,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZL96",
+   "excess5": null
+  },
+  {
+   "d1": 0.5,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZM7E",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-04",
+  "buyBalance": 847700,
+  "buyChangePct": -2.5,
+  "labels": [
+   "信用倍率悪化"
+  ],
+  "ratio": 17.59,
+  "sellBalance": 48200,
+  "sellChangePct": -28.1
+ },
+ "pastEpisodes": [
+  {
+   "closeReason": "NO_SETUP",
+   "closedAt": "2026-10-08",
+   "id": "6703-2026-09-07",
+   "setupType": null,
+   "startedAt": "2026-09-07"
+  }
+ ],
+ "performance": null,
+ "priceSetup": {
+  "asOf": "2026-12-07",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.39,
+  "labels": [
+   "20日線の上",
+   "20日線が上向き"
+  ],
+  "ma20": 2366.9,
+  "ma200": 2906.8,
+  "ma60": 2524.4,
+  "rangePos60": 0.42,
+  "rel20": 2.4,
+  "rel60": -5.5,
+  "volumeRatio20": 0.91
+ },
+ "reasons": [
+  "新規大量保有 5.6%（野村證券株式会社）",
+  "20日線上向き",
+  "TOPIX連動ETF比 +2.4pt（20日）",
+  "信用買残 -2%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-09-07",
+   "detail": "5.02% → 4.41%（株式会社みずほ銀行）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z0K7"
+  },
+  {
+   "date": "2026-09-07",
+   "detail": "保有割合 5.14%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z02O"
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "7.87% → 6.43%（三井住友トラスト・アセットマネジメント株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL96"
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "保有割合 5.63%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM7E"
+  }
+ ],
+ "updatedAt": "2026-12-07T17:53:32+09:00"
+}

@@ -95,24 +95,33 @@
   {
    "d1": 2.1,
    "d20": null,
-   "d5": null,
+   "d5": 2.5,
    "eventId": "edinet:S100ZL24",
+   "excess5": 2.2
+  },
+  {
+   "d1": 0.4,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZLIA",
    "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-03",
-  "buyBalance": 60500,
-  "buyChangePct": -2.6,
-  "labels": [],
-  "ratio": 0.4,
-  "sellBalance": 151900,
-  "sellChangePct": -16.4
+  "asOf": "2026-12-04",
+  "buyBalance": 63200,
+  "buyChangePct": 4.6,
+  "labels": [
+   "信用倍率悪化"
+  ],
+  "ratio": 0.42,
+  "sellBalance": 151800,
+  "sellChangePct": -12.5
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -2.7,
-  "currentPrice": 2996.0,
+  "benchReturn": -4.9,
+  "currentPrice": 3000.0,
   "d20": {
    "benchReturn": -2.8,
    "excessReturn": 7.5,
@@ -128,37 +137,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 14,
+   "pendingDays": 12,
    "stockReturn": null
   },
-  "excessReturn": 9.4,
+  "excessReturn": 11.7,
   "initialDate": "2026-09-25",
   "initialPrice": 2808.8,
-  "stockReturn": 6.7
+  "stockReturn": 6.8
  },
  "priceSetup": {
-  "asOf": "2026-12-03",
-  "atrState": "高ボラ",
+  "asOf": "2026-12-07",
+  "atrState": "通常",
   "distFrom52wHigh": 0.02,
   "labels": [
    "20日線の上",
-   "60日レンジ上位20%",
+   "60日レンジ上位19%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2968.1,
-  "ma200": 2636.0,
-  "ma60": 2883.2,
-  "rangePos60": 0.8,
-  "rel20": 1.5,
-  "rel60": 10.5,
-  "volumeRatio20": 0.53
+  "ma20": 2965.2,
+  "ma200": 2640.9,
+  "ma60": 2891.4,
+  "rangePos60": 0.81,
+  "rel20": -6.0,
+  "rel60": 13.2,
+  "volumeRatio20": 0.65
  },
  "reasons": [
   "新規大量保有 5.1%（キャピタル・リサーチ・アンド・マネージメント・カンパニー）",
-  "60日レンジ上位20%",
-  "20日線を回復",
-  "TOPIX連動ETF比 +1.5pt（20日）"
+  "60日レンジ上位19%",
+  "20日線上向き",
+  "52週高値まで2%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -471,5 +480,5 @@
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLIA"
   }
  ],
- "updatedAt": "2026-12-05T02:49:25+09:00"
+ "updatedAt": "2026-12-07T17:53:32+09:00"
 }

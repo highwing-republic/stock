@@ -5,20 +5,26 @@
   "tradingViewSymbol": "TSE:8714"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "NO_SETUP",
+  "closedAt": "2026-12-07",
   "id": "8714-2026-11-06",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-11-06",
-  "status": "CANDIDATE",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-11-06",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-07",
+    "from": "CANDIDATE",
+    "reason_code": "NO_SETUP",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -26,21 +32,21 @@
  "eventReactions": [
   {
    "d1": -8.9,
-   "d20": null,
+   "d20": -9.7,
    "d5": -2.0,
    "eventId": "edinet:S100ZBEW",
    "excess5": -1.7
   },
   {
    "d1": -8.9,
-   "d20": null,
+   "d20": -9.7,
    "d5": -2.0,
    "eventId": "edinet:S100ZBGX",
    "excess5": -1.7
   },
   {
    "d1": -8.9,
-   "d20": null,
+   "d20": -9.7,
    "d5": -2.0,
    "eventId": "edinet:S100ZBVO",
    "excess5": -1.7
@@ -54,28 +60,28 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-03",
-  "buyBalance": 2622600,
-  "buyChangePct": 1.2,
+  "asOf": "2026-12-04",
+  "buyBalance": 2627300,
+  "buyChangePct": 2.4,
   "labels": [],
-  "ratio": 25.64,
-  "sellBalance": 102300,
-  "sellChangePct": -4.6
+  "ratio": 30.27,
+  "sellBalance": 86800,
+  "sellChangePct": -3.8
  },
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-07",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.32,
+  "distFrom52wHigh": 0.35,
   "labels": [],
-  "ma20": 805.5,
-  "ma200": 952.3,
-  "ma60": 966.1,
-  "rangePos60": 0.13,
-  "rel20": -9.0,
-  "rel60": -23.2,
-  "volumeRatio20": 0.61
+  "ma20": 800.4,
+  "ma200": 951.2,
+  "ma60": 956.3,
+  "rangePos60": 0.06,
+  "rel20": -7.7,
+  "rel60": -23.6,
+  "volumeRatio20": 0.68
  },
  "reasons": [
   "49.1pt買い増し 10.9%→60%",
@@ -110,7 +116,14 @@
    "kind": "EVENT",
    "label": "訂正報告",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLGL"
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "期限内にPrice Setupが成立しなかった",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-05T02:50:19+09:00"
+ "updatedAt": "2026-12-07T17:54:24+09:00"
 }
