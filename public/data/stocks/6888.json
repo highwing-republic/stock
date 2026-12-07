@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T05:12:18+09:00",
+  "updatedAt": "2026-12-08T07:34:26+09:00",
   "company": {
     "securityCode": "6888",
     "ticker": "6888.T",
@@ -19,21 +19,22 @@
       "holdingChange": 1.01,
       "purpose": "純投資",
       "importantProposal": false,
-      "priceChange": null,
-      "volumeRatio": 0.9,
-      "marketExcessReturn": null,
-      "signalScore": 20,
+      "priceChange": 0.63,
+      "volumeRatio": 1.1,
+      "marketExcessReturn": -1.31,
+      "signalScore": 30,
       "signalReasons": [
-        "1pt以上買い増し"
+        "1pt以上買い増し",
+        "株価未反応"
       ],
-      "stockUnreacted": false,
+      "stockUnreacted": true,
       "metrics": {
         "return1d": 3.77,
-        "return5d": null,
+        "return5d": 0.63,
         "return20d": null,
-        "returnCurrent": 2.93,
-        "volumeRatio": 0.9,
-        "marketExcessReturn": null
+        "returnCurrent": 0.63,
+        "volumeRatio": 1.1,
+        "marketExcessReturn": -1.31
       }
     }
   ],
@@ -2734,8 +2735,8 @@
       "open": 487.0,
       "high": 489.0,
       "low": 480.0,
-      "close": null,
-      "adj_close": null,
+      "close": 481.0,
+      "adj_close": 481.0,
       "volume": 15600
     }
   ],
