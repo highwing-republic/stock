@@ -5,14 +5,14 @@
   "tradingViewSymbol": "TSE:3132"
  },
  "episode": {
-  "closeReason": "EXPIRED",
-  "closedAt": "2026-12-08",
+  "closeReason": null,
+  "closedAt": null,
   "id": "3132-2026-09-07",
   "overextended": true,
   "setupType": "RECOVERY",
   "setups": [],
   "startedAt": "2026-09-07",
-  "status": "CLOSED",
+  "status": "REACTED",
   "statusHistory": [
    {
     "date": "2026-09-07",
@@ -43,12 +43,6 @@
     "from": "CONFIRMED",
     "reason_code": "RETURN_THRESHOLD",
     "to": "REACTED"
-   },
-   {
-    "date": "2026-12-08",
-    "from": "REACTED",
-    "reason_code": "EXPIRED",
-    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-09-07"
@@ -112,8 +106,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -4.8,
-  "currentPrice": 3312.0,
+  "benchReturn": -4.9,
+  "currentPrice": 3453.0,
   "d20": {
    "benchReturn": -0.1,
    "excessReturn": 25.4,
@@ -127,36 +121,34 @@
    "stockReturn": 3.0
   },
   "d60": {
-   "benchReturn": -4.8,
-   "excessReturn": -3.6,
-   "pendingDays": 0,
-   "stockReturn": -8.4
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 1,
+   "stockReturn": null
   },
-  "excessReturn": -3.6,
+  "excessReturn": 0.4,
   "initialDate": "2026-09-07",
   "initialPrice": 3614.4,
-  "stockReturn": -8.4
+  "stockReturn": -4.5
  },
  "priceSetup": {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-07",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.35,
+  "distFrom52wHigh": 0.32,
   "labels": [
-   "20日線の上",
-   "20日線が上向き"
+   "20日線の上"
   ],
-  "ma20": 3103.9,
-  "ma200": 3185.5,
-  "ma60": 3729.6,
-  "rangePos60": 0.26,
-  "rel20": 11.5,
-  "rel60": -3.6,
-  "volumeRatio20": 0.91
+  "ma20": 3084.4,
+  "ma200": 3181.6,
+  "ma60": 3734.6,
+  "rangePos60": 0.31,
+  "rel20": 15.5,
+  "rel60": 2.6,
+  "volumeRatio20": 1.17
  },
  "reasons": [
   "1.3pt買い増し 5.1%→6.4%",
-  "20日線上向き",
-  "TOPIX連動ETF比 +11.5pt（20日）",
+  "TOPIX連動ETF比 +15.5pt（20日）",
   "信用買残 -22%"
  ],
  "schemaVersion": 1,
@@ -384,21 +376,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-08",
-   "detail": "なし → RECOVERY",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-08",
-   "detail": "観察期限に到達",
-   "kind": "STATUS",
-   "label": "CLOSED",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-08T23:56:01+09:00"
+ "updatedAt": "2026-12-09T04:08:10+09:00"
 }

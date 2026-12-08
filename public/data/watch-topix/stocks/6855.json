@@ -5,8 +5,8 @@
   "tradingViewSymbol": "TSE:6855"
  },
  "episode": {
-  "closeReason": "BROKEN",
-  "closedAt": "2026-12-08",
+  "closeReason": null,
+  "closedAt": null,
   "id": "6855-2026-11-16",
   "overextended": true,
   "setupType": "RECOVERY",
@@ -14,7 +14,7 @@
    "RECOVERY"
   ],
   "startedAt": "2026-11-16",
-  "status": "CLOSED",
+  "status": "BROKEN",
   "statusHistory": [
    {
     "date": "2026-11-16",
@@ -33,12 +33,6 @@
     "from": "WATCH",
     "reason_code": "BELOW_MA60",
     "to": "BROKEN"
-   },
-   {
-    "date": "2026-12-08",
-    "from": "BROKEN",
-    "reason_code": "BROKEN",
-    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-12-02"
@@ -190,53 +184,52 @@
   }
  ],
  "performance": {
-  "benchReturn": -0.6,
-  "currentPrice": 6790.0,
+  "benchReturn": -0.7,
+  "currentPrice": 6400.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 16,
+   "pendingDays": 17,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 1,
+   "pendingDays": 2,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 56,
+   "pendingDays": 57,
    "stockReturn": null
   },
-  "excessReturn": 1.0,
+  "excessReturn": -4.6,
   "initialDate": "2026-12-02",
   "initialPrice": 6760.0,
-  "stockReturn": 0.4
+  "stockReturn": -5.3
  },
  "priceSetup": {
-  "asOf": "2026-12-08",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.33,
+  "asOf": "2026-12-07",
+  "atrState": "高ボラ",
+  "distFrom52wHigh": 0.37,
   "labels": [
    "20日線の上",
-   "20日線が上向き",
-   "60日線の上"
+   "20日線が上向き"
   ],
-  "ma20": 6087.0,
-  "ma200": 6900.7,
-  "ma60": 6665.8,
-  "rangePos60": 0.54,
-  "rel20": 30.2,
-  "rel60": 7.7,
-  "volumeRatio20": 0.57
+  "ma20": 6004.5,
+  "ma200": 6901.3,
+  "ma60": 6662.6,
+  "rangePos60": 0.46,
+  "rel20": 26.7,
+  "rel60": 7.8,
+  "volumeRatio20": 0.67
  },
  "reasons": [
   "2.1pt買い増し 22.5%→24.6%",
   "30日以内に2回買い増し",
   "20日線上向き",
-  "TOPIX連動ETF比 +30.2pt（20日）"
+  "TOPIX連動ETF比 +26.7pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -421,21 +414,7 @@
    "kind": "STATUS",
    "label": "BROKEN",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-08",
-   "detail": "60日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-08",
-   "detail": "Price Setupが崩れた",
-   "kind": "STATUS",
-   "label": "CLOSED",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-08T23:56:46+09:00"
+ "updatedAt": "2026-12-09T04:09:15+09:00"
 }

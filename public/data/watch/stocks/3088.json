@@ -10,7 +10,9 @@
   "id": "3088-2026-11-06",
   "overextended": false,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND"
+  ],
   "startedAt": "2026-11-06",
   "status": "REACTED",
   "statusHistory": [
@@ -57,8 +59,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 5.4,
-  "currentPrice": 2786.0,
+  "benchReturn": 5.3,
+  "currentPrice": 2890.0,
   "d20": {
    "benchReturn": 5.3,
    "excessReturn": 2.4,
@@ -74,33 +76,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 39,
+   "pendingDays": 40,
    "stockReturn": null
   },
-  "excessReturn": -1.6,
+  "excessReturn": 2.4,
   "initialDate": "2026-11-06",
   "initialPrice": 2683.0,
-  "stockReturn": 3.8
+  "stockReturn": 7.7
  },
  "priceSetup": {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-07",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.09,
+  "distFrom52wHigh": 0.05,
   "labels": [
+   "20日線の上",
+   "60日レンジ上位24%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2881.3,
-  "ma200": 2482.3,
-  "ma60": 2649.9,
-  "rangePos60": 0.61,
-  "rel20": -2.3,
-  "rel60": 14.1,
-  "volumeRatio20": 0.85
+  "ma20": 2882.0,
+  "ma200": 2481.3,
+  "ma60": 2645.9,
+  "rangePos60": 0.76,
+  "rel20": 2.4,
+  "rel60": 16.8,
+  "volumeRatio20": 0.81
  },
  "reasons": [
   "新規大量保有 5%（Ｃｏｌｕｍｂｉａ　Ｍａｎａｇｅｍｅｎｔ　Ｉｎｖｅｓｔｍｅｎｔ　Ａｄｖｉｓｅｒｓ，　ＬＬＣ）",
-  "52週高値まで9%"
+  "60日レンジ上位24%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +2.4pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -145,14 +151,7 @@
    "kind": "STATUS",
    "label": "REACTED",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-08",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-08T23:56:01+09:00"
+ "updatedAt": "2026-12-09T04:08:10+09:00"
 }

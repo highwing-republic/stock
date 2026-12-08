@@ -12,7 +12,7 @@
   "setupType": "TREND",
   "setups": [],
   "startedAt": "2026-11-06",
-  "status": "BROKEN",
+  "status": "WATCH",
   "statusHistory": [
    {
     "date": "2026-11-06",
@@ -25,12 +25,6 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
-   },
-   {
-    "date": "2026-12-08",
-    "from": "WATCH",
-    "reason_code": "BELOW_MA20",
-    "to": "BROKEN"
    }
   ],
   "watchStartedAt": "2026-11-09"
@@ -71,13 +65,13 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 1.9,
-  "currentPrice": 3944.0,
+  "benchReturn": 1.8,
+  "currentPrice": 3907.0,
   "d20": {
-   "benchReturn": 1.9,
-   "excessReturn": -0.8,
-   "pendingDays": 0,
-   "stockReturn": 1.1
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 1,
+   "stockReturn": null
   },
   "d5": {
    "benchReturn": 2.2,
@@ -88,35 +82,33 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 40,
+   "pendingDays": 41,
    "stockReturn": null
   },
-  "excessReturn": -0.8,
+  "excessReturn": -1.6,
   "initialDate": "2026-11-09",
   "initialPrice": 3901.0,
-  "stockReturn": 1.1
+  "stockReturn": 0.2
  },
  "priceSetup": {
-  "asOf": "2026-12-08",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.07,
+  "asOf": "2026-12-07",
+  "atrState": "高ボラ",
+  "distFrom52wHigh": 0.08,
   "labels": [
-   "60日レンジ上位26%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 3951.3,
-  "ma200": 3746.1,
-  "ma60": 3822.6,
-  "rangePos60": 0.74,
-  "rel20": -0.8,
-  "rel60": 13.8,
-  "volumeRatio20": 0.78
+  "ma20": 3949.2,
+  "ma200": 3746.2,
+  "ma60": 3817.1,
+  "rangePos60": 0.67,
+  "rel20": -0.6,
+  "rel60": 11.7,
+  "volumeRatio20": 0.51
  },
  "reasons": [
   "新規大量保有 5%（野村證券株式会社）",
-  "60日レンジ上位26%",
-  "52週高値まで7%"
+  "52週高値まで8%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -182,14 +174,7 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-08",
-   "detail": "20日線を連続で下回った",
-   "kind": "STATUS",
-   "label": "BROKEN",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-08T23:56:46+09:00"
+ "updatedAt": "2026-12-09T04:09:15+09:00"
 }

@@ -1,0 +1,244 @@
+{
+ "company": {
+  "name": "エディオン",
+  "securityCode": "2730",
+  "tradingViewSymbol": "TSE:2730"
+ },
+ "episode": {
+  "closeReason": "BROKEN",
+  "closedAt": "2026-12-03",
+  "id": "2730-2026-11-27",
+  "overextended": false,
+  "setupType": "TREND",
+  "setups": [],
+  "startedAt": "2026-11-27",
+  "status": "CLOSED",
+  "statusHistory": [
+   {
+    "date": "2026-11-27",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-11-27",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
+   },
+   {
+    "date": "2026-11-30",
+    "from": "WATCH",
+    "reason_code": "INCREASE_EVENT",
+    "to": "STRENGTHENING"
+   },
+   {
+    "date": "2026-12-02",
+    "from": "STRENGTHENING",
+    "reason_code": "BELOW_MA20",
+    "to": "BROKEN"
+   },
+   {
+    "date": "2026-12-03",
+    "from": "BROKEN",
+    "reason_code": "BROKEN",
+    "to": "CLOSED"
+   }
+  ],
+  "watchStartedAt": "2026-11-27"
+ },
+ "eventReactions": [
+  {
+   "d1": -0.7,
+   "d20": null,
+   "d5": -1.9,
+   "eventId": "edinet:S100ZK2G",
+   "excess5": -8.0
+  },
+  {
+   "d1": -0.7,
+   "d20": null,
+   "d5": -1.9,
+   "eventId": "edinet:S100ZK35",
+   "excess5": -8.0
+  },
+  {
+   "d1": -0.7,
+   "d20": null,
+   "d5": -1.9,
+   "eventId": "edinet:S100ZKBQ",
+   "excess5": -8.0
+  },
+  {
+   "d1": -2.2,
+   "d20": null,
+   "d5": 1.3,
+   "eventId": "edinet:S100ZKD7",
+   "excess5": -1.1
+  },
+  {
+   "d1": -2.2,
+   "d20": null,
+   "d5": 1.3,
+   "eventId": "edinet:S100ZKOR",
+   "excess5": -1.1
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-07",
+  "buyBalance": 46200,
+  "buyChangePct": 32.8,
+  "labels": [
+   "信用買残急増",
+   "信用倍率悪化"
+  ],
+  "ratio": 1.69,
+  "sellBalance": 27300,
+  "sellChangePct": -6.5
+ },
+ "pastEpisodes": [],
+ "performance": {
+  "benchReturn": 4.3,
+  "currentPrice": 2545.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 14,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": 2.4,
+   "excessReturn": -1.1,
+   "pendingDays": 0,
+   "stockReturn": 1.3
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 54,
+   "stockReturn": null
+  },
+  "excessReturn": -5.6,
+  "initialDate": "2026-11-27",
+  "initialPrice": 2578.0,
+  "stockReturn": -1.3
+ },
+ "priceSetup": {
+  "asOf": "2026-12-07",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.04,
+  "labels": [
+   "60日レンジ上位27%",
+   "20日線が上向き",
+   "60日線の上"
+  ],
+  "ma20": 2586.4,
+  "ma200": 2338.8,
+  "ma60": 2468.6,
+  "rangePos60": 0.73,
+  "rel20": -1.8,
+  "rel60": 7.7,
+  "volumeRatio20": 0.51
+ },
+ "reasons": [
+  "0.1pt買い増し 5.1%→5.1%",
+  "30日以内に2回買い増し",
+  "60日レンジ上位27%",
+  "52週高値まで4%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-11-26",
+   "detail": "5.77% → 4.88%（株式会社ダイイチ）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK2G"
+  },
+  {
+   "date": "2026-11-26",
+   "detail": "保有割合 5.02%（株式会社ダイイチ）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZK35"
+  },
+  {
+   "date": "2026-11-26",
+   "detail": "5.02% → 5.09%（株式会社ダイイチ）",
+   "kind": "EVENT",
+   "label": "買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKBQ"
+  },
+  {
+   "date": "2026-11-27",
+   "detail": "5.14% → 5.14%（株式会社ダイイチ）",
+   "kind": "EVENT",
+   "label": "変更報告（増減不明）",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKOR"
+  },
+  {
+   "date": "2026-11-27",
+   "detail": "5.09% → 5.14%（株式会社ダイイチ）",
+   "kind": "EVENT",
+   "label": "連続の買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKD7"
+  },
+  {
+   "date": "2026-11-27",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-30",
+   "detail": "TREND → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-30",
+   "detail": "大量保有の買い増しを確認",
+   "kind": "STATUS",
+   "label": "STRENGTHENING",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-02",
+   "detail": "20日線を連続で下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "Price Setupが崩れた",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "なし → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "TREND → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-09T04:09:15+09:00"
+}

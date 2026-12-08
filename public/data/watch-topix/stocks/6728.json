@@ -1,0 +1,240 @@
+{
+ "company": {
+  "name": "アルバック",
+  "securityCode": "6728",
+  "tradingViewSymbol": "TSE:6728"
+ },
+ "episode": {
+  "closeReason": "NO_SETUP",
+  "closedAt": "2026-12-04",
+  "id": "6728-2026-11-05",
+  "overextended": false,
+  "setupType": null,
+  "setups": [],
+  "startedAt": "2026-11-05",
+  "status": "CLOSED",
+  "statusHistory": [
+   {
+    "date": "2026-11-05",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-04",
+    "from": "CANDIDATE",
+    "reason_code": "NO_SETUP",
+    "to": "CLOSED"
+   }
+  ],
+  "watchStartedAt": null
+ },
+ "eventReactions": [
+  {
+   "d1": 0.3,
+   "d20": -6.0,
+   "d5": -0.4,
+   "eventId": "edinet:S100YGC7",
+   "excess5": 1.8
+  },
+  {
+   "d1": -3.1,
+   "d20": -14.7,
+   "d5": -0.9,
+   "eventId": "edinet:S100YOJA",
+   "excess5": -0.6
+  },
+  {
+   "d1": 1.9,
+   "d20": -22.7,
+   "d5": -20.2,
+   "eventId": "edinet:S100YRJ8",
+   "excess5": -18.9
+  },
+  {
+   "d1": 7.5,
+   "d20": -19.1,
+   "d5": 4.7,
+   "eventId": "edinet:S100YU0Q",
+   "excess5": 0.0
+  },
+  {
+   "d1": -3.0,
+   "d20": -20.3,
+   "d5": 3.6,
+   "eventId": "edinet:S100YURL",
+   "excess5": 0.3
+  },
+  {
+   "d1": -3.0,
+   "d20": -20.3,
+   "d5": 3.6,
+   "eventId": "edinet:S100YV29",
+   "excess5": 0.3
+  },
+  {
+   "d1": 2.1,
+   "d20": 18.9,
+   "d5": -0.2,
+   "eventId": "edinet:S100YZYU",
+   "excess5": 0.5
+  },
+  {
+   "d1": 0.3,
+   "d20": -13.3,
+   "d5": 1.1,
+   "eventId": "edinet:S100Z5RH",
+   "excess5": 2.0
+  },
+  {
+   "d1": -8.2,
+   "d20": -3.7,
+   "d5": 0.6,
+   "eventId": "edinet:S100ZBES",
+   "excess5": 0.6
+  },
+  {
+   "d1": 3.6,
+   "d20": 4.3,
+   "d5": 9.2,
+   "eventId": "edinet:S100ZD7C",
+   "excess5": 2.3
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-07",
+  "buyBalance": 160500,
+  "buyChangePct": -0.2,
+  "labels": [
+   "信用倍率改善",
+   "売残増加"
+  ],
+  "ratio": 13.96,
+  "sellBalance": 11500,
+  "sellChangePct": 69.1
+ },
+ "pastEpisodes": [
+  {
+   "closeReason": "BROKEN",
+   "closedAt": "2026-10-21",
+   "id": "6728-2026-09-03",
+   "setupType": "RECOVERY",
+   "startedAt": "2026-09-03"
+  }
+ ],
+ "performance": null,
+ "priceSetup": {
+  "asOf": "2026-12-07",
+  "atrState": "高ボラ",
+  "distFrom52wHigh": 0.4,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 6703.9,
+  "ma200": 8670.3,
+  "ma60": 7316.5,
+  "rangePos60": 0.27,
+  "rel20": -1.0,
+  "rel60": -2.6,
+  "volumeRatio20": 0.79
+ },
+ "reasons": [
+  "1.3pt買い増し 6.5%→7.8%",
+  "信用買残 -0%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-06-22",
+   "detail": "6.2% → 6.57%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YGC7"
+  },
+  {
+   "date": "2026-07-06",
+   "detail": "6.57% → 6.41%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YOJA"
+  },
+  {
+   "date": "2026-07-23",
+   "detail": "6.96% → 7.07%（日本生命保険相互会社）",
+   "kind": "EVENT",
+   "label": "買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YRJ8"
+  },
+  {
+   "date": "2026-08-05",
+   "detail": "6.08% → 6.47%（ウエリントン・マネージメント・ジャパン・ピーティーイー・リミテッド）",
+   "kind": "EVENT",
+   "label": "買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YU0Q"
+  },
+  {
+   "date": "2026-08-07",
+   "detail": "6.41% → 5.29%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YV29"
+  },
+  {
+   "date": "2026-08-07",
+   "detail": "7.07% → 6.96%（日本生命保険相互会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YURL"
+  },
+  {
+   "date": "2026-09-03",
+   "detail": "保有割合 6.85%（イーストスプリング・インベストメンツ（シンガポール）リミテッド）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YZYU"
+  },
+  {
+   "date": "2026-10-06",
+   "detail": "7.88% → 6.84%（三井住友信託銀行株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z5RH"
+  },
+  {
+   "date": "2026-11-05",
+   "detail": "6.47% → 7.75%（ウエリントン・マネージメント・ジャパン・ピーティーイー・リミテッド）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZBES"
+  },
+  {
+   "date": "2026-11-09",
+   "detail": "5.29% → 5.13%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZD7C"
+  },
+  {
+   "date": "2026-12-02",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "期限内にPrice Setupが成立しなかった",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-09T04:09:15+09:00"
+}

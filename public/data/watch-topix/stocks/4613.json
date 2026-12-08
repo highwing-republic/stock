@@ -87,7 +87,7 @@
   },
   {
    "d1": 2.7,
-   "d20": 3.5,
+   "d20": null,
    "d5": 2.9,
    "eventId": "edinet:S100ZD3F",
    "excess5": 0.7
@@ -126,8 +126,8 @@
   }
  ],
  "performance": {
-  "benchReturn": -4.8,
-  "currentPrice": 3023.0,
+  "benchReturn": -4.9,
+  "currentPrice": 3000.0,
   "d20": {
    "benchReturn": -2.8,
    "excessReturn": 7.5,
@@ -143,37 +143,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 11,
+   "pendingDays": 12,
    "stockReturn": null
   },
-  "excessReturn": 12.4,
+  "excessReturn": 11.7,
   "initialDate": "2026-09-25",
   "initialPrice": 2808.8,
-  "stockReturn": 7.6
+  "stockReturn": 6.8
  },
  "priceSetup": {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-07",
   "atrState": "通常",
-  "distFrom52wHigh": 0.01,
+  "distFrom52wHigh": 0.02,
   "labels": [
    "20日線の上",
-   "60日レンジ上位12%",
+   "60日レンジ上位19%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2970.3,
-  "ma200": 2643.0,
-  "ma60": 2896.0,
-  "rangePos60": 0.88,
-  "rel20": 1.6,
-  "rel60": 14.7,
-  "volumeRatio20": 0.64
+  "ma20": 2965.2,
+  "ma200": 2640.9,
+  "ma60": 2891.4,
+  "rangePos60": 0.81,
+  "rel20": -6.0,
+  "rel60": 13.2,
+  "volumeRatio20": 0.65
  },
  "reasons": [
   "新規大量保有 5.1%（キャピタル・リサーチ・アンド・マネージメント・カンパニー）",
-  "60日レンジ上位12%",
+  "60日レンジ上位19%",
   "20日線上向き",
-  "TOPIX連動ETF比 +1.6pt（20日）"
+  "52週高値まで2%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -484,14 +484,7 @@
    "kind": "EVENT",
    "label": "買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLIA"
-  },
-  {
-   "date": "2026-12-08",
-   "detail": "TOPIX連動ETFを上回りに転換",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-08T23:56:46+09:00"
+ "updatedAt": "2026-12-09T04:09:15+09:00"
 }

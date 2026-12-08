@@ -10,7 +10,9 @@
   "id": "9064-2026-11-04",
   "overextended": true,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND"
+  ],
   "startedAt": "2026-11-04",
   "status": "REACTED",
   "statusHistory": [
@@ -75,8 +77,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -1.1,
-  "currentPrice": 2305.5,
+  "benchReturn": -1.2,
+  "currentPrice": 2340.5,
   "d20": {
    "benchReturn": 1.2,
    "excessReturn": 3.7,
@@ -92,35 +94,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 37,
+   "pendingDays": 38,
    "stockReturn": null
   },
-  "excessReturn": 6.2,
+  "excessReturn": 7.9,
   "initialDate": "2026-11-04",
   "initialPrice": 2194.5,
-  "stockReturn": 5.1
+  "stockReturn": 6.7
  },
  "priceSetup": {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-07",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.03,
+  "distFrom52wHigh": 0.02,
   "labels": [
-   "60日レンジ上位16%",
+   "20日線の上",
+   "60日レンジ上位9%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2307.9,
-  "ma200": 1918.2,
-  "ma60": 2121.9,
-  "rangePos60": 0.84,
-  "rel20": -1.0,
-  "rel60": 25.6,
-  "volumeRatio20": 0.71
+  "ma20": 2306.9,
+  "ma200": 1916.1,
+  "ma60": 2115.2,
+  "rangePos60": 0.91,
+  "rel20": 0.1,
+  "rel60": 24.8,
+  "volumeRatio20": 1.19
  },
  "reasons": [
   "新規大量保有 5%（Ｆａｒａｌｌｏｎ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ，　Ｌ．Ｌ．Ｃ．）",
-  "60日レンジ上位16%",
-  "52週高値まで3%"
+  "60日レンジ上位9%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +0.1pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -235,14 +239,7 @@
    "kind": "EVENT",
    "label": "保有割合の減少",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4W"
-  },
-  {
-   "date": "2026-12-08",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-08T23:56:46+09:00"
+ "updatedAt": "2026-12-09T04:09:15+09:00"
 }
