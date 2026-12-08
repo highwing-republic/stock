@@ -14,7 +14,7 @@
    "RECOVERY"
   ],
   "startedAt": "2026-11-16",
-  "status": "WATCH",
+  "status": "BROKEN",
   "statusHistory": [
    {
     "date": "2026-11-16",
@@ -27,6 +27,12 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
+   },
+   {
+    "date": "2026-12-08",
+    "from": "WATCH",
+    "reason_code": "BELOW_MA60",
+    "to": "BROKEN"
    }
   ],
   "watchStartedAt": "2026-12-07"
@@ -41,63 +47,61 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-04",
-  "buyBalance": 157400,
-  "buyChangePct": 3.3,
-  "labels": [
-   "信用倍率悪化"
-  ],
-  "ratio": 8.2,
-  "sellBalance": 19200,
-  "sellChangePct": -19.0
+  "asOf": "2026-12-07",
+  "buyBalance": 165200,
+  "buyChangePct": 7.1,
+  "labels": [],
+  "ratio": 6.83,
+  "sellBalance": 24200,
+  "sellChangePct": 11.0
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.0,
-  "currentPrice": 1853.0,
+  "benchReturn": 0.1,
+  "currentPrice": 1858.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 20,
+   "pendingDays": 19,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 5,
+   "pendingDays": 4,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 60,
+   "pendingDays": 59,
    "stockReturn": null
   },
-  "excessReturn": 0.0,
+  "excessReturn": 0.2,
   "initialDate": "2026-12-07",
   "initialPrice": 1853.0,
-  "stockReturn": 0.0
+  "stockReturn": 0.3
  },
  "priceSetup": {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "atrState": "通常",
   "distFrom52wHigh": 0.37,
   "labels": [
    "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 1759.5,
-  "ma200": 2057.1,
-  "ma60": 2037.9,
-  "rangePos60": 0.35,
-  "rel20": 8.9,
-  "rel60": -11.1,
-  "volumeRatio20": 0.76
+  "ma20": 1774.2,
+  "ma200": 2052.4,
+  "ma60": 2030.0,
+  "rangePos60": 0.36,
+  "rel20": 16.9,
+  "rel60": -15.5,
+  "volumeRatio20": 0.47
  },
  "reasons": [
   "1.5pt買い増し 5.1%→6.6%",
   "20日線上向き",
-  "TOPIX連動ETF比 +8.9pt（20日）"
+  "TOPIX連動ETF比 +16.9pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -135,7 +139,14 @@
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-08",
+   "detail": "60日線を下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-08T07:35:32+09:00"
+ "updatedAt": "2026-12-08T20:16:33+09:00"
 }

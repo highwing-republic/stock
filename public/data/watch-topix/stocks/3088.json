@@ -10,9 +10,7 @@
   "id": "3088-2026-11-06",
   "overextended": false,
   "setupType": "TREND",
-  "setups": [
-   "TREND"
-  ],
+  "setups": [],
   "startedAt": "2026-11-06",
   "status": "REACTED",
   "statusHistory": [
@@ -47,18 +45,20 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-04",
-  "buyBalance": 101000,
-  "buyChangePct": 5.6,
-  "labels": [],
-  "ratio": 2.53,
-  "sellBalance": 39900,
-  "sellChangePct": 15.0
+  "asOf": "2026-12-07",
+  "buyBalance": 97800,
+  "buyChangePct": 8.7,
+  "labels": [
+   "信用倍率悪化"
+  ],
+  "ratio": 3.09,
+  "sellBalance": 31600,
+  "sellChangePct": -16.4
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 5.3,
-  "currentPrice": 2890.0,
+  "benchReturn": 5.4,
+  "currentPrice": 2786.0,
   "d20": {
    "benchReturn": 5.3,
    "excessReturn": 2.4,
@@ -74,37 +74,33 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 40,
+   "pendingDays": 39,
    "stockReturn": null
   },
-  "excessReturn": 2.4,
+  "excessReturn": -1.6,
   "initialDate": "2026-11-06",
   "initialPrice": 2683.0,
-  "stockReturn": 7.7
+  "stockReturn": 3.8
  },
  "priceSetup": {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.05,
+  "distFrom52wHigh": 0.09,
   "labels": [
-   "20日線の上",
-   "60日レンジ上位24%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2882.0,
-  "ma200": 2481.3,
-  "ma60": 2645.9,
-  "rangePos60": 0.76,
-  "rel20": 2.4,
-  "rel60": 16.8,
-  "volumeRatio20": 0.81
+  "ma20": 2881.3,
+  "ma200": 2482.3,
+  "ma60": 2649.9,
+  "rangePos60": 0.61,
+  "rel20": -2.3,
+  "rel60": 14.1,
+  "volumeRatio20": 0.85
  },
  "reasons": [
   "新規大量保有 5%（Ｃｏｌｕｍｂｉａ　Ｍａｎａｇｅｍｅｎｔ　Ｉｎｖｅｓｔｍｅｎｔ　Ａｄｖｉｓｅｒｓ，　ＬＬＣ）",
-  "60日レンジ上位24%",
-  "20日線上向き",
-  "TOPIX連動ETF比 +2.4pt（20日）"
+  "52週高値まで9%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -149,7 +145,14 @@
    "kind": "STATUS",
    "label": "REACTED",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-08",
+   "detail": "TREND → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-08T07:35:32+09:00"
+ "updatedAt": "2026-12-08T20:16:33+09:00"
 }

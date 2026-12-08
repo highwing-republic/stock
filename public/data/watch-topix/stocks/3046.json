@@ -8,7 +8,7 @@
   "closeReason": null,
   "closedAt": null,
   "id": "3046-2026-09-28",
-  "overextended": false,
+  "overextended": true,
   "setupType": "RECOVERY",
   "setups": [],
   "startedAt": "2026-09-28",
@@ -52,18 +52,21 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-04",
-  "buyBalance": 137100,
-  "buyChangePct": 8.6,
-  "labels": [],
-  "ratio": 5.06,
-  "sellBalance": 27100,
-  "sellChangePct": 8.8
+  "asOf": "2026-12-07",
+  "buyBalance": 125900,
+  "buyChangePct": -1.1,
+  "labels": [
+   "信用倍率改善",
+   "売残増加"
+  ],
+  "ratio": 4.02,
+  "sellBalance": 31300,
+  "sellChangePct": 20.4
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -2.7,
-  "currentPrice": 6920.0,
+  "benchReturn": -2.6,
+  "currentPrice": 6990.0,
   "d20": {
    "benchReturn": -6.2,
    "excessReturn": 22.5,
@@ -79,37 +82,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 33,
+   "pendingDays": 32,
    "stockReturn": null
   },
-  "excessReturn": 18.8,
+  "excessReturn": 19.9,
   "initialDate": "2026-10-27",
   "initialPrice": 5960.0,
-  "stockReturn": 16.1
+  "stockReturn": 17.3
  },
  "priceSetup": {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "atrState": "通常",
   "distFrom52wHigh": 0.25,
   "labels": [
    "20日線の上",
-   "60日レンジ上位14%",
+   "60日レンジ上位10%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 6645.5,
-  "ma200": 6412.7,
-  "ma60": 6110.3,
-  "rangePos60": 0.86,
-  "rel20": 13.2,
-  "rel60": 25.7,
-  "volumeRatio20": 2.05
+  "ma20": 6665.5,
+  "ma200": 6421.2,
+  "ma60": 6132.2,
+  "rangePos60": 0.9,
+  "rel20": 4.2,
+  "rel60": 27.8,
+  "volumeRatio20": 1.37
  },
  "reasons": [
   "新規大量保有 5.3%（ゴールドマン・サックス証券株式会社）",
-  "60日レンジ上位14%",
-  "20日線を回復",
-  "TOPIX連動ETF比 +13.2pt（20日）"
+  "60日レンジ上位10%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +4.2pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -275,5 +278,5 @@
    "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-08T07:35:32+09:00"
+ "updatedAt": "2026-12-08T20:16:33+09:00"
 }

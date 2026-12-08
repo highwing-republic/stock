@@ -89,21 +89,21 @@
   },
   {
    "d1": 15.6,
-   "d20": null,
+   "d20": 4.5,
    "d5": 8.0,
    "eventId": "edinet:S100ZDHY",
    "excess5": 5.8
   },
   {
    "d1": 15.6,
-   "d20": null,
+   "d20": 4.5,
    "d5": 8.0,
    "eventId": "edinet:S100ZDJ2",
    "excess5": 5.8
   },
   {
    "d1": 15.6,
-   "d20": null,
+   "d20": 4.5,
    "d5": 8.0,
    "eventId": "edinet:S100ZDKF",
    "excess5": 5.8
@@ -152,15 +152,15 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-04",
-  "buyBalance": 1307300,
-  "buyChangePct": -6.0,
+  "asOf": "2026-12-07",
+  "buyBalance": 1305900,
+  "buyChangePct": -6.9,
   "labels": [
    "信用倍率改善"
   ],
-  "ratio": 108.94,
-  "sellBalance": 12000,
-  "sellChangePct": 15.4
+  "ratio": 126.79,
+  "sellBalance": 10300,
+  "sellChangePct": 5.1
  },
  "pastEpisodes": [
   {
@@ -180,22 +180,23 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.52,
+  "distFrom52wHigh": 0.5,
   "labels": [],
-  "ma20": 8668.0,
-  "ma200": 10990.2,
-  "ma60": 11738.2,
-  "rangePos60": 0.11,
-  "rel20": -1.5,
-  "rel60": -32.5,
-  "volumeRatio20": 0.67
+  "ma20": 8686.5,
+  "ma200": 10977.2,
+  "ma60": 11654.9,
+  "rangePos60": 0.15,
+  "rel20": 2.6,
+  "rel60": -31.9,
+  "volumeRatio20": 0.4
  },
  "reasons": [
   "1.8pt買い増し 11.9%→13.7%",
   "30日以内に2回買い増し",
-  "信用買残 -6%"
+  "TOPIX連動ETF比 +2.6pt（20日）",
+  "信用買残 -7%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -331,7 +332,14 @@
    "kind": "EVENT",
    "label": "保有割合の減少",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMAY"
+  },
+  {
+   "date": "2026-12-08",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-08T07:35:32+09:00"
+ "updatedAt": "2026-12-08T20:16:33+09:00"
 }

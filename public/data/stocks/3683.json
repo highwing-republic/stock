@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:34:26+09:00",
+  "updatedAt": "2026-12-08T20:15:27+09:00",
   "company": {
     "securityCode": "3683",
     "ticker": "3683.T",
@@ -19,21 +19,22 @@
       "holdingChange": 1.02,
       "purpose": "純投資",
       "importantProposal": false,
-      "priceChange": null,
-      "volumeRatio": 0.79,
-      "marketExcessReturn": null,
-      "signalScore": 20,
+      "priceChange": 0.32,
+      "volumeRatio": 0.76,
+      "marketExcessReturn": -0.1,
+      "signalScore": 30,
       "signalReasons": [
-        "1pt以上買い増し"
+        "1pt以上買い増し",
+        "株価未反応"
       ],
-      "stockUnreacted": false,
+      "stockUnreacted": true,
       "metrics": {
         "return1d": 1.28,
-        "return5d": null,
+        "return5d": 0.32,
         "return20d": null,
-        "returnCurrent": 0.43,
-        "volumeRatio": 0.79,
-        "marketExcessReturn": null
+        "returnCurrent": 0.32,
+        "volumeRatio": 0.76,
+        "marketExcessReturn": -0.1
       }
     },
     {
@@ -62,7 +63,7 @@
         "return1d": -8.56,
         "return5d": -10.47,
         "return20d": null,
-        "returnCurrent": -14.3,
+        "returnCurrent": -14.39,
         "volumeRatio": 0.96,
         "marketExcessReturn": -8.37
       }
@@ -93,7 +94,7 @@
         "return1d": 1.54,
         "return5d": 2.36,
         "return20d": -1.99,
-        "returnCurrent": -14.76,
+        "returnCurrent": -14.86,
         "volumeRatio": 0.36,
         "marketExcessReturn": -0.51
       }
@@ -3309,6 +3310,16 @@
       "close": 941.0,
       "adj_close": 941.0,
       "volume": 42100
+    },
+    {
+      "ticker": "3683.T",
+      "trade_date": "2026-12-08",
+      "open": 936.0,
+      "high": 950.0,
+      "low": 928.0,
+      "close": 940.0,
+      "adj_close": 940.0,
+      "volume": 30000
     }
   ],
   "benchmark": [
@@ -7511,6 +7522,16 @@
       "close": 409.20001220703125,
       "adj_close": 409.20001220703125,
       "volume": 7729380
+    },
+    {
+      "ticker": "1306.T",
+      "trade_date": "2026-12-08",
+      "open": 404.70001220703125,
+      "high": 409.79998779296875,
+      "low": 404.29998779296875,
+      "close": 409.6000061035156,
+      "adj_close": 409.6000061035156,
+      "volume": 17289230
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"

@@ -37,37 +37,47 @@
    "d5": null,
    "eventId": "edinet:S100ZL36",
    "excess5": null
+  },
+  {
+   "d1": 4.2,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZLW3",
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-04",
-  "buyBalance": 545800,
-  "buyChangePct": -7.9,
+  "asOf": "2026-12-07",
+  "buyBalance": 559800,
+  "buyChangePct": -2.4,
   "labels": [
    "信用倍率悪化"
   ],
-  "ratio": 18.13,
-  "sellBalance": 30100,
-  "sellChangePct": -27.8
+  "ratio": 21.78,
+  "sellBalance": 25700,
+  "sellChangePct": -46.8
  },
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.41,
-  "labels": [],
-  "ma20": 3621.9,
-  "ma200": 4663.5,
-  "ma60": 4230.5,
-  "rangePos60": 0.26,
-  "rel20": -9.3,
-  "rel60": -15.4,
-  "volumeRatio20": 0.52
+  "distFrom52wHigh": 0.38,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 3612.4,
+  "ma200": 4658.6,
+  "ma60": 4215.8,
+  "rangePos60": 0.34,
+  "rel20": -6.7,
+  "rel60": -14.4,
+  "volumeRatio20": 0.58
  },
  "reasons": [
-  "新規大量保有 5.5%（イーストスプリング・インベストメンツ（シンガポール）リミテッド）",
-  "信用買残 -8%"
+  "新規大量保有 5.3%（ゴールドマン・サックス証券株式会社）",
+  "20日線を回復",
+  "信用買残 -2%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -91,7 +101,14 @@
    "kind": "EVENT",
    "label": "新規大量保有",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLW3"
+  },
+  {
+   "date": "2026-12-08",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-08T07:35:32+09:00"
+ "updatedAt": "2026-12-08T20:16:33+09:00"
 }

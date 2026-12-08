@@ -1,0 +1,149 @@
+{
+ "company": {
+  "name": "ジーエヌアイグループ",
+  "securityCode": "2160",
+  "tradingViewSymbol": "TSE:2160"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "2160-2026-12-08",
+  "overextended": false,
+  "setupType": "RECOVERY",
+  "setups": [
+   "RECOVERY"
+  ],
+  "startedAt": "2026-12-08",
+  "status": "WATCH",
+  "statusHistory": [
+   {
+    "date": "2026-12-08",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-08",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
+   }
+  ],
+  "watchStartedAt": "2026-12-08"
+ },
+ "eventReactions": [
+  {
+   "d1": 0.9,
+   "d20": -12.9,
+   "d5": -8.9,
+   "eventId": "edinet:S100YNWS",
+   "excess5": -8.6
+  },
+  {
+   "d1": -3.4,
+   "d20": 1.5,
+   "d5": -11.4,
+   "eventId": "edinet:S100ZBCD",
+   "excess5": -10.8
+  },
+  {
+   "d1": 1.2,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZM3G",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-07",
+  "buyBalance": 10016700,
+  "buyChangePct": 8.0,
+  "labels": [
+   "信用倍率改善",
+   "売残増加"
+  ],
+  "ratio": 10.93,
+  "sellBalance": 916800,
+  "sellChangePct": 30.3
+ },
+ "pastEpisodes": [],
+ "performance": {
+  "benchReturn": 0.0,
+  "currentPrice": 2477.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 20,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 5,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 60,
+   "stockReturn": null
+  },
+  "excessReturn": 0.0,
+  "initialDate": "2026-12-08",
+  "initialPrice": 2477.0,
+  "stockReturn": 0.0
+ },
+ "priceSetup": {
+  "asOf": "2026-12-08",
+  "atrState": "高ボラ",
+  "distFrom52wHigh": 0.34,
+  "labels": [
+   "20日線の上",
+   "20日線が上向き"
+  ],
+  "ma20": 2288.6,
+  "ma200": 2820.7,
+  "ma60": 2722.6,
+  "rangePos60": 0.29,
+  "rel20": 15.5,
+  "rel60": -10.8,
+  "volumeRatio20": 0.61
+ },
+ "reasons": [
+  "新規大量保有 5.1%（ゼナーアセットマネジメントエルエルピー）",
+  "20日線上向き",
+  "TOPIX連動ETF比 +15.5pt（20日）"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-07-06",
+   "detail": "保有割合 10.61%（ＢＣＰ　Ａｓｉａ　ＡＹＭ　Ｈｏｌｄｉｎｇ（Ｃａｙｍａｎ）Ｌ．Ｐ．）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YNWS"
+  },
+  {
+   "date": "2026-11-04",
+   "detail": "10.61% → 4.97%（ＢＣＰ　Ａｓｉａ　ＡＹＭ　Ｈｏｌｄｉｎｇ（Ｃａｙｍａｎ）Ｌ．Ｐ．）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZBCD"
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "保有割合 5.1%（ゼナーアセットマネジメントエルエルピー）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM3G"
+  },
+  {
+   "date": "2026-12-08",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-08T20:16:33+09:00"
+}

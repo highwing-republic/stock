@@ -5,20 +5,26 @@
   "tradingViewSymbol": "TSE:1833"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "NO_SETUP",
+  "closedAt": "2026-12-08",
   "id": "1833-2026-11-09",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-11-09",
-  "status": "CANDIDATE",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-11-09",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-08",
+    "from": "CANDIDATE",
+    "reason_code": "NO_SETUP",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -33,35 +39,38 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-04",
-  "buyBalance": 177400,
-  "buyChangePct": 4.7,
-  "labels": [],
-  "ratio": 14.31,
-  "sellBalance": 12400,
-  "sellChangePct": -6.1
+  "asOf": "2026-12-07",
+  "buyBalance": 177800,
+  "buyChangePct": 2.4,
+  "labels": [
+   "信用倍率悪化"
+  ],
+  "ratio": 15.2,
+  "sellBalance": 11700,
+  "sellChangePct": -15.2
  },
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-07",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.25,
+  "asOf": "2026-12-08",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.24,
   "labels": [
    "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 5296.5,
-  "ma200": 5707.9,
-  "ma60": 5356.2,
-  "rangePos60": 0.39,
-  "rel20": -1.0,
-  "rel60": -1.2,
-  "volumeRatio20": 0.51
+  "ma20": 5305.0,
+  "ma200": 5700.3,
+  "ma60": 5352.3,
+  "rangePos60": 0.44,
+  "rel20": 1.4,
+  "rel60": 0.5,
+  "volumeRatio20": 0.45
  },
  "reasons": [
   "新規大量保有 5%（みずほ信託銀行株式会社）",
-  "20日線上向き"
+  "20日線上向き",
+  "TOPIX連動ETF比 +1.4pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -99,7 +108,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-08",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-08",
+   "detail": "期限内にPrice Setupが成立しなかった",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-08T07:35:32+09:00"
+ "updatedAt": "2026-12-08T20:16:33+09:00"
 }

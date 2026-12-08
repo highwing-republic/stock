@@ -10,9 +10,7 @@
   "id": "9064-2026-11-04",
   "overextended": true,
   "setupType": "TREND",
-  "setups": [
-   "TREND"
-  ],
+  "setups": [],
   "startedAt": "2026-11-04",
   "status": "REACTED",
   "statusHistory": [
@@ -67,20 +65,18 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-04",
-  "buyBalance": 88300,
-  "buyChangePct": 26.1,
-  "labels": [
-   "信用買残急増"
-  ],
-  "ratio": 0.93,
-  "sellBalance": 95300,
-  "sellChangePct": 19.1
+  "asOf": "2026-12-07",
+  "buyBalance": 85200,
+  "buyChangePct": 17.2,
+  "labels": [],
+  "ratio": 0.99,
+  "sellBalance": 85700,
+  "sellChangePct": 3.9
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -1.2,
-  "currentPrice": 2340.5,
+  "benchReturn": -1.1,
+  "currentPrice": 2305.5,
   "d20": {
    "benchReturn": 1.2,
    "excessReturn": 3.7,
@@ -96,37 +92,35 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 38,
+   "pendingDays": 37,
    "stockReturn": null
   },
-  "excessReturn": 7.9,
+  "excessReturn": 6.2,
   "initialDate": "2026-11-04",
   "initialPrice": 2194.5,
-  "stockReturn": 6.7
+  "stockReturn": 5.1
  },
  "priceSetup": {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.02,
+  "distFrom52wHigh": 0.03,
   "labels": [
-   "20日線の上",
-   "60日レンジ上位9%",
+   "60日レンジ上位16%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2306.9,
-  "ma200": 1916.1,
-  "ma60": 2115.2,
-  "rangePos60": 0.91,
-  "rel20": 0.1,
-  "rel60": 24.8,
-  "volumeRatio20": 1.19
+  "ma20": 2307.9,
+  "ma200": 1918.2,
+  "ma60": 2121.9,
+  "rangePos60": 0.84,
+  "rel20": -1.0,
+  "rel60": 25.6,
+  "volumeRatio20": 0.71
  },
  "reasons": [
   "新規大量保有 5%（Ｆａｒａｌｌｏｎ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ，　Ｌ．Ｌ．Ｃ．）",
-  "60日レンジ上位9%",
-  "20日線上向き",
-  "TOPIX連動ETF比 +0.1pt（20日）"
+  "60日レンジ上位16%",
+  "52週高値まで3%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -241,7 +235,14 @@
    "kind": "EVENT",
    "label": "保有割合の減少",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4W"
+  },
+  {
+   "date": "2026-12-08",
+   "detail": "TREND → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-08T07:35:32+09:00"
+ "updatedAt": "2026-12-08T20:16:33+09:00"
 }

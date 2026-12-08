@@ -11,7 +11,8 @@
   "overextended": false,
   "setupType": "TREND",
   "setups": [
-   "TREND"
+   "TREND",
+   "RECOVERY"
   ],
   "startedAt": "2026-11-10",
   "status": "STRENGTHENING",
@@ -40,38 +41,38 @@
  "eventReactions": [
   {
    "d1": -0.7,
-   "d20": null,
+   "d20": 6.6,
    "d5": 5.4,
    "eventId": "edinet:S100ZBEM",
    "excess5": 3.2
   },
   {
    "d1": -0.7,
-   "d20": null,
+   "d20": 6.6,
    "d5": 5.4,
    "eventId": "edinet:S100ZBFH",
    "excess5": 3.2
   }
  ],
  "margin": {
-  "asOf": "2026-12-04",
-  "buyBalance": 171900,
-  "buyChangePct": 1.7,
+  "asOf": "2026-12-07",
+  "buyBalance": 175000,
+  "buyChangePct": 3.6,
   "labels": [
    "信用倍率悪化"
   ],
-  "ratio": 19.31,
-  "sellBalance": 8900,
-  "sellChangePct": -69.9
+  "ratio": 17.68,
+  "sellBalance": 9900,
+  "sellChangePct": -68.7
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -1.1,
-  "currentPrice": 2212.0,
+  "benchReturn": -1.0,
+  "currentPrice": 2214.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 3,
+   "pendingDays": 2,
    "stockReturn": null
   },
   "d5": {
@@ -83,37 +84,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 43,
+   "pendingDays": 42,
    "stockReturn": null
   },
   "excessReturn": 6.7,
   "initialDate": "2026-11-11",
   "initialPrice": 2094.0,
-  "stockReturn": 5.6
+  "stockReturn": 5.7
  },
  "priceSetup": {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "atrState": "通常",
   "distFrom52wHigh": 0.08,
   "labels": [
    "20日線の上",
-   "60日レンジ上位6%",
+   "60日レンジ上位5%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2144.3,
-  "ma200": 2018.4,
-  "ma60": 2104.6,
-  "rangePos60": 0.94,
-  "rel20": 3.2,
-  "rel60": 10.5,
-  "volumeRatio20": 0.91
+  "ma20": 2151.2,
+  "ma200": 2017.9,
+  "ma60": 2106.8,
+  "rangePos60": 0.95,
+  "rel20": 4.8,
+  "rel60": 11.3,
+  "volumeRatio20": 1.23
  },
  "reasons": [
   "新規大量保有 6.9%（佐藤　弘信）",
-  "60日レンジ上位6%",
+  "60日レンジ上位5%",
   "20日線上向き",
-  "TOPIX連動ETF比 +3.2pt（20日）"
+  "TOPIX連動ETF比 +4.8pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -230,5 +231,5 @@
    "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-08T07:35:32+09:00"
+ "updatedAt": "2026-12-08T20:16:33+09:00"
 }
