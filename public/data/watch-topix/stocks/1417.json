@@ -9,13 +9,12 @@
   "closedAt": null,
   "id": "1417-2026-11-04",
   "overextended": false,
-  "setupType": "BREAKOUT",
+  "setupType": "RECOVERY",
   "setups": [
-   "BREAKOUT",
    "RECOVERY"
   ],
   "startedAt": "2026-11-04",
-  "status": "STRENGTHENING",
+  "status": "WATCH",
   "statusHistory": [
    {
     "date": "2026-11-04",
@@ -28,12 +27,6 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
-   },
-   {
-    "date": "2026-12-09",
-    "from": "WATCH",
-    "reason_code": "SETUP_IMPROVED",
-    "to": "STRENGTHENING"
    }
   ],
   "watchStartedAt": "2026-12-01"
@@ -60,12 +53,12 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -1.1,
-  "currentPrice": 3524.0,
+  "benchReturn": -0.3,
+  "currentPrice": 3557.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 14,
+   "pendingDays": 15,
    "stockReturn": null
   },
   "d5": {
@@ -77,37 +70,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 54,
+   "pendingDays": 55,
    "stockReturn": null
   },
-  "excessReturn": 1.6,
+  "excessReturn": 1.8,
   "initialDate": "2026-12-01",
   "initialPrice": 3505.0,
-  "stockReturn": 0.5
+  "stockReturn": 1.5
  },
  "priceSetup": {
-  "asOf": "2026-12-09",
-  "atrState": "低ボラ",
-  "distFrom52wHigh": 0.18,
+  "asOf": "2026-12-08",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.17,
   "labels": [
    "20日線の上",
-   "60日レンジ上位18%",
+   "60日レンジ上位13%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 3416.8,
-  "ma200": 3612.6,
-  "ma60": 3398.8,
-  "rangePos60": 0.82,
-  "rel20": 7.3,
-  "rel60": 4.4,
-  "volumeRatio20": 0.85
+  "ma20": 3406.2,
+  "ma200": 3615.3,
+  "ma60": 3398.4,
+  "rangePos60": 0.87,
+  "rel20": 10.9,
+  "rel60": 6.1,
+  "volumeRatio20": 0.71
  },
  "reasons": [
   "新規大量保有 5%（Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ．）",
-  "60日レンジ上位18%",
+  "60日レンジ上位13%",
   "20日線上向き",
-  "TOPIX連動ETF比 +7.3pt（20日）"
+  "TOPIX連動ETF比 +10.9pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -173,21 +166,7 @@
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-09",
-   "detail": "RECOVERY → BREAKOUT",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-09",
-   "detail": "Price Setupが改善",
-   "kind": "STATUS",
-   "label": "STRENGTHENING",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-09T21:03:57+09:00"
+ "updatedAt": "2026-12-10T02:28:42+09:00"
 }

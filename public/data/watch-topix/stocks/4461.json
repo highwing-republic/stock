@@ -5,26 +5,20 @@
   "tradingViewSymbol": "TSE:4461"
  },
  "episode": {
-  "closeReason": "NO_SETUP",
-  "closedAt": "2026-12-09",
+  "closeReason": null,
+  "closedAt": null,
   "id": "4461-2026-10-30",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-10-30",
-  "status": "CLOSED",
+  "status": "CANDIDATE",
   "statusHistory": [
    {
     "date": "2026-10-30",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
-   },
-   {
-    "date": "2026-12-09",
-    "from": "CANDIDATE",
-    "reason_code": "NO_SETUP",
-    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -186,21 +180,22 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-08",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.51,
+  "distFrom52wHigh": 0.5,
   "labels": [],
-  "ma20": 8629.5,
-  "ma200": 10963.2,
-  "ma60": 11594.2,
-  "rangePos60": 0.13,
-  "rel20": -11.0,
-  "rel60": -26.5,
-  "volumeRatio20": 0.3
+  "ma20": 8686.5,
+  "ma200": 10977.2,
+  "ma60": 11654.9,
+  "rangePos60": 0.15,
+  "rel20": 2.6,
+  "rel60": -31.9,
+  "volumeRatio20": 0.4
  },
  "reasons": [
   "1.8pt買い増し 11.9%→13.7%",
   "30日以内に2回買い増し",
+  "TOPIX連動ETF比 +2.6pt（20日）",
   "信用買残 -6%"
  ],
  "schemaVersion": 1,
@@ -344,14 +339,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-09",
-   "detail": "期限内にPrice Setupが成立しなかった",
-   "kind": "STATUS",
-   "label": "CLOSED",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-09T21:03:57+09:00"
+ "updatedAt": "2026-12-10T02:28:42+09:00"
 }

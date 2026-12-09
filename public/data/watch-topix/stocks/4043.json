@@ -1,0 +1,153 @@
+{
+ "company": {
+  "name": "トクヤマ",
+  "securityCode": "4043",
+  "tradingViewSymbol": "TSE:4043"
+ },
+ "episode": {
+  "closeReason": "NO_SETUP",
+  "closedAt": "2026-12-07",
+  "id": "4043-2026-11-06",
+  "overextended": false,
+  "setupType": null,
+  "setups": [],
+  "startedAt": "2026-11-06",
+  "status": "CLOSED",
+  "statusHistory": [
+   {
+    "date": "2026-11-06",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-07",
+    "from": "CANDIDATE",
+    "reason_code": "NO_SETUP",
+    "to": "CLOSED"
+   }
+  ],
+  "watchStartedAt": null
+ },
+ "eventReactions": [
+  {
+   "d1": 4.3,
+   "d20": -0.2,
+   "d5": -1.4,
+   "eventId": "edinet:S100YUTR",
+   "excess5": 2.0
+  },
+  {
+   "d1": -4.6,
+   "d20": -3.2,
+   "d5": 3.3,
+   "eventId": "edinet:S100ZBAT",
+   "excess5": 3.6
+  },
+  {
+   "d1": -4.6,
+   "d20": -3.2,
+   "d5": 3.3,
+   "eventId": "edinet:S100ZBRH",
+   "excess5": 3.6
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-08",
+  "buyBalance": 1595000,
+  "buyChangePct": 1.3,
+  "labels": [],
+  "ratio": 64.57,
+  "sellBalance": 24700,
+  "sellChangePct": -2.0
+ },
+ "pastEpisodes": [
+  {
+   "closeReason": "BROKEN",
+   "closedAt": "2026-09-03",
+   "id": "4043-2026-08-13",
+   "setupType": "RECOVERY",
+   "startedAt": "2026-08-13"
+  }
+ ],
+ "performance": null,
+ "priceSetup": {
+  "asOf": "2026-12-08",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.36,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 3635.3,
+  "ma200": 4123.2,
+  "ma60": 3864.8,
+  "rangePos60": 0.37,
+  "rel20": -2.0,
+  "rel60": -4.7,
+  "volumeRatio20": 0.78
+ },
+ "reasons": [
+  "1pt買い増し 5%→6.1%",
+  "20日線を回復"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-08-12",
+   "detail": "保有割合 5.01%（Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ．）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YUTR"
+  },
+  {
+   "date": "2026-11-06",
+   "detail": "5.04% → 6.06%（三井住友信託銀行株式会社）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZBAT"
+  },
+  {
+   "date": "2026-11-06",
+   "detail": "6.39% → 6.86%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZBRH"
+  },
+  {
+   "date": "2026-11-11",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-13",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-01",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "期限内にPrice Setupが成立しなかった",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-08",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-10T02:28:42+09:00"
+}
