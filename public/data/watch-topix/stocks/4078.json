@@ -9,19 +9,33 @@
   "closedAt": null,
   "id": "4078-2026-11-20",
   "overextended": false,
-  "setupType": null,
-  "setups": [],
+  "setupType": "RECOVERY",
+  "setups": [
+   "RECOVERY"
+  ],
   "startedAt": "2026-11-20",
-  "status": "CANDIDATE",
+  "status": "BROKEN",
   "statusHistory": [
    {
     "date": "2026-11-20",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-08",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
+   },
+   {
+    "date": "2026-12-09",
+    "from": "WATCH",
+    "reason_code": "BELOW_MA60",
+    "to": "BROKEN"
    }
   ],
-  "watchStartedAt": null
+  "watchStartedAt": "2026-12-08"
  },
  "eventReactions": [
   {
@@ -159,33 +173,61 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-07",
-  "buyBalance": 536400,
-  "buyChangePct": 8.5,
+  "asOf": "2026-12-08",
+  "buyBalance": 531900,
+  "buyChangePct": 5.2,
   "labels": [],
-  "ratio": 21.12,
-  "sellBalance": 25400,
-  "sellChangePct": 0.8
+  "ratio": 20.46,
+  "sellBalance": 26000,
+  "sellChangePct": -8.8
  },
  "pastEpisodes": [],
- "performance": null,
+ "performance": {
+  "benchReturn": -0.7,
+  "currentPrice": 3290.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 19,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 4,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 59,
+   "stockReturn": null
+  },
+  "excessReturn": 1.2,
+  "initialDate": "2026-12-08",
+  "initialPrice": 3275.0,
+  "stockReturn": 0.5
+ },
  "priceSetup": {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-09",
   "atrState": "通常",
-  "distFrom52wHigh": 0.5,
+  "distFrom52wHigh": 0.49,
   "labels": [
-   "20日線の上"
+   "20日線の上",
+   "20日線が上向き"
   ],
-  "ma20": 3217.5,
-  "ma200": 3775.2,
-  "ma60": 3435.2,
-  "rangePos60": 0.34,
-  "rel20": -0.9,
-  "rel60": -9.5,
-  "volumeRatio20": 0.51
+  "ma20": 3222.5,
+  "ma200": 3774.0,
+  "ma60": 3422.7,
+  "rangePos60": 0.41,
+  "rel20": 0.5,
+  "rel60": -3.3,
+  "volumeRatio20": 0.87
  },
  "reasons": [
-  "新規大量保有 5.1%（ゼナーアセットマネジメントエルエルピー）"
+  "新規大量保有 5.1%（ゼナーアセットマネジメントエルエルピー）",
+  "20日線上向き",
+  "TOPIX連動ETF比 +0.5pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -335,7 +377,35 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-08",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-08",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-08",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "60日線を下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-09T06:14:18+09:00"
+ "updatedAt": "2026-12-09T21:03:57+09:00"
 }

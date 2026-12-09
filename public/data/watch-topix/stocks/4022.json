@@ -10,7 +10,9 @@
   "id": "4022-2026-08-07",
   "overextended": false,
   "setupType": "RECOVERY",
-  "setups": [],
+  "setups": [
+   "RECOVERY"
+  ],
   "startedAt": "2026-08-07",
   "status": "REACTED",
   "statusHistory": [
@@ -94,21 +96,18 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-07",
-  "buyBalance": 1534400,
-  "buyChangePct": 4.4,
-  "labels": [
-   "信用倍率改善",
-   "売残増加"
-  ],
-  "ratio": 23.07,
-  "sellBalance": 66500,
-  "sellChangePct": 21.4
+  "asOf": "2026-12-08",
+  "buyBalance": 1527000,
+  "buyChangePct": 5.1,
+  "labels": [],
+  "ratio": 25.24,
+  "sellBalance": 60500,
+  "sellChangePct": 1.7
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -6.0,
-  "currentPrice": 1310.0,
+  "benchReturn": -6.6,
+  "currentPrice": 1324.0,
   "d20": {
    "benchReturn": -2.9,
    "excessReturn": -8.9,
@@ -127,29 +126,30 @@
    "pendingDays": 0,
    "stockReturn": -36.0
   },
-  "excessReturn": -33.1,
+  "excessReturn": -31.8,
   "initialDate": "2026-08-13",
   "initialPrice": 2150.1,
-  "stockReturn": -39.1
+  "stockReturn": -38.4
  },
  "priceSetup": {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-09",
   "atrState": "通常",
-  "distFrom52wHigh": 0.53,
+  "distFrom52wHigh": 0.52,
   "labels": [
-   "20日線の上"
+   "20日線の上",
+   "20日線が上向き"
   ],
-  "ma20": 1279.0,
-  "ma200": 1854.9,
-  "ma60": 1630.5,
-  "rangePos60": 0.22,
-  "rel20": 5.5,
-  "rel60": -28.3,
-  "volumeRatio20": 0.59
+  "ma20": 1278.4,
+  "ma200": 1851.1,
+  "ma60": 1609.1,
+  "rangePos60": 0.23,
+  "rel20": -4.1,
+  "rel60": -27.4,
+  "volumeRatio20": 0.44
  },
  "reasons": [
   "新規大量保有 5.6%（森谷　誠司）",
-  "TOPIX連動ETF比 +5.5pt（20日）"
+  "20日線上向き"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -320,7 +320,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-09T06:14:18+09:00"
+ "updatedAt": "2026-12-09T21:03:57+09:00"
 }

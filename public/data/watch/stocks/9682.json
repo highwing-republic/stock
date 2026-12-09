@@ -11,7 +11,8 @@
   "overextended": false,
   "setupType": "TREND",
   "setups": [
-   "TREND"
+   "TREND",
+   "RECOVERY"
   ],
   "startedAt": "2026-10-07",
   "status": "REACTED",
@@ -74,20 +75,20 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-07",
-  "buyBalance": 60700,
-  "buyChangePct": -3.5,
+  "asOf": "2026-12-08",
+  "buyBalance": 59400,
+  "buyChangePct": -5.4,
   "labels": [
    "信用倍率改善"
   ],
-  "ratio": 1.98,
-  "sellBalance": 30700,
-  "sellChangePct": 9.6
+  "ratio": 1.95,
+  "sellBalance": 30400,
+  "sellChangePct": 7.0
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -5.4,
-  "currentPrice": 1237.0,
+  "benchReturn": -6.0,
+  "currentPrice": 1215.0,
   "d20": {
    "benchReturn": -4.3,
    "excessReturn": 6.6,
@@ -103,37 +104,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 23,
+   "pendingDays": 21,
    "stockReturn": null
   },
-  "excessReturn": 13.5,
+  "excessReturn": 12.2,
   "initialDate": "2026-10-13",
   "initialPrice": 1144.0,
-  "stockReturn": 8.1
+  "stockReturn": 6.2
  },
  "priceSetup": {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-09",
   "atrState": "通常",
-  "distFrom52wHigh": 0.01,
+  "distFrom52wHigh": 0.03,
   "labels": [
    "20日線の上",
-   "60日レンジ上位7%",
+   "60日レンジ上位18%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1176.9,
-  "ma200": 1076.4,
-  "ma60": 1152.0,
-  "rangePos60": 0.93,
-  "rel20": 1.0,
-  "rel60": 15.0,
-  "volumeRatio20": 0.78
+  "ma20": 1180.3,
+  "ma200": 1077.2,
+  "ma60": 1156.5,
+  "rangePos60": 0.82,
+  "rel20": 5.2,
+  "rel60": 16.5,
+  "volumeRatio20": 0.76
  },
  "reasons": [
   "新規大量保有 5.1%（株式会社みずほ銀行）",
-  "60日レンジ上位7%",
+  "60日レンジ上位18%",
   "20日線上向き",
-  "TOPIX連動ETF比 +1pt（20日）"
+  "TOPIX連動ETF比 +5.2pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -360,7 +361,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-09T06:13:17+09:00"
+ "updatedAt": "2026-12-09T21:00:26+09:00"
 }

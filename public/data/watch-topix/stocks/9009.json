@@ -10,9 +10,7 @@
   "id": "9009-2026-12-07",
   "overextended": false,
   "setupType": "TREND",
-  "setups": [
-   "TREND"
-  ],
+  "setups": [],
   "startedAt": "2026-12-07",
   "status": "WATCH",
   "statusHistory": [
@@ -41,67 +39,66 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-07",
-  "buyBalance": 313000,
-  "buyChangePct": 3.8,
+  "asOf": "2026-12-08",
+  "buyBalance": 376200,
+  "buyChangePct": 35.7,
   "labels": [
-   "信用倍率改善",
-   "売残増加"
+   "信用買残急増",
+   "信用倍率悪化"
   ],
-  "ratio": 2.19,
-  "sellBalance": 143000,
-  "sellChangePct": 27.0
+  "ratio": 2.72,
+  "sellBalance": 138300,
+  "sellChangePct": -4.4
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.0,
-  "currentPrice": 1615.0,
+  "benchReturn": -0.6,
+  "currentPrice": 1545.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 20,
+   "pendingDays": 18,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 5,
+   "pendingDays": 3,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 60,
+   "pendingDays": 58,
    "stockReturn": null
   },
-  "excessReturn": 0.0,
+  "excessReturn": -3.7,
   "initialDate": "2026-12-07",
   "initialPrice": 1615.0,
-  "stockReturn": 0.0
+  "stockReturn": -4.3
  },
  "priceSetup": {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-09",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.02,
+  "distFrom52wHigh": 0.06,
   "labels": [
-   "20日線の上",
-   "60日レンジ上位8%",
+   "60日レンジ上位27%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1552.9,
-  "ma200": 1267.2,
-  "ma60": 1427.6,
-  "rangePos60": 0.92,
-  "rel20": 9.9,
-  "rel60": 23.4,
-  "volumeRatio20": 0.83
+  "ma20": 1558.4,
+  "ma200": 1269.7,
+  "ma60": 1433.1,
+  "rangePos60": 0.73,
+  "rel20": 4.7,
+  "rel60": 15.8,
+  "volumeRatio20": 1.02
  },
  "reasons": [
   "新規大量保有 5.2%（株式会社みずほ銀行）",
-  "60日レンジ上位8%",
-  "20日線上向き",
-  "TOPIX連動ETF比 +9.9pt（20日）"
+  "60日レンジ上位27%",
+  "TOPIX連動ETF比 +4.7pt（20日）",
+  "52週高値まで6%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -118,7 +115,14 @@
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-08",
+   "detail": "TREND → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-09T06:14:18+09:00"
+ "updatedAt": "2026-12-09T21:03:57+09:00"
 }

@@ -9,8 +9,9 @@
   "closedAt": null,
   "id": "4613-2026-09-25",
   "overextended": false,
-  "setupType": "TREND",
+  "setupType": "BREAKOUT",
   "setups": [
+   "BREAKOUT",
    "TREND"
   ],
   "startedAt": "2026-09-25",
@@ -87,7 +88,7 @@
   },
   {
    "d1": 2.7,
-   "d20": null,
+   "d20": 3.5,
    "d5": 2.9,
    "eventId": "edinet:S100ZD3F",
    "excess5": 0.7
@@ -108,13 +109,13 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-07",
-  "buyBalance": 66100,
-  "buyChangePct": -2.1,
+  "asOf": "2026-12-08",
+  "buyBalance": 65300,
+  "buyChangePct": 1.4,
   "labels": [],
-  "ratio": 0.45,
-  "sellBalance": 146900,
-  "sellChangePct": 3.5
+  "ratio": 0.43,
+  "sellBalance": 151500,
+  "sellChangePct": 0.5
  },
  "pastEpisodes": [
   {
@@ -126,8 +127,8 @@
   }
  ],
  "performance": {
-  "benchReturn": -4.9,
-  "currentPrice": 3000.0,
+  "benchReturn": -5.5,
+  "currentPrice": 3020.0,
   "d20": {
    "benchReturn": -2.8,
    "excessReturn": 7.5,
@@ -143,37 +144,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 12,
+   "pendingDays": 10,
    "stockReturn": null
   },
-  "excessReturn": 11.7,
+  "excessReturn": 13.0,
   "initialDate": "2026-09-25",
   "initialPrice": 2808.8,
-  "stockReturn": 6.8
+  "stockReturn": 7.5
  },
  "priceSetup": {
-  "asOf": "2026-12-07",
-  "atrState": "通常",
+  "asOf": "2026-12-09",
+  "atrState": "低ボラ",
   "distFrom52wHigh": 0.02,
   "labels": [
    "20日線の上",
-   "60日レンジ上位19%",
+   "60日レンジ上位13%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2965.2,
-  "ma200": 2640.9,
-  "ma60": 2891.4,
-  "rangePos60": 0.81,
-  "rel20": -6.0,
-  "rel60": 13.2,
-  "volumeRatio20": 0.65
+  "ma20": 2971.3,
+  "ma200": 2644.7,
+  "ma60": 2900.5,
+  "rangePos60": 0.87,
+  "rel20": 1.6,
+  "rel60": 13.5,
+  "volumeRatio20": 0.69
  },
  "reasons": [
   "新規大量保有 5.1%（キャピタル・リサーチ・アンド・マネージメント・カンパニー）",
-  "60日レンジ上位19%",
+  "60日レンジ上位13%",
   "20日線上向き",
-  "52週高値まで2%"
+  "TOPIX連動ETF比 +1.6pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -484,7 +485,21 @@
    "kind": "EVENT",
    "label": "買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLIA"
+  },
+  {
+   "date": "2026-12-08",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "TREND → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup変化",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-09T06:14:18+09:00"
+ "updatedAt": "2026-12-09T21:03:57+09:00"
 }

@@ -5,20 +5,26 @@
   "tradingViewSymbol": "TSE:6834"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "NO_SETUP",
+  "closedAt": "2026-12-08",
   "id": "6834-2026-11-09",
   "overextended": true,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-11-09",
-  "status": "CANDIDATE",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-11-09",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-08",
+    "from": "CANDIDATE",
+    "reason_code": "NO_SETUP",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -54,33 +60,35 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-07",
-  "buyBalance": 1011900,
-  "buyChangePct": -5.6,
+  "asOf": "2026-12-08",
+  "buyBalance": 999600,
+  "buyChangePct": -4.6,
   "labels": [],
-  "ratio": 2.41,
-  "sellBalance": 420300,
-  "sellChangePct": -7.1
+  "ratio": 2.36,
+  "sellBalance": 424200,
+  "sellChangePct": -6.5
  },
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-09",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.46,
-  "labels": [],
-  "ma20": 4156.2,
-  "ma200": 5197.5,
-  "ma60": 5301.3,
-  "rangePos60": 0.22,
-  "rel20": -7.0,
-  "rel60": -16.1,
-  "volumeRatio20": 0.78
+  "distFrom52wHigh": 0.44,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 4116.5,
+  "ma200": 5204.3,
+  "ma60": 5267.2,
+  "rangePos60": 0.26,
+  "rel20": -13.7,
+  "rel60": -12.3,
+  "volumeRatio20": 0.45
  },
  "reasons": [
   "1.1pt買い増し 7.5%→8.7%",
   "30日以内に2回買い増し",
-  "信用買残 -6%"
+  "信用買残 -5%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -118,7 +126,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-08",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-08",
+   "detail": "期限内にPrice Setupが成立しなかった",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-09T06:14:18+09:00"
+ "updatedAt": "2026-12-09T21:03:57+09:00"
 }

@@ -10,9 +10,7 @@
   "id": "1893-2026-11-20",
   "overextended": false,
   "setupType": "RECOVERY",
-  "setups": [
-   "RECOVERY"
-  ],
+  "setups": [],
   "startedAt": "2026-11-20",
   "status": "WATCH",
   "statusHistory": [
@@ -63,22 +61,19 @@
   {
    "d1": 4.6,
    "d20": null,
-   "d5": null,
+   "d5": -0.7,
    "eventId": "edinet:S100ZLG1",
-   "excess5": null
+   "excess5": 0.6
   }
  ],
  "margin": {
-  "asOf": "2026-12-07",
-  "buyBalance": 1216400,
-  "buyChangePct": -11.8,
-  "labels": [
-   "信用買残減少",
-   "信用倍率悪化"
-  ],
-  "ratio": 25.45,
-  "sellBalance": 47800,
-  "sellChangePct": -27.1
+  "asOf": "2026-12-08",
+  "buyBalance": 1225400,
+  "buyChangePct": -9.9,
+  "labels": [],
+  "ratio": 24.71,
+  "sellBalance": 49600,
+  "sellChangePct": -3.5
  },
  "pastEpisodes": [
   {
@@ -90,52 +85,51 @@
   }
  ],
  "performance": {
-  "benchReturn": -2.3,
-  "currentPrice": 1368.0,
+  "benchReturn": -2.9,
+  "currentPrice": 1360.5,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 18,
+   "pendingDays": 16,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 3,
+   "pendingDays": 1,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 58,
+   "pendingDays": 56,
    "stockReturn": null
   },
-  "excessReturn": -2.2,
+  "excessReturn": -2.1,
   "initialDate": "2026-12-03",
   "initialPrice": 1432.5,
-  "stockReturn": -4.5
+  "stockReturn": -5.0
  },
  "priceSetup": {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-09",
   "atrState": "通常",
-  "distFrom52wHigh": 0.37,
+  "distFrom52wHigh": 0.38,
   "labels": [
    "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 1354.8,
-  "ma200": 1596.8,
-  "ma60": 1395.4,
-  "rangePos60": 0.39,
-  "rel20": 4.4,
-  "rel60": 0.6,
-  "volumeRatio20": 0.57
+  "ma20": 1355.6,
+  "ma200": 1589.4,
+  "ma60": 1392.9,
+  "rangePos60": 0.37,
+  "rel20": -2.2,
+  "rel60": -1.2,
+  "volumeRatio20": 0.48
  },
  "reasons": [
   "1pt買い増し 5.5%→6.6%",
   "20日線上向き",
-  "TOPIX連動ETF比 +4.4pt（20日）",
-  "信用買残 -12%"
+  "信用買残 -10%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -208,7 +202,14 @@
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-09T06:14:18+09:00"
+ "updatedAt": "2026-12-09T21:03:57+09:00"
 }

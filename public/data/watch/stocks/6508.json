@@ -9,19 +9,27 @@
   "closedAt": null,
   "id": "6508-2026-12-07",
   "overextended": false,
-  "setupType": null,
-  "setups": [],
+  "setupType": "RECOVERY",
+  "setups": [
+   "RECOVERY"
+  ],
   "startedAt": "2026-12-07",
-  "status": "CANDIDATE",
+  "status": "WATCH",
   "statusHistory": [
    {
     "date": "2026-12-07",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-09",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
    }
   ],
-  "watchStartedAt": null
+  "watchStartedAt": "2026-12-09"
  },
  "eventReactions": [
   {
@@ -47,34 +55,61 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-07",
-  "buyBalance": 171200,
-  "buyChangePct": 0.1,
+  "asOf": "2026-12-08",
+  "buyBalance": 173500,
+  "buyChangePct": 0.3,
   "labels": [],
-  "ratio": 15.85,
-  "sellBalance": 10800,
-  "sellChangePct": -10.0
+  "ratio": 16.37,
+  "sellBalance": 10600,
+  "sellChangePct": -7.8
  },
  "pastEpisodes": [],
- "performance": null,
+ "performance": {
+  "benchReturn": 0.0,
+  "currentPrice": 7672.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 20,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 5,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 60,
+   "stockReturn": null
+  },
+  "excessReturn": 0.0,
+  "initialDate": "2026-12-09",
+  "initialPrice": 7672.0,
+  "stockReturn": 0.0
+ },
  "priceSetup": {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-09",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.41,
+  "distFrom52wHigh": 0.4,
   "labels": [
-   "20日線の上"
+   "20日線の上",
+   "20日線が上向き"
   ],
-  "ma20": 7111.1,
-  "ma200": 9246.3,
-  "ma60": 9513.8,
-  "rangePos60": 0.23,
-  "rel20": 5.9,
-  "rel60": -25.1,
-  "volumeRatio20": 0.98
+  "ma20": 7161.8,
+  "ma200": 9253.7,
+  "ma60": 9413.5,
+  "rangePos60": 0.24,
+  "rel20": 4.2,
+  "rel60": -22.1,
+  "volumeRatio20": 0.43
  },
  "reasons": [
   "1.2pt買い増し 6.6%→7.8%",
-  "TOPIX連動ETF比 +5.9pt（20日）"
+  "20日線上向き",
+  "TOPIX連動ETF比 +4.2pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -98,7 +133,21 @@
    "kind": "EVENT",
    "label": "大幅な買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLPZ"
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-09T06:13:17+09:00"
+ "updatedAt": "2026-12-09T21:00:26+09:00"
 }

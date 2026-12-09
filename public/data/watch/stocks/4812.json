@@ -1,0 +1,134 @@
+{
+ "company": {
+  "name": "電通総研",
+  "securityCode": "4812",
+  "tradingViewSymbol": "TSE:4812"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "4812-2026-12-09",
+  "overextended": false,
+  "setupType": null,
+  "setups": [],
+  "startedAt": "2026-12-09",
+  "status": "CANDIDATE",
+  "statusHistory": [
+   {
+    "date": "2026-12-09",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   }
+  ],
+  "watchStartedAt": null
+ },
+ "eventReactions": [
+  {
+   "d1": 3.5,
+   "d20": 7.8,
+   "d5": 2.7,
+   "eventId": "edinet:S100YW1L",
+   "excess5": 5.3
+  },
+  {
+   "d1": -0.1,
+   "d20": 0.4,
+   "d5": 0.2,
+   "eventId": "edinet:S100YZLA",
+   "excess5": 1.3
+  },
+  {
+   "d1": -0.0,
+   "d20": 0.4,
+   "d5": 0.0,
+   "eventId": "edinet:S100Z1SK",
+   "excess5": -2.3
+  },
+  {
+   "d1": 0.0,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZKQO",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-08",
+  "buyBalance": 166300,
+  "buyChangePct": 613.7,
+  "labels": [
+   "信用買残急増",
+   "信用倍率悪化"
+  ],
+  "ratio": 151.18,
+  "sellBalance": 1100,
+  "sellChangePct": 0.0
+ },
+ "pastEpisodes": [],
+ "performance": null,
+ "priceSetup": {
+  "asOf": "2026-12-09",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.03,
+  "labels": [],
+  "ma20": 2869.8,
+  "ma200": 2437.1,
+  "ma60": 2867.6,
+  "rangePos60": 0.02,
+  "rel20": 0.1,
+  "rel60": 3.5,
+  "volumeRatio20": 0.8
+ },
+ "reasons": [
+  "31.1pt買い増し 61.8%→92.8%",
+  "TOPIX連動ETF比 +0.1pt（20日）",
+  "52週高値まで3%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-08-17",
+   "detail": "保有割合 5%（Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ．）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YW1L"
+  },
+  {
+   "date": "2026-09-04",
+   "detail": "61.76% → 61.76%（株式会社電通グループ）",
+   "kind": "EVENT",
+   "label": "変更報告（増減不明）",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YZLA"
+  },
+  {
+   "date": "2026-09-25",
+   "detail": "61.76% → 61.76%（株式会社電通グループ）",
+   "kind": "EVENT",
+   "label": "変更報告（増減不明）",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z1SK"
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "5% → 0%（Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ．）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLXZ"
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "61.76% → 92.83%（株式会社電通グループ）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKQO"
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-09T21:00:26+09:00"
+}

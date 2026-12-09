@@ -67,18 +67,20 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-07",
-  "buyBalance": 85200,
-  "buyChangePct": 17.2,
-  "labels": [],
-  "ratio": 0.99,
-  "sellBalance": 85700,
-  "sellChangePct": 3.9
+  "asOf": "2026-12-08",
+  "buyBalance": 91700,
+  "buyChangePct": 8.0,
+  "labels": [
+   "信用倍率悪化"
+  ],
+  "ratio": 1.1,
+  "sellBalance": 83200,
+  "sellChangePct": -14.6
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -1.2,
-  "currentPrice": 2340.5,
+  "benchReturn": -1.8,
+  "currentPrice": 2328.0,
   "d20": {
    "benchReturn": 1.2,
    "excessReturn": 3.7,
@@ -94,37 +96,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 38,
+   "pendingDays": 36,
    "stockReturn": null
   },
   "excessReturn": 7.9,
   "initialDate": "2026-11-04",
   "initialPrice": 2194.5,
-  "stockReturn": 6.7
+  "stockReturn": 6.1
  },
  "priceSetup": {
-  "asOf": "2026-12-07",
-  "atrState": "高ボラ",
+  "asOf": "2026-12-09",
+  "atrState": "通常",
   "distFrom52wHigh": 0.02,
   "labels": [
    "20日線の上",
-   "60日レンジ上位9%",
+   "60日レンジ上位11%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2306.9,
-  "ma200": 1916.1,
-  "ma60": 2115.2,
-  "rangePos60": 0.91,
-  "rel20": 0.1,
-  "rel60": 24.8,
-  "volumeRatio20": 1.19
+  "ma20": 2308.1,
+  "ma200": 1920.4,
+  "ma60": 2128.6,
+  "rangePos60": 0.89,
+  "rel20": 1.1,
+  "rel60": 24.5,
+  "volumeRatio20": 0.73
  },
  "reasons": [
   "新規大量保有 5%（Ｆａｒａｌｌｏｎ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ，　Ｌ．Ｌ．Ｃ．）",
-  "60日レンジ上位9%",
-  "20日線上向き",
-  "TOPIX連動ETF比 +0.1pt（20日）"
+  "60日レンジ上位11%",
+  "20日線を回復",
+  "TOPIX連動ETF比 +1.1pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -239,7 +241,35 @@
    "kind": "EVENT",
    "label": "保有割合の減少",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM4W"
+  },
+  {
+   "date": "2026-12-08",
+   "detail": "TREND → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "なし → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-09T06:14:18+09:00"
+ "updatedAt": "2026-12-09T21:03:57+09:00"
 }

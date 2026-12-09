@@ -5,14 +5,14 @@
   "tradingViewSymbol": "TSE:3563"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "BROKEN",
+  "closedAt": "2026-12-08",
   "id": "3563-2026-11-20",
   "overextended": false,
   "setupType": "TREND",
   "setups": [],
   "startedAt": "2026-11-20",
-  "status": "BROKEN",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-11-20",
@@ -37,6 +37,12 @@
     "from": "STRENGTHENING",
     "reason_code": "BELOW_MA20",
     "to": "BROKEN"
+   },
+   {
+    "date": "2026-12-08",
+    "from": "BROKEN",
+    "reason_code": "BROKEN",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-11-20"
@@ -58,25 +64,25 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-07",
-  "buyBalance": 1084100,
-  "buyChangePct": 99.3,
+  "asOf": "2026-12-08",
+  "buyBalance": 1139600,
+  "buyChangePct": 101.1,
   "labels": [
    "信用買残急増",
    "信用倍率悪化"
   ],
-  "ratio": 5.11,
-  "sellBalance": 212200,
+  "ratio": 5.51,
+  "sellBalance": 206700,
   "sellChangePct": -18.1
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 6.0,
-  "currentPrice": 5558.0,
+  "benchReturn": 6.1,
+  "currentPrice": 5450.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 10,
+   "pendingDays": 8,
    "stockReturn": null
   },
   "d5": {
@@ -88,32 +94,29 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 50,
+   "pendingDays": 48,
    "stockReturn": null
   },
-  "excessReturn": -12.6,
+  "excessReturn": -14.5,
   "initialDate": "2026-11-20",
   "initialPrice": 5951.0,
-  "stockReturn": -6.6
+  "stockReturn": -8.4
  },
  "priceSetup": {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-09",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.13,
-  "labels": [
-   "20日線が上向き"
-  ],
-  "ma20": 5977.9,
-  "ma200": 5223.7,
-  "ma60": 5599.5,
-  "rangePos60": 0.51,
-  "rel20": 3.9,
-  "rel60": -3.1,
-  "volumeRatio20": 1.42
+  "distFrom52wHigh": 0.14,
+  "labels": [],
+  "ma20": 5960.3,
+  "ma200": 5232.5,
+  "ma60": 5593.6,
+  "rangePos60": 0.49,
+  "rel20": -2.2,
+  "rel60": 1.8,
+  "volumeRatio20": 0.94
  },
  "reasons": [
-  "新規大量保有 5%（ゴールドマン・サックス証券株式会社）",
-  "TOPIX連動ETF比 +3.9pt（20日）"
+  "新規大量保有 5%（ゴールドマン・サックス証券株式会社）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -186,7 +189,14 @@
    "kind": "STATUS",
    "label": "BROKEN",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-08",
+   "detail": "Price Setupが崩れた",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-09T06:14:18+09:00"
+ "updatedAt": "2026-12-09T21:03:57+09:00"
 }

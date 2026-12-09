@@ -1,0 +1,121 @@
+{
+ "company": {
+  "name": "富士急行",
+  "securityCode": "9010",
+  "tradingViewSymbol": "TSE:9010"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "9010-2026-12-08",
+  "overextended": false,
+  "setupType": null,
+  "setups": [],
+  "startedAt": "2026-12-08",
+  "status": "CANDIDATE",
+  "statusHistory": [
+   {
+    "date": "2026-12-08",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   }
+  ],
+  "watchStartedAt": null
+ },
+ "eventReactions": [
+  {
+   "d1": 0.7,
+   "d20": 5.3,
+   "d5": 6.9,
+   "eventId": "edinet:S100YRDR",
+   "excess5": 8.2
+  },
+  {
+   "d1": -0.6,
+   "d20": 1.7,
+   "d5": 0.2,
+   "eventId": "edinet:S100YT8R",
+   "excess5": -1.7
+  },
+  {
+   "d1": -0.1,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZM7F",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-08",
+  "buyBalance": 40900,
+  "buyChangePct": -0.7,
+  "labels": [],
+  "ratio": 0.52,
+  "sellBalance": 79000,
+  "sellChangePct": -4.6
+ },
+ "pastEpisodes": [
+  {
+   "closeReason": "BROKEN",
+   "closedAt": "2026-09-04",
+   "id": "9010-2026-07-23",
+   "setupType": "BREAKOUT",
+   "startedAt": "2026-07-23"
+  }
+ ],
+ "performance": null,
+ "priceSetup": {
+  "asOf": "2026-12-09",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.04,
+  "labels": [
+   "20日線が上向き",
+   "60日線の上"
+  ],
+  "ma20": 2812.4,
+  "ma200": 2517.7,
+  "ma60": 2700.8,
+  "rangePos60": 0.66,
+  "rel20": -0.4,
+  "rel60": 11.6,
+  "volumeRatio20": 0.95
+ },
+ "reasons": [
+  "1pt買い増し 6%→7%",
+  "52週高値まで4%",
+  "信用買残 -1%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-07-22",
+   "detail": "5.02% → 6.03%（ＮＩＰＰＯＮ　ＡＣＴＩＶＥ　ＶＡＬＵＥ　ＦＵＮＤ　ＰＬＣ）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YRDR"
+  },
+  {
+   "date": "2026-07-31",
+   "detail": "5.02% → 6.03%（ＮＩＰＰＯＮ　ＡＣＴＩＶＥ　ＶＡＬＵＥ　ＦＵＮＤ　ＰＬＣ）",
+   "kind": "EVENT",
+   "label": "訂正報告",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YT8R"
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "6.03% → 7.04%（ＮＩＰＰＯＮ　ＡＣＴＩＶＥ　ＶＡＬＵＥ　ＦＵＮＤ　ＰＬＣ）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM7F"
+  },
+  {
+   "date": "2026-12-08",
+   "detail": "TREND → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-09T21:03:57+09:00"
+}
