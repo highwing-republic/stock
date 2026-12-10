@@ -5,8 +5,8 @@
   "tradingViewSymbol": "TSE:2160"
  },
  "episode": {
-  "closeReason": "BROKEN",
-  "closedAt": "2026-12-10",
+  "closeReason": null,
+  "closedAt": null,
   "id": "2160-2026-12-08",
   "overextended": false,
   "setupType": "RECOVERY",
@@ -14,7 +14,7 @@
    "RECOVERY"
   ],
   "startedAt": "2026-12-08",
-  "status": "CLOSED",
+  "status": "BROKEN",
   "statusHistory": [
    {
     "date": "2026-12-08",
@@ -33,12 +33,6 @@
     "from": "WATCH",
     "reason_code": "BELOW_MA60",
     "to": "BROKEN"
-   },
-   {
-    "date": "2026-12-10",
-    "from": "BROKEN",
-    "reason_code": "BROKEN",
-    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-12-08"
@@ -77,51 +71,51 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.0,
-  "currentPrice": 2443.0,
+  "benchReturn": -0.7,
+  "currentPrice": 2339.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 18,
+   "pendingDays": 19,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 3,
+   "pendingDays": 4,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 58,
+   "pendingDays": 59,
    "stockReturn": null
   },
-  "excessReturn": -1.4,
+  "excessReturn": -4.9,
   "initialDate": "2026-12-08",
   "initialPrice": 2477.0,
-  "stockReturn": -1.4
+  "stockReturn": -5.6
  },
  "priceSetup": {
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-09",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.35,
+  "distFrom52wHigh": 0.37,
   "labels": [
    "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 2311.1,
-  "ma200": 2819.6,
-  "ma60": 2704.8,
-  "rangePos60": 0.27,
-  "rel20": 15.1,
-  "rel60": -13.5,
-  "volumeRatio20": 0.77
+  "ma20": 2295.9,
+  "ma200": 2819.7,
+  "ma60": 2712.7,
+  "rangePos60": 0.21,
+  "rel20": 7.7,
+  "rel60": -16.6,
+  "volumeRatio20": 1.41
  },
  "reasons": [
   "新規大量保有 5.1%（ゼナーアセットマネジメントエルエルピー）",
   "20日線上向き",
-  "TOPIX連動ETF比 +15.1pt（20日）"
+  "TOPIX連動ETF比 +7.7pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -159,14 +153,7 @@
    "kind": "STATUS",
    "label": "BROKEN",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-10",
-   "detail": "Price Setupが崩れた",
-   "kind": "STATUS",
-   "label": "CLOSED",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-10T23:51:31+09:00"
+ "updatedAt": "2026-12-11T03:55:05+09:00"
 }

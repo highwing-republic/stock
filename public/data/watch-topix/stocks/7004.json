@@ -5,8 +5,8 @@
   "tradingViewSymbol": "TSE:7004"
  },
  "episode": {
-  "closeReason": "BROKEN",
-  "closedAt": "2026-12-10",
+  "closeReason": null,
+  "closedAt": null,
   "id": "7004-2026-11-09",
   "overextended": false,
   "setupType": "RECOVERY",
@@ -14,7 +14,7 @@
    "RECOVERY"
   ],
   "startedAt": "2026-11-09",
-  "status": "CLOSED",
+  "status": "BROKEN",
   "statusHistory": [
    {
     "date": "2026-11-09",
@@ -33,12 +33,6 @@
     "from": "WATCH",
     "reason_code": "BELOW_MA60",
     "to": "BROKEN"
-   },
-   {
-    "date": "2026-12-10",
-    "from": "BROKEN",
-    "reason_code": "BROKEN",
-    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-12-08"
@@ -120,51 +114,51 @@
   }
  ],
  "performance": {
-  "benchReturn": 0.0,
-  "currentPrice": 995.0,
+  "benchReturn": -0.7,
+  "currentPrice": 979.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 18,
+   "pendingDays": 19,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 3,
+   "pendingDays": 4,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 58,
+   "pendingDays": 59,
    "stockReturn": null
   },
-  "excessReturn": 0.8,
+  "excessReturn": -0.1,
   "initialDate": "2026-12-08",
   "initialPrice": 987.0,
-  "stockReturn": 0.8
+  "stockReturn": -0.8
  },
  "priceSetup": {
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-09",
   "atrState": "通常",
-  "distFrom52wHigh": 0.34,
+  "distFrom52wHigh": 0.35,
   "labels": [
    "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 964.2,
-  "ma200": 1155.7,
-  "ma60": 1050.8,
-  "rangePos60": 0.45,
-  "rel20": 3.8,
-  "rel60": -11.0,
-  "volumeRatio20": 0.62
+  "ma20": 962.9,
+  "ma200": 1156.0,
+  "ma60": 1053.5,
+  "rangePos60": 0.41,
+  "rel20": 3.6,
+  "rel60": -10.6,
+  "volumeRatio20": 0.49
  },
  "reasons": [
   "新規大量保有 5.1%（野村證券株式会社）",
   "20日線上向き",
-  "TOPIX連動ETF比 +3.8pt（20日）"
+  "TOPIX連動ETF比 +3.6pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -258,14 +252,7 @@
    "kind": "STATUS",
    "label": "BROKEN",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-10",
-   "detail": "Price Setupが崩れた",
-   "kind": "STATUS",
-   "label": "CLOSED",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-10T23:51:31+09:00"
+ "updatedAt": "2026-12-11T03:55:05+09:00"
 }

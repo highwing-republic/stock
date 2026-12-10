@@ -1,0 +1,202 @@
+{
+ "company": {
+  "name": "FOOD & LIFE COMPANIES",
+  "securityCode": "3563",
+  "tradingViewSymbol": "TSE:3563"
+ },
+ "episode": {
+  "closeReason": "BROKEN",
+  "closedAt": "2026-12-08",
+  "id": "3563-2026-11-20",
+  "overextended": false,
+  "setupType": "TREND",
+  "setups": [],
+  "startedAt": "2026-11-20",
+  "status": "CLOSED",
+  "statusHistory": [
+   {
+    "date": "2026-11-20",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-11-20",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
+   },
+   {
+    "date": "2026-11-30",
+    "from": "WATCH",
+    "reason_code": "SETUP_IMPROVED",
+    "to": "STRENGTHENING"
+   },
+   {
+    "date": "2026-12-07",
+    "from": "STRENGTHENING",
+    "reason_code": "BELOW_MA20",
+    "to": "BROKEN"
+   },
+   {
+    "date": "2026-12-08",
+    "from": "BROKEN",
+    "reason_code": "BROKEN",
+    "to": "CLOSED"
+   }
+  ],
+  "watchStartedAt": "2026-11-20"
+ },
+ "eventReactions": [
+  {
+   "d1": -1.4,
+   "d20": 0.2,
+   "d5": -1.9,
+   "eventId": "edinet:S100YU80",
+   "excess5": -5.2
+  },
+  {
+   "d1": -5.8,
+   "d20": null,
+   "d5": -6.8,
+   "eventId": "edinet:S100ZISC",
+   "excess5": -6.6
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-09",
+  "buyBalance": 1090800,
+  "buyChangePct": 112.6,
+  "labels": [
+   "信用買残急増",
+   "信用倍率悪化"
+  ],
+  "ratio": 5.36,
+  "sellBalance": 203500,
+  "sellChangePct": -26.6
+ },
+ "pastEpisodes": [],
+ "performance": {
+  "benchReturn": 6.1,
+  "currentPrice": 5450.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 8,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": 5.6,
+   "excessReturn": -3.7,
+   "pendingDays": 0,
+   "stockReturn": 1.9
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 48,
+   "stockReturn": null
+  },
+  "excessReturn": -14.5,
+  "initialDate": "2026-11-20",
+  "initialPrice": 5951.0,
+  "stockReturn": -8.4
+ },
+ "priceSetup": {
+  "asOf": "2026-12-09",
+  "atrState": "高ボラ",
+  "distFrom52wHigh": 0.14,
+  "labels": [],
+  "ma20": 5960.3,
+  "ma200": 5232.5,
+  "ma60": 5593.6,
+  "rangePos60": 0.49,
+  "rel20": -2.2,
+  "rel60": 1.8,
+  "volumeRatio20": 0.94
+ },
+ "reasons": [
+  "新規大量保有 5%（ゴールドマン・サックス証券株式会社）"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-08-06",
+   "detail": "6.23% → 5.12%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YU80"
+  },
+  {
+   "date": "2026-11-20",
+   "detail": "保有割合 5%（ゴールドマン・サックス証券株式会社）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZISC"
+  },
+  {
+   "date": "2026-11-20",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-27",
+   "detail": "TREND → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-30",
+   "detail": "なし → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-30",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-30",
+   "detail": "Price Setupが改善",
+   "kind": "STATUS",
+   "label": "STRENGTHENING",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "TREND → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "20日線を連続で下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-08",
+   "detail": "Price Setupが崩れた",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-11T03:55:05+09:00"
+}
