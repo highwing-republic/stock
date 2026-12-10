@@ -5,8 +5,8 @@
   "tradingViewSymbol": "TSE:1965"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "BROKEN",
+  "closedAt": "2026-12-09",
   "id": "1965-2026-11-16",
   "overextended": false,
   "setupType": "RECOVERY",
@@ -14,7 +14,7 @@
    "RECOVERY"
   ],
   "startedAt": "2026-11-16",
-  "status": "BROKEN",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-11-16",
@@ -33,6 +33,12 @@
     "from": "WATCH",
     "reason_code": "BELOW_MA60",
     "to": "BROKEN"
+   },
+   {
+    "date": "2026-12-09",
+    "from": "BROKEN",
+    "reason_code": "BROKEN",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-12-07"
@@ -57,51 +63,51 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.1,
-  "currentPrice": 1858.0,
+  "benchReturn": -0.6,
+  "currentPrice": 1830.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 19,
+   "pendingDays": 18,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 4,
+   "pendingDays": 3,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 59,
+   "pendingDays": 58,
    "stockReturn": null
   },
-  "excessReturn": 0.2,
+  "excessReturn": -0.6,
   "initialDate": "2026-12-07",
   "initialPrice": 1853.0,
-  "stockReturn": 0.3
+  "stockReturn": -1.2
  },
  "priceSetup": {
-  "asOf": "2026-12-08",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.37,
+  "asOf": "2026-12-09",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.38,
   "labels": [
    "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 1774.2,
-  "ma200": 2052.4,
-  "ma60": 2030.0,
-  "rangePos60": 0.36,
-  "rel20": 16.9,
-  "rel60": -15.5,
-  "volumeRatio20": 0.47
+  "ma20": 1777.8,
+  "ma200": 2047.7,
+  "ma60": 2022.7,
+  "rangePos60": 0.32,
+  "rel20": 5.1,
+  "rel60": -15.6,
+  "volumeRatio20": 0.5
  },
  "reasons": [
   "1.5pt買い増し 5.1%→6.6%",
   "20日線上向き",
-  "TOPIX連動ETF比 +16.9pt（20日）"
+  "TOPIX連動ETF比 +5.1pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -146,7 +152,14 @@
    "kind": "STATUS",
    "label": "BROKEN",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "Price Setupが崩れた",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-10T06:40:57+09:00"
+ "updatedAt": "2026-12-10T09:00:32+09:00"
 }

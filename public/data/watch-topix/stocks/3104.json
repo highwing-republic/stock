@@ -9,19 +9,27 @@
   "closedAt": null,
   "id": "3104-2026-10-30",
   "overextended": false,
-  "setupType": null,
-  "setups": [],
+  "setupType": "RECOVERY",
+  "setups": [
+   "RECOVERY"
+  ],
   "startedAt": "2026-10-30",
-  "status": "CANDIDATE",
+  "status": "WATCH",
   "statusHistory": [
    {
     "date": "2026-10-30",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-09",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
    }
   ],
-  "watchStartedAt": null
+  "watchStartedAt": "2026-12-09"
  },
  "eventReactions": [
   {
@@ -99,27 +107,53 @@
    "startedAt": "2026-10-06"
   }
  ],
- "performance": null,
+ "performance": {
+  "benchReturn": 0.0,
+  "currentPrice": 2848.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 20,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 5,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 60,
+   "stockReturn": null
+  },
+  "excessReturn": 0.0,
+  "initialDate": "2026-12-09",
+  "initialPrice": 2848.0,
+  "stockReturn": 0.0
+ },
  "priceSetup": {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "atrState": "通常",
-  "distFrom52wHigh": 0.37,
+  "distFrom52wHigh": 0.38,
   "labels": [
-   "20日線の上"
+   "20日線の上",
+   "20日線が上向き"
   ],
-  "ma20": 2842.9,
-  "ma200": 3566.3,
-  "ma60": 3182.6,
+  "ma20": 2842.7,
+  "ma200": 3563.7,
+  "ma60": 3176.0,
   "rangePos60": 0.3,
-  "rel20": 4.6,
-  "rel60": -9.8,
-  "volumeRatio20": 0.63
+  "rel20": 0.7,
+  "rel60": -8.4,
+  "volumeRatio20": 0.52
  },
  "reasons": [
   "1.2pt買い増し 24.3%→25.5%",
   "30日以内に2回買い増し",
-  "20日線を回復",
-  "TOPIX連動ETF比 +4.6pt（20日）"
+  "20日線上向き",
+  "TOPIX連動ETF比 +0.7pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -199,7 +233,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-10T06:40:57+09:00"
+ "updatedAt": "2026-12-10T09:00:32+09:00"
 }

@@ -10,9 +10,7 @@
   "id": "6315-2026-11-09",
   "overextended": true,
   "setupType": "RECOVERY",
-  "setups": [
-   "RECOVERY"
-  ],
+  "setups": [],
   "startedAt": "2026-11-09",
   "status": "CANDIDATE",
   "statusHistory": [
@@ -71,9 +69,9 @@
   {
    "d1": 6.4,
    "d20": null,
-   "d5": null,
+   "d5": 2.3,
    "eventId": "edinet:S100ZK5N",
-   "excess5": null
+   "excess5": 3.6
   },
   {
    "d1": -7.3,
@@ -120,27 +118,27 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "atrState": "通常",
-  "distFrom52wHigh": 0.29,
+  "distFrom52wHigh": 0.33,
   "labels": [
    "20日線の上",
-   "60日レンジ上位12%",
+   "60日レンジ上位24%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2332.4,
-  "ma200": 2603.9,
-  "ma60": 2245.3,
-  "rangePos60": 0.88,
-  "rel20": 24.7,
-  "rel60": 20.0,
-  "volumeRatio20": 1.15
+  "ma20": 2345.3,
+  "ma200": 2602.3,
+  "ma60": 2250.8,
+  "rangePos60": 0.76,
+  "rel20": 12.3,
+  "rel60": 18.8,
+  "volumeRatio20": 0.77
  },
  "reasons": [
   "1.6pt買い増し 9.5%→11.1%",
   "30日以内に2回買い増し",
-  "60日レンジ上位12%",
+  "60日レンジ上位24%",
   "20日線上向き"
  ],
  "schemaVersion": 1,
@@ -291,7 +289,14 @@
    "kind": "EVENT",
    "label": "保有割合の減少",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM7C"
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-10T06:40:57+09:00"
+ "updatedAt": "2026-12-10T09:00:32+09:00"
 }

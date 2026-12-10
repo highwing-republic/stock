@@ -5,20 +5,26 @@
   "tradingViewSymbol": "TSE:8628"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "NO_SETUP",
+  "closedAt": "2026-12-09",
   "id": "8628-2026-11-10",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-11-10",
-  "status": "CANDIDATE",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-11-10",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-09",
+    "from": "CANDIDATE",
+    "reason_code": "NO_SETUP",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -58,17 +64,17 @@
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.2,
+  "distFrom52wHigh": 0.21,
   "labels": [],
-  "ma20": 971.0,
-  "ma200": 995.7,
-  "ma60": 1056.3,
-  "rangePos60": 0.09,
-  "rel20": -6.5,
-  "rel60": -12.7,
-  "volumeRatio20": 1.06
+  "ma20": 967.7,
+  "ma200": 996.0,
+  "ma60": 1052.4,
+  "rangePos60": 0.04,
+  "rel20": -5.5,
+  "rel60": -16.0,
+  "volumeRatio20": 0.8
  },
  "reasons": [
   "新規大量保有 19.9%（株式会社ゆうちょ銀行）"
@@ -95,7 +101,14 @@
    "kind": "EVENT",
    "label": "変更報告（増減不明）",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZDQN"
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "期限内にPrice Setupが成立しなかった",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-10T06:40:06+09:00"
+ "updatedAt": "2026-12-10T08:59:43+09:00"
 }

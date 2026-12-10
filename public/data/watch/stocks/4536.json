@@ -10,9 +10,7 @@
   "id": "4536-2026-10-26",
   "overextended": true,
   "setupType": "TREND",
-  "setups": [
-   "TREND"
-  ],
+  "setups": [],
   "startedAt": "2026-10-26",
   "status": "REACTED",
   "statusHistory": [
@@ -73,8 +71,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -2.1,
-  "currentPrice": 2030.5,
+  "benchReturn": -2.8,
+  "currentPrice": 2015.0,
   "d20": {
    "benchReturn": -5.7,
    "excessReturn": 22.4,
@@ -90,36 +88,35 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 31,
+   "pendingDays": 30,
    "stockReturn": null
   },
-  "excessReturn": 17.9,
+  "excessReturn": 17.7,
   "initialDate": "2026-10-26",
   "initialPrice": 1753.5,
-  "stockReturn": 15.8
+  "stockReturn": 14.9
  },
  "priceSetup": {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "atrState": "通常",
   "distFrom52wHigh": 0.09,
   "labels": [
-   "20日線の上",
-   "60日レンジ上位17%",
+   "60日レンジ上位21%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2021.5,
-  "ma200": 1831.6,
-  "ma60": 1829.8,
-  "rangePos60": 0.83,
-  "rel20": -1.4,
-  "rel60": 19.3,
+  "ma20": 2021.4,
+  "ma200": 1833.3,
+  "ma60": 1834.3,
+  "rangePos60": 0.79,
+  "rel20": 0.8,
+  "rel60": 19.2,
   "volumeRatio20": 0.6
  },
  "reasons": [
   "1pt買い増し 9.2%→10.2%",
-  "60日レンジ上位17%",
-  "20日線上向き",
+  "60日レンジ上位21%",
+  "TOPIX連動ETF比 +0.8pt（20日）",
   "52週高値まで9%"
  ],
  "schemaVersion": 1,
@@ -242,7 +239,21 @@
    "kind": "EVENT",
    "label": "保有割合の減少",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLEZ"
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "TREND → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-10T06:40:06+09:00"
+ "updatedAt": "2026-12-10T08:59:43+09:00"
 }

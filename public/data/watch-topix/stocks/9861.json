@@ -10,9 +10,11 @@
   "id": "9861-2026-11-20",
   "overextended": false,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND"
+  ],
   "startedAt": "2026-11-20",
-  "status": "WATCH",
+  "status": "STRENGTHENING",
   "statusHistory": [
    {
     "date": "2026-11-20",
@@ -25,6 +27,12 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
+   },
+   {
+    "date": "2026-12-09",
+    "from": "WATCH",
+    "reason_code": "SETUP_IMPROVED",
+    "to": "STRENGTHENING"
    }
   ],
   "watchStartedAt": "2026-11-20"
@@ -80,12 +88,12 @@
   }
  ],
  "performance": {
-  "benchReturn": 6.1,
-  "currentPrice": 4942.0,
+  "benchReturn": 5.3,
+  "currentPrice": 5036.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 9,
+   "pendingDays": 8,
    "stockReturn": null
   },
   "d5": {
@@ -97,36 +105,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 49,
+   "pendingDays": 48,
    "stockReturn": null
   },
-  "excessReturn": -6.1,
+  "excessReturn": -3.4,
   "initialDate": "2026-11-20",
   "initialPrice": 4944.0,
-  "stockReturn": -0.0
+  "stockReturn": 1.9
  },
  "priceSetup": {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.05,
+  "distFrom52wHigh": 0.04,
   "labels": [
-   "60日レンジ上位17%",
+   "20日線の上",
+   "60日レンジ上位11%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 4948.1,
-  "ma200": 3641.3,
-  "ma60": 4335.0,
-  "rangePos60": 0.83,
-  "rel20": 3.6,
-  "rel60": 34.7,
-  "volumeRatio20": 1.12
+  "ma20": 4964.4,
+  "ma200": 3651.0,
+  "ma60": 4355.2,
+  "rangePos60": 0.89,
+  "rel20": 7.9,
+  "rel60": 35.4,
+  "volumeRatio20": 0.86
  },
  "reasons": [
   "新規大量保有 5.3%（野村證券株式会社）",
-  "60日レンジ上位17%",
-  "TOPIX連動ETF比 +3.6pt（20日）",
-  "52週高値まで5%"
+  "60日レンジ上位11%",
+  "20日線を回復",
+  "TOPIX連動ETF比 +7.9pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -192,7 +201,28 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "なし → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "Price Setupが改善",
+   "kind": "STATUS",
+   "label": "STRENGTHENING",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-10T06:40:57+09:00"
+ "updatedAt": "2026-12-10T09:00:32+09:00"
 }

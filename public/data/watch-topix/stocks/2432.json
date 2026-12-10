@@ -115,8 +115,8 @@
   }
  ],
  "performance": {
-  "benchReturn": -3.8,
-  "currentPrice": 2661.0,
+  "benchReturn": -4.5,
+  "currentPrice": 2756.0,
   "d20": {
    "benchReturn": -5.5,
    "excessReturn": 9.1,
@@ -132,37 +132,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 28,
+   "pendingDays": 27,
    "stockReturn": null
   },
-  "excessReturn": 8.3,
+  "excessReturn": 12.7,
   "initialDate": "2026-10-21",
   "initialPrice": 2547.0,
-  "stockReturn": 4.5
+  "stockReturn": 8.2
  },
  "priceSetup": {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "atrState": "通常",
-  "distFrom52wHigh": 0.05,
+  "distFrom52wHigh": 0.01,
   "labels": [
    "20日線の上",
-   "60日レンジ上位20%",
+   "60日レンジ上位0%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2605.8,
-  "ma200": 2564.5,
-  "ma60": 2568.2,
-  "rangePos60": 0.8,
-  "rel20": -2.7,
-  "rel60": 8.6,
-  "volumeRatio20": 1.08
+  "ma20": 2610.3,
+  "ma200": 2565.0,
+  "ma60": 2570.6,
+  "rangePos60": 1.0,
+  "rel20": 4.3,
+  "rel60": 9.3,
+  "volumeRatio20": 1.78
  },
  "reasons": [
   "新規大量保有 5.4%（野村アセットマネジメント株式会社）",
-  "60日レンジ上位20%",
-  "20日線上向き",
-  "52週高値まで5%"
+  "出来高 1.8倍で60日高値更新",
+  "60日レンジ上位0%",
+  "20日線上向き"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -340,7 +340,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-10T06:40:57+09:00"
+ "updatedAt": "2026-12-10T09:00:32+09:00"
 }
