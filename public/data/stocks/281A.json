@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T08:59:30+09:00",
+  "updatedAt": "2026-12-10T23:50:20+09:00",
   "company": {
     "securityCode": "281A",
     "ticker": "281A.T",
@@ -20,20 +20,22 @@
       "purpose": "証券業務に係る商品在庫として保有している。",
       "importantProposal": false,
       "priceChange": null,
-      "volumeRatio": null,
+      "volumeRatio": 4.8,
       "marketExcessReturn": null,
       "signalScore": 0,
       "signalReasons": [
+        "出来高2倍以上",
+        "出来高3倍以上",
         "保有割合減少",
         "大幅売却"
       ],
       "stockUnreacted": false,
       "metrics": {
-        "return1d": null,
+        "return1d": 15.91,
         "return5d": null,
         "return20d": null,
-        "returnCurrent": -2.27,
-        "volumeRatio": null,
+        "returnCurrent": 15.91,
+        "volumeRatio": 4.8,
         "marketExcessReturn": null
       }
     },
@@ -51,11 +53,12 @@
       "purpose": "証券業務に係る商品在庫として保有している。",
       "importantProposal": false,
       "priceChange": null,
-      "volumeRatio": 2.7,
+      "volumeRatio": 3.54,
       "marketExcessReturn": null,
       "signalScore": 0,
       "signalReasons": [
         "出来高2倍以上",
+        "出来高3倍以上",
         "保有割合減少",
         "大幅売却"
       ],
@@ -64,8 +67,8 @@
         "return1d": 10.0,
         "return5d": null,
         "return20d": null,
-        "returnCurrent": 7.5,
-        "volumeRatio": 2.7,
+        "returnCurrent": 27.5,
+        "volumeRatio": 3.54,
         "marketExcessReturn": null
       }
     },
@@ -83,11 +86,12 @@
       "purpose": "証券業務に係る商品在庫として保有している。",
       "importantProposal": false,
       "priceChange": null,
-      "volumeRatio": 2.35,
+      "volumeRatio": 3.2,
       "marketExcessReturn": null,
       "signalScore": 0,
       "signalReasons": [
         "出来高2倍以上",
+        "出来高3倍以上",
         "保有割合減少",
         "大幅売却"
       ],
@@ -96,8 +100,8 @@
         "return1d": -6.7,
         "return5d": null,
         "return20d": null,
-        "returnCurrent": 2.87,
-        "volumeRatio": 2.35,
+        "returnCurrent": 22.01,
+        "volumeRatio": 3.2,
         "marketExcessReturn": null
       }
     },
@@ -126,7 +130,7 @@
         "return1d": 2.06,
         "return5d": 1.83,
         "return20d": -8.26,
-        "returnCurrent": -1.38,
+        "returnCurrent": 16.97,
         "volumeRatio": 0.4,
         "marketExcessReturn": -0.39
       }
@@ -157,7 +161,7 @@
         "return1d": 2.39,
         "return5d": 8.11,
         "return20d": 5.49,
-        "returnCurrent": 2.63,
+        "returnCurrent": 21.72,
         "volumeRatio": 0.32,
         "marketExcessReturn": 5.99
       }
@@ -188,7 +192,7 @@
         "return1d": -2.8,
         "return5d": 10.98,
         "return20d": 2.34,
-        "returnCurrent": 0.47,
+        "returnCurrent": 19.16,
         "volumeRatio": 0.32,
         "marketExcessReturn": 8.95
       }
@@ -3334,6 +3338,16 @@
       "close": 430.0,
       "adj_close": 430.0,
       "volume": 5935100
+    },
+    {
+      "ticker": "281A.T",
+      "trade_date": "2026-12-10",
+      "open": 425.0,
+      "high": 510.0,
+      "low": 420.0,
+      "close": 510.0,
+      "adj_close": 510.0,
+      "volume": 6850500
     }
   ],
   "benchmark": [
@@ -7556,6 +7570,16 @@
       "close": 406.6000061035156,
       "adj_close": 406.6000061035156,
       "volume": 16476930
+    },
+    {
+      "ticker": "1306.T",
+      "trade_date": "2026-12-10",
+      "open": 410.70001220703125,
+      "high": 412.29998779296875,
+      "low": 406.79998779296875,
+      "close": 409.79998779296875,
+      "adj_close": 409.79998779296875,
+      "volume": 27750080
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"

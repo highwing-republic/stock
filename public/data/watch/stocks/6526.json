@@ -141,19 +141,23 @@
    "d5": -16.7,
    "eventId": "edinet:S100ZI84",
    "excess5": -14.9
+  },
+  {
+   "d1": 2.7,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZN0A",
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-08",
-  "buyBalance": 4819100,
-  "buyChangePct": -14.7,
-  "labels": [
-   "信用買残減少",
-   "信用倍率改善"
-  ],
-  "ratio": 4.66,
-  "sellBalance": 1034300,
-  "sellChangePct": -2.1
+  "asOf": "2026-12-09",
+  "buyBalance": 4820000,
+  "buyChangePct": -9.2,
+  "labels": [],
+  "ratio": 4.67,
+  "sellBalance": 1031100,
+  "sellChangePct": -4.2
  },
  "pastEpisodes": [
   {
@@ -166,26 +170,26 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "atrState": "通常",
-  "distFrom52wHigh": 0.46,
+  "distFrom52wHigh": 0.44,
   "labels": [
    "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 1703.4,
-  "ma200": 2064.6,
-  "ma60": 1857.9,
-  "rangePos60": 0.31,
-  "rel20": 3.8,
-  "rel60": -5.2,
-  "volumeRatio20": 0.8
+  "ma20": 1702.0,
+  "ma200": 2063.2,
+  "ma60": 1856.4,
+  "rangePos60": 0.36,
+  "rel20": -0.5,
+  "rel60": -2.0,
+  "volumeRatio20": 1.12
  },
  "reasons": [
   "0.1pt買い増し 10.2%→10.3%",
   "30日以内に2回買い増し",
   "20日線上向き",
-  "TOPIX連動ETF比 +3.8pt（20日）"
+  "信用買残 -9%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -349,7 +353,14 @@
    "kind": "SETUP",
    "label": "Price Setup改善",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-10",
+   "detail": "9.65% → 10.22%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZN0A"
   }
  ],
- "updatedAt": "2026-12-10T08:59:43+09:00"
+ "updatedAt": "2026-12-10T23:50:36+09:00"
 }

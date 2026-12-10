@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T08:59:30+09:00",
+  "updatedAt": "2026-12-10T23:50:20+09:00",
   "company": {
     "securityCode": "8219",
     "ticker": "8219.T",
@@ -19,21 +19,22 @@
       "holdingChange": null,
       "purpose": "純投資（投資一任契約に基づく顧客の資産運用および投資信託約款に基づく資産運用目的） / 純投資（投資信託等の資産運用目的） / 純投資（顧客および投資信託等の資産運用目的）",
       "importantProposal": false,
-      "priceChange": null,
-      "volumeRatio": 0.93,
-      "marketExcessReturn": null,
-      "signalScore": 30,
+      "priceChange": -0.89,
+      "volumeRatio": 0.95,
+      "marketExcessReturn": -0.38,
+      "signalScore": 40,
       "signalReasons": [
-        "新規大量保有"
+        "新規大量保有",
+        "株価未反応"
       ],
-      "stockUnreacted": false,
+      "stockUnreacted": true,
       "metrics": {
         "return1d": -0.26,
-        "return5d": null,
+        "return5d": -0.89,
         "return20d": null,
-        "returnCurrent": -0.51,
-        "volumeRatio": 0.93,
-        "marketExcessReturn": null
+        "returnCurrent": -0.89,
+        "volumeRatio": 0.95,
+        "marketExcessReturn": -0.38
       }
     }
   ],
@@ -4177,6 +4178,16 @@
       "close": 780.0,
       "adj_close": 780.0,
       "volume": 792400
+    },
+    {
+      "ticker": "8219.T",
+      "trade_date": "2026-12-10",
+      "open": 780.0,
+      "high": 787.0,
+      "low": 775.0,
+      "close": 777.0,
+      "adj_close": 777.0,
+      "volume": 989800
     }
   ],
   "benchmark": [
@@ -8399,6 +8410,16 @@
       "close": 406.6000061035156,
       "adj_close": 406.6000061035156,
       "volume": 16476930
+    },
+    {
+      "ticker": "1306.T",
+      "trade_date": "2026-12-10",
+      "open": 410.70001220703125,
+      "high": 412.29998779296875,
+      "low": 406.79998779296875,
+      "close": 409.79998779296875,
+      "adj_close": 409.79998779296875,
+      "volume": 27750080
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"

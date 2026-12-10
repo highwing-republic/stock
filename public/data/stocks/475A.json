@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T08:59:30+09:00",
+  "updatedAt": "2026-12-10T23:50:20+09:00",
   "company": {
     "securityCode": "475A",
     "ticker": "475A.T",
@@ -19,21 +19,22 @@
       "holdingChange": null,
       "purpose": "純投資",
       "importantProposal": false,
-      "priceChange": null,
-      "volumeRatio": 0.44,
-      "marketExcessReturn": null,
-      "signalScore": 30,
+      "priceChange": -3.78,
+      "volumeRatio": 0.48,
+      "marketExcessReturn": -3.27,
+      "signalScore": 40,
       "signalReasons": [
-        "新規大量保有"
+        "新規大量保有",
+        "株価未反応"
       ],
-      "stockUnreacted": false,
+      "stockUnreacted": true,
       "metrics": {
         "return1d": -1.33,
-        "return5d": null,
+        "return5d": -3.78,
         "return20d": null,
-        "returnCurrent": -0.67,
-        "volumeRatio": 0.44,
-        "marketExcessReturn": null
+        "returnCurrent": -3.78,
+        "volumeRatio": 0.48,
+        "marketExcessReturn": -3.27
       }
     }
   ],
@@ -2387,6 +2388,16 @@
       "close": 447.0,
       "adj_close": 447.0,
       "volume": 9300
+    },
+    {
+      "ticker": "475A.T",
+      "trade_date": "2026-12-10",
+      "open": 448.0,
+      "high": 448.0,
+      "low": 432.0,
+      "close": 433.0,
+      "adj_close": 433.0,
+      "volume": 10600
     }
   ],
   "benchmark": [
@@ -6609,6 +6620,16 @@
       "close": 406.6000061035156,
       "adj_close": 406.6000061035156,
       "volume": 16476930
+    },
+    {
+      "ticker": "1306.T",
+      "trade_date": "2026-12-10",
+      "open": 410.70001220703125,
+      "high": 412.29998779296875,
+      "low": 406.79998779296875,
+      "close": 409.79998779296875,
+      "adj_close": 409.79998779296875,
+      "volume": 27750080
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"

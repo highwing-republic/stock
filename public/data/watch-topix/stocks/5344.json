@@ -14,7 +14,7 @@
    "RECOVERY"
   ],
   "startedAt": "2026-11-30",
-  "status": "WATCH",
+  "status": "BROKEN",
   "statusHistory": [
    {
     "date": "2026-11-30",
@@ -27,6 +27,12 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
+   },
+   {
+    "date": "2026-12-10",
+    "from": "WATCH",
+    "reason_code": "BELOW_MA60",
+    "to": "BROKEN"
    }
   ],
   "watchStartedAt": "2026-12-09"
@@ -69,63 +75,63 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-08",
-  "buyBalance": 57400,
-  "buyChangePct": 2.3,
+  "asOf": "2026-12-09",
+  "buyBalance": 58600,
+  "buyChangePct": 6.5,
   "labels": [
    "信用倍率悪化"
   ],
-  "ratio": 5.08,
-  "sellBalance": 11300,
-  "sellChangePct": -39.2
+  "ratio": 5.43,
+  "sellBalance": 10800,
+  "sellChangePct": -39.3
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.0,
-  "currentPrice": 45070.0,
+  "benchReturn": 0.8,
+  "currentPrice": 46180.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 20,
+   "pendingDays": 19,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 5,
+   "pendingDays": 4,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 60,
+   "pendingDays": 59,
    "stockReturn": null
   },
-  "excessReturn": 0.0,
+  "excessReturn": 1.7,
   "initialDate": "2026-12-09",
   "initialPrice": 45070.0,
-  "stockReturn": 0.0
+  "stockReturn": 2.5
  },
  "priceSetup": {
-  "asOf": "2026-12-09",
-  "atrState": "高ボラ",
-  "distFrom52wHigh": 0.47,
+  "asOf": "2026-12-10",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.46,
   "labels": [
    "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 43405.5,
-  "ma200": 58894.4,
-  "ma60": 49578.1,
-  "rangePos60": 0.37,
-  "rel20": 2.0,
-  "rel60": -15.9,
-  "volumeRatio20": 0.48
+  "ma20": 43421.5,
+  "ma200": 58862.9,
+  "ma60": 49386.4,
+  "rangePos60": 0.41,
+  "rel20": 1.7,
+  "rel60": -17.2,
+  "volumeRatio20": 0.75
  },
  "reasons": [
   "新規大量保有 6.3%（ＶａｌｕｅＡｃｔ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ，　Ｌ．Ｐ．）",
   "20日線上向き",
-  "TOPIX連動ETF比 +2pt（20日）"
+  "TOPIX連動ETF比 +1.7pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -198,7 +204,14 @@
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-10",
+   "detail": "60日線を下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-10T09:00:32+09:00"
+ "updatedAt": "2026-12-10T23:51:31+09:00"
 }
