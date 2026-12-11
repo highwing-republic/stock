@@ -147,24 +147,26 @@
    "d20": null,
    "d5": -2.2,
    "eventId": "edinet:S100ZLI3",
-   "excess5": null
+   "excess5": -0.1
   },
   {
    "d1": -1.8,
    "d20": null,
-   "d5": 1.0,
+   "d5": null,
    "eventId": "edinet:S100ZMAY",
-   "excess5": 3.9
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-09",
-  "buyBalance": 1306900,
-  "buyChangePct": -1.2,
-  "labels": [],
-  "ratio": 104.55,
-  "sellBalance": 12500,
-  "sellChangePct": 0.0
+  "asOf": "2026-12-10",
+  "buyBalance": 1342100,
+  "buyChangePct": -0.4,
+  "labels": [
+   "信用倍率改善"
+  ],
+  "ratio": 88.88,
+  "sellBalance": 15100,
+  "sellChangePct": 12.7
  },
  "pastEpisodes": [
   {
@@ -184,22 +186,25 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-10",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.51,
-  "labels": [],
-  "ma20": 8458.5,
-  "ma200": 10937.5,
-  "ma60": 11443.4,
-  "rangePos60": 0.13,
-  "rel20": -14.1,
-  "rel60": -30.7,
-  "volumeRatio20": 0.47
+  "distFrom52wHigh": 0.49,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 8548.5,
+  "ma200": 10951.6,
+  "ma60": 11522.0,
+  "rangePos60": 0.16,
+  "rel20": -14.6,
+  "rel60": -30.4,
+  "volumeRatio20": 0.59
  },
  "reasons": [
   "1.8pt買い増し 11.9%→13.7%",
   "30日以内に2回買い増し",
-  "信用買残 -1%"
+  "20日線を回復",
+  "信用買残 -0%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -349,7 +354,14 @@
    "kind": "STATUS",
    "label": "CLOSED",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-10",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-11T11:27:20+09:00"
+ "updatedAt": "2026-12-12T00:41:49+09:00"
 }

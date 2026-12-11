@@ -10,7 +10,10 @@
   "id": "2492-2026-07-03",
   "overextended": true,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND",
+   "RECOVERY"
+  ],
   "startedAt": "2026-07-03",
   "status": "REACTED",
   "statusHistory": [
@@ -215,25 +218,22 @@
    "d20": null,
    "d5": 2.8,
    "eventId": "edinet:S100ZLI5",
-   "excess5": null
+   "excess5": 4.9
   }
  ],
  "margin": {
-  "asOf": "2026-12-09",
-  "buyBalance": 768200,
-  "buyChangePct": -14.7,
-  "labels": [
-   "信用買残減少",
-   "信用倍率改善"
-  ],
-  "ratio": 1.64,
-  "sellBalance": 469700,
-  "sellChangePct": -1.7
+  "asOf": "2026-12-10",
+  "buyBalance": 779000,
+  "buyChangePct": -2.8,
+  "labels": [],
+  "ratio": 1.66,
+  "sellBalance": 469500,
+  "sellChangePct": -2.2
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -5.7,
-  "currentPrice": 706.0,
+  "benchReturn": -3.2,
+  "currentPrice": 769.0,
   "d20": {
    "benchReturn": -2.8,
    "excessReturn": 11.8,
@@ -252,33 +252,43 @@
    "pendingDays": 0,
    "stockReturn": 54.1
   },
-  "excessReturn": 53.1,
+  "excessReturn": 63.7,
   "initialDate": "2026-07-03",
   "initialPrice": 479.0,
-  "stockReturn": 47.4
+  "stockReturn": 60.5
  },
  "priceSetup": {
-  "asOf": "2026-12-11",
-  "atrState": "高ボラ",
-  "distFrom52wHigh": 0.16,
+  "asOf": "2026-12-10",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.09,
   "labels": [
-   "20日線が上向き"
+   "20日線の上",
+   "20日線が上向き",
+   "60日線の上"
   ],
-  "ma20": 748.8,
-  "ma200": 545.2,
-  "ma60": 742.5,
-  "rangePos60": 0.24,
-  "rel20": -2.1,
-  "rel60": 4.1,
-  "volumeRatio20": 0.6
+  "ma20": 750.9,
+  "ma200": 543.7,
+  "ma60": 742.6,
+  "rangePos60": 0.58,
+  "rel20": 5.5,
+  "rel60": 12.5,
+  "volumeRatio20": 0.4
  },
  "reasons": [
   "1.1pt買い増し 23.6%→24.7%",
   "30日以内に2回買い増し",
-  "信用買残 -15%"
+  "20日線上向き",
+  "TOPIX連動ETF比 +5.5pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
+  {
+   "date": "2026-07-21",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
   {
    "date": "2026-07-21",
    "detail": "TOPIX連動ETFとの差が大きくなった",
@@ -691,14 +701,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-11",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-11T11:27:20+09:00"
+ "updatedAt": "2026-12-12T00:41:49+09:00"
 }

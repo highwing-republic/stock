@@ -10,7 +10,9 @@
   "id": "8630-2026-12-04",
   "overextended": false,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND"
+  ],
   "startedAt": "2026-12-04",
   "status": "WATCH",
   "statusHistory": [
@@ -35,22 +37,22 @@
    "d20": null,
    "d5": 0.5,
    "eventId": "edinet:S100ZLE2",
-   "excess5": null
+   "excess5": 2.6
   }
  ],
  "margin": {
-  "asOf": "2026-12-09",
-  "buyBalance": 272100,
-  "buyChangePct": -4.7,
+  "asOf": "2026-12-10",
+  "buyBalance": 271700,
+  "buyChangePct": -3.9,
   "labels": [],
-  "ratio": 5.88,
-  "sellBalance": 46300,
-  "sellChangePct": -0.4
+  "ratio": 5.76,
+  "sellBalance": 47200,
+  "sellChangePct": -3.1
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -2.9,
-  "currentPrice": 7162.0,
+  "benchReturn": -0.3,
+  "currentPrice": 7275.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
@@ -69,33 +71,34 @@
    "pendingDays": 56,
    "stockReturn": null
   },
-  "excessReturn": 0.1,
+  "excessReturn": -0.9,
   "initialDate": "2026-12-04",
   "initialPrice": 7367.0,
-  "stockReturn": -2.8
+  "stockReturn": -1.2
  },
  "priceSetup": {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-10",
   "atrState": "通常",
-  "distFrom52wHigh": 0.03,
+  "distFrom52wHigh": 0.02,
   "labels": [
-   "60日レンジ上位27%",
+   "20日線の上",
+   "60日レンジ上位15%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 7201.9,
-  "ma200": 6414.9,
-  "ma60": 6974.6,
-  "rangePos60": 0.73,
-  "rel20": 3.0,
-  "rel60": 14.5,
-  "volumeRatio20": 0.37
+  "ma20": 7203.8,
+  "ma200": 6408.0,
+  "ma60": 6964.4,
+  "rangePos60": 0.85,
+  "rel20": 2.6,
+  "rel60": 15.0,
+  "volumeRatio20": 0.6
  },
  "reasons": [
   "1.2pt買い増し 7.4%→8.6%",
-  "60日レンジ上位27%",
-  "TOPIX連動ETF比 +3pt（20日）",
-  "52週高値まで3%"
+  "60日レンジ上位15%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +2.6pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -112,14 +115,7 @@
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-11",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-11T11:26:28+09:00"
+ "updatedAt": "2026-12-12T00:40:44+09:00"
 }

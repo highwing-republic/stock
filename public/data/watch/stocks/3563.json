@@ -64,16 +64,16 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-09",
-  "buyBalance": 1090800,
-  "buyChangePct": 112.6,
+  "asOf": "2026-12-10",
+  "buyBalance": 845200,
+  "buyChangePct": -29.7,
   "labels": [
-   "信用買残急増",
-   "信用倍率悪化"
+   "信用買残減少",
+   "信用倍率改善"
   ],
-  "ratio": 5.36,
-  "sellBalance": 203500,
-  "sellChangePct": -26.6
+  "ratio": 3.61,
+  "sellBalance": 233900,
+  "sellChangePct": -2.8
  },
  "pastEpisodes": [],
  "performance": {
@@ -103,20 +103,25 @@
   "stockReturn": -8.4
  },
  "priceSetup": {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-10",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.19,
-  "labels": [],
-  "ma20": 5935.3,
-  "ma200": 5241.2,
-  "ma60": 5597.7,
-  "rangePos60": 0.31,
-  "rel20": -6.3,
-  "rel60": 3.2,
-  "volumeRatio20": 1.42
+  "distFrom52wHigh": 0.09,
+  "labels": [
+   "60日線の上"
+  ],
+  "ma20": 5963.7,
+  "ma200": 5238.5,
+  "ma60": 5599.4,
+  "rangePos60": 0.67,
+  "rel20": 2.2,
+  "rel60": 9.1,
+  "volumeRatio20": 1.46
  },
  "reasons": [
-  "新規大量保有 5%（ゴールドマン・サックス証券株式会社）"
+  "新規大量保有 5%（ゴールドマン・サックス証券株式会社）",
+  "TOPIX連動ETF比 +2.2pt（20日）",
+  "52週高値まで9%",
+  "信用買残 -30%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -196,7 +201,21 @@
    "kind": "STATUS",
    "label": "CLOSED",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-10",
+   "detail": "60日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-10",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-11T11:26:28+09:00"
+ "updatedAt": "2026-12-12T00:40:44+09:00"
 }

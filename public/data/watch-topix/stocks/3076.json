@@ -10,7 +10,9 @@
   "id": "3076-2026-10-05",
   "overextended": false,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND"
+  ],
   "startedAt": "2026-10-05",
   "status": "REACTED",
   "statusHistory": [
@@ -64,20 +66,20 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-09",
-  "buyBalance": 78100,
+  "asOf": "2026-12-10",
+  "buyBalance": 77900,
   "buyChangePct": 3.9,
   "labels": [
    "信用倍率悪化"
   ],
-  "ratio": 9.3,
-  "sellBalance": 8400,
-  "sellChangePct": -39.6
+  "ratio": 9.86,
+  "sellBalance": 7900,
+  "sellChangePct": -46.6
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -9.3,
-  "currentPrice": 3255.0,
+  "benchReturn": -6.9,
+  "currentPrice": 3265.0,
   "d20": {
    "benchReturn": -5.6,
    "excessReturn": 7.8,
@@ -96,31 +98,33 @@
    "pendingDays": 16,
    "stockReturn": null
   },
-  "excessReturn": 17.3,
+  "excessReturn": 15.2,
   "initialDate": "2026-10-06",
   "initialPrice": 3015.0,
-  "stockReturn": 8.0
+  "stockReturn": 8.3
  },
  "priceSetup": {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-10",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.06,
+  "distFrom52wHigh": 0.05,
   "labels": [
+   "20日線の上",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 3256.8,
-  "ma200": 2863.1,
-  "ma60": 3105.7,
-  "rangePos60": 0.63,
-  "rel20": 8.8,
-  "rel60": 14.4,
-  "volumeRatio20": 0.29
+  "ma20": 3248.5,
+  "ma200": 2860.3,
+  "ma60": 3101.1,
+  "rangePos60": 0.65,
+  "rel20": 8.0,
+  "rel60": 13.1,
+  "volumeRatio20": 0.69
  },
  "reasons": [
   "新規大量保有 5%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
-  "TOPIX連動ETF比 +8.8pt（20日）",
-  "52週高値まで6%"
+  "20日線上向き",
+  "TOPIX連動ETF比 +8pt（20日）",
+  "52週高値まで5%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -312,14 +316,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-11",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-11T11:27:20+09:00"
+ "updatedAt": "2026-12-12T00:41:49+09:00"
 }

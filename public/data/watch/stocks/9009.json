@@ -10,9 +10,11 @@
   "id": "9009-2026-12-07",
   "overextended": false,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND"
+  ],
   "startedAt": "2026-12-07",
-  "status": "BROKEN",
+  "status": "STRENGTHENING",
   "statusHistory": [
    {
     "date": "2026-12-07",
@@ -27,10 +29,10 @@
     "to": "WATCH"
    },
    {
-    "date": "2026-12-11",
+    "date": "2026-12-10",
     "from": "WATCH",
-    "reason_code": "BELOW_MA20",
-    "to": "BROKEN"
+    "reason_code": "SETUP_IMPROVED",
+    "to": "STRENGTHENING"
    }
   ],
   "watchStartedAt": "2026-12-07"
@@ -39,26 +41,27 @@
   {
    "d1": -0.1,
    "d20": null,
-   "d5": -3.2,
+   "d5": null,
    "eventId": "edinet:S100ZMB4",
-   "excess5": -0.3
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-09",
-  "buyBalance": 328000,
-  "buyChangePct": 15.4,
+  "asOf": "2026-12-10",
+  "buyBalance": 339400,
+  "buyChangePct": 20.9,
   "labels": [
+   "信用買残急増",
    "信用倍率悪化"
   ],
-  "ratio": 2.33,
-  "sellBalance": 140600,
-  "sellChangePct": -7.1
+  "ratio": 2.34,
+  "sellBalance": 145300,
+  "sellChangePct": -4.9
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -2.4,
-  "currentPrice": 1565.5,
+  "benchReturn": 0.1,
+  "currentPrice": 1582.5,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
@@ -77,33 +80,34 @@
    "pendingDays": 57,
    "stockReturn": null
   },
-  "excessReturn": -0.7,
+  "excessReturn": -2.1,
   "initialDate": "2026-12-07",
   "initialPrice": 1615.0,
-  "stockReturn": -3.1
+  "stockReturn": -2.0
  },
  "priceSetup": {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-10",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.05,
+  "distFrom52wHigh": 0.04,
   "labels": [
-   "60日レンジ上位21%",
+   "20日線の上",
+   "60日レンジ上位17%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1565.8,
-  "ma200": 1272.8,
-  "ma60": 1439.5,
-  "rangePos60": 0.79,
-  "rel20": 6.8,
-  "rel60": 18.4,
-  "volumeRatio20": 0.43
+  "ma20": 1563.3,
+  "ma200": 1271.3,
+  "ma60": 1436.4,
+  "rangePos60": 0.83,
+  "rel20": 7.7,
+  "rel60": 17.0,
+  "volumeRatio20": 1.1
  },
  "reasons": [
   "新規大量保有 5.2%（株式会社みずほ銀行）",
-  "60日レンジ上位21%",
-  "TOPIX連動ETF比 +6.8pt（20日）",
-  "52週高値まで5%"
+  "60日レンジ上位17%",
+  "20日線を回復",
+  "TOPIX連動ETF比 +7.7pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -129,19 +133,26 @@
    "sourceUrl": null
   },
   {
-   "date": "2026-12-11",
-   "detail": "TREND → なし",
+   "date": "2026-12-10",
+   "detail": "なし → TREND",
    "kind": "SETUP",
-   "label": "Price Setup解消",
+   "label": "Price Setup改善",
    "sourceUrl": null
   },
   {
-   "date": "2026-12-11",
-   "detail": "20日線を連続で下回った",
+   "date": "2026-12-10",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-10",
+   "detail": "Price Setupが改善",
    "kind": "STATUS",
-   "label": "BROKEN",
+   "label": "STRENGTHENING",
    "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-11T11:26:28+09:00"
+ "updatedAt": "2026-12-12T00:40:44+09:00"
 }

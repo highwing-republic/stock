@@ -9,8 +9,9 @@
   "closedAt": null,
   "id": "6532-2026-06-18",
   "overextended": true,
-  "setupType": "TREND",
+  "setupType": "BREAKOUT",
   "setups": [
+   "BREAKOUT",
    "TREND",
    "RECOVERY"
   ],
@@ -138,21 +139,21 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-09",
-  "buyBalance": 314800,
-  "buyChangePct": 24.5,
+  "asOf": "2026-12-10",
+  "buyBalance": 403100,
+  "buyChangePct": 51.5,
   "labels": [
    "信用買残急増",
    "信用倍率悪化"
   ],
-  "ratio": 0.81,
-  "sellBalance": 387500,
-  "sellChangePct": -26.0
+  "ratio": 1.07,
+  "sellBalance": 377500,
+  "sellChangePct": -28.4
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -4.4,
-  "currentPrice": 14650.0,
+  "benchReturn": -1.9,
+  "currentPrice": 15525.0,
   "d20": {
    "benchReturn": -1.2,
    "excessReturn": 17.8,
@@ -171,37 +172,44 @@
    "pendingDays": 0,
    "stockReturn": 23.3
   },
-  "excessReturn": 139.3,
+  "excessReturn": 150.8,
   "initialDate": "2026-07-01",
   "initialPrice": 6236.7,
-  "stockReturn": 134.9
+  "stockReturn": 148.9
  },
  "priceSetup": {
-  "asOf": "2026-12-11",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.07,
+  "asOf": "2026-12-10",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.01,
   "labels": [
    "20日線の上",
-   "60日レンジ上位13%",
+   "60日レンジ上位2%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 13871.8,
-  "ma200": 7387.0,
-  "ma60": 11078.1,
-  "rangePos60": 0.87,
-  "rel20": 29.1,
-  "rel60": 103.8,
-  "volumeRatio20": 0.91
+  "ma20": 13722.2,
+  "ma200": 7335.2,
+  "ma60": 10956.9,
+  "rangePos60": 0.98,
+  "rel20": 30.7,
+  "rel60": 117.9,
+  "volumeRatio20": 1.45
  },
  "reasons": [
   "0.8pt買い増し 7.4%→8.2%",
   "30日以内に2回買い増し",
-  "60日レンジ上位13%",
+  "60日レンジ上位2%",
   "20日線上向き"
  ],
  "schemaVersion": 1,
  "timeline": [
+  {
+   "date": "2026-06-18",
+   "detail": "7.43% → 8.48%（ＦＭＲ　ＬＬＣ）",
+   "kind": "EVENT",
+   "label": "訂正報告",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YCCZ"
+  },
   {
    "date": "2026-06-18",
    "detail": "8.48% → 5.91%（ＦＭＲ　ＬＬＣ）",
@@ -614,14 +622,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-11",
-   "detail": "BREAKOUT → TREND",
-   "kind": "SETUP",
-   "label": "Price Setup変化",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-11T11:27:20+09:00"
+ "updatedAt": "2026-12-12T00:41:49+09:00"
 }

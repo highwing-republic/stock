@@ -10,9 +10,11 @@
   "id": "6703-2026-12-07",
   "overextended": false,
   "setupType": "RECOVERY",
-  "setups": [],
+  "setups": [
+   "RECOVERY"
+  ],
   "startedAt": "2026-12-07",
-  "status": "BROKEN",
+  "status": "WATCH",
   "statusHistory": [
    {
     "date": "2026-12-07",
@@ -25,12 +27,6 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
-   },
-   {
-    "date": "2026-12-11",
-    "from": "WATCH",
-    "reason_code": "BELOW_MA60",
-    "to": "BROKEN"
    }
   ],
   "watchStartedAt": "2026-12-09"
@@ -55,24 +51,24 @@
    "d20": null,
    "d5": 0.9,
    "eventId": "edinet:S100ZL96",
-   "excess5": null
+   "excess5": 3.0
   },
   {
    "d1": 0.5,
    "d20": null,
-   "d5": -2.7,
+   "d5": null,
    "eventId": "edinet:S100ZM7E",
-   "excess5": 0.2
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-09",
-  "buyBalance": 842200,
-  "buyChangePct": -1.8,
+  "asOf": "2026-12-10",
+  "buyBalance": 835400,
+  "buyChangePct": -2.1,
   "labels": [],
-  "ratio": 17.62,
-  "sellBalance": 47800,
-  "sellChangePct": 0.4
+  "ratio": 17.74,
+  "sellBalance": 47100,
+  "sellChangePct": -7.5
  },
  "pastEpisodes": [
   {
@@ -84,8 +80,8 @@
   }
  ],
  "performance": {
-  "benchReturn": -1.8,
-  "currentPrice": 2361.0,
+  "benchReturn": 0.8,
+  "currentPrice": 2474.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
@@ -104,28 +100,30 @@
    "pendingDays": 59,
    "stockReturn": null
   },
-  "excessReturn": -0.8,
+  "excessReturn": 1.2,
   "initialDate": "2026-12-09",
   "initialPrice": 2425.0,
-  "stockReturn": -2.6
+  "stockReturn": 2.0
  },
  "priceSetup": {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-10",
   "atrState": "通常",
-  "distFrom52wHigh": 0.41,
+  "distFrom52wHigh": 0.38,
   "labels": [
-   "20日線の上"
+   "20日線の上",
+   "20日線が上向き"
   ],
-  "ma20": 2356.4,
-  "ma200": 2901.6,
-  "ma60": 2507.6,
-  "rangePos60": 0.33,
-  "rel20": -4.5,
-  "rel60": -4.4,
-  "volumeRatio20": 0.52
+  "ma20": 2366.7,
+  "ma200": 2903.4,
+  "ma60": 2511.8,
+  "rangePos60": 0.46,
+  "rel20": -2.9,
+  "rel60": -5.2,
+  "volumeRatio20": 1.16
  },
  "reasons": [
   "新規大量保有 5.6%（野村證券株式会社）",
+  "20日線上向き",
   "信用買残 -2%"
  ],
  "schemaVersion": 1,
@@ -171,21 +169,7 @@
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-11",
-   "detail": "RECOVERY → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-11",
-   "detail": "60日線を下回った",
-   "kind": "STATUS",
-   "label": "BROKEN",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-11T11:27:20+09:00"
+ "updatedAt": "2026-12-12T00:41:49+09:00"
 }

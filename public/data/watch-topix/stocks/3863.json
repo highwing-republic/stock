@@ -56,31 +56,24 @@
    "d5": -2.5,
    "eventId": "edinet:S100Z969",
    "excess5": -2.7
-  },
-  {
-   "d1": -0.9,
-   "d20": null,
-   "d5": null,
-   "eventId": "edinet:S100ZMPK",
-   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-09",
-  "buyBalance": 244900,
-  "buyChangePct": -34.3,
+  "asOf": "2026-12-10",
+  "buyBalance": 244500,
+  "buyChangePct": -11.8,
   "labels": [
    "信用買残減少",
    "信用倍率改善"
   ],
-  "ratio": 1.46,
-  "sellBalance": 168000,
-  "sellChangePct": -3.7
+  "ratio": 1.43,
+  "sellBalance": 170800,
+  "sellChangePct": 5.0
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -5.7,
-  "currentPrice": 1214.0,
+  "benchReturn": -3.3,
+  "currentPrice": 1225.0,
   "d20": {
    "benchReturn": -0.6,
    "excessReturn": -2.1,
@@ -99,28 +92,31 @@
    "pendingDays": 0,
    "stockReturn": -3.1
   },
-  "excessReturn": -3.3,
+  "excessReturn": -4.9,
   "initialDate": "2026-07-07",
   "initialPrice": 1334.0,
-  "stockReturn": -9.0
+  "stockReturn": -8.2
  },
  "priceSetup": {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-10",
   "atrState": "低ボラ",
   "distFrom52wHigh": 0.24,
-  "labels": [],
-  "ma20": 1222.9,
-  "ma200": 1304.6,
-  "ma60": 1261.0,
-  "rangePos60": 0.28,
-  "rel20": 2.5,
-  "rel60": -1.5,
-  "volumeRatio20": 0.39
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 1223.5,
+  "ma200": 1304.4,
+  "ma60": 1262.5,
+  "rangePos60": 0.34,
+  "rel20": 1.7,
+  "rel60": -2.7,
+  "volumeRatio20": 0.73
  },
  "reasons": [
-  "1pt買い増し 10.9%→11.9%",
-  "TOPIX連動ETF比 +2.5pt（20日）",
-  "信用買残 -34%"
+  "1.1pt買い増し 9.8%→10.9%",
+  "20日線を回復",
+  "TOPIX連動ETF比 +1.7pt（20日）",
+  "信用買残 -12%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -319,7 +315,14 @@
    "kind": "EVENT",
    "label": "大幅な買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMPK"
+  },
+  {
+   "date": "2026-12-10",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-11T11:27:20+09:00"
+ "updatedAt": "2026-12-12T00:41:49+09:00"
 }

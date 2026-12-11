@@ -87,20 +87,18 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-09",
-  "buyBalance": 1182700,
-  "buyChangePct": -1.5,
-  "labels": [
-   "信用倍率改善"
-  ],
-  "ratio": 10.36,
-  "sellBalance": 114200,
-  "sellChangePct": 13.9
+  "asOf": "2026-12-10",
+  "buyBalance": 1117800,
+  "buyChangePct": -5.8,
+  "labels": [],
+  "ratio": 10.09,
+  "sellBalance": 110800,
+  "sellChangePct": -2.0
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -6.2,
-  "currentPrice": 544.8,
+  "benchReturn": -3.7,
+  "currentPrice": 570.6,
   "d20": {
    "benchReturn": 2.9,
    "excessReturn": 8.8,
@@ -119,27 +117,30 @@
    "pendingDays": 0,
    "stockReturn": 8.0
   },
-  "excessReturn": -4.5,
+  "excessReturn": -2.8,
   "initialDate": "2026-07-15",
   "initialPrice": 610.3,
-  "stockReturn": -10.7
+  "stockReturn": -6.5
  },
  "priceSetup": {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-10",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.24,
-  "labels": [],
-  "ma20": 551.9,
-  "ma200": 587.4,
-  "ma60": 612.2,
-  "rangePos60": 0.21,
-  "rel20": -1.1,
-  "rel60": -0.9,
-  "volumeRatio20": 0.41
+  "distFrom52wHigh": 0.2,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 553.2,
+  "ma200": 587.6,
+  "ma60": 612.8,
+  "rangePos60": 0.35,
+  "rel20": 0.4,
+  "rel60": 3.4,
+  "volumeRatio20": 0.69
  },
  "reasons": [
   "新規大量保有 5.1%（野村證券株式会社）",
-  "信用買残 -2%"
+  "TOPIX連動ETF比 +0.4pt（20日）",
+  "信用買残 -6%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -485,7 +486,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-10",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-11T11:27:20+09:00"
+ "updatedAt": "2026-12-12T00:41:49+09:00"
 }

@@ -6,7 +6,7 @@
  },
  "episode": {
   "closeReason": "NO_SETUP",
-  "closedAt": "2026-12-11",
+  "closedAt": "2026-12-10",
   "id": "215A-2026-11-11",
   "overextended": false,
   "setupType": null,
@@ -21,7 +21,7 @@
     "to": "CANDIDATE"
    },
    {
-    "date": "2026-12-11",
+    "date": "2026-12-10",
     "from": "CANDIDATE",
     "reason_code": "NO_SETUP",
     "to": "CLOSED"
@@ -116,38 +116,39 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-09",
-  "buyBalance": 4051000,
-  "buyChangePct": -2.0,
-  "labels": [],
-  "ratio": 20.4,
-  "sellBalance": 198600,
-  "sellChangePct": 0.9
+  "asOf": "2026-12-10",
+  "buyBalance": 4097700,
+  "buyChangePct": -0.5,
+  "labels": [
+   "信用倍率改善",
+   "売残増加"
+  ],
+  "ratio": 15.85,
+  "sellBalance": 258500,
+  "sellChangePct": 30.8
  },
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-10",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.12,
+  "distFrom52wHigh": 0.28,
   "labels": [
-   "20日線の上",
-   "60日レンジ上位0%",
-   "60日線の上"
+   "20日線の上"
   ],
-  "ma20": 1323.8,
-  "ma200": 1370.0,
-  "ma60": 1386.7,
-  "rangePos60": 1.0,
-  "rel20": 17.7,
-  "rel60": 8.8,
-  "volumeRatio20": 3.73
+  "ma20": 1313.8,
+  "ma200": 1367.7,
+  "ma60": 1385.8,
+  "rangePos60": 0.29,
+  "rel20": -9.5,
+  "rel60": -11.7,
+  "volumeRatio20": 2.04
  },
  "reasons": [
   "0.2pt買い増し 6.3%→6.5%",
   "30日以内に2回買い増し",
-  "出来高 3.7倍で60日高値更新",
-  "60日レンジ上位0%"
+  "20日線を回復",
+  "信用買残 -0%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -236,33 +237,19 @@
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL1L"
   },
   {
-   "date": "2026-12-11",
-   "detail": "60日線を回復",
+   "date": "2026-12-10",
+   "detail": "20日線を回復",
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
   },
   {
-   "date": "2026-12-11",
-   "detail": "60日高値を更新",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-11",
-   "detail": "TOPIX連動ETFを上回りに転換",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-11",
+   "date": "2026-12-10",
    "detail": "期限内にPrice Setupが成立しなかった",
    "kind": "STATUS",
    "label": "CLOSED",
    "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-11T11:27:20+09:00"
+ "updatedAt": "2026-12-12T00:41:49+09:00"
 }

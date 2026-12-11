@@ -69,25 +69,25 @@
    "d20": null,
    "d5": -10.8,
    "eventId": "edinet:S100ZLIV",
-   "excess5": null
+   "excess5": -8.7
   }
  ],
  "margin": {
-  "asOf": "2026-12-09",
-  "buyBalance": 3030100,
-  "buyChangePct": 3.3,
+  "asOf": "2026-12-10",
+  "buyBalance": 2986500,
+  "buyChangePct": 8.0,
   "labels": [
    "信用倍率改善",
    "売残増加"
   ],
-  "ratio": 4.87,
-  "sellBalance": 622400,
-  "sellChangePct": 57.3
+  "ratio": 4.74,
+  "sellBalance": 629700,
+  "sellChangePct": 42.3
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -6.7,
-  "currentPrice": 2346.0,
+  "benchReturn": -4.3,
+  "currentPrice": 2450.0,
   "d20": {
    "benchReturn": -1.8,
    "excessReturn": -2.9,
@@ -106,26 +106,29 @@
    "pendingDays": 10,
    "stockReturn": null
   },
-  "excessReturn": -17.3,
+  "excessReturn": -16.4,
   "initialDate": "2026-09-28",
   "initialPrice": 3088.0,
-  "stockReturn": -24.0
+  "stockReturn": -20.7
  },
  "priceSetup": {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-10",
   "atrState": "通常",
-  "distFrom52wHigh": 0.64,
-  "labels": [],
-  "ma20": 2411.7,
-  "ma200": 3703.5,
-  "ma60": 2797.2,
-  "rangePos60": 0.23,
-  "rel20": -6.0,
-  "rel60": -15.1,
-  "volumeRatio20": 0.34
+  "distFrom52wHigh": 0.63,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 2424.0,
+  "ma200": 3712.3,
+  "ma60": 2807.2,
+  "rangePos60": 0.29,
+  "rel20": -11.6,
+  "rel60": -17.0,
+  "volumeRatio20": 0.67
  },
  "reasons": [
-  "新規大量保有 5.2%（野村證券株式会社）"
+  "新規大量保有 5.2%（野村證券株式会社）",
+  "20日線を回復"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -254,7 +257,14 @@
    "kind": "EVENT",
    "label": "新規大量保有",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLIV"
+  },
+  {
+   "date": "2026-12-10",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-11T11:26:28+09:00"
+ "updatedAt": "2026-12-12T00:40:44+09:00"
 }

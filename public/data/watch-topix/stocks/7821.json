@@ -92,18 +92,20 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-09",
-  "buyBalance": 25500,
-  "buyChangePct": 0.0,
-  "labels": [],
-  "ratio": 0.51,
-  "sellBalance": 50000,
-  "sellChangePct": -6.0
+  "asOf": "2026-12-10",
+  "buyBalance": 23600,
+  "buyChangePct": -10.3,
+  "labels": [
+   "信用買残減少"
+  ],
+  "ratio": 0.48,
+  "sellBalance": 48700,
+  "sellChangePct": -6.2
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -5.7,
-  "currentPrice": 1957.0,
+  "benchReturn": -3.2,
+  "currentPrice": 1985.0,
   "d20": {
    "benchReturn": -2.8,
    "excessReturn": 7.9,
@@ -122,29 +124,31 @@
    "pendingDays": 0,
    "stockReturn": 5.1
   },
-  "excessReturn": 11.8,
+  "excessReturn": 10.8,
   "initialDate": "2026-07-03",
   "initialPrice": 1845.0,
-  "stockReturn": 6.1
+  "stockReturn": 7.6
  },
  "priceSetup": {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-10",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.17,
+  "distFrom52wHigh": 0.16,
   "labels": [
    "20日線の上"
   ],
-  "ma20": 1937.5,
-  "ma200": 1937.0,
-  "ma60": 2007.2,
-  "rangePos60": 0.25,
-  "rel20": -11.4,
-  "rel60": 6.2,
-  "volumeRatio20": 0.44
+  "ma20": 1954.7,
+  "ma200": 1937.1,
+  "ma60": 2006.8,
+  "rangePos60": 0.3,
+  "rel20": -12.4,
+  "rel60": 5.4,
+  "volumeRatio20": 1.07
  },
  "reasons": [
   "5.5pt買い増し 21.9%→27.4%",
-  "30日以内に2回買い増し"
+  "30日以内に2回買い増し",
+  "20日線を回復",
+  "信用買残 -10%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -462,7 +466,14 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-10",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-11T11:27:20+09:00"
+ "updatedAt": "2026-12-12T00:41:49+09:00"
 }

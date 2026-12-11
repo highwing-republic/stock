@@ -24,13 +24,13 @@
     "to": "CANDIDATE"
    },
    {
-    "date": "2026-12-11",
+    "date": "2026-12-10",
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
    }
   ],
-  "watchStartedAt": "2026-12-11"
+  "watchStartedAt": "2026-12-10"
  },
  "eventReactions": [
   {
@@ -56,13 +56,15 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-09",
-  "buyBalance": 41500,
-  "buyChangePct": 3.8,
-  "labels": [],
-  "ratio": 0.56,
-  "sellBalance": 74100,
-  "sellChangePct": -9.3
+  "asOf": "2026-12-10",
+  "buyBalance": 43700,
+  "buyChangePct": 14.1,
+  "labels": [
+   "信用倍率悪化"
+  ],
+  "ratio": 0.59,
+  "sellBalance": 74600,
+  "sellChangePct": -9.7
  },
  "pastEpisodes": [
   {
@@ -75,7 +77,7 @@
  ],
  "performance": {
   "benchReturn": 0.0,
-  "currentPrice": 2843.0,
+  "currentPrice": 2873.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
@@ -95,33 +97,33 @@
    "stockReturn": null
   },
   "excessReturn": 0.0,
-  "initialDate": "2026-12-11",
-  "initialPrice": 2843.0,
+  "initialDate": "2026-12-10",
+  "initialPrice": 2873.0,
   "stockReturn": 0.0
  },
  "priceSetup": {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-10",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.03,
+  "distFrom52wHigh": 0.02,
   "labels": [
    "20日線の上",
-   "60日レンジ上位22%",
+   "60日レンジ上位14%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2820.1,
-  "ma200": 2524.7,
-  "ma60": 2709.0,
-  "rangePos60": 0.78,
-  "rel20": 5.5,
-  "rel60": 12.6,
-  "volumeRatio20": 0.42
+  "ma20": 2817.3,
+  "ma200": 2521.4,
+  "ma60": 2705.8,
+  "rangePos60": 0.86,
+  "rel20": 4.6,
+  "rel60": 14.3,
+  "volumeRatio20": 1.31
  },
  "reasons": [
   "1pt買い増し 6%→7%",
-  "60日レンジ上位22%",
-  "20日線上向き",
-  "TOPIX連動ETF比 +5.5pt（20日）"
+  "60日レンジ上位14%",
+  "20日線を回復",
+  "TOPIX連動ETF比 +4.6pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -154,12 +156,33 @@
    "sourceUrl": null
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-10",
+   "detail": "なし → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-10",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-10",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-10",
    "detail": "Price Setupが成立",
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-11T11:27:20+09:00"
+ "updatedAt": "2026-12-12T00:41:49+09:00"
 }

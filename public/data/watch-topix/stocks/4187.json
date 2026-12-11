@@ -10,7 +10,9 @@
   "id": "4187-2026-11-16",
   "overextended": true,
   "setupType": "RECOVERY",
-  "setups": [],
+  "setups": [
+   "RECOVERY"
+  ],
   "startedAt": "2026-11-16",
   "status": "WATCH",
   "statusHistory": [
@@ -46,18 +48,18 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-09",
-  "buyBalance": 410800,
-  "buyChangePct": -4.5,
+  "asOf": "2026-12-10",
+  "buyBalance": 410300,
+  "buyChangePct": -3.8,
   "labels": [],
-  "ratio": 13.79,
-  "sellBalance": 29800,
-  "sellChangePct": -15.1
+  "ratio": 14.76,
+  "sellBalance": 27800,
+  "sellChangePct": -15.8
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -0.5,
-  "currentPrice": 4585.0,
+  "benchReturn": 2.1,
+  "currentPrice": 4825.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
@@ -76,31 +78,34 @@
    "pendingDays": 51,
    "stockReturn": null
   },
-  "excessReturn": -5.3,
+  "excessReturn": -2.9,
   "initialDate": "2026-11-27",
   "initialPrice": 4865.0,
-  "stockReturn": -5.8
+  "stockReturn": -0.8
  },
  "priceSetup": {
-  "asOf": "2026-12-11",
-  "atrState": "高ボラ",
-  "distFrom52wHigh": 0.25,
+  "asOf": "2026-12-10",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.21,
   "labels": [
+   "20日線の上",
+   "60日レンジ上位26%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 4624.9,
-  "ma200": 4635.9,
-  "ma60": 4449.5,
-  "rangePos60": 0.61,
-  "rel20": 10.6,
-  "rel60": 17.2,
-  "volumeRatio20": 0.27
+  "ma20": 4609.8,
+  "ma200": 4634.3,
+  "ma60": 4441.3,
+  "rangePos60": 0.74,
+  "rel20": 13.7,
+  "rel60": 18.2,
+  "volumeRatio20": 0.36
  },
  "reasons": [
   "1.3pt買い増し 5.1%→6.4%",
-  "TOPIX連動ETF比 +10.6pt（20日）",
-  "信用買残 -4%"
+  "60日レンジ上位26%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +13.7pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -166,14 +171,7 @@
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-11",
-   "detail": "RECOVERY → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-11T11:27:20+09:00"
+ "updatedAt": "2026-12-12T00:41:49+09:00"
 }
