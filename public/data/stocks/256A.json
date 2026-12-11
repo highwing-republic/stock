@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:28:29+09:00",
+  "updatedAt": "2026-12-11T11:26:18+09:00",
   "company": {
     "securityCode": "256A",
     "ticker": "256A.T",
@@ -19,21 +19,22 @@
       "holdingChange": 1.18,
       "purpose": "提出者の保有目的は純投資であり、発行者の持続的な企業価値の向上に必要であると判断した場合には以下の重要提案行為等を行う可能性がある。・重要な財産の処分又は譲受け・代表取締役の選定若しくは解職・特定の者の役員への選任・役員の構成の重要な変更・事業の全部又は一部の譲渡、譲受け、休止又は廃止・配当に関する方針の重要な変更・資本政策に関する重要な変更上記以外の重要提案行為等の具体的な内容、時期及び条件については未定である。",
       "importantProposal": false,
-      "priceChange": null,
-      "volumeRatio": 0.97,
-      "marketExcessReturn": null,
-      "signalScore": 20,
+      "priceChange": 3.01,
+      "volumeRatio": 0.85,
+      "marketExcessReturn": 7.62,
+      "signalScore": 30,
       "signalReasons": [
-        "1pt以上買い増し"
+        "1pt以上買い増し",
+        "市場超過5%以上"
       ],
       "stockUnreacted": false,
       "metrics": {
         "return1d": 1.86,
-        "return5d": null,
+        "return5d": 3.01,
         "return20d": null,
-        "returnCurrent": 3.04,
-        "volumeRatio": 0.97,
-        "marketExcessReturn": null
+        "returnCurrent": 3.01,
+        "volumeRatio": 0.85,
+        "marketExcessReturn": 7.62
       }
     },
     {
@@ -62,7 +63,7 @@
         "return1d": -4.54,
         "return5d": -4.0,
         "return20d": null,
-        "returnCurrent": 8.45,
+        "returnCurrent": 8.41,
         "volumeRatio": 0.79,
         "marketExcessReturn": -0.06
       }
@@ -2888,6 +2889,16 @@
       "close": 2606.0,
       "adj_close": 2606.0,
       "volume": 235100
+    },
+    {
+      "ticker": "256A.T",
+      "trade_date": "2026-12-11",
+      "open": 2580.0,
+      "high": 2618.0,
+      "low": 2575.0,
+      "close": 2605.0,
+      "adj_close": 2605.0,
+      "volume": 78100
     }
   ],
   "benchmark": [
@@ -7120,6 +7131,16 @@
       "close": null,
       "adj_close": null,
       "volume": 27750080
+    },
+    {
+      "ticker": "1306.T",
+      "trade_date": "2026-12-11",
+      "open": 399.5,
+      "high": 402.0,
+      "low": 398.5,
+      "close": 399.5,
+      "adj_close": 399.5,
+      "volume": 10332170
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"

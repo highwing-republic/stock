@@ -73,7 +73,7 @@
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 11,
+   "pendingDays": 10,
    "stockReturn": null
   },
   "d5": {
@@ -85,7 +85,7 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 51,
+   "pendingDays": 50,
    "stockReturn": null
   },
   "excessReturn": -10.1,
@@ -94,20 +94,24 @@
   "stockReturn": -4.0
  },
  "priceSetup": {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-11",
   "atrState": "通常",
-  "distFrom52wHigh": 0.15,
-  "labels": [],
-  "ma20": 1813.9,
-  "ma200": 1817.6,
-  "ma60": 1822.0,
-  "rangePos60": 0.33,
-  "rel20": -2.2,
-  "rel60": -2.9,
-  "volumeRatio20": 0.92
+  "distFrom52wHigh": 0.14,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 1810.7,
+  "ma200": 1817.8,
+  "ma60": 1819.5,
+  "rangePos60": 0.44,
+  "rel20": 1.6,
+  "rel60": 1.8,
+  "volumeRatio20": 0.47
  },
  "reasons": [
-  "新規大量保有 5.1%（Ｆｉｄｅｌｉｔｙ　Ｍａｎａｇｅｍｅｎｔ　＆　Ｒｅｓｅａｒｃｈ　Ｃｏｍｐａｎｙ　ＬＬＣ）"
+  "新規大量保有 5.1%（Ｆｉｄｅｌｉｔｙ　Ｍａｎａｇｅｍｅｎｔ　＆　Ｒｅｓｅａｒｃｈ　Ｃｏｍｐａｎｙ　ＬＬＣ）",
+  "20日線を回復",
+  "TOPIX連動ETF比 +1.6pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -166,7 +170,21 @@
    "kind": "STATUS",
    "label": "CLOSED",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-11",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-11",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-11T08:28:46+09:00"
+ "updatedAt": "2026-12-11T11:26:28+09:00"
 }

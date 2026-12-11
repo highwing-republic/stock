@@ -14,7 +14,7 @@
    "RECOVERY"
   ],
   "startedAt": "2026-12-07",
-  "status": "WATCH",
+  "status": "BROKEN",
   "statusHistory": [
    {
     "date": "2026-12-07",
@@ -27,6 +27,12 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
+   },
+   {
+    "date": "2026-12-11",
+    "from": "WATCH",
+    "reason_code": "BELOW_MA60",
+    "to": "BROKEN"
    }
   ],
   "watchStartedAt": "2026-12-09"
@@ -49,9 +55,9 @@
   {
    "d1": -1.2,
    "d20": null,
-   "d5": null,
+   "d5": -3.3,
    "eventId": "edinet:S100ZLPZ",
-   "excess5": null
+   "excess5": -0.4
   }
  ],
  "margin": {
@@ -67,51 +73,51 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.0,
-  "currentPrice": 7672.0,
+  "benchReturn": -1.8,
+  "currentPrice": 7407.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 20,
+   "pendingDays": 19,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 5,
+   "pendingDays": 4,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 60,
+   "pendingDays": 59,
    "stockReturn": null
   },
-  "excessReturn": 0.0,
+  "excessReturn": -1.7,
   "initialDate": "2026-12-09",
   "initialPrice": 7672.0,
-  "stockReturn": 0.0
+  "stockReturn": -3.5
  },
  "priceSetup": {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-11",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.4,
+  "distFrom52wHigh": 0.42,
   "labels": [
    "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 7161.8,
-  "ma200": 9253.7,
-  "ma60": 9413.5,
-  "rangePos60": 0.24,
-  "rel20": 4.2,
-  "rel60": -22.1,
-  "volumeRatio20": 0.43
+  "ma20": 7165.1,
+  "ma200": 9262.1,
+  "ma60": 9311.4,
+  "rangePos60": 0.2,
+  "rel20": 2.0,
+  "rel60": -24.9,
+  "volumeRatio20": 0.4
  },
  "reasons": [
   "1.2pt買い増し 6.6%→7.8%",
   "20日線上向き",
-  "TOPIX連動ETF比 +4.2pt（20日）"
+  "TOPIX連動ETF比 +2pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -149,7 +155,14 @@
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-11",
+   "detail": "60日線を下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-11T08:28:46+09:00"
+ "updatedAt": "2026-12-11T11:26:28+09:00"
 }

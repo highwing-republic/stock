@@ -10,9 +10,7 @@
   "id": "6787-2026-09-25",
   "overextended": false,
   "setupType": "RECOVERY",
-  "setups": [
-   "RECOVERY"
-  ],
+  "setups": [],
   "startedAt": "2026-09-25",
   "status": "REACTED",
   "statusHistory": [
@@ -76,16 +74,16 @@
   {
    "d1": -7.1,
    "d20": null,
-   "d5": null,
+   "d5": -16.2,
    "eventId": "edinet:S100ZM67",
-   "excess5": null
+   "excess5": -13.3
   },
   {
    "d1": -7.1,
    "d20": null,
-   "d5": null,
+   "d5": -16.2,
    "eventId": "edinet:S100ZMB2",
-   "excess5": null
+   "excess5": -13.3
   }
  ],
  "margin": {
@@ -99,8 +97,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -5.5,
-  "currentPrice": 9800.0,
+  "benchReturn": -7.2,
+  "currentPrice": 9070.0,
   "d20": {
    "benchReturn": -2.8,
    "excessReturn": -18.9,
@@ -116,34 +114,32 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 10,
+   "pendingDays": 9,
    "stockReturn": null
   },
-  "excessReturn": -12.1,
+  "excessReturn": -16.5,
   "initialDate": "2026-09-25",
   "initialPrice": 11893.8,
-  "stockReturn": -17.6
+  "stockReturn": -23.7
  },
  "priceSetup": {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-11",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.57,
+  "distFrom52wHigh": 0.6,
   "labels": [
-   "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 9223.5,
-  "ma200": 12403.0,
-  "ma60": 10048.0,
-  "rangePos60": 0.51,
-  "rel20": 29.2,
-  "rel60": 8.2,
-  "volumeRatio20": 0.84
+  "ma20": 9353.5,
+  "ma200": 12399.6,
+  "ma60": 10046.8,
+  "rangePos60": 0.42,
+  "rel20": 14.5,
+  "rel60": -0.5,
+  "volumeRatio20": 0.63
  },
  "reasons": [
   "新規大量保有 5%（株式会社みずほ銀行）",
-  "20日線上向き",
-  "TOPIX連動ETF比 +29.2pt（20日）"
+  "TOPIX連動ETF比 +14.5pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -286,7 +282,14 @@
    "kind": "EVENT",
    "label": "新規大量保有",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM67"
+  },
+  {
+   "date": "2026-12-11",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-11T08:28:46+09:00"
+ "updatedAt": "2026-12-11T11:26:28+09:00"
 }

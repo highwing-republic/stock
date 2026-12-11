@@ -9,19 +9,28 @@
   "closedAt": null,
   "id": "9010-2026-12-08",
   "overextended": false,
-  "setupType": null,
-  "setups": [],
+  "setupType": "BREAKOUT",
+  "setups": [
+   "BREAKOUT",
+   "TREND"
+  ],
   "startedAt": "2026-12-08",
-  "status": "CANDIDATE",
+  "status": "WATCH",
   "statusHistory": [
    {
     "date": "2026-12-08",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-11",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
    }
   ],
-  "watchStartedAt": null
+  "watchStartedAt": "2026-12-11"
  },
  "eventReactions": [
   {
@@ -64,26 +73,55 @@
    "startedAt": "2026-07-23"
   }
  ],
- "performance": null,
+ "performance": {
+  "benchReturn": 0.0,
+  "currentPrice": 2843.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 20,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 5,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 60,
+   "stockReturn": null
+  },
+  "excessReturn": 0.0,
+  "initialDate": "2026-12-11",
+  "initialPrice": 2843.0,
+  "stockReturn": 0.0
+ },
  "priceSetup": {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-11",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.04,
+  "distFrom52wHigh": 0.03,
   "labels": [
+   "20日線の上",
+   "60日レンジ上位22%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2812.4,
-  "ma200": 2517.7,
-  "ma60": 2700.8,
-  "rangePos60": 0.66,
-  "rel20": -0.4,
-  "rel60": 11.6,
-  "volumeRatio20": 0.95
+  "ma20": 2820.1,
+  "ma200": 2524.7,
+  "ma60": 2709.0,
+  "rangePos60": 0.78,
+  "rel20": 5.5,
+  "rel60": 12.6,
+  "volumeRatio20": 0.42
  },
  "reasons": [
   "1pt買い増し 6%→7%",
-  "52週高値まで4%"
+  "60日レンジ上位22%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +5.5pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -114,7 +152,14 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-11",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-11T08:29:50+09:00"
+ "updatedAt": "2026-12-11T11:27:20+09:00"
 }

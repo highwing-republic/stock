@@ -12,7 +12,7 @@
   "setupType": "TREND",
   "setups": [],
   "startedAt": "2026-11-06",
-  "status": "CONFIRMED",
+  "status": "BROKEN",
   "statusHistory": [
    {
     "date": "2026-11-06",
@@ -31,6 +31,12 @@
     "from": "WATCH",
     "reason_code": "NEW_HIGH60_VOLUME",
     "to": "CONFIRMED"
+   },
+   {
+    "date": "2026-12-11",
+    "from": "CONFIRMED",
+    "reason_code": "BELOW_MA20",
+    "to": "BROKEN"
    }
   ],
   "watchStartedAt": "2026-11-10"
@@ -92,8 +98,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -1.0,
-  "currentPrice": 1974.0,
+  "benchReturn": -2.7,
+  "currentPrice": 1965.0,
   "d20": {
    "benchReturn": -1.0,
    "excessReturn": 3.4,
@@ -109,33 +115,33 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 40,
+   "pendingDays": 39,
    "stockReturn": null
   },
-  "excessReturn": 3.4,
+  "excessReturn": 4.6,
   "initialDate": "2026-11-10",
   "initialPrice": 1928.5,
-  "stockReturn": 2.4
+  "stockReturn": 1.9
  },
  "priceSetup": {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-11",
   "atrState": "通常",
   "distFrom52wHigh": 0.04,
   "labels": [
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1980.7,
-  "ma200": 1844.9,
-  "ma60": 1906.2,
-  "rangePos60": 0.68,
-  "rel20": 3.3,
-  "rel60": 8.8,
-  "volumeRatio20": 0.86
+  "ma20": 1979.3,
+  "ma200": 1846.8,
+  "ma60": 1909.4,
+  "rangePos60": 0.64,
+  "rel20": 1.2,
+  "rel60": 10.1,
+  "volumeRatio20": 0.32
  },
  "reasons": [
   "新規大量保有 5%（ブラックロック・ジャパン株式会社）",
-  "TOPIX連動ETF比 +3.3pt（20日）",
+  "TOPIX連動ETF比 +1.2pt（20日）",
   "52週高値まで4%",
   "信用買残 -6%"
  ],
@@ -266,7 +272,14 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-11",
+   "detail": "20日線を連続で下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-11T08:29:50+09:00"
+ "updatedAt": "2026-12-11T11:27:20+09:00"
 }

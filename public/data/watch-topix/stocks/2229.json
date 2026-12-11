@@ -14,7 +14,7 @@
    "TREND"
   ],
   "startedAt": "2026-11-19",
-  "status": "WATCH",
+  "status": "STRENGTHENING",
   "statusHistory": [
    {
     "date": "2026-11-19",
@@ -27,6 +27,12 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
+   },
+   {
+    "date": "2026-12-11",
+    "from": "WATCH",
+    "reason_code": "INCREASE_EVENT",
+    "to": "STRENGTHENING"
    }
   ],
   "watchStartedAt": "2026-11-19"
@@ -59,6 +65,13 @@
    "d5": 1.9,
    "eventId": "edinet:S100ZIB0",
    "excess5": 3.7
+  },
+  {
+   "d1": 0.4,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZMMX",
+   "excess5": null
   }
  ],
  "margin": {
@@ -83,12 +96,12 @@
   }
  ],
  "performance": {
-  "benchReturn": 1.1,
+  "benchReturn": -0.7,
   "currentPrice": 3425.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 7,
+   "pendingDays": 6,
    "stockReturn": null
   },
   "d5": {
@@ -100,16 +113,16 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 47,
+   "pendingDays": 46,
    "stockReturn": null
   },
-  "excessReturn": 1.0,
+  "excessReturn": 2.8,
   "initialDate": "2026-11-19",
   "initialPrice": 3353.0,
   "stockReturn": 2.1
  },
  "priceSetup": {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-11",
   "atrState": "高ボラ",
   "distFrom52wHigh": 0.01,
   "labels": [
@@ -118,19 +131,19 @@
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 3340.8,
-  "ma200": 3040.4,
-  "ma60": 3169.0,
+  "ma20": 3364.4,
+  "ma200": 3044.5,
+  "ma60": 3182.2,
   "rangePos60": 0.9,
-  "rel20": 7.9,
-  "rel60": 15.7,
-  "volumeRatio20": 0.92
+  "rel20": 10.4,
+  "rel60": 18.5,
+  "volumeRatio20": 0.38
  },
  "reasons": [
-  "1.1pt買い増し 7.1%→8.2%",
+  "1pt買い増し 8.2%→9.2%",
+  "30日以内に2回買い増し",
   "60日レンジ上位10%",
-  "20日線上向き",
-  "TOPIX連動ETF比 +7.9pt（20日）"
+  "20日線上向き"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -182,7 +195,14 @@
    "kind": "EVENT",
    "label": "連続の買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMMX"
+  },
+  {
+   "date": "2026-12-11",
+   "detail": "大量保有の買い増しを確認",
+   "kind": "STATUS",
+   "label": "STRENGTHENING",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-11T08:29:50+09:00"
+ "updatedAt": "2026-12-11T11:27:20+09:00"
 }

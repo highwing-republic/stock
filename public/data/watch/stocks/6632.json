@@ -10,11 +10,9 @@
   "id": "6632-2026-12-07",
   "overextended": false,
   "setupType": "RECOVERY",
-  "setups": [
-   "RECOVERY"
-  ],
+  "setups": [],
   "startedAt": "2026-12-07",
-  "status": "WATCH",
+  "status": "BROKEN",
   "statusHistory": [
    {
     "date": "2026-12-07",
@@ -27,6 +25,12 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
+   },
+   {
+    "date": "2026-12-11",
+    "from": "WATCH",
+    "reason_code": "BELOW_MA60",
+    "to": "BROKEN"
    }
   ],
   "watchStartedAt": "2026-12-09"
@@ -84,9 +88,9 @@
   {
    "d1": -0.5,
    "d20": null,
-   "d5": null,
+   "d5": -4.0,
    "eventId": "edinet:S100ZM7D",
-   "excess5": null
+   "excess5": -1.1
   }
  ],
  "margin": {
@@ -102,51 +106,48 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.0,
-  "currentPrice": 814.0,
+  "benchReturn": -1.8,
+  "currentPrice": 784.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 20,
+   "pendingDays": 19,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 5,
+   "pendingDays": 4,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 60,
+   "pendingDays": 59,
    "stockReturn": null
   },
-  "excessReturn": 0.0,
+  "excessReturn": -1.9,
   "initialDate": "2026-12-09",
   "initialPrice": 814.0,
-  "stockReturn": 0.0
+  "stockReturn": -3.7
  },
  "priceSetup": {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-11",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.39,
+  "distFrom52wHigh": 0.42,
   "labels": [
-   "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 794.1,
-  "ma200": 1057.7,
-  "ma60": 897.1,
-  "rangePos60": 0.21,
-  "rel20": 4.1,
-  "rel60": -10.3,
-  "volumeRatio20": 1.59
+  "ma20": 791.9,
+  "ma200": 1053.3,
+  "ma60": 891.5,
+  "rangePos60": 0.1,
+  "rel20": -1.6,
+  "rel60": -13.6,
+  "volumeRatio20": 0.46
  },
  "reasons": [
-  "新規大量保有 5.1%（野村證券株式会社）",
-  "20日線を回復",
-  "TOPIX連動ETF比 +4.1pt（20日）"
+  "新規大量保有 5.1%（野村證券株式会社）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -233,7 +234,21 @@
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-11",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-11",
+   "detail": "60日線を下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-11T08:28:46+09:00"
+ "updatedAt": "2026-12-11T11:26:28+09:00"
 }
