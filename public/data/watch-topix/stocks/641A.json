@@ -5,20 +5,26 @@
   "tradingViewSymbol": "TSE:641A"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "NO_SETUP",
+  "closedAt": "2026-12-11",
   "id": "641A-2026-11-12",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-11-12",
-  "status": "CANDIDATE",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-11-12",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-11",
+    "from": "CANDIDATE",
+    "reason_code": "NO_SETUP",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -44,25 +50,23 @@
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "atrState": null,
   "distFrom52wHigh": null,
   "labels": [
-   "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 2770.2,
+  "ma20": 2766.7,
   "ma200": null,
   "ma60": null,
   "rangePos60": null,
-  "rel20": 4.5,
+  "rel20": 1.7,
   "rel60": null,
-  "volumeRatio20": 0.91
+  "volumeRatio20": 1.29
  },
  "reasons": [
   "新規大量保有 25.1%（フロイデンベルグ・エス・エー）",
-  "20日線上向き",
-  "TOPIX連動ETF比 +4.5pt（20日）",
+  "TOPIX連動ETF比 +1.7pt（20日）",
   "信用買残 -3%"
  ],
  "schemaVersion": 1,
@@ -87,7 +91,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-11",
+   "detail": "期限内にPrice Setupが成立しなかった",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-12T05:11:53+09:00"
+ "updatedAt": "2026-12-12T08:59:14+09:00"
 }

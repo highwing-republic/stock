@@ -5,8 +5,8 @@
   "tradingViewSymbol": "TSE:285A"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "BROKEN",
+  "closedAt": "2026-12-11",
   "id": "285A-2026-12-04",
   "overextended": false,
   "setupType": "RECOVERY",
@@ -14,7 +14,7 @@
    "RECOVERY"
   ],
   "startedAt": "2026-12-04",
-  "status": "BROKEN",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-12-04",
@@ -33,6 +33,12 @@
     "from": "WATCH",
     "reason_code": "BELOW_MA60",
     "to": "BROKEN"
+   },
+   {
+    "date": "2026-12-11",
+    "from": "BROKEN",
+    "reason_code": "BROKEN",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-12-09"
@@ -94,51 +100,48 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.8,
-  "currentPrice": 9526.0,
+  "benchReturn": -2.4,
+  "currentPrice": 8750.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 19,
+   "pendingDays": 18,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 4,
+   "pendingDays": 3,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 59,
+   "pendingDays": 58,
    "stockReturn": null
   },
-  "excessReturn": 0.8,
+  "excessReturn": -4.3,
   "initialDate": "2026-12-09",
   "initialPrice": 9377.0,
-  "stockReturn": 1.6
+  "stockReturn": -6.7
  },
  "priceSetup": {
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "atrState": "通常",
-  "distFrom52wHigh": 0.75,
+  "distFrom52wHigh": 0.77,
   "labels": [
-   "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 8860.5,
-  "ma200": 15479.3,
-  "ma60": 12943.2,
-  "rangePos60": 0.21,
-  "rel20": 0.5,
-  "rel60": -47.1,
-  "volumeRatio20": 1.0
+  "ma20": 8833.0,
+  "ma200": 15485.9,
+  "ma60": 12766.3,
+  "rangePos60": 0.15,
+  "rel20": -1.7,
+  "rel60": -48.7,
+  "volumeRatio20": 0.73
  },
  "reasons": [
-  "新規大量保有 5.6%（ブラックロック・ジャパン株式会社）",
-  "20日線上向き",
-  "TOPIX連動ETF比 +0.5pt（20日）"
+  "新規大量保有 5.6%（ブラックロック・ジャパン株式会社）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -211,7 +214,21 @@
    "kind": "STATUS",
    "label": "BROKEN",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-11",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-11",
+   "detail": "Price Setupが崩れた",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-12T05:11:53+09:00"
+ "updatedAt": "2026-12-12T08:59:14+09:00"
 }

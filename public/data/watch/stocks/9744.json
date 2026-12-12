@@ -1,0 +1,159 @@
+{
+ "company": {
+  "name": "メイテックグループホールディングス",
+  "securityCode": "9744",
+  "tradingViewSymbol": "TSE:9744"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "9744-2026-12-11",
+  "overextended": false,
+  "setupType": "RECOVERY",
+  "setups": [
+   "RECOVERY"
+  ],
+  "startedAt": "2026-12-11",
+  "status": "WATCH",
+  "statusHistory": [
+   {
+    "date": "2026-12-11",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-11",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
+   }
+  ],
+  "watchStartedAt": "2026-12-11"
+ },
+ "eventReactions": [
+  {
+   "d1": 0.6,
+   "d20": -0.3,
+   "d5": -3.6,
+   "eventId": "edinet:S100Z3NT",
+   "excess5": -5.9
+  },
+  {
+   "d1": -0.3,
+   "d20": -0.4,
+   "d5": -4.3,
+   "eventId": "edinet:S100Z3Q9",
+   "excess5": -4.3
+  },
+  {
+   "d1": 1.2,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZMJY",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-10",
+  "buyBalance": 184800,
+  "buyChangePct": -8.1,
+  "labels": [
+   "信用倍率改善"
+  ],
+  "ratio": 4.81,
+  "sellBalance": 38400,
+  "sellChangePct": 18.5
+ },
+ "pastEpisodes": [
+  {
+   "closeReason": "BROKEN",
+   "closedAt": "2026-10-05",
+   "id": "9744-2026-09-25",
+   "setupType": "TREND",
+   "startedAt": "2026-09-25"
+  }
+ ],
+ "performance": {
+  "benchReturn": 0.0,
+  "currentPrice": 3410.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 20,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 5,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 60,
+   "stockReturn": null
+  },
+  "excessReturn": 0.0,
+  "initialDate": "2026-12-11",
+  "initialPrice": 3410.0,
+  "stockReturn": 0.0
+ },
+ "priceSetup": {
+  "asOf": "2026-12-11",
+  "atrState": "高ボラ",
+  "distFrom52wHigh": 0.03,
+  "labels": [
+   "20日線の上",
+   "60日レンジ上位14%",
+   "20日線が上向き",
+   "60日線の上"
+  ],
+  "ma20": 3294.7,
+  "ma200": 3177.6,
+  "ma60": 3309.0,
+  "rangePos60": 0.86,
+  "rel20": 9.5,
+  "rel60": 12.2,
+  "volumeRatio20": 1.89
+ },
+ "reasons": [
+  "新規大量保有 5%（Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ．）",
+  "60日レンジ上位14%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +9.5pt（20日）"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-09-25",
+   "detail": "5.22% → 2.73%（オービス・インベストメント・マネジメント・リミテッド）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z3Q9"
+  },
+  {
+   "date": "2026-09-25",
+   "detail": "5.35% → 6.49%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z3NT"
+  },
+  {
+   "date": "2026-12-10",
+   "detail": "保有割合 5.04%（Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ．）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMJY"
+  },
+  {
+   "date": "2026-12-11",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-12T08:58:10+09:00"
+}

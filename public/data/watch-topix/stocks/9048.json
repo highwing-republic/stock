@@ -5,14 +5,14 @@
   "tradingViewSymbol": "TSE:9048"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "BROKEN",
+  "closedAt": "2026-12-11",
   "id": "9048-2026-11-06",
   "overextended": false,
   "setupType": "TREND",
   "setups": [],
   "startedAt": "2026-11-06",
-  "status": "BROKEN",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-11-06",
@@ -37,6 +37,12 @@
     "from": "CONFIRMED",
     "reason_code": "BELOW_MA20",
     "to": "BROKEN"
+   },
+   {
+    "date": "2026-12-11",
+    "from": "BROKEN",
+    "reason_code": "BROKEN",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-11-10"
@@ -96,8 +102,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -0.2,
-  "currentPrice": 1969.0,
+  "benchReturn": -3.3,
+  "currentPrice": 1962.5,
   "d20": {
    "benchReturn": -1.0,
    "excessReturn": 3.4,
@@ -113,33 +119,33 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 39,
+   "pendingDays": 38,
    "stockReturn": null
   },
-  "excessReturn": 2.3,
+  "excessReturn": 5.1,
   "initialDate": "2026-11-10",
   "initialPrice": 1928.5,
-  "stockReturn": 2.1
+  "stockReturn": 1.8
  },
  "priceSetup": {
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "atrState": "通常",
   "distFrom52wHigh": 0.04,
   "labels": [
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1981.7,
-  "ma200": 1845.9,
-  "ma60": 1907.9,
-  "rangePos60": 0.66,
-  "rel20": 2.0,
-  "rel60": 8.1,
-  "volumeRatio20": 0.67
+  "ma20": 1979.2,
+  "ma200": 1846.8,
+  "ma60": 1909.4,
+  "rangePos60": 0.63,
+  "rel20": 1.7,
+  "rel60": 10.9,
+  "volumeRatio20": 0.73
  },
  "reasons": [
   "新規大量保有 5%（ブラックロック・ジャパン株式会社）",
-  "TOPIX連動ETF比 +2pt（20日）",
+  "TOPIX連動ETF比 +1.7pt（20日）",
   "52週高値まで4%",
   "信用買残 -6%"
  ],
@@ -277,7 +283,14 @@
    "kind": "STATUS",
    "label": "BROKEN",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-11",
+   "detail": "Price Setupが崩れた",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-12T05:11:53+09:00"
+ "updatedAt": "2026-12-12T08:59:14+09:00"
 }

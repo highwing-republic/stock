@@ -10,9 +10,7 @@
   "id": "6787-2026-09-25",
   "overextended": false,
   "setupType": "RECOVERY",
-  "setups": [
-   "RECOVERY"
-  ],
+  "setups": [],
   "startedAt": "2026-09-25",
   "status": "REACTED",
   "statusHistory": [
@@ -76,16 +74,16 @@
   {
    "d1": -7.1,
    "d20": null,
-   "d5": null,
+   "d5": -14.4,
    "eventId": "edinet:S100ZM67",
-   "excess5": null
+   "excess5": -10.9
   },
   {
    "d1": -7.1,
    "d20": null,
-   "d5": null,
+   "d5": -14.4,
    "eventId": "edinet:S100ZMB2",
-   "excess5": null
+   "excess5": -10.9
   }
  ],
  "margin": {
@@ -101,8 +99,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -4.8,
-  "currentPrice": 10020.0,
+  "benchReturn": -7.8,
+  "currentPrice": 9260.0,
   "d20": {
    "benchReturn": -2.8,
    "excessReturn": -18.9,
@@ -118,34 +116,32 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 9,
+   "pendingDays": 8,
    "stockReturn": null
   },
-  "excessReturn": -11.0,
+  "excessReturn": -14.3,
   "initialDate": "2026-09-25",
   "initialPrice": 11893.8,
-  "stockReturn": -15.8
+  "stockReturn": -22.1
  },
  "priceSetup": {
-  "asOf": "2026-12-10",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.56,
+  "asOf": "2026-12-11",
+  "atrState": "高ボラ",
+  "distFrom52wHigh": 0.59,
   "labels": [
-   "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 9308.5,
-  "ma200": 12404.7,
-  "ma60": 10056.0,
-  "rangePos60": 0.54,
-  "rel20": 21.4,
-  "rel60": 7.8,
-  "volumeRatio20": 0.78
+  "ma20": 9363.0,
+  "ma200": 12400.5,
+  "ma60": 10049.9,
+  "rangePos60": 0.44,
+  "rel20": 17.5,
+  "rel60": 2.3,
+  "volumeRatio20": 1.09
  },
  "reasons": [
   "新規大量保有 5%（株式会社みずほ銀行）",
-  "20日線上向き",
-  "TOPIX連動ETF比 +21.4pt（20日）"
+  "TOPIX連動ETF比 +17.5pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -288,7 +284,14 @@
    "kind": "EVENT",
    "label": "新規大量保有",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM67"
+  },
+  {
+   "date": "2026-12-11",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-12T05:11:53+09:00"
+ "updatedAt": "2026-12-12T08:59:14+09:00"
 }

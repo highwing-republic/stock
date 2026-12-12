@@ -10,11 +10,9 @@
   "id": "6490-2026-11-17",
   "overextended": true,
   "setupType": "RECOVERY",
-  "setups": [
-   "RECOVERY"
-  ],
+  "setups": [],
   "startedAt": "2026-11-17",
-  "status": "STRENGTHENING",
+  "status": "BROKEN",
   "statusHistory": [
    {
     "date": "2026-11-17",
@@ -33,6 +31,12 @@
     "from": "WATCH",
     "reason_code": "INCREASE_EVENT",
     "to": "STRENGTHENING"
+   },
+   {
+    "date": "2026-12-11",
+    "from": "STRENGTHENING",
+    "reason_code": "BELOW_MA60",
+    "to": "BROKEN"
    }
   ],
   "watchStartedAt": "2026-12-01"
@@ -76,9 +80,9 @@
   {
    "d1": 0.7,
    "d20": null,
-   "d5": null,
+   "d5": -4.2,
    "eventId": "edinet:S100ZLW2",
-   "excess5": null
+   "excess5": -0.7
   }
  ],
  "margin": {
@@ -94,12 +98,12 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -0.3,
-  "currentPrice": 10690.0,
+  "benchReturn": -3.4,
+  "currentPrice": 9970.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 13,
+   "pendingDays": 12,
    "stockReturn": null
   },
   "d5": {
@@ -111,36 +115,33 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 53,
+   "pendingDays": 52,
    "stockReturn": null
   },
-  "excessReturn": -0.9,
+  "excessReturn": -4.5,
   "initialDate": "2026-12-01",
   "initialPrice": 10820.0,
-  "stockReturn": -1.2
+  "stockReturn": -7.9
  },
  "priceSetup": {
-  "asOf": "2026-12-10",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.18,
+  "asOf": "2026-12-11",
+  "atrState": "高ボラ",
+  "distFrom52wHigh": 0.24,
   "labels": [
-   "20日線の上",
-   "20日線が上向き",
-   "60日線の上"
+   "20日線が上向き"
   ],
-  "ma20": 9945.0,
-  "ma200": 9515.2,
-  "ma60": 10268.8,
-  "rangePos60": 0.59,
-  "rel20": 12.9,
-  "rel60": 14.9,
-  "volumeRatio20": 0.48
+  "ma20": 9979.5,
+  "ma200": 9526.3,
+  "ma60": 10280.0,
+  "rangePos60": 0.47,
+  "rel20": 11.6,
+  "rel60": 13.3,
+  "volumeRatio20": 0.49
  },
  "reasons": [
   "1.2pt買い増し 6.7%→7.9%",
   "30日以内に2回買い増し",
-  "20日線上向き",
-  "TOPIX連動ETF比 +12.9pt（20日）"
+  "TOPIX連動ETF比 +11.6pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -234,7 +235,21 @@
    "kind": "STATUS",
    "label": "STRENGTHENING",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-11",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-11",
+   "detail": "60日線を下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-12T05:11:53+09:00"
+ "updatedAt": "2026-12-12T08:59:14+09:00"
 }
