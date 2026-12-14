@@ -88,15 +88,15 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-10",
-  "buyBalance": 51004200,
-  "buyChangePct": 12.3,
+  "asOf": "2026-12-11",
+  "buyBalance": 52103300,
+  "buyChangePct": 12.1,
   "labels": [
    "信用倍率悪化"
   ],
-  "ratio": 14.87,
-  "sellBalance": 3430000,
-  "sellChangePct": -28.1
+  "ratio": 20.18,
+  "sellBalance": 2582200,
+  "sellChangePct": -29.2
  },
  "pastEpisodes": [],
  "performance": {
@@ -105,19 +105,19 @@
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 18,
+   "pendingDays": 17,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 3,
+   "pendingDays": 2,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 58,
+   "pendingDays": 57,
    "stockReturn": null
   },
   "excessReturn": -4.3,
@@ -126,22 +126,25 @@
   "stockReturn": -6.7
  },
  "priceSetup": {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-14",
   "atrState": "通常",
   "distFrom52wHigh": 0.77,
   "labels": [
+   "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 8833.0,
-  "ma200": 15485.9,
-  "ma60": 12766.3,
-  "rangePos60": 0.15,
-  "rel20": -1.7,
-  "rel60": -48.7,
-  "volumeRatio20": 0.73
+  "ma20": 8819.5,
+  "ma200": 15492.7,
+  "ma60": 12613.2,
+  "rangePos60": 0.16,
+  "rel20": 0.4,
+  "rel60": -46.7,
+  "volumeRatio20": 0.75
  },
  "reasons": [
-  "新規大量保有 5.6%（ブラックロック・ジャパン株式会社）"
+  "新規大量保有 5.6%（ブラックロック・ジャパン株式会社）",
+  "20日線を回復",
+  "TOPIX連動ETF比 +0.4pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -228,7 +231,28 @@
    "kind": "STATUS",
    "label": "CLOSED",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-14",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-14",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-14",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-12T11:11:47+09:00"
+ "updatedAt": "2026-12-14T23:51:43+09:00"
 }

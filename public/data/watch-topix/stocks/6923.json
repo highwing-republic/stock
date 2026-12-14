@@ -26,38 +26,42 @@
  "eventReactions": [
   {
    "d1": -0.5,
-   "d20": null,
+   "d20": -2.9,
    "d5": -7.0,
    "eventId": "edinet:S100ZHC8",
    "excess5": 0.1
   }
  ],
  "margin": {
-  "asOf": "2026-12-10",
-  "buyBalance": 23900,
-  "buyChangePct": 2.1,
+  "asOf": "2026-12-11",
+  "buyBalance": 24200,
+  "buyChangePct": 1.3,
   "labels": [],
-  "ratio": 0.65,
-  "sellBalance": 36800,
-  "sellChangePct": 6.7
+  "ratio": 0.66,
+  "sellBalance": 36500,
+  "sellChangePct": 0.3
  },
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-14",
   "atrState": "通常",
-  "distFrom52wHigh": 0.18,
-  "labels": [],
-  "ma20": 3123.8,
-  "ma200": 3296.1,
-  "ma60": 3324.7,
-  "rangePos60": 0.1,
-  "rel20": -0.8,
-  "rel60": -2.1,
-  "volumeRatio20": 1.06
+  "distFrom52wHigh": 0.16,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 3119.2,
+  "ma200": 3296.6,
+  "ma60": 3320.4,
+  "rangePos60": 0.2,
+  "rel20": 0.5,
+  "rel60": -3.2,
+  "volumeRatio20": 0.93
  },
  "reasons": [
-  "新規大量保有 5%（ＬＳＶ　Ａｓｓｅｔ　Ｍａｎａｇｅｍｅｎｔ）"
+  "新規大量保有 5%（ＬＳＶ　Ａｓｓｅｔ　Ｍａｎａｇｅｍｅｎｔ）",
+  "20日線を回復",
+  "TOPIX連動ETF比 +0.5pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -88,7 +92,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-14",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-14",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-12T11:11:47+09:00"
+ "updatedAt": "2026-12-14T23:51:43+09:00"
 }

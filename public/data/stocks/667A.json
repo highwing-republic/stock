@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T11:10:59+09:00",
+  "updatedAt": "2026-12-14T23:50:31+09:00",
   "company": {
     "securityCode": "667A",
     "ticker": "667A.T",
@@ -19,21 +19,22 @@
       "holdingChange": null,
       "purpose": "投資事業有限責任組合の運用を目的とした純投資",
       "importantProposal": false,
-      "priceChange": null,
-      "volumeRatio": 0.26,
-      "marketExcessReturn": null,
-      "signalScore": 30,
+      "priceChange": 1.23,
+      "volumeRatio": 0.23,
+      "marketExcessReturn": 3.61,
+      "signalScore": 40,
       "signalReasons": [
-        "新規大量保有"
+        "新規大量保有",
+        "株価未反応"
       ],
-      "stockUnreacted": false,
+      "stockUnreacted": true,
       "metrics": {
         "return1d": 4.81,
-        "return5d": null,
+        "return5d": 1.23,
         "return20d": null,
-        "returnCurrent": -1.64,
-        "volumeRatio": 0.26,
-        "marketExcessReturn": null
+        "returnCurrent": 1.23,
+        "volumeRatio": 0.23,
+        "marketExcessReturn": 3.61
       }
     },
     {
@@ -62,7 +63,7 @@
         "return1d": -1.79,
         "return5d": -4.47,
         "return20d": null,
-        "returnCurrent": -4.47,
+        "returnCurrent": -1.69,
         "volumeRatio": 0.22,
         "marketExcessReturn": 0.76
       }
@@ -168,6 +169,16 @@
       "close": 962.0,
       "adj_close": 962.0,
       "volume": 65900
+    },
+    {
+      "ticker": "667A.T",
+      "trade_date": "2026-12-14",
+      "open": 972.0,
+      "high": 997.0,
+      "low": 972.0,
+      "close": 990.0,
+      "adj_close": 990.0,
+      "volume": 37800
     }
   ],
   "benchmark": [
@@ -4410,6 +4421,16 @@
       "close": 396.8999938964844,
       "adj_close": 396.8999938964844,
       "volume": 18045000
+    },
+    {
+      "ticker": "1306.T",
+      "trade_date": "2026-12-14",
+      "open": 400.79998779296875,
+      "high": 403.20001220703125,
+      "low": 400.20001220703125,
+      "close": 401.3999938964844,
+      "adj_close": 401.3999938964844,
+      "volume": 14301080
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"

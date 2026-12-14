@@ -86,35 +86,47 @@
    "d5": 3.7,
    "eventId": "edinet:S100ZLMQ",
    "excess5": 5.8
+  },
+  {
+   "d1": 0.6,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZN18",
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-10",
-  "buyBalance": 1122000,
-  "buyChangePct": -3.1,
-  "labels": [],
-  "ratio": 1.7,
-  "sellBalance": 661600,
-  "sellChangePct": -15.9
+  "asOf": "2026-12-11",
+  "buyBalance": 1116500,
+  "buyChangePct": -7.8,
+  "labels": [
+   "信用倍率悪化"
+  ],
+  "ratio": 1.95,
+  "sellBalance": 573200,
+  "sellChangePct": -27.2
  },
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-14",
   "atrState": "低ボラ",
   "distFrom52wHigh": 0.43,
-  "labels": [],
-  "ma20": 1944.1,
-  "ma200": 2548.8,
-  "ma60": 2175.0,
-  "rangePos60": 0.2,
-  "rel20": -9.1,
-  "rel60": -17.8,
-  "volumeRatio20": 1.44
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 1931.5,
+  "ma200": 2546.0,
+  "ma60": 2165.7,
+  "rangePos60": 0.22,
+  "rel20": -8.0,
+  "rel60": -18.0,
+  "volumeRatio20": 0.95
  },
  "reasons": [
-  "1pt買い増し 6.8%→7.8%",
-  "信用買残 -3%"
+  "1.1pt買い増し 13.6%→14.7%",
+  "20日線を回復",
+  "信用買残 -8%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -208,7 +220,21 @@
    "kind": "EVENT",
    "label": "大幅な買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLMQ"
+  },
+  {
+   "date": "2026-12-14",
+   "detail": "13.63% → 14.71%（三井住友トラスト・アセットマネジメント株式会社）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZN18"
+  },
+  {
+   "date": "2026-12-14",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-12T11:11:47+09:00"
+ "updatedAt": "2026-12-14T23:51:43+09:00"
 }

@@ -102,16 +102,15 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-10",
-  "buyBalance": 1002600,
-  "buyChangePct": 1.1,
+  "asOf": "2026-12-11",
+  "buyBalance": 1006900,
+  "buyChangePct": 0.7,
   "labels": [
-   "信用倍率改善",
-   "売残増加"
+   "信用倍率改善"
   ],
-  "ratio": 12.09,
-  "sellBalance": 82900,
-  "sellChangePct": 35.5
+  "ratio": 13.98,
+  "sellBalance": 72000,
+  "sellChangePct": 12.0
  },
  "pastEpisodes": [],
  "performance": {
@@ -120,19 +119,19 @@
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 18,
+   "pendingDays": 17,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 3,
+   "pendingDays": 2,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 58,
+   "pendingDays": 57,
    "stockReturn": null
   },
   "excessReturn": -1.4,
@@ -141,22 +140,24 @@
   "stockReturn": -3.8
  },
  "priceSetup": {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-14",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.42,
+  "distFrom52wHigh": 0.4,
   "labels": [
-   "20日線が上向き"
+   "20日線の上"
   ],
-  "ma20": 791.9,
-  "ma200": 1053.3,
-  "ma60": 891.5,
-  "rangePos60": 0.1,
-  "rel20": -1.0,
-  "rel60": -12.9,
-  "volumeRatio20": 1.07
+  "ma20": 790.9,
+  "ma200": 1051.0,
+  "ma60": 888.9,
+  "rangePos60": 0.16,
+  "rel20": 1.1,
+  "rel60": -12.0,
+  "volumeRatio20": 0.93
  },
  "reasons": [
-  "新規大量保有 5.1%（野村證券株式会社）"
+  "新規大量保有 5.1%（野村證券株式会社）",
+  "20日線を回復",
+  "TOPIX連動ETF比 +1.1pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -264,7 +265,21 @@
    "kind": "STATUS",
    "label": "CLOSED",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-14",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-14",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-12T11:11:10+09:00"
+ "updatedAt": "2026-12-14T23:50:45+09:00"
 }

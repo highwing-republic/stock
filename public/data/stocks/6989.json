@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T11:10:59+09:00",
+  "updatedAt": "2026-12-14T23:50:31+09:00",
   "company": {
     "securityCode": "6989",
     "ticker": "6989.T",
@@ -19,21 +19,22 @@
       "holdingChange": null,
       "purpose": "証券業務に係る商品在庫、及び累積投資業務の運営目的として保有している。 / 証券業務に係わる商品在庫として保有している。",
       "importantProposal": false,
-      "priceChange": null,
-      "volumeRatio": 0.53,
-      "marketExcessReturn": null,
-      "signalScore": 30,
+      "priceChange": 0.0,
+      "volumeRatio": 0.59,
+      "marketExcessReturn": 2.38,
+      "signalScore": 40,
       "signalReasons": [
-        "新規大量保有"
+        "新規大量保有",
+        "株価未反応"
       ],
-      "stockUnreacted": false,
+      "stockUnreacted": true,
       "metrics": {
         "return1d": 0.0,
-        "return5d": null,
+        "return5d": 0.0,
         "return20d": null,
         "returnCurrent": 0.0,
-        "volumeRatio": 0.53,
-        "marketExcessReturn": null
+        "volumeRatio": 0.59,
+        "marketExcessReturn": 2.38
       }
     },
     {
@@ -2897,6 +2898,16 @@
       "close": 4170.0,
       "adj_close": 4170.0,
       "volume": 18500
+    },
+    {
+      "ticker": "6989.T",
+      "trade_date": "2026-12-14",
+      "open": 4170.0,
+      "high": 4175.0,
+      "low": 4170.0,
+      "close": 4170.0,
+      "adj_close": 4170.0,
+      "volume": 114800
     }
   ],
   "benchmark": [
@@ -7139,6 +7150,16 @@
       "close": 396.8999938964844,
       "adj_close": 396.8999938964844,
       "volume": 18045000
+    },
+    {
+      "ticker": "1306.T",
+      "trade_date": "2026-12-14",
+      "open": 400.79998779296875,
+      "high": 403.20001220703125,
+      "low": 400.20001220703125,
+      "close": 401.3999938964844,
+      "adj_close": 401.3999938964844,
+      "volume": 14301080
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"

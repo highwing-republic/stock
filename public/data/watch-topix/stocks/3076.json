@@ -10,7 +10,9 @@
   "id": "3076-2026-10-05",
   "overextended": false,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND"
+  ],
   "startedAt": "2026-10-05",
   "status": "REACTED",
   "statusHistory": [
@@ -64,20 +66,20 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-10",
-  "buyBalance": 77900,
-  "buyChangePct": 3.9,
+  "asOf": "2026-12-11",
+  "buyBalance": 76400,
+  "buyChangePct": -1.4,
   "labels": [
    "信用倍率悪化"
   ],
-  "ratio": 9.86,
-  "sellBalance": 7900,
-  "sellChangePct": -46.6
+  "ratio": 9.43,
+  "sellBalance": 8100,
+  "sellChangePct": -45.3
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -9.9,
-  "currentPrice": 3230.0,
+  "benchReturn": -8.9,
+  "currentPrice": 3270.0,
   "d20": {
    "benchReturn": -5.6,
    "excessReturn": 7.8,
@@ -93,34 +95,36 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 15,
+   "pendingDays": 14,
    "stockReturn": null
   },
-  "excessReturn": 17.0,
+  "excessReturn": 17.4,
   "initialDate": "2026-10-06",
   "initialPrice": 3015.0,
-  "stockReturn": 7.1
+  "stockReturn": 8.5
  },
  "priceSetup": {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-14",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.06,
+  "distFrom52wHigh": 0.05,
   "labels": [
+   "20日線の上",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 3255.5,
-  "ma200": 2863.0,
-  "ma60": 3105.3,
-  "rangePos60": 0.58,
-  "rel20": 8.7,
-  "rel60": 14.5,
-  "volumeRatio20": 0.77
+  "ma20": 3262.0,
+  "ma200": 2865.9,
+  "ma60": 3110.2,
+  "rangePos60": 0.66,
+  "rel20": 7.5,
+  "rel60": 14.3,
+  "volumeRatio20": 0.3
  },
  "reasons": [
   "新規大量保有 5%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
-  "TOPIX連動ETF比 +8.7pt（20日）",
-  "52週高値まで6%"
+  "20日線を回復",
+  "TOPIX連動ETF比 +7.5pt（20日）",
+  "52週高値まで5%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -319,7 +323,21 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-14",
+   "detail": "なし → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-14",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-12T11:11:47+09:00"
+ "updatedAt": "2026-12-14T23:51:43+09:00"
 }

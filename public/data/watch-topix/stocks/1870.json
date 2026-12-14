@@ -15,7 +15,7 @@
    "TREND"
   ],
   "startedAt": "2026-11-10",
-  "status": "STRENGTHENING",
+  "status": "REACTED",
   "statusHistory": [
    {
     "date": "2026-11-10",
@@ -34,6 +34,12 @@
     "from": "WATCH",
     "reason_code": "SETUP_IMPROVED",
     "to": "STRENGTHENING"
+   },
+   {
+    "date": "2026-12-14",
+    "from": "STRENGTHENING",
+    "reason_code": "EXCESS_THRESHOLD",
+    "to": "REACTED"
    }
   ],
   "watchStartedAt": "2026-11-11"
@@ -55,18 +61,18 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "buyBalance": 166000,
-  "buyChangePct": -1.9,
+  "buyChangePct": -3.4,
   "labels": [],
-  "ratio": 16.44,
-  "sellBalance": 10100,
-  "sellChangePct": -1.9
+  "ratio": 17.85,
+  "sellBalance": 9300,
+  "sellChangePct": 4.5
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -4.1,
-  "currentPrice": 2217.0,
+  "benchReturn": -3.0,
+  "currentPrice": 2280.0,
   "d20": {
    "benchReturn": -1.0,
    "excessReturn": 7.2,
@@ -82,37 +88,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 39,
+   "pendingDays": 38,
    "stockReturn": null
   },
-  "excessReturn": 10.0,
+  "excessReturn": 11.9,
   "initialDate": "2026-11-11",
   "initialPrice": 2094.0,
-  "stockReturn": 5.9
+  "stockReturn": 8.9
  },
  "priceSetup": {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-14",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.08,
+  "distFrom52wHigh": 0.05,
   "labels": [
    "20日線の上",
-   "60日レンジ上位6%",
+   "60日レンジ上位0%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2168.7,
+  "ma20": 2173.6,
   "ma200": 2016.3,
-  "ma60": 2114.4,
-  "rangePos60": 0.94,
-  "rel20": 7.5,
-  "rel60": 13.7,
-  "volumeRatio20": 0.7
+  "ma60": 2118.3,
+  "rangePos60": 1.0,
+  "rel20": 7.9,
+  "rel60": 15.5,
+  "volumeRatio20": 1.12
  },
  "reasons": [
   "新規大量保有 6.9%（佐藤　弘信）",
-  "60日レンジ上位6%",
+  "60日レンジ上位0%",
   "20日線上向き",
-  "TOPIX連動ETF比 +7.5pt（20日）"
+  "TOPIX連動ETF比 +7.9pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -234,7 +240,21 @@
    "kind": "SETUP",
    "label": "Price Setup変化",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-14",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-14",
+   "detail": "TOPIX連動ETFとの差が大きくなった",
+   "kind": "STATUS",
+   "label": "REACTED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-12T11:11:47+09:00"
+ "updatedAt": "2026-12-14T23:51:43+09:00"
 }

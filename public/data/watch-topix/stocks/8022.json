@@ -79,15 +79,16 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-10",
-  "buyBalance": 33400,
-  "buyChangePct": 3.1,
+  "asOf": "2026-12-11",
+  "buyBalance": 41400,
+  "buyChangePct": 31.4,
   "labels": [
+   "信用買残急増",
    "信用倍率悪化"
   ],
-  "ratio": 3.84,
-  "sellBalance": 8700,
-  "sellChangePct": -60.3
+  "ratio": 7.14,
+  "sellBalance": 5800,
+  "sellChangePct": -69.8
  },
  "pastEpisodes": [
   {
@@ -106,8 +107,8 @@
   }
  ],
  "performance": {
-  "benchReturn": -6.6,
-  "currentPrice": 3915.0,
+  "benchReturn": -5.5,
+  "currentPrice": 4025.0,
   "d20": {
    "benchReturn": -2.0,
    "excessReturn": 9.7,
@@ -123,29 +124,30 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 7,
+   "pendingDays": 6,
    "stockReturn": null
   },
-  "excessReturn": 2.7,
+  "excessReturn": 4.3,
   "initialDate": "2026-09-24",
   "initialPrice": 4072.4,
-  "stockReturn": -3.9
+  "stockReturn": -1.2
  },
  "priceSetup": {
-  "asOf": "2026-12-11",
-  "atrState": "高ボラ",
-  "distFrom52wHigh": 0.16,
+  "asOf": "2026-12-14",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.14,
   "labels": [],
-  "ma20": 4193.5,
-  "ma200": 3770.7,
-  "ma60": 4238.9,
-  "rangePos60": 0.17,
-  "rel20": -0.7,
-  "rel60": 7.0,
-  "volumeRatio20": 1.85
+  "ma20": 4196.8,
+  "ma200": 3770.6,
+  "ma60": 4242.1,
+  "rangePos60": 0.26,
+  "rel20": 5.0,
+  "rel60": 9.5,
+  "volumeRatio20": 0.44
  },
  "reasons": [
-  "1pt買い増し 10.5%→11.5%"
+  "1pt買い増し 10.5%→11.5%",
+  "TOPIX連動ETF比 +5pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -372,7 +374,14 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-14",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-12T11:11:47+09:00"
+ "updatedAt": "2026-12-14T23:51:43+09:00"
 }

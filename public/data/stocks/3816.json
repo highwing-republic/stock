@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T11:10:59+09:00",
+  "updatedAt": "2026-12-14T23:50:31+09:00",
   "company": {
     "securityCode": "3816",
     "ticker": "3816.T",
@@ -19,21 +19,22 @@
       "holdingChange": null,
       "purpose": "純投資",
       "importantProposal": false,
-      "priceChange": null,
-      "volumeRatio": 0.79,
-      "marketExcessReturn": null,
-      "signalScore": 30,
+      "priceChange": -2.73,
+      "volumeRatio": 1.1,
+      "marketExcessReturn": -0.35,
+      "signalScore": 40,
       "signalReasons": [
-        "新規大量保有"
+        "新規大量保有",
+        "株価未反応"
       ],
-      "stockUnreacted": false,
+      "stockUnreacted": true,
       "metrics": {
         "return1d": -1.64,
-        "return5d": null,
+        "return5d": -2.73,
         "return20d": null,
-        "returnCurrent": -1.37,
-        "volumeRatio": 0.79,
-        "marketExcessReturn": null
+        "returnCurrent": -2.73,
+        "volumeRatio": 1.1,
+        "marketExcessReturn": -0.35
       }
     },
     {
@@ -59,7 +60,7 @@
         "return1d": 1.06,
         "return5d": -6.19,
         "return20d": null,
-        "returnCurrent": -4.24,
+        "returnCurrent": -5.57,
         "volumeRatio": 0.84,
         "marketExcessReturn": -8.13
       }
@@ -89,7 +90,7 @@
         "return1d": -0.26,
         "return5d": 1.41,
         "return20d": null,
-        "returnCurrent": -4.5,
+        "returnCurrent": -5.82,
         "volumeRatio": 0.7,
         "marketExcessReturn": -4.7
       }
@@ -117,7 +118,7 @@
         "return1d": -1.42,
         "return5d": 0.98,
         "return20d": null,
-        "returnCurrent": -3.56,
+        "returnCurrent": -4.9,
         "volumeRatio": 1.21,
         "marketExcessReturn": 4.92
       }
@@ -145,7 +146,7 @@
         "return1d": 0.91,
         "return5d": 0.0,
         "return20d": 1.0,
-        "returnCurrent": -1.55,
+        "returnCurrent": -2.91,
         "volumeRatio": 0.8,
         "marketExcessReturn": 2.33
       }
@@ -173,7 +174,7 @@
         "return1d": -0.36,
         "return5d": 1.27,
         "return20d": 0.09,
-        "returnCurrent": -1.72,
+        "returnCurrent": -3.09,
         "volumeRatio": 0.41,
         "marketExcessReturn": -0.63
       }
@@ -3369,6 +3370,16 @@
       "close": 1083.0,
       "adj_close": 1083.0,
       "volume": 1100
+    },
+    {
+      "ticker": "3816.T",
+      "trade_date": "2026-12-14",
+      "open": 1095.0,
+      "high": 1118.0,
+      "low": 1070.0,
+      "close": 1068.0,
+      "adj_close": 1068.0,
+      "volume": 4400
     }
   ],
   "benchmark": [
@@ -7611,6 +7622,16 @@
       "close": 396.8999938964844,
       "adj_close": 396.8999938964844,
       "volume": 18045000
+    },
+    {
+      "ticker": "1306.T",
+      "trade_date": "2026-12-14",
+      "open": 400.79998779296875,
+      "high": 403.20001220703125,
+      "low": 400.20001220703125,
+      "close": 401.3999938964844,
+      "adj_close": 401.3999938964844,
+      "volume": 14301080
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"

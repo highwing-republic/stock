@@ -10,7 +10,9 @@
   "id": "9009-2026-12-07",
   "overextended": false,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND"
+  ],
   "startedAt": "2026-12-07",
   "status": "STRENGTHENING",
   "statusHistory": [
@@ -45,66 +47,67 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-10",
-  "buyBalance": 339400,
-  "buyChangePct": 20.9,
+  "asOf": "2026-12-11",
+  "buyBalance": 347800,
+  "buyChangePct": 20.8,
   "labels": [
    "信用買残急増",
    "信用倍率悪化"
   ],
-  "ratio": 2.34,
-  "sellBalance": 145300,
-  "sellChangePct": -4.9
+  "ratio": 2.57,
+  "sellBalance": 135200,
+  "sellChangePct": -20.5
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -3.0,
-  "currentPrice": 1554.5,
+  "benchReturn": -1.9,
+  "currentPrice": 1583.5,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 16,
+   "pendingDays": 15,
    "stockReturn": null
   },
   "d5": {
-   "benchReturn": null,
-   "excessReturn": null,
-   "pendingDays": 1,
-   "stockReturn": null
+   "benchReturn": -1.9,
+   "excessReturn": -0.1,
+   "pendingDays": 0,
+   "stockReturn": -2.0
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 56,
+   "pendingDays": 55,
    "stockReturn": null
   },
-  "excessReturn": -0.7,
+  "excessReturn": -0.1,
   "initialDate": "2026-12-07",
   "initialPrice": 1615.0,
-  "stockReturn": -3.7
+  "stockReturn": -2.0
  },
  "priceSetup": {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-14",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.06,
+  "distFrom52wHigh": 0.04,
   "labels": [
-   "60日レンジ上位24%",
+   "20日線の上",
+   "60日レンジ上位17%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1565.3,
-  "ma200": 1272.7,
-  "ma60": 1439.3,
-  "rangePos60": 0.76,
+  "ma20": 1567.9,
+  "ma200": 1274.2,
+  "ma60": 1442.8,
+  "rangePos60": 0.83,
   "rel20": 6.8,
-  "rel60": 18.5,
-  "volumeRatio20": 0.85
+  "rel60": 19.8,
+  "volumeRatio20": 0.49
  },
  "reasons": [
   "新規大量保有 5.2%（株式会社みずほ銀行）",
-  "60日レンジ上位24%",
-  "TOPIX連動ETF比 +6.8pt（20日）",
-  "52週高値まで6%"
+  "60日レンジ上位17%",
+  "20日線を回復",
+  "TOPIX連動ETF比 +6.8pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -156,7 +159,21 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-14",
+   "detail": "なし → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-14",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-12T11:11:10+09:00"
+ "updatedAt": "2026-12-14T23:50:45+09:00"
 }

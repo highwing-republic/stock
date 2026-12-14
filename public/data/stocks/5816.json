@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T11:10:59+09:00",
+  "updatedAt": "2026-12-14T23:50:31+09:00",
   "company": {
     "securityCode": "5816",
     "ticker": "5816.T",
@@ -19,21 +19,22 @@
       "holdingChange": null,
       "purpose": "政策投資",
       "importantProposal": false,
-      "priceChange": null,
-      "volumeRatio": 0.43,
-      "marketExcessReturn": null,
-      "signalScore": 30,
+      "priceChange": 0.56,
+      "volumeRatio": 0.42,
+      "marketExcessReturn": 2.94,
+      "signalScore": 40,
       "signalReasons": [
-        "新規大量保有"
+        "新規大量保有",
+        "株価未反応"
       ],
-      "stockUnreacted": false,
+      "stockUnreacted": true,
       "metrics": {
         "return1d": 0.35,
-        "return5d": null,
+        "return5d": 0.56,
         "return20d": null,
-        "returnCurrent": 0.49,
-        "volumeRatio": 0.43,
-        "marketExcessReturn": null
+        "returnCurrent": 0.56,
+        "volumeRatio": 0.42,
+        "marketExcessReturn": 2.94
       }
     },
     {
@@ -62,7 +63,7 @@
         "return1d": -1.16,
         "return5d": -8.63,
         "return20d": null,
-        "returnCurrent": -1.51,
+        "returnCurrent": -1.44,
         "volumeRatio": 0.57,
         "marketExcessReturn": -3.91
       }
@@ -2898,6 +2899,16 @@
       "close": 1438.0,
       "adj_close": 1438.0,
       "volume": 25300
+    },
+    {
+      "ticker": "5816.T",
+      "trade_date": "2026-12-14",
+      "open": 1447.0,
+      "high": 1452.0,
+      "low": 1428.0,
+      "close": 1439.0,
+      "adj_close": 1439.0,
+      "volume": 12200
     }
   ],
   "benchmark": [
@@ -7140,6 +7151,16 @@
       "close": 396.8999938964844,
       "adj_close": 396.8999938964844,
       "volume": 18045000
+    },
+    {
+      "ticker": "1306.T",
+      "trade_date": "2026-12-14",
+      "open": 400.79998779296875,
+      "high": 403.20001220703125,
+      "low": 400.20001220703125,
+      "close": 401.3999938964844,
+      "adj_close": 401.3999938964844,
+      "volume": 14301080
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"
