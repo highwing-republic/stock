@@ -12,7 +12,7 @@
   "setupType": "TREND",
   "setups": [],
   "startedAt": "2026-12-04",
-  "status": "WATCH",
+  "status": "BROKEN",
   "statusHistory": [
    {
     "date": "2026-12-04",
@@ -25,6 +25,12 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
+   },
+   {
+    "date": "2026-12-15",
+    "from": "WATCH",
+    "reason_code": "BELOW_MA20",
+    "to": "BROKEN"
    }
   ],
   "watchStartedAt": "2026-12-04"
@@ -51,12 +57,12 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -2.4,
-  "currentPrice": 6888.0,
+  "benchReturn": -3.1,
+  "currentPrice": 6805.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 14,
+   "pendingDays": 13,
    "stockReturn": null
   },
   "d5": {
@@ -68,30 +74,30 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 54,
+   "pendingDays": 53,
    "stockReturn": null
   },
-  "excessReturn": -4.1,
+  "excessReturn": -4.5,
   "initialDate": "2026-12-04",
   "initialPrice": 7367.0,
-  "stockReturn": -6.5
+  "stockReturn": -7.6
  },
  "priceSetup": {
-  "asOf": "2026-12-14",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.07,
+  "asOf": "2026-12-15",
+  "atrState": "高ボラ",
+  "distFrom52wHigh": 0.08,
   "labels": [],
-  "ma20": 7180.1,
-  "ma200": 6420.6,
-  "ma60": 6977.5,
-  "rangePos60": 0.44,
-  "rel20": -2.1,
-  "rel60": 7.5,
-  "volumeRatio20": 0.88
+  "ma20": 7154.3,
+  "ma200": 6425.5,
+  "ma60": 6976.5,
+  "rangePos60": 0.36,
+  "rel20": -4.0,
+  "rel60": 5.0,
+  "volumeRatio20": 0.3
  },
  "reasons": [
   "1.2pt買い増し 7.4%→8.6%",
-  "52週高値まで7%"
+  "52週高値まで8%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -115,7 +121,14 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-15",
+   "detail": "20日線を連続で下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-14T23:51:43+09:00"
+ "updatedAt": "2026-12-15T11:37:34+09:00"
 }

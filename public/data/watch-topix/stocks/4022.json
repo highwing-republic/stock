@@ -10,7 +10,9 @@
   "id": "4022-2026-08-07",
   "overextended": false,
   "setupType": "RECOVERY",
-  "setups": [],
+  "setups": [
+   "RECOVERY"
+  ],
   "startedAt": "2026-08-07",
   "status": "REACTED",
   "statusHistory": [
@@ -107,8 +109,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -7.8,
-  "currentPrice": 1387.0,
+  "benchReturn": -8.5,
+  "currentPrice": 1384.0,
   "d20": {
    "benchReturn": -2.9,
    "excessReturn": -8.9,
@@ -127,29 +129,31 @@
    "pendingDays": 0,
    "stockReturn": -36.0
   },
-  "excessReturn": -27.7,
+  "excessReturn": -27.1,
   "initialDate": "2026-08-13",
   "initialPrice": 2150.1,
-  "stockReturn": -35.5
+  "stockReturn": -35.6
  },
  "priceSetup": {
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "atrState": "通常",
   "distFrom52wHigh": 0.5,
   "labels": [
-   "20日線の上"
+   "20日線の上",
+   "20日線が上向き"
   ],
-  "ma20": 1277.7,
-  "ma200": 1843.2,
-  "ma60": 1583.7,
-  "rangePos60": 0.29,
-  "rel20": 8.5,
-  "rel60": -19.1,
-  "volumeRatio20": 0.59
+  "ma20": 1283.9,
+  "ma200": 1840.4,
+  "ma60": 1577.2,
+  "rangePos60": 0.28,
+  "rel20": 12.9,
+  "rel60": -16.1,
+  "volumeRatio20": 0.48
  },
  "reasons": [
   "新規大量保有 5.6%（森谷　誠司）",
-  "TOPIX連動ETF比 +8.5pt（20日）"
+  "20日線上向き",
+  "TOPIX連動ETF比 +12.9pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -341,7 +345,14 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-15",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-14T23:51:43+09:00"
+ "updatedAt": "2026-12-15T11:37:34+09:00"
 }

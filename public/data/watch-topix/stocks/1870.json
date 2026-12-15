@@ -12,7 +12,8 @@
   "setupType": "BREAKOUT",
   "setups": [
    "BREAKOUT",
-   "TREND"
+   "TREND",
+   "RECOVERY"
   ],
   "startedAt": "2026-11-10",
   "status": "REACTED",
@@ -71,8 +72,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -3.0,
-  "currentPrice": 2280.0,
+  "benchReturn": -3.7,
+  "currentPrice": 2296.0,
   "d20": {
    "benchReturn": -1.0,
    "excessReturn": 7.2,
@@ -88,37 +89,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 38,
+   "pendingDays": 37,
    "stockReturn": null
   },
-  "excessReturn": 11.9,
+  "excessReturn": 13.3,
   "initialDate": "2026-11-11",
   "initialPrice": 2094.0,
-  "stockReturn": 8.9
+  "stockReturn": 9.6
  },
  "priceSetup": {
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "atrState": "低ボラ",
   "distFrom52wHigh": 0.05,
   "labels": [
    "20日線の上",
-   "60日レンジ上位0%",
+   "60日レンジ上位2%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2173.6,
-  "ma200": 2016.3,
-  "ma60": 2118.3,
-  "rangePos60": 1.0,
-  "rel20": 7.9,
-  "rel60": 15.5,
-  "volumeRatio20": 1.12
+  "ma20": 2178.9,
+  "ma200": 2016.0,
+  "ma60": 2121.9,
+  "rangePos60": 0.98,
+  "rel20": 8.0,
+  "rel60": 16.2,
+  "volumeRatio20": 0.48
  },
  "reasons": [
   "新規大量保有 6.9%（佐藤　弘信）",
-  "60日レンジ上位0%",
+  "60日レンジ上位2%",
   "20日線上向き",
-  "TOPIX連動ETF比 +7.9pt（20日）"
+  "TOPIX連動ETF比 +8pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -254,7 +255,14 @@
    "kind": "STATUS",
    "label": "REACTED",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-15",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-14T23:51:43+09:00"
+ "updatedAt": "2026-12-15T11:37:34+09:00"
 }

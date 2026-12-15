@@ -12,7 +12,7 @@
   "setupType": "BREAKOUT",
   "setups": [],
   "startedAt": "2026-12-08",
-  "status": "WATCH",
+  "status": "BROKEN",
   "statusHistory": [
    {
     "date": "2026-12-08",
@@ -25,6 +25,12 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
+   },
+   {
+    "date": "2026-12-15",
+    "from": "WATCH",
+    "reason_code": "BELOW_MA20",
+    "to": "BROKEN"
    }
   ],
   "watchStartedAt": "2026-12-10"
@@ -73,51 +79,49 @@
   }
  ],
  "performance": {
-  "benchReturn": -2.0,
-  "currentPrice": 2763.0,
+  "benchReturn": -2.8,
+  "currentPrice": 2737.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 18,
+   "pendingDays": 17,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 3,
+   "pendingDays": 2,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 58,
+   "pendingDays": 57,
    "stockReturn": null
   },
-  "excessReturn": -1.8,
+  "excessReturn": -1.9,
   "initialDate": "2026-12-10",
   "initialPrice": 2873.0,
-  "stockReturn": -3.8
+  "stockReturn": -4.7
  },
  "priceSetup": {
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "atrState": "通常",
-  "distFrom52wHigh": 0.05,
+  "distFrom52wHigh": 0.06,
   "labels": [
-   "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2815.8,
-  "ma200": 2527.4,
-  "ma60": 2711.1,
-  "rangePos60": 0.56,
-  "rel20": 1.8,
-  "rel60": 10.9,
-  "volumeRatio20": 1.27
+  "ma20": 2810.8,
+  "ma200": 2529.9,
+  "ma60": 2713.4,
+  "rangePos60": 0.49,
+  "rel20": -0.4,
+  "rel60": 11.1,
+  "volumeRatio20": 0.25
  },
  "reasons": [
   "1pt買い増し 6%→7%",
-  "TOPIX連動ETF比 +1.8pt（20日）",
-  "52週高値まで5%"
+  "52週高値まで6%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -183,7 +187,14 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-15",
+   "detail": "20日線を連続で下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-14T23:51:43+09:00"
+ "updatedAt": "2026-12-15T11:37:34+09:00"
 }

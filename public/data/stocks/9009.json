@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T05:05:57+09:00",
+  "updatedAt": "2026-12-15T11:36:26+09:00",
   "company": {
     "securityCode": "9009",
     "ticker": "9009.T",
@@ -19,21 +19,22 @@
       "holdingChange": null,
       "purpose": "・発行会社の要請に応え、かつ発行会社との取引関係の強化を図るもの / ・政策投資目的にて保有するもの・ディーリング(短期売買)目的で保有するもの・レンディングその他取引に基づく一時的保有 / ・投資信託または投資一任契約に基づき投資権限を有するもの",
       "importantProposal": false,
-      "priceChange": null,
-      "volumeRatio": 0.92,
-      "marketExcessReturn": null,
-      "signalScore": 30,
+      "priceChange": -2.04,
+      "volumeRatio": 0.82,
+      "marketExcessReturn": 0.34,
+      "signalScore": 40,
       "signalReasons": [
-        "新規大量保有"
+        "新規大量保有",
+        "株価未反応"
       ],
-      "stockUnreacted": false,
+      "stockUnreacted": true,
       "metrics": {
         "return1d": -5.66,
-        "return5d": null,
+        "return5d": -2.04,
         "return20d": null,
-        "returnCurrent": -3.84,
-        "volumeRatio": 0.92,
-        "marketExcessReturn": null
+        "returnCurrent": -1.14,
+        "volumeRatio": 0.82,
+        "marketExcessReturn": 0.34
       }
     }
   ],
@@ -3844,9 +3845,19 @@
       "open": 1561.0,
       "high": 1584.0,
       "low": 1559.5,
-      "close": null,
-      "adj_close": null,
+      "close": 1583.5,
+      "adj_close": 1583.5,
       "volume": 951000
+    },
+    {
+      "ticker": "9009.T",
+      "trade_date": "2026-12-15",
+      "open": 1579.0,
+      "high": 1600.0,
+      "low": 1578.0,
+      "close": 1598.0,
+      "adj_close": 1598.0,
+      "volume": 299900
     }
   ],
   "benchmark": [
@@ -8099,6 +8110,16 @@
       "close": 401.3999938964844,
       "adj_close": 401.3999938964844,
       "volume": 14301080
+    },
+    {
+      "ticker": "1306.T",
+      "trade_date": "2026-12-15",
+      "open": 400.29998779296875,
+      "high": 400.8999938964844,
+      "low": 397.8999938964844,
+      "close": 398.1000061035156,
+      "adj_close": 398.1000061035156,
+      "volume": 4865070
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"

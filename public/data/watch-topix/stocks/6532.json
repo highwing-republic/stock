@@ -7,41 +7,36 @@
  "episode": {
   "closeReason": null,
   "closedAt": null,
-  "id": "6532-2026-06-18",
+  "id": "6532-2026-07-23",
   "overextended": true,
   "setupType": "TREND",
   "setups": [
-   "TREND"
+   "TREND",
+   "RECOVERY"
   ],
-  "startedAt": "2026-06-18",
+  "startedAt": "2026-07-23",
   "status": "REACTED",
   "statusHistory": [
    {
-    "date": "2026-06-18",
+    "date": "2026-07-23",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
    },
    {
-    "date": "2026-07-01",
+    "date": "2026-07-24",
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
    },
    {
-    "date": "2026-07-02",
+    "date": "2026-07-28",
     "from": "WATCH",
-    "reason_code": "NEW_HIGH60_VOLUME",
-    "to": "CONFIRMED"
-   },
-   {
-    "date": "2026-07-27",
-    "from": "CONFIRMED",
     "reason_code": "EXCESS_THRESHOLD",
     "to": "REACTED"
    }
   ],
-  "watchStartedAt": "2026-07-01"
+  "watchStartedAt": "2026-07-24"
  },
  "eventReactions": [
   {
@@ -150,57 +145,99 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -3.9,
-  "currentPrice": 14165.0,
+  "benchReturn": -4.6,
+  "currentPrice": 14650.0,
   "d20": {
-   "benchReturn": -1.2,
+   "benchReturn": 1.7,
    "excessReturn": 17.8,
    "pendingDays": 0,
-   "stockReturn": 16.6
+   "stockReturn": 19.5
   },
   "d5": {
-   "benchReturn": 0.2,
-   "excessReturn": 6.8,
+   "benchReturn": -0.1,
+   "excessReturn": 9.6,
    "pendingDays": 0,
-   "stockReturn": 7.0
+   "stockReturn": 9.5
   },
   "d60": {
-   "benchReturn": 3.3,
-   "excessReturn": 20.0,
+   "benchReturn": -0.3,
+   "excessReturn": 78.1,
    "pendingDays": 0,
-   "stockReturn": 23.3
+   "stockReturn": 77.8
   },
-  "excessReturn": 131.0,
-  "initialDate": "2026-07-01",
-  "initialPrice": 6236.7,
-  "stockReturn": 127.1
+  "excessReturn": 131.1,
+  "initialDate": "2026-07-24",
+  "initialPrice": 6468.7,
+  "stockReturn": 126.5
  },
  "priceSetup": {
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "atrState": "通常",
-  "distFrom52wHigh": 0.1,
+  "distFrom52wHigh": 0.07,
   "labels": [
    "20日線の上",
-   "60日レンジ上位19%",
+   "60日レンジ上位13%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 13945.5,
-  "ma200": 7434.7,
-  "ma60": 11185.9,
-  "rangePos60": 0.81,
-  "rel20": 18.3,
-  "rel60": 97.4,
-  "volumeRatio20": 1.2
+  "ma20": 14046.0,
+  "ma200": 7486.1,
+  "ma60": 11301.9,
+  "rangePos60": 0.87,
+  "rel20": 18.9,
+  "rel60": 96.3,
+  "volumeRatio20": 0.48
  },
  "reasons": [
-  "0.8pt買い増し 7.4%→8.2%",
-  "30日以内に2回買い増し",
-  "60日レンジ上位19%",
-  "20日線上向き"
+  "4.9pt買い増し 5.1%→10%",
+  "60日レンジ上位13%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +18.9pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
+  {
+   "date": "2026-06-18",
+   "detail": "5.91% → 3.62%（Ｆｉｄｅｌｉｔｙ　Ｍａｎａｇｅｍｅｎｔ　＆　Ｒｅｓｅａｒｃｈ　Ｃｏｍｐａｎｙ　ＬＬＣ）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YDUJ"
+  },
+  {
+   "date": "2026-06-18",
+   "detail": "8.21% → 5.91%（Ｆｉｄｅｌｉｔｙ　Ｍａｎａｇｅｍｅｎｔ　＆　Ｒｅｓｅａｒｃｈ　Ｃｏｍｐａｎｙ　ＬＬＣ）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YDUC"
+  },
+  {
+   "date": "2026-06-18",
+   "detail": "6.33% → 7.36%（Ｆｉｄｅｌｉｔｙ　Ｍａｎａｇｅｍｅｎｔ　＆　Ｒｅｓｅａｒｃｈ　Ｃｏｍｐａｎｙ　ＬＬＣ）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YCTJ"
+  },
+  {
+   "date": "2026-06-18",
+   "detail": "5.91% → 3.62%（ＦＭＲ　ＬＬＣ）",
+   "kind": "EVENT",
+   "label": "訂正報告",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YCEG"
+  },
+  {
+   "date": "2026-06-18",
+   "detail": "6.4% → 7.43%（ＦＭＲ　ＬＬＣ）",
+   "kind": "EVENT",
+   "label": "訂正報告",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YCDS"
+  },
+  {
+   "date": "2026-06-18",
+   "detail": "7.43% → 8.48%（ＦＭＲ　ＬＬＣ）",
+   "kind": "EVENT",
+   "label": "訂正報告",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YCCZ"
+  },
   {
    "date": "2026-06-18",
    "detail": "8.48% → 5.91%（ＦＭＲ　ＬＬＣ）",
@@ -214,62 +251,6 @@
    "kind": "EVENT",
    "label": "連続の買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YDU5"
-  },
-  {
-   "date": "2026-06-18",
-   "detail": "20日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-06-29",
-   "detail": "20日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-01",
-   "detail": "なし → RECOVERY",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-01",
-   "detail": "TOPIX連動ETFを上回りに転換",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-01",
-   "detail": "Price Setupが成立",
-   "kind": "STATUS",
-   "label": "WATCH",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-02",
-   "detail": "60日高値を更新",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-02",
-   "detail": "60日高値を出来高増で更新",
-   "kind": "STATUS",
-   "label": "CONFIRMED",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-22",
-   "detail": "RECOVERY → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
   },
   {
    "date": "2026-07-23",
@@ -293,17 +274,17 @@
    "sourceUrl": null
   },
   {
-   "date": "2026-07-27",
-   "detail": "60日高値を更新",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
+   "date": "2026-07-24",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
    "sourceUrl": null
   },
   {
    "date": "2026-07-27",
-   "detail": "TOPIX連動ETFとの差が大きくなった",
-   "kind": "STATUS",
-   "label": "REACTED",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
    "sourceUrl": null
   },
   {
@@ -318,6 +299,13 @@
    "detail": "RECOVERY → なし",
    "kind": "SETUP",
    "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-07-28",
+   "detail": "TOPIX連動ETFとの差が大きくなった",
+   "kind": "STATUS",
+   "label": "REACTED",
    "sourceUrl": null
   },
   {
@@ -622,5 +610,5 @@
    "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-14T23:51:43+09:00"
+ "updatedAt": "2026-12-15T11:37:34+09:00"
 }

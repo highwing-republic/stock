@@ -97,8 +97,8 @@
   }
  ],
  "performance": {
-  "benchReturn": -6.0,
-  "currentPrice": 2639.5,
+  "benchReturn": -6.7,
+  "currentPrice": 2709.0,
   "d20": {
    "benchReturn": -5.3,
    "excessReturn": -2.9,
@@ -114,29 +114,30 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 22,
+   "pendingDays": 21,
    "stockReturn": null
   },
-  "excessReturn": -4.9,
+  "excessReturn": -1.9,
   "initialDate": "2026-10-19",
   "initialPrice": 2962.5,
-  "stockReturn": -10.9
+  "stockReturn": -8.6
  },
  "priceSetup": {
-  "asOf": "2026-12-14",
-  "atrState": "高ボラ",
-  "distFrom52wHigh": 0.26,
+  "asOf": "2026-12-15",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.24,
   "labels": [],
-  "ma20": 2741.2,
-  "ma200": 2191.4,
-  "ma60": 2739.9,
-  "rangePos60": 0.2,
-  "rel20": -2.2,
-  "rel60": 8.5,
-  "volumeRatio20": 0.5
+  "ma20": 2739.1,
+  "ma200": 2197.3,
+  "ma60": 2743.7,
+  "rangePos60": 0.26,
+  "rel20": 1.5,
+  "rel60": 15.0,
+  "volumeRatio20": 0.18
  },
  "reasons": [
-  "1.5pt買い増し 5.1%→6.6%"
+  "1.5pt買い増し 5.1%→6.6%",
+  "TOPIX連動ETF比 +1.5pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -300,7 +301,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-15",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-14T23:51:43+09:00"
+ "updatedAt": "2026-12-15T11:37:34+09:00"
 }

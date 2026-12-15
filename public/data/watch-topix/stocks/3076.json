@@ -10,9 +10,7 @@
   "id": "3076-2026-10-05",
   "overextended": false,
   "setupType": "TREND",
-  "setups": [
-   "TREND"
-  ],
+  "setups": [],
   "startedAt": "2026-10-05",
   "status": "REACTED",
   "statusHistory": [
@@ -78,8 +76,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -8.9,
-  "currentPrice": 3270.0,
+  "benchReturn": -9.5,
+  "currentPrice": 3250.0,
   "d20": {
    "benchReturn": -5.6,
    "excessReturn": 7.8,
@@ -95,36 +93,35 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 14,
+   "pendingDays": 13,
    "stockReturn": null
   },
-  "excessReturn": 17.4,
+  "excessReturn": 17.3,
   "initialDate": "2026-10-06",
   "initialPrice": 3015.0,
-  "stockReturn": 8.5
+  "stockReturn": 7.8
  },
  "priceSetup": {
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.05,
+  "distFrom52wHigh": 0.06,
   "labels": [
-   "20日線の上",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 3262.0,
-  "ma200": 2865.9,
-  "ma60": 3110.2,
-  "rangePos60": 0.66,
-  "rel20": 7.5,
+  "ma20": 3268.8,
+  "ma200": 2868.5,
+  "ma60": 3114.4,
+  "rangePos60": 0.62,
+  "rel20": 7.4,
   "rel60": 14.3,
-  "volumeRatio20": 0.3
+  "volumeRatio20": 0.14
  },
  "reasons": [
   "新規大量保有 5%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
-  "20日線を回復",
-  "TOPIX連動ETF比 +7.5pt（20日）",
-  "52週高値まで5%"
+  "TOPIX連動ETF比 +7.4pt（20日）",
+  "52週高値まで6%",
+  "信用買残 -1%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -337,7 +334,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-15",
+   "detail": "TREND → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-14T23:51:43+09:00"
+ "updatedAt": "2026-12-15T11:37:34+09:00"
 }
