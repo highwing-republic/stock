@@ -12,7 +12,7 @@
   "setupType": "RECOVERY",
   "setups": [],
   "startedAt": "2026-12-04",
-  "status": "STRENGTHENING",
+  "status": "WATCH",
   "statusHistory": [
    {
     "date": "2026-12-04",
@@ -25,12 +25,6 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
-   },
-   {
-    "date": "2026-12-15",
-    "from": "WATCH",
-    "reason_code": "REL20_POSITIVE",
-    "to": "STRENGTHENING"
    }
   ],
   "watchStartedAt": "2026-12-04"
@@ -45,22 +39,24 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-11",
-  "buyBalance": 39300,
-  "buyChangePct": 3.1,
-  "labels": [],
-  "ratio": 30.23,
-  "sellBalance": 1300,
-  "sellChangePct": -7.1
+  "asOf": "2026-12-14",
+  "buyBalance": 38600,
+  "buyChangePct": 1.6,
+  "labels": [
+   "信用倍率悪化"
+  ],
+  "ratio": 55.14,
+  "sellBalance": 700,
+  "sellChangePct": -50.0
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -2.9,
-  "currentPrice": 8230.0,
+  "benchReturn": -2.4,
+  "currentPrice": 8210.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 13,
+   "pendingDays": 14,
    "stockReturn": null
   },
   "d5": {
@@ -72,16 +68,16 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 53,
+   "pendingDays": 54,
    "stockReturn": null
   },
-  "excessReturn": 3.5,
+  "excessReturn": 2.8,
   "initialDate": "2026-12-04",
   "initialPrice": 8180.0,
-  "stockReturn": 0.6
+  "stockReturn": 0.4
  },
  "priceSetup": {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-14",
   "atrState": "通常",
   "distFrom52wHigh": 0.18,
   "labels": [
@@ -89,18 +85,17 @@
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 8094.5,
-  "ma200": 8444.6,
-  "ma60": 8168.3,
-  "rangePos60": 0.61,
-  "rel20": 0.4,
-  "rel60": 6.3,
-  "volumeRatio20": 0.34
+  "ma20": 8105.0,
+  "ma200": 8443.5,
+  "ma60": 8167.6,
+  "rangePos60": 0.6,
+  "rel20": -1.3,
+  "rel60": 5.3,
+  "volumeRatio20": 0.55
  },
  "reasons": [
   "1.1pt買い増し 5.1%→6.2%",
-  "20日線上向き",
-  "TOPIX連動ETF比 +0.4pt（20日）"
+  "20日線上向き"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -124,21 +119,7 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-15",
-   "detail": "TOPIX連動ETFを上回りに転換",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-15",
-   "detail": "TOPIX連動ETFを上回りに転換",
-   "kind": "STATUS",
-   "label": "STRENGTHENING",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-15T15:08:14+09:00"
+ "updatedAt": "2026-12-16T04:57:33+09:00"
 }

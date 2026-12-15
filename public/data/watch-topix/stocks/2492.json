@@ -219,21 +219,21 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-11",
-  "buyBalance": 978800,
+  "asOf": "2026-12-14",
+  "buyBalance": 962700,
   "buyChangePct": 24.0,
   "labels": [
    "信用買残急増",
    "信用倍率悪化"
   ],
-  "ratio": 2.34,
-  "sellBalance": 417800,
-  "sellChangePct": -13.1
+  "ratio": 2.29,
+  "sellBalance": 420000,
+  "sellChangePct": -18.6
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -5.8,
-  "currentPrice": 726.0,
+  "benchReturn": -5.2,
+  "currentPrice": 704.0,
   "d20": {
    "benchReturn": -2.8,
    "excessReturn": 11.8,
@@ -252,31 +252,39 @@
    "pendingDays": 0,
    "stockReturn": 54.1
   },
-  "excessReturn": 57.4,
+  "excessReturn": 52.2,
   "initialDate": "2026-07-03",
   "initialPrice": 479.0,
-  "stockReturn": 51.6
+  "stockReturn": 47.0
  },
  "priceSetup": {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-14",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.14,
-  "labels": [],
-  "ma20": 745.9,
-  "ma200": 548.5,
-  "ma60": 742.6,
-  "rangePos60": 0.35,
-  "rel20": 2.3,
-  "rel60": 7.4,
-  "volumeRatio20": 0.34
+  "distFrom52wHigh": 0.17,
+  "labels": [
+   "20日線が上向き"
+  ],
+  "ma20": 746.0,
+  "ma200": 546.7,
+  "ma60": 742.4,
+  "rangePos60": 0.23,
+  "rel20": -2.4,
+  "rel60": 4.9,
+  "volumeRatio20": 0.58
  },
  "reasons": [
   "1.1pt買い増し 23.6%→24.7%",
-  "30日以内に2回買い増し",
-  "TOPIX連動ETF比 +2.3pt（20日）"
+  "30日以内に2回買い増し"
  ],
  "schemaVersion": 1,
  "timeline": [
+  {
+   "date": "2026-07-21",
+   "detail": "TOPIX連動ETFとの差が大きくなった",
+   "kind": "STATUS",
+   "label": "REACTED",
+   "sourceUrl": null
+  },
   {
    "date": "2026-07-22",
    "detail": "5.5% → 3.14%（ベイリー・ギフォード・アンド・カンパニー）",
@@ -689,14 +697,7 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-15",
-   "detail": "TOPIX連動ETFを上回りに転換",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-15T15:08:14+09:00"
+ "updatedAt": "2026-12-16T04:57:33+09:00"
 }

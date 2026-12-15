@@ -7,27 +7,27 @@
  "episode": {
   "closeReason": null,
   "closedAt": null,
-  "id": "4324-2026-06-19",
+  "id": "4324-2026-07-06",
   "overextended": true,
   "setupType": "TREND",
   "setups": [],
-  "startedAt": "2026-06-19",
+  "startedAt": "2026-07-06",
   "status": "REACTED",
   "statusHistory": [
    {
-    "date": "2026-06-19",
+    "date": "2026-07-06",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
    },
    {
-    "date": "2026-07-02",
+    "date": "2026-07-06",
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
    },
    {
-    "date": "2026-07-03",
+    "date": "2026-07-13",
     "from": "WATCH",
     "reason_code": "SETUP_IMPROVED",
     "to": "STRENGTHENING"
@@ -39,13 +39,13 @@
     "to": "CONFIRMED"
    },
    {
-    "date": "2026-07-16",
+    "date": "2026-07-17",
     "from": "CONFIRMED",
     "reason_code": "EXCESS_THRESHOLD",
     "to": "REACTED"
    }
   ],
-  "watchStartedAt": "2026-07-02"
+  "watchStartedAt": "2026-07-06"
  },
  "eventReactions": [
   {
@@ -127,53 +127,53 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-11",
-  "buyBalance": 141000,
-  "buyChangePct": 11.2,
+  "asOf": "2026-12-14",
+  "buyBalance": 141600,
+  "buyChangePct": 10.5,
   "labels": [],
-  "ratio": 0.26,
-  "sellBalance": 542400,
-  "sellChangePct": 1.9
+  "ratio": 0.27,
+  "sellBalance": 529500,
+  "sellChangePct": 0.2
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -4.6,
-  "currentPrice": 3514.0,
+  "benchReturn": -6.0,
+  "currentPrice": 3496.0,
   "d20": {
-   "benchReturn": -0.3,
-   "excessReturn": 14.5,
+   "benchReturn": -3.5,
+   "excessReturn": 8.8,
    "pendingDays": 0,
-   "stockReturn": 14.2
+   "stockReturn": 5.3
   },
   "d5": {
-   "benchReturn": -1.7,
-   "excessReturn": 9.7,
+   "benchReturn": -2.2,
+   "excessReturn": 3.7,
    "pendingDays": 0,
-   "stockReturn": 8.0
+   "stockReturn": 1.5
   },
   "d60": {
-   "benchReturn": 3.8,
-   "excessReturn": 11.0,
+   "benchReturn": 2.1,
+   "excessReturn": 4.9,
    "pendingDays": 0,
-   "stockReturn": 14.8
+   "stockReturn": 7.0
   },
-  "excessReturn": 17.8,
-  "initialDate": "2026-07-02",
-  "initialPrice": 3105.0,
-  "stockReturn": 13.2
+  "excessReturn": 11.8,
+  "initialDate": "2026-07-06",
+  "initialPrice": 3305.0,
+  "stockReturn": 5.8
  },
  "priceSetup": {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-14",
   "atrState": "通常",
   "distFrom52wHigh": 0.15,
   "labels": [],
-  "ma20": 3632.9,
-  "ma200": 3328.7,
-  "ma60": 3692.9,
-  "rangePos60": 0.07,
-  "rel20": -9.0,
-  "rel60": 1.3,
-  "volumeRatio20": 0.55
+  "ma20": 3656.5,
+  "ma200": 3325.4,
+  "ma60": 3695.6,
+  "rangePos60": 0.04,
+  "rel20": -8.4,
+  "rel60": 2.1,
+  "volumeRatio20": 0.66
  },
  "reasons": [
   "0.1pt買い増し 7.7%→7.8%",
@@ -183,16 +183,9 @@
  "timeline": [
   {
    "date": "2026-07-06",
-   "detail": "7.65% → 7.69%（野村證券株式会社）",
-   "kind": "EVENT",
-   "label": "連続の買い増し",
-   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YOIV"
-  },
-  {
-   "date": "2026-07-06",
-   "detail": "60日高値を更新",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
    "sourceUrl": null
   },
   {
@@ -224,6 +217,13 @@
    "sourceUrl": null
   },
   {
+   "date": "2026-07-13",
+   "detail": "Price Setupが改善",
+   "kind": "STATUS",
+   "label": "STRENGTHENING",
+   "sourceUrl": null
+  },
+  {
    "date": "2026-07-14",
    "detail": "BREAKOUT → TREND",
    "kind": "SETUP",
@@ -245,17 +245,17 @@
    "sourceUrl": null
   },
   {
-   "date": "2026-07-16",
-   "detail": "TOPIX連動ETFとの差が大きくなった",
-   "kind": "STATUS",
-   "label": "REACTED",
-   "sourceUrl": null
-  },
-  {
    "date": "2026-07-17",
    "detail": "TREND → BREAKOUT",
    "kind": "SETUP",
    "label": "Price Setup変化",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-07-17",
+   "detail": "TOPIX連動ETFとの差が大きくなった",
+   "kind": "STATUS",
+   "label": "REACTED",
    "sourceUrl": null
   },
   {
@@ -602,5 +602,5 @@
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM6H"
   }
  ],
- "updatedAt": "2026-12-15T15:08:14+09:00"
+ "updatedAt": "2026-12-16T04:57:33+09:00"
 }

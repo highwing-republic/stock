@@ -809,14 +809,6 @@
    "event_id": "edinet:S100ZMB2"
   },
   {
-   "episode_id": "6849-2026-06-19",
-   "event_id": "edinet:S100YDUU"
-  },
-  {
-   "episode_id": "6849-2026-06-19",
-   "event_id": "edinet:S100YVZA"
-  },
-  {
    "episode_id": "6856-2026-10-22",
    "event_id": "edinet:S100Z8ZV"
   },
@@ -1222,60 +1214,6 @@
   }
  ],
  "episodes": [
-  {
-   "base_close": 1371.282958984375,
-   "close_reason": "UNIVERSE_EXIT",
-   "closed_at": "2026-08-31",
-   "company_name": "日本光電工業",
-   "episode_id": "6849-2026-06-19",
-   "event_ids": [
-    "edinet:S100YDUU",
-    "edinet:S100YVZA"
-   ],
-   "initial_bench": 417.773681640625,
-   "initial_price": 1404.451171875,
-   "last_trigger_at": "2026-06-19",
-   "overextended": false,
-   "primary_trigger_event_id": "edinet:S100YDUU",
-   "security_code": "6849",
-   "setup_type": "BREAKOUT",
-   "setups": [],
-   "started_at": "2026-06-19",
-   "status": "CLOSED",
-   "status_history": [
-    {
-     "date": "2026-06-19",
-     "from": null,
-     "reason_code": "TRIGGER_EVENT",
-     "to": "CANDIDATE"
-    },
-    {
-     "date": "2026-07-01",
-     "from": "CANDIDATE",
-     "reason_code": "SETUP_OK",
-     "to": "WATCH"
-    },
-    {
-     "date": "2026-07-02",
-     "from": "WATCH",
-     "reason_code": "REL20_POSITIVE",
-     "to": "STRENGTHENING"
-    },
-    {
-     "date": "2026-07-17",
-     "from": "STRENGTHENING",
-     "reason_code": "EXCESS_THRESHOLD",
-     "to": "REACTED"
-    },
-    {
-     "date": "2026-08-31",
-     "from": "REACTED",
-     "reason_code": "UNIVERSE_EXIT",
-     "to": "CLOSED"
-    }
-   ],
-   "watch_started_at": "2026-07-01"
-  },
   {
    "base_close": 757.1549072265625,
    "close_reason": "BROKEN",
@@ -3262,7 +3200,9 @@
    "primary_trigger_event_id": "edinet:S100Z2D9",
    "security_code": "3549",
    "setup_type": "TREND",
-   "setups": [],
+   "setups": [
+    "TREND"
+   ],
    "started_at": "2026-09-17",
    "status": "REACTED",
    "status_history": [
@@ -5791,9 +5731,7 @@
    "primary_trigger_event_id": "edinet:S100Z8ZY",
    "security_code": "7269",
    "setup_type": "TREND",
-   "setups": [
-    "TREND"
-   ],
+   "setups": [],
    "started_at": "2026-10-22",
    "status": "REACTED",
    "status_history": [
@@ -6603,7 +6541,9 @@
    "primary_trigger_event_id": "edinet:S100ZBQS",
    "security_code": "4507",
    "setup_type": "TREND",
-   "setups": [],
+   "setups": [
+    "TREND"
+   ],
    "started_at": "2026-11-06",
    "status": "REACTED",
    "status_history": [
@@ -6857,8 +6797,8 @@
   },
   {
    "base_close": 16630.0,
-   "close_reason": "NO_SETUP",
-   "closed_at": "2026-12-15",
+   "close_reason": null,
+   "closed_at": null,
    "company_name": "上村工業",
    "episode_id": "4966-2026-11-16",
    "event_ids": [
@@ -6873,19 +6813,13 @@
    "setup_type": null,
    "setups": [],
    "started_at": "2026-11-16",
-   "status": "CLOSED",
+   "status": "CANDIDATE",
    "status_history": [
     {
      "date": "2026-11-16",
      "from": null,
      "reason_code": "TRIGGER_EVENT",
      "to": "CANDIDATE"
-    },
-    {
-     "date": "2026-12-15",
-     "from": "CANDIDATE",
-     "reason_code": "NO_SETUP",
-     "to": "CLOSED"
     }
    ],
    "watch_started_at": null
@@ -7092,7 +7026,6 @@
    "setup_type": "BREAKOUT",
    "setups": [
     "BREAKOUT",
-    "TREND",
     "RECOVERY"
    ],
    "started_at": "2026-11-18",
@@ -7540,7 +7473,10 @@
    "primary_trigger_event_id": "edinet:S100ZJ94",
    "security_code": "7733",
    "setup_type": "BREAKOUT",
-   "setups": [],
+   "setups": [
+    "BREAKOUT",
+    "RECOVERY"
+   ],
    "started_at": "2026-11-20",
    "status": "STRENGTHENING",
    "status_history": [
@@ -7909,7 +7845,8 @@
    "security_code": "1980",
    "setup_type": "TREND",
    "setups": [
-    "TREND"
+    "TREND",
+    "RECOVERY"
    ],
    "started_at": "2026-12-04",
    "status": "WATCH",
@@ -8094,7 +8031,7 @@
    "setup_type": "TREND",
    "setups": [],
    "started_at": "2026-12-04",
-   "status": "BROKEN",
+   "status": "WATCH",
    "status_history": [
     {
      "date": "2026-12-04",
@@ -8107,12 +8044,6 @@
      "from": "CANDIDATE",
      "reason_code": "SETUP_OK",
      "to": "WATCH"
-    },
-    {
-     "date": "2026-12-15",
-     "from": "WATCH",
-     "reason_code": "BELOW_MA20",
-     "to": "BROKEN"
     }
    ],
    "watch_started_at": "2026-12-04"

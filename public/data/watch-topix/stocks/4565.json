@@ -10,7 +10,9 @@
   "id": "4565-2026-08-21",
   "overextended": true,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND"
+  ],
   "startedAt": "2026-08-21",
   "status": "REACTED",
   "statusHistory": [
@@ -113,18 +115,20 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-11",
-  "buyBalance": 9087900,
-  "buyChangePct": 2.8,
-  "labels": [],
-  "ratio": 43.78,
-  "sellBalance": 207600,
-  "sellChangePct": -13.9
+  "asOf": "2026-12-14",
+  "buyBalance": 9104400,
+  "buyChangePct": 1.6,
+  "labels": [
+   "信用倍率悪化"
+  ],
+  "ratio": 44.54,
+  "sellBalance": 204400,
+  "sellChangePct": -17.3
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -5.9,
-  "currentPrice": 2027.0,
+  "benchReturn": -5.4,
+  "currentPrice": 2118.0,
   "d20": {
    "benchReturn": 0.5,
    "excessReturn": 17.3,
@@ -143,34 +147,34 @@
    "pendingDays": 0,
    "stockReturn": 45.1
   },
-  "excessReturn": 89.7,
+  "excessReturn": 97.4,
   "initialDate": "2026-08-21",
   "initialPrice": 1103.0,
-  "stockReturn": 83.8
+  "stockReturn": 92.0
  },
  "priceSetup": {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-14",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.12,
+  "distFrom52wHigh": 0.08,
   "labels": [
    "20日線の上",
-   "60日レンジ上位24%",
+   "60日レンジ上位15%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1982.9,
-  "ma200": 1173.8,
-  "ma60": 1580.9,
-  "rangePos60": 0.76,
-  "rel20": 15.0,
-  "rel60": 71.6,
-  "volumeRatio20": 0.75
+  "ma20": 1971.9,
+  "ma200": 1168.3,
+  "ma60": 1567.5,
+  "rangePos60": 0.85,
+  "rel20": 20.2,
+  "rel60": 80.3,
+  "volumeRatio20": 0.57
  },
  "reasons": [
   "新規大量保有 5.3%（Ｃｈｒｉｓｔｏｐｈｅｒ　Ｒｏｂｅｒｔ　Ｃａｒｇｉｌｌ）",
-  "60日レンジ上位24%",
+  "60日レンジ上位15%",
   "20日線上向き",
-  "TOPIX連動ETF比 +15pt（20日）"
+  "TOPIX連動ETF比 +20.2pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -565,14 +569,7 @@
    "kind": "SETUP",
    "label": "Price Setup改善",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-15",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-15T15:08:14+09:00"
+ "updatedAt": "2026-12-16T04:57:33+09:00"
 }

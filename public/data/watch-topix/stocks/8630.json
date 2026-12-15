@@ -12,7 +12,7 @@
   "setupType": "TREND",
   "setups": [],
   "startedAt": "2026-12-04",
-  "status": "BROKEN",
+  "status": "WATCH",
   "statusHistory": [
    {
     "date": "2026-12-04",
@@ -25,12 +25,6 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
-   },
-   {
-    "date": "2026-12-15",
-    "from": "WATCH",
-    "reason_code": "BELOW_MA20",
-    "to": "BROKEN"
    }
   ],
   "watchStartedAt": "2026-12-04"
@@ -45,24 +39,24 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-11",
-  "buyBalance": 266300,
-  "buyChangePct": 1.8,
+  "asOf": "2026-12-14",
+  "buyBalance": 336500,
+  "buyChangePct": 19.9,
   "labels": [
    "信用倍率悪化"
   ],
-  "ratio": 6.53,
-  "sellBalance": 40800,
-  "sellChangePct": -25.5
+  "ratio": 11.48,
+  "sellBalance": 29300,
+  "sellChangePct": -38.2
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -2.9,
-  "currentPrice": 6837.0,
+  "benchReturn": -2.4,
+  "currentPrice": 6888.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 13,
+   "pendingDays": 14,
    "stockReturn": null
   },
   "d5": {
@@ -74,30 +68,30 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 53,
+   "pendingDays": 54,
    "stockReturn": null
   },
-  "excessReturn": -4.3,
+  "excessReturn": -4.1,
   "initialDate": "2026-12-04",
   "initialPrice": 7367.0,
-  "stockReturn": -7.2
+  "stockReturn": -6.5
  },
  "priceSetup": {
-  "asOf": "2026-12-15",
-  "atrState": "高ボラ",
-  "distFrom52wHigh": 0.08,
+  "asOf": "2026-12-14",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.07,
   "labels": [],
-  "ma20": 7155.9,
-  "ma200": 6425.7,
-  "ma60": 6977.0,
-  "rangePos60": 0.39,
-  "rel20": -3.8,
-  "rel60": 5.3,
-  "volumeRatio20": 0.5
+  "ma20": 7180.1,
+  "ma200": 6420.6,
+  "ma60": 6977.5,
+  "rangePos60": 0.44,
+  "rel20": -2.1,
+  "rel60": 7.5,
+  "volumeRatio20": 0.88
  },
  "reasons": [
   "1.2pt買い増し 7.4%→8.6%",
-  "52週高値まで8%"
+  "52週高値まで7%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -121,14 +115,7 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-15",
-   "detail": "20日線を連続で下回った",
-   "kind": "STATUS",
-   "label": "BROKEN",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-15T15:08:14+09:00"
+ "updatedAt": "2026-12-16T04:57:33+09:00"
 }

@@ -5,26 +5,20 @@
   "tradingViewSymbol": "TSE:6923"
  },
  "episode": {
-  "closeReason": "NO_SETUP",
-  "closedAt": "2026-12-15",
+  "closeReason": null,
+  "closedAt": null,
   "id": "6923-2026-11-16",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-11-16",
-  "status": "CLOSED",
+  "status": "CANDIDATE",
   "statusHistory": [
    {
     "date": "2026-11-16",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
-   },
-   {
-    "date": "2026-12-15",
-    "from": "CANDIDATE",
-    "reason_code": "NO_SETUP",
-    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -39,31 +33,35 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-11",
-  "buyBalance": 24200,
-  "buyChangePct": 1.3,
+  "asOf": "2026-12-14",
+  "buyBalance": 24400,
+  "buyChangePct": 3.4,
   "labels": [],
-  "ratio": 0.66,
-  "sellBalance": 36500,
-  "sellChangePct": 0.3
+  "ratio": 0.67,
+  "sellBalance": 36400,
+  "sellChangePct": 0.0
  },
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-14",
   "atrState": "通常",
-  "distFrom52wHigh": 0.17,
-  "labels": [],
-  "ma20": 3112.9,
-  "ma200": 3296.8,
-  "ma60": 3315.5,
-  "rangePos60": 0.13,
-  "rel20": -1.0,
-  "rel60": -2.9,
-  "volumeRatio20": 0.57
+  "distFrom52wHigh": 0.16,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 3119.2,
+  "ma200": 3296.6,
+  "ma60": 3320.4,
+  "rangePos60": 0.2,
+  "rel20": 0.5,
+  "rel60": -3.2,
+  "volumeRatio20": 0.93
  },
  "reasons": [
-  "新規大量保有 5%（ＬＳＶ　Ａｓｓｅｔ　Ｍａｎａｇｅｍｅｎｔ）"
+  "新規大量保有 5%（ＬＳＶ　Ａｓｓｅｔ　Ｍａｎａｇｅｍｅｎｔ）",
+  "20日線を回復",
+  "TOPIX連動ETF比 +0.5pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -108,14 +106,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-15",
-   "detail": "期限内にPrice Setupが成立しなかった",
-   "kind": "STATUS",
-   "label": "CLOSED",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-15T15:08:14+09:00"
+ "updatedAt": "2026-12-16T04:57:33+09:00"
 }

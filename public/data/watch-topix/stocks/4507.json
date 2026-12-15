@@ -10,7 +10,9 @@
   "id": "4507-2026-11-06",
   "overextended": false,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND"
+  ],
   "startedAt": "2026-11-06",
   "status": "REACTED",
   "statusHistory": [
@@ -51,18 +53,20 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-11",
-  "buyBalance": 330900,
-  "buyChangePct": -1.5,
-  "labels": [],
-  "ratio": 9.4,
-  "sellBalance": 35200,
-  "sellChangePct": -14.1
+  "asOf": "2026-12-14",
+  "buyBalance": 347300,
+  "buyChangePct": -4.3,
+  "labels": [
+   "信用倍率悪化"
+  ],
+  "ratio": 10.1,
+  "sellBalance": 34400,
+  "sellChangePct": -22.0
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 2.7,
-  "currentPrice": 3328.0,
+  "benchReturn": 3.3,
+  "currentPrice": 3362.0,
   "d20": {
    "benchReturn": 5.3,
    "excessReturn": 12.0,
@@ -78,37 +82,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 34,
+   "pendingDays": 35,
    "stockReturn": null
   },
-  "excessReturn": 8.9,
+  "excessReturn": 9.5,
   "initialDate": "2026-11-06",
   "initialPrice": 2981.5,
-  "stockReturn": 11.6
+  "stockReturn": 12.8
  },
  "priceSetup": {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-14",
   "atrState": "通常",
-  "distFrom52wHigh": 0.1,
+  "distFrom52wHigh": 0.09,
   "labels": [
    "20日線の上",
-   "60日レンジ上位23%",
+   "60日レンジ上位19%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 3309.2,
-  "ma200": 3038.5,
-  "ma60": 3065.2,
-  "rangePos60": 0.77,
-  "rel20": 5.6,
-  "rel60": 23.8,
-  "volumeRatio20": 0.48
+  "ma20": 3304.7,
+  "ma200": 3039.3,
+  "ma60": 3056.7,
+  "rangePos60": 0.81,
+  "rel20": 9.4,
+  "rel60": 24.9,
+  "volumeRatio20": 0.73
  },
  "reasons": [
   "1.1pt買い増し 7.2%→8.3%",
-  "60日レンジ上位23%",
+  "60日レンジ上位19%",
   "20日線上向き",
-  "TOPIX連動ETF比 +5.6pt（20日）"
+  "TOPIX連動ETF比 +9.4pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -230,14 +234,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-15",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-15T15:08:14+09:00"
+ "updatedAt": "2026-12-16T04:57:33+09:00"
 }

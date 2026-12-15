@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T15:07:10+09:00",
+  "updatedAt": "2026-12-16T04:56:29+09:00",
   "company": {
     "securityCode": "559A",
     "ticker": "559A.T",
@@ -20,17 +20,19 @@
       "purpose": "提出者１は、発行者の代表取締役の資産管理会社であり、安定株主として長期保有しております。 / 提出者２は、発行者の代表取締役であり、安定株主として長期保有しております。",
       "importantProposal": false,
       "priceChange": null,
-      "volumeRatio": 1.75,
+      "volumeRatio": 2.0,
       "marketExcessReturn": null,
-      "signalScore": 0,
-      "signalReasons": [],
+      "signalScore": 10,
+      "signalReasons": [
+        "出来高2倍以上"
+      ],
       "stockUnreacted": false,
       "metrics": {
         "return1d": -2.91,
         "return5d": null,
         "return20d": null,
-        "returnCurrent": -0.1,
-        "volumeRatio": 1.75,
+        "returnCurrent": -0.73,
+        "volumeRatio": 2.0,
         "marketExcessReturn": null
       }
     },
@@ -48,10 +50,11 @@
       "purpose": "純投資",
       "importantProposal": false,
       "priceChange": null,
-      "volumeRatio": 1.75,
+      "volumeRatio": 2.0,
       "marketExcessReturn": null,
       "signalScore": 0,
       "signalReasons": [
+        "出来高2倍以上",
         "保有割合減少",
         "大幅売却"
       ],
@@ -60,8 +63,8 @@
         "return1d": -2.91,
         "return5d": null,
         "return20d": null,
-        "returnCurrent": -0.1,
-        "volumeRatio": 1.75,
+        "returnCurrent": -0.73,
+        "volumeRatio": 2.0,
         "marketExcessReturn": null
       }
     }
@@ -1623,9 +1626,9 @@
       "open": 954.0,
       "high": 967.0,
       "low": 954.0,
-      "close": 961.0,
-      "adj_close": 961.0,
-      "volume": 19000
+      "close": null,
+      "adj_close": null,
+      "volume": 20500
     }
   ],
   "benchmark": [
@@ -5885,9 +5888,9 @@
       "open": 400.29998779296875,
       "high": 400.8999938964844,
       "low": 397.3999938964844,
-      "close": 398.8999938964844,
-      "adj_close": 398.8999938964844,
-      "volume": 7883510
+      "close": null,
+      "adj_close": null,
+      "volume": 10356760
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"

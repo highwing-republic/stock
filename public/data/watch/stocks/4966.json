@@ -5,45 +5,25 @@
   "tradingViewSymbol": "TSE:4966"
  },
  "episode": {
-  "closeReason": "NO_SETUP",
-  "closedAt": "2026-12-15",
+  "closeReason": null,
+  "closedAt": null,
   "id": "4966-2026-11-16",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-11-16",
-  "status": "CLOSED",
+  "status": "CANDIDATE",
   "statusHistory": [
    {
     "date": "2026-11-16",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
-   },
-   {
-    "date": "2026-12-15",
-    "from": "CANDIDATE",
-    "reason_code": "NO_SETUP",
-    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
  },
  "eventReactions": [
-  {
-   "d1": 2.8,
-   "d20": -4.1,
-   "d5": 3.2,
-   "eventId": "edinet:S100YCEV",
-   "excess5": 4.5
-  },
-  {
-   "d1": 2.8,
-   "d20": -4.1,
-   "d5": 3.2,
-   "eventId": "edinet:S100YCWR",
-   "excess5": 4.5
-  },
   {
    "d1": -4.2,
    "d20": -4.8,
@@ -60,53 +40,35 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-11",
-  "buyBalance": 22300,
-  "buyChangePct": -2.6,
+  "asOf": "2026-12-14",
+  "buyBalance": 21700,
+  "buyChangePct": -4.0,
   "labels": [],
-  "ratio": 223.0,
+  "ratio": 217.0,
   "sellBalance": 100,
-  "sellChangePct": null
+  "sellChangePct": 0.0
  },
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-14",
   "atrState": "通常",
   "distFrom52wHigh": 0.46,
-  "labels": [
-   "20日線の上"
-  ],
-  "ma20": 15447.0,
-  "ma200": 21233.0,
-  "ma60": 17774.0,
-  "rangePos60": 0.16,
-  "rel20": 0.6,
-  "rel60": -12.8,
-  "volumeRatio20": 0.33
+  "labels": [],
+  "ma20": 15464.5,
+  "ma200": 21256.7,
+  "ma60": 17832.3,
+  "rangePos60": 0.15,
+  "rel20": -3.9,
+  "rel60": -13.5,
+  "volumeRatio20": 0.48
  },
  "reasons": [
   "新規大量保有 5.1%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
-  "20日線を回復",
-  "TOPIX連動ETF比 +0.6pt（20日）",
-  "信用買残 -3%"
+  "信用買残 -4%"
  ],
  "schemaVersion": 1,
  "timeline": [
-  {
-   "date": "2026-06-18",
-   "detail": "6.43% → 7.9%（Ｆｉｄｅｌｉｔｙ　Ｍａｎａｇｅｍｅｎｔ　＆　Ｒｅｓｅａｒｃｈ　Ｃｏｍｐａｎｙ　ＬＬＣ）",
-   "kind": "EVENT",
-   "label": "大幅な買い増し",
-   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YCWR"
-  },
-  {
-   "date": "2026-06-18",
-   "detail": "6.43% → 7.9%（ＦＭＲ　ＬＬＣ）",
-   "kind": "EVENT",
-   "label": "訂正報告",
-   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YCEV"
-  },
   {
    "date": "2026-08-21",
    "detail": "7.9% → 6.6%（Ｆｉｄｅｌｉｔｙ　Ｍａｎａｇｅｍｅｎｔ　＆　Ｒｅｓｅａｒｃｈ　Ｃｏｍｐａｎｙ　ＬＬＣ）",
@@ -134,28 +96,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-15",
-   "detail": "20日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-15",
-   "detail": "TOPIX連動ETFを上回りに転換",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-15",
-   "detail": "期限内にPrice Setupが成立しなかった",
-   "kind": "STATUS",
-   "label": "CLOSED",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-15T15:07:25+09:00"
+ "updatedAt": "2026-12-16T04:56:39+09:00"
 }

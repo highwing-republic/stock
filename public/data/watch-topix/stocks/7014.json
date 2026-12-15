@@ -9,10 +9,8 @@
   "closedAt": null,
   "id": "7014-2026-07-23",
   "overextended": true,
-  "setupType": "RECOVERY",
-  "setups": [
-   "RECOVERY"
-  ],
+  "setupType": "BREAKOUT",
+  "setups": [],
   "startedAt": "2026-07-23",
   "status": "REACTED",
   "statusHistory": [
@@ -44,13 +42,6 @@
   "watchStartedAt": "2026-07-23"
  },
  "eventReactions": [
-  {
-   "d1": -0.9,
-   "d20": 3.6,
-   "d5": -5.5,
-   "eventId": "edinet:S100YDLO",
-   "excess5": -4.2
-  },
   {
    "d1": 0.0,
    "d20": -1.4,
@@ -102,20 +93,20 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-11",
-  "buyBalance": 1045800,
-  "buyChangePct": -4.1,
+  "asOf": "2026-12-14",
+  "buyBalance": 1058400,
+  "buyChangePct": -3.7,
   "labels": [
    "信用倍率改善"
   ],
-  "ratio": 18.25,
-  "sellBalance": 57300,
-  "sellChangePct": 15.8
+  "ratio": 18.57,
+  "sellBalance": 57000,
+  "sellChangePct": 11.5
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -5.4,
-  "currentPrice": 3630.0,
+  "benchReturn": -4.9,
+  "currentPrice": 3695.0,
   "d20": {
    "benchReturn": 0.5,
    "excessReturn": 3.7,
@@ -134,42 +125,33 @@
    "pendingDays": 0,
    "stockReturn": -1.0
   },
-  "excessReturn": -8.4,
+  "excessReturn": -7.4,
   "initialDate": "2026-07-23",
   "initialPrice": 4213.4,
-  "stockReturn": -13.8
+  "stockReturn": -12.3
  },
  "priceSetup": {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-14",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.39,
+  "distFrom52wHigh": 0.38,
   "labels": [
-   "20日線の上",
-   "20日線が上向き"
+   "20日線の上"
   ],
-  "ma20": 3494.5,
-  "ma200": 4184.7,
-  "ma60": 4061.0,
-  "rangePos60": 0.26,
-  "rel20": 7.6,
-  "rel60": -17.4,
-  "volumeRatio20": 0.4
+  "ma20": 3486.2,
+  "ma200": 4194.6,
+  "ma60": 4079.2,
+  "rangePos60": 0.29,
+  "rel20": 4.5,
+  "rel60": -14.5,
+  "volumeRatio20": 0.98
  },
  "reasons": [
   "新規大量保有 5.3%（野村證券株式会社）",
-  "20日線上向き",
-  "TOPIX連動ETF比 +7.6pt（20日）",
+  "TOPIX連動ETF比 +4.5pt（20日）",
   "信用買残 -4%"
  ],
  "schemaVersion": 1,
  "timeline": [
-  {
-   "date": "2026-06-18",
-   "detail": "6.36% → 3.82%（ＪＰモルガン・アセット・マネジメント株式会社）",
-   "kind": "EVENT",
-   "label": "保有割合の減少",
-   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YDLO"
-  },
   {
    "date": "2026-06-22",
    "detail": "5.09% → 4.64%（野村證券株式会社）",
@@ -442,14 +424,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-15",
-   "detail": "なし → RECOVERY",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-15T15:08:14+09:00"
+ "updatedAt": "2026-12-16T04:57:33+09:00"
 }
