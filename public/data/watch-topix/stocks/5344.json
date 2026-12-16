@@ -98,19 +98,19 @@
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 16,
+   "pendingDays": 15,
    "stockReturn": null
   },
   "d5": {
-   "benchReturn": null,
-   "excessReturn": null,
-   "pendingDays": 1,
-   "stockReturn": null
+   "benchReturn": -3.3,
+   "excessReturn": -0.7,
+   "pendingDays": 0,
+   "stockReturn": -4.0
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 56,
+   "pendingDays": 55,
    "stockReturn": null
   },
   "excessReturn": -1.1,
@@ -119,25 +119,23 @@
   "stockReturn": -3.5
  },
  "priceSetup": {
-  "asOf": "2026-12-15",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.48,
+  "asOf": "2026-12-16",
+  "atrState": "高ボラ",
+  "distFrom52wHigh": 0.49,
   "labels": [
-   "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 43546.0,
-  "ma200": 58702.3,
-  "ma60": 48863.8,
-  "rangePos60": 0.33,
-  "rel20": 12.9,
-  "rel60": -10.7,
-  "volumeRatio20": 0.42
+  "ma20": 43723.5,
+  "ma200": 58641.1,
+  "ma60": 48690.0,
+  "rangePos60": 0.3,
+  "rel20": 11.8,
+  "rel60": -12.7,
+  "volumeRatio20": 0.28
  },
  "reasons": [
   "新規大量保有 6.3%（ＶａｌｕｅＡｃｔ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ，　Ｌ．Ｐ．）",
-  "20日線上向き",
-  "TOPIX連動ETF比 +12.9pt（20日）"
+  "TOPIX連動ETF比 +11.8pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -224,7 +222,14 @@
    "kind": "STATUS",
    "label": "CLOSED",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-16",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-16T08:50:05+09:00"
+ "updatedAt": "2026-12-16T11:43:17+09:00"
 }
