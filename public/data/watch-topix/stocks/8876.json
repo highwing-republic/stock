@@ -14,7 +14,7 @@
    "TREND"
   ],
   "startedAt": "2026-12-02",
-  "status": "WATCH",
+  "status": "STRENGTHENING",
   "statusHistory": [
    {
     "date": "2026-12-02",
@@ -27,6 +27,12 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
+   },
+   {
+    "date": "2026-12-16",
+    "from": "WATCH",
+    "reason_code": "INCREASE_EVENT",
+    "to": "STRENGTHENING"
    }
   ],
   "watchStartedAt": "2026-12-02"
@@ -45,23 +51,28 @@
    "d5": 6.1,
    "eventId": "edinet:S100ZKKQ",
    "excess5": 6.4
+  },
+  {
+   "d1": -4.6,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZNLG",
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-14",
-  "buyBalance": 54200,
-  "buyChangePct": 4.8,
-  "labels": [
-   "信用倍率悪化"
-  ],
+  "asOf": "2026-12-15",
+  "buyBalance": 56800,
+  "buyChangePct": 15.4,
+  "labels": [],
   "ratio": 0.67,
-  "sellBalance": 80700,
-  "sellChangePct": -16.7
+  "sellBalance": 84900,
+  "sellChangePct": 1.8
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -4.1,
-  "currentPrice": 2589.5,
+  "benchReturn": -4.4,
+  "currentPrice": 2570.5,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
@@ -80,34 +91,34 @@
    "pendingDays": 50,
    "stockReturn": null
   },
-  "excessReturn": 3.3,
+  "excessReturn": 2.8,
   "initialDate": "2026-12-02",
   "initialPrice": 2611.0,
-  "stockReturn": -0.8
+  "stockReturn": -1.6
  },
  "priceSetup": {
   "asOf": "2026-12-16",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.05,
+  "distFrom52wHigh": 0.06,
   "labels": [
    "20日線の上",
-   "60日レンジ上位23%",
+   "60日レンジ上位26%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2518.4,
-  "ma200": 2089.7,
-  "ma60": 2423.1,
-  "rangePos60": 0.77,
-  "rel20": 13.2,
-  "rel60": 26.5,
-  "volumeRatio20": 0.26
+  "ma20": 2517.5,
+  "ma200": 2089.6,
+  "ma60": 2422.8,
+  "rangePos60": 0.74,
+  "rel20": 12.7,
+  "rel60": 25.9,
+  "volumeRatio20": 0.58
  },
  "reasons": [
   "新規大量保有 5%（ダルトン　インベストメンツ　インク）",
-  "60日レンジ上位23%",
+  "60日レンジ上位26%",
   "20日線上向き",
-  "TOPIX連動ETF比 +13.2pt（20日）"
+  "TOPIX連動ETF比 +12.7pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -145,7 +156,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-16",
+   "detail": "15.61% → 16.08%（光通信株式会社）",
+   "kind": "EVENT",
+   "label": "買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZNLG"
+  },
+  {
+   "date": "2026-12-16",
+   "detail": "大量保有の買い増しを確認",
+   "kind": "STATUS",
+   "label": "STRENGTHENING",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-16T13:14:07+09:00"
+ "updatedAt": "2026-12-16T20:58:38+09:00"
 }
