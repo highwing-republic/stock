@@ -7,48 +7,23 @@
  "episode": {
   "closeReason": null,
   "closedAt": null,
-  "id": "4443-2026-06-22",
-  "overextended": true,
-  "setupType": "TREND",
+  "id": "4443-2026-12-07",
+  "overextended": false,
+  "setupType": null,
   "setups": [],
-  "startedAt": "2026-06-22",
-  "status": "REACTED",
+  "startedAt": "2026-12-07",
+  "status": "CANDIDATE",
   "statusHistory": [
    {
-    "date": "2026-06-22",
+    "date": "2026-12-07",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
-   },
-   {
-    "date": "2026-07-06",
-    "from": "CANDIDATE",
-    "reason_code": "SETUP_OK",
-    "to": "WATCH"
-   },
-   {
-    "date": "2026-07-14",
-    "from": "WATCH",
-    "reason_code": "NEW_HIGH60_VOLUME",
-    "to": "CONFIRMED"
-   },
-   {
-    "date": "2026-07-17",
-    "from": "CONFIRMED",
-    "reason_code": "EXCESS_THRESHOLD",
-    "to": "REACTED"
    }
   ],
-  "watchStartedAt": "2026-07-06"
+  "watchStartedAt": null
  },
  "eventReactions": [
-  {
-   "d1": 3.3,
-   "d20": 27.1,
-   "d5": -3.8,
-   "eventId": "edinet:S100YETV",
-   "excess5": -1.6
-  },
   {
    "d1": 4.1,
    "d20": 6.7,
@@ -101,156 +76,47 @@
   "sellBalance": 112700,
   "sellChangePct": 8.2
  },
- "pastEpisodes": [],
- "performance": {
-  "benchReturn": -7.8,
-  "currentPrice": 1808.0,
-  "d20": {
-   "benchReturn": -3.5,
-   "excessReturn": 13.2,
-   "pendingDays": 0,
-   "stockReturn": 9.7
+ "pastEpisodes": [
+  {
+   "closeReason": "BROKEN",
+   "closedAt": "2026-09-10",
+   "id": "4443-2026-07-29",
+   "setupType": "TREND",
+   "startedAt": "2026-07-29"
   },
-  "d5": {
-   "benchReturn": -2.2,
-   "excessReturn": 0.9,
-   "pendingDays": 0,
-   "stockReturn": -1.3
-  },
-  "d60": {
-   "benchReturn": 2.1,
-   "excessReturn": 19.7,
-   "pendingDays": 0,
-   "stockReturn": 21.8
-  },
-  "excessReturn": 13.0,
-  "initialDate": "2026-07-06",
-  "initialPrice": 1718.0,
-  "stockReturn": 5.2
- },
+  {
+   "closeReason": "BROKEN",
+   "closedAt": "2026-11-19",
+   "id": "4443-2026-11-10",
+   "setupType": "TREND",
+   "startedAt": "2026-11-10"
+  }
+ ],
+ "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-15",
   "atrState": "通常",
   "distFrom52wHigh": 0.25,
   "labels": [],
-  "ma20": 1928.4,
-  "ma200": 1711.0,
-  "ma60": 2054.0,
-  "rangePos60": 0.11,
-  "rel20": -12.3,
-  "rel60": -6.6,
-  "volumeRatio20": 0.72
+  "ma20": 1944.3,
+  "ma200": 1707.7,
+  "ma60": 2058.6,
+  "rangePos60": 0.03,
+  "rel20": -14.9,
+  "rel60": -9.0,
+  "volumeRatio20": 0.65
  },
  "reasons": [
-  "1pt買い増し 12.6%→13.7%",
-  "30日以内に2回買い増し"
+  "1.1pt買い増し 13.7%→14.8%"
  ],
  "schemaVersion": 1,
  "timeline": [
-  {
-   "date": "2026-06-19",
-   "detail": "10.44% → 11.57%（いちごアセットマネジメント・インタ－ナショナル・ピ－ティ－イ－・リミテッド）",
-   "kind": "EVENT",
-   "label": "大幅な買い増し",
-   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YETV"
-  },
-  {
-   "date": "2026-06-29",
-   "detail": "20日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-06-29",
-   "detail": "60日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-02",
-   "detail": "TOPIX連動ETFを上回りに転換",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-06",
-   "detail": "なし → RECOVERY",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-06",
-   "detail": "Price Setupが成立",
-   "kind": "STATUS",
-   "label": "WATCH",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-14",
-   "detail": "60日高値を更新",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-14",
-   "detail": "60日高値を出来高増で更新",
-   "kind": "STATUS",
-   "label": "CONFIRMED",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-17",
-   "detail": "TOPIX連動ETFとの差が大きくなった",
-   "kind": "STATUS",
-   "label": "REACTED",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-27",
-   "detail": "RECOVERY → TREND",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
-  },
   {
    "date": "2026-07-28",
    "detail": "11.57% → 12.64%（いちごアセットマネジメント・インタ－ナショナル・ピ－ティ－イ－・リミテッド）",
    "kind": "EVENT",
    "label": "大幅な買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YSK4"
-  },
-  {
-   "date": "2026-07-28",
-   "detail": "60日高値を更新",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-29",
-   "detail": "60日高値を更新",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-08-04",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-08-07",
-   "detail": "なし → TREND",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
   },
   {
    "date": "2026-08-10",
@@ -260,13 +126,6 @@
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YVKH"
   },
   {
-   "date": "2026-08-14",
-   "detail": "60日高値を更新",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
    "date": "2026-08-20",
    "detail": "5.08% → 4.29%（ウエリントン・マネージメント・カンパニー・エルエルピー）",
    "kind": "EVENT",
@@ -274,214 +133,11 @@
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YXLS"
   },
   {
-   "date": "2026-08-20",
-   "detail": "60日高値を更新",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-08-21",
-   "detail": "60日高値を更新",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-08-24",
-   "detail": "60日高値を更新",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-08-28",
-   "detail": "60日高値を更新",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-09-02",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-09-03",
-   "detail": "なし → TREND",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-09-07",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-09-14",
-   "detail": "TOPIX連動ETFを上回りに転換",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-09-18",
-   "detail": "なし → TREND",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-09-18",
-   "detail": "20日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-09-24",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-10-02",
-   "detail": "20日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-10-06",
-   "detail": "なし → TREND",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-10-08",
-   "detail": "TOPIX連動ETFを上回りに転換",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-10-09",
-   "detail": "TREND → BREAKOUT",
-   "kind": "SETUP",
-   "label": "Price Setup変化",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-10-13",
-   "detail": "BREAKOUT → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-10-19",
-   "detail": "20日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-10-19",
-   "detail": "60日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-10-20",
-   "detail": "TOPIX連動ETFを上回りに転換",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-10-23",
-   "detail": "TOPIX連動ETFを上回りに転換",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-10-26",
-   "detail": "なし → TREND",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-11-06",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
-  },
-  {
    "date": "2026-11-09",
    "detail": "保有割合 5.08%（アローストリート・キャピタル・リミテッド・パートナーシップ）",
    "kind": "EVENT",
    "label": "新規大量保有",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZDJ1"
-  },
-  {
-   "date": "2026-11-09",
-   "detail": "なし → TREND",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-11-09",
-   "detail": "20日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-11-09",
-   "detail": "60日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-11-17",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-11-26",
-   "detail": "60日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-11-26",
-   "detail": "TOPIX連動ETFを上回りに転換",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-11-27",
-   "detail": "20日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
   },
   {
    "date": "2026-12-07",
@@ -498,5 +154,5 @@
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZN8J"
   }
  ],
- "updatedAt": "2026-12-16T23:55:54+09:00"
+ "updatedAt": "2026-12-17T02:41:26+09:00"
 }

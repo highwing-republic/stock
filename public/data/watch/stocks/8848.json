@@ -9,8 +9,9 @@
   "closedAt": null,
   "id": "8848-2026-11-05",
   "overextended": false,
-  "setupType": "RECOVERY",
+  "setupType": "BREAKOUT",
   "setups": [
+   "BREAKOUT",
    "RECOVERY"
   ],
   "startedAt": "2026-11-05",
@@ -82,7 +83,7 @@
   },
   {
    "d1": 0.0,
-   "d20": 0.1,
+   "d20": null,
    "d5": 0.1,
    "eventId": "edinet:S100ZIFI",
    "excess5": 2.5
@@ -109,12 +110,12 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -5.9,
+  "benchReturn": -4.9,
   "currentPrice": 989.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 11,
+   "pendingDays": 12,
    "stockReturn": null
   },
   "d5": {
@@ -126,35 +127,36 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 51,
+   "pendingDays": 52,
    "stockReturn": null
   },
-  "excessReturn": 5.9,
+  "excessReturn": 4.9,
   "initialDate": "2026-12-03",
   "initialPrice": 989.0,
   "stockReturn": 0.0
  },
  "priceSetup": {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-15",
   "atrState": "低ボラ",
   "distFrom52wHigh": 0.07,
   "labels": [
    "20日線の上",
+   "60日レンジ上位26%",
    "20日線が上向き"
   ],
-  "ma20": 988.6,
-  "ma200": 757.6,
-  "ma60": 997.1,
-  "rangePos60": 0.4,
-  "rel20": 2.7,
-  "rel60": 31.5,
-  "volumeRatio20": 0.92
+  "ma20": 988.5,
+  "ma200": 756.3,
+  "ma60": 993.8,
+  "rangePos60": 0.74,
+  "rel20": 3.1,
+  "rel60": 49.0,
+  "volumeRatio20": 0.12
  },
  "reasons": [
   "61.9pt買い増し 17.7%→79.6%",
+  "60日レンジ上位26%",
   "20日線上向き",
-  "TOPIX連動ETF比 +2.7pt（20日）",
-  "52週高値まで7%"
+  "TOPIX連動ETF比 +3.1pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -283,14 +285,7 @@
    "kind": "SETUP",
    "label": "Price Setup変化",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-16",
-   "detail": "BREAKOUT → RECOVERY",
-   "kind": "SETUP",
-   "label": "Price Setup変化",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-16T23:54:51+09:00"
+ "updatedAt": "2026-12-17T02:40:35+09:00"
 }

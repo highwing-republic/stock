@@ -10,7 +10,11 @@
   "id": "2432-2026-10-21",
   "overextended": false,
   "setupType": "BREAKOUT",
-  "setups": [],
+  "setups": [
+   "BREAKOUT",
+   "TREND",
+   "RECOVERY"
+  ],
   "startedAt": "2026-10-21",
   "status": "REACTED",
   "statusHistory": [
@@ -112,8 +116,8 @@
   }
  ],
  "performance": {
-  "benchReturn": -7.4,
-  "currentPrice": 2551.5,
+  "benchReturn": -6.4,
+  "currentPrice": 2680.0,
   "d20": {
    "benchReturn": -5.5,
    "excessReturn": 9.1,
@@ -129,33 +133,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 22,
+   "pendingDays": 23,
    "stockReturn": null
   },
-  "excessReturn": 7.6,
+  "excessReturn": 11.6,
   "initialDate": "2026-10-21",
   "initialPrice": 2547.0,
-  "stockReturn": 0.2
+  "stockReturn": 5.2
  },
  "priceSetup": {
-  "asOf": "2026-12-16",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.09,
+  "asOf": "2026-12-15",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.04,
   "labels": [
-   "20日線が上向き"
+   "20日線の上",
+   "60日レンジ上位29%",
+   "20日線が上向き",
+   "60日線の上"
   ],
-  "ma20": 2631.6,
-  "ma200": 2567.0,
-  "ma60": 2584.5,
-  "rangePos60": 0.31,
-  "rel20": -1.4,
-  "rel60": 6.2,
-  "volumeRatio20": 1.26
+  "ma20": 2636.9,
+  "ma200": 2567.2,
+  "ma60": 2584.7,
+  "rangePos60": 0.71,
+  "rel20": 4.8,
+  "rel60": 10.9,
+  "volumeRatio20": 0.72
  },
  "reasons": [
   "新規大量保有 5.4%（野村アセットマネジメント株式会社）",
-  "52週高値まで9%",
-  "信用買残 -6%"
+  "60日レンジ上位29%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +4.8pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -354,14 +362,7 @@
    "kind": "SETUP",
    "label": "Price Setup変化",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-16",
-   "detail": "BREAKOUT → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-16T23:55:54+09:00"
+ "updatedAt": "2026-12-17T02:41:26+09:00"
 }

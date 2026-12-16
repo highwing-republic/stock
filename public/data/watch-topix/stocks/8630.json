@@ -5,14 +5,14 @@
   "tradingViewSymbol": "TSE:8630"
  },
  "episode": {
-  "closeReason": "BROKEN",
-  "closedAt": "2026-12-16",
+  "closeReason": null,
+  "closedAt": null,
   "id": "8630-2026-12-04",
   "overextended": false,
   "setupType": "TREND",
   "setups": [],
   "startedAt": "2026-12-04",
-  "status": "CLOSED",
+  "status": "BROKEN",
   "statusHistory": [
    {
     "date": "2026-12-04",
@@ -31,12 +31,6 @@
     "from": "WATCH",
     "reason_code": "BELOW_MA20",
     "to": "BROKEN"
-   },
-   {
-    "date": "2026-12-16",
-    "from": "BROKEN",
-    "reason_code": "BROKEN",
-    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-12-04"
@@ -64,12 +58,12 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -4.2,
-  "currentPrice": 6728.0,
+  "benchReturn": -3.1,
+  "currentPrice": 6795.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 12,
+   "pendingDays": 13,
    "stockReturn": null
   },
   "d5": {
@@ -81,30 +75,30 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 52,
+   "pendingDays": 53,
    "stockReturn": null
   },
-  "excessReturn": -4.5,
+  "excessReturn": -4.7,
   "initialDate": "2026-12-04",
   "initialPrice": 7367.0,
-  "stockReturn": -8.7
+  "stockReturn": -7.8
  },
  "priceSetup": {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-15",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.09,
+  "distFrom52wHigh": 0.08,
   "labels": [],
-  "ma20": 7132.6,
-  "ma200": 6430.1,
-  "ma60": 6976.8,
-  "rangePos60": 0.27,
-  "rel20": -3.3,
-  "rel60": 6.9,
-  "volumeRatio20": 0.98
+  "ma20": 7153.8,
+  "ma200": 6425.5,
+  "ma60": 6976.3,
+  "rangePos60": 0.34,
+  "rel20": -4.1,
+  "rel60": 4.8,
+  "volumeRatio20": 0.87
  },
  "reasons": [
   "1.2pt買い増し 7.4%→8.6%",
-  "52週高値まで9%"
+  "52週高値まで8%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -135,14 +129,7 @@
    "kind": "STATUS",
    "label": "BROKEN",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-16",
-   "detail": "Price Setupが崩れた",
-   "kind": "STATUS",
-   "label": "CLOSED",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-16T23:55:54+09:00"
+ "updatedAt": "2026-12-17T02:41:26+09:00"
 }

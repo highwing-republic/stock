@@ -10,7 +10,9 @@
   "id": "3626-2026-09-04",
   "overextended": false,
   "setupType": "RECOVERY",
-  "setups": [],
+  "setups": [
+   "RECOVERY"
+  ],
   "startedAt": "2026-09-04",
   "status": "REACTED",
   "statusHistory": [
@@ -71,8 +73,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -6.1,
-  "currentPrice": 4242.0,
+  "benchReturn": -5.1,
+  "currentPrice": 4529.0,
   "d20": {
    "benchReturn": 0.3,
    "excessReturn": 11.1,
@@ -91,30 +93,34 @@
    "pendingDays": 0,
    "stockReturn": 17.4
   },
-  "excessReturn": 16.6,
+  "excessReturn": 23.1,
   "initialDate": "2026-09-11",
   "initialPrice": 3837.8,
-  "stockReturn": 10.5
+  "stockReturn": 18.0
  },
  "priceSetup": {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-15",
   "atrState": "通常",
-  "distFrom52wHigh": 0.19,
+  "distFrom52wHigh": 0.14,
   "labels": [
-   "20日線が上向き"
+   "20日線の上",
+   "60日レンジ上位29%",
+   "20日線が上向き",
+   "60日線の上"
   ],
-  "ma20": 4428.1,
-  "ma200": 3692.6,
-  "ma60": 4281.5,
-  "rangePos60": 0.39,
-  "rel20": 1.7,
-  "rel60": 14.0,
-  "volumeRatio20": 1.8
+  "ma20": 4430.1,
+  "ma200": 3686.9,
+  "ma60": 4276.6,
+  "rangePos60": 0.71,
+  "rel20": 6.8,
+  "rel60": 18.0,
+  "volumeRatio20": 0.94
  },
  "reasons": [
   "新規大量保有 5.2%（Ｆｉｄｅｌｉｔｙ　Ｍａｎａｇｅｍｅｎｔ　＆　Ｒｅｓｅａｒｃｈ　Ｃｏｍｐａｎｙ　ＬＬＣ）",
-  "TOPIX連動ETF比 +1.7pt（20日）",
-  "信用買残 -12%"
+  "60日レンジ上位29%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +6.8pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -327,14 +333,7 @@
    "kind": "SETUP",
    "label": "Price Setup変化",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-16",
-   "detail": "RECOVERY → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-16T23:54:51+09:00"
+ "updatedAt": "2026-12-17T02:40:35+09:00"
 }

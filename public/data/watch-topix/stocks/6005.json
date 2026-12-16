@@ -5,26 +5,20 @@
   "tradingViewSymbol": "TSE:6005"
  },
  "episode": {
-  "closeReason": "NO_SETUP",
-  "closedAt": "2026-12-16",
+  "closeReason": null,
+  "closedAt": null,
   "id": "6005-2026-10-01",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-10-01",
-  "status": "CLOSED",
+  "status": "CANDIDATE",
   "statusHistory": [
    {
     "date": "2026-10-01",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
-   },
-   {
-    "date": "2026-12-16",
-    "from": "CANDIDATE",
-    "reason_code": "NO_SETUP",
-    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -79,22 +73,25 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-15",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.19,
-  "labels": [],
-  "ma20": 2855.9,
-  "ma200": 3103.2,
-  "ma60": 2970.4,
-  "rangePos60": 0.06,
-  "rel20": 0.0,
-  "rel60": -1.1,
-  "volumeRatio20": 0.83
+  "distFrom52wHigh": 0.18,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 2859.7,
+  "ma200": 3103.7,
+  "ma60": 2974.2,
+  "rangePos60": 0.15,
+  "rel20": 1.0,
+  "rel60": -0.2,
+  "volumeRatio20": 0.99
  },
  "reasons": [
   "1.1pt買い増し 7.1%→8.2%",
   "30日以内に2回買い増し",
-  "TOPIX連動ETF比 +0pt（20日）"
+  "20日線を回復",
+  "TOPIX連動ETF比 +1pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -216,14 +213,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-16",
-   "detail": "期限内にPrice Setupが成立しなかった",
-   "kind": "STATUS",
-   "label": "CLOSED",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-16T23:55:54+09:00"
+ "updatedAt": "2026-12-17T02:41:26+09:00"
 }
