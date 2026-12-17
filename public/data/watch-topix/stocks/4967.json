@@ -1,0 +1,245 @@
+{
+ "company": {
+  "name": "小林製薬",
+  "securityCode": "4967",
+  "tradingViewSymbol": "TSE:4967"
+ },
+ "episode": {
+  "closeReason": "EXPIRED",
+  "closedAt": "2026-12-11",
+  "id": "4967-2026-09-10",
+  "overextended": true,
+  "setupType": "BREAKOUT",
+  "setups": [],
+  "startedAt": "2026-09-10",
+  "status": "CLOSED",
+  "statusHistory": [
+   {
+    "date": "2026-09-10",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-09-10",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
+   },
+   {
+    "date": "2026-09-25",
+    "from": "WATCH",
+    "reason_code": "RETURN_THRESHOLD",
+    "to": "REACTED"
+   },
+   {
+    "date": "2026-12-11",
+    "from": "REACTED",
+    "reason_code": "EXPIRED",
+    "to": "CLOSED"
+   }
+  ],
+  "watchStartedAt": "2026-09-10"
+ },
+ "eventReactions": [
+  {
+   "d1": 1.4,
+   "d20": 26.5,
+   "d5": 1.7,
+   "eventId": "edinet:S100Z130",
+   "excess5": 1.1
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-16",
+  "buyBalance": 108600,
+  "buyChangePct": 8.5,
+  "labels": [
+   "信用倍率改善",
+   "売残増加"
+  ],
+  "ratio": 0.66,
+  "sellBalance": 165700,
+  "sellChangePct": 114.6
+ },
+ "pastEpisodes": [],
+ "performance": {
+  "benchReturn": -6.1,
+  "currentPrice": 6134.0,
+  "d20": {
+   "benchReturn": 2.0,
+   "excessReturn": 24.4,
+   "pendingDays": 0,
+   "stockReturn": 26.4
+  },
+  "d5": {
+   "benchReturn": 1.1,
+   "excessReturn": 0.4,
+   "pendingDays": 0,
+   "stockReturn": 1.5
+  },
+  "d60": {
+   "benchReturn": -6.1,
+   "excessReturn": 12.3,
+   "pendingDays": 0,
+   "stockReturn": 6.2
+  },
+  "excessReturn": 12.3,
+  "initialDate": "2026-09-10",
+  "initialPrice": 5777.0,
+  "stockReturn": 6.2
+ },
+ "priceSetup": {
+  "asOf": "2026-12-16",
+  "atrState": "高ボラ",
+  "distFrom52wHigh": 0.17,
+  "labels": [],
+  "ma20": 6468.8,
+  "ma200": 6004.6,
+  "ma60": 6803.9,
+  "rangePos60": 0.2,
+  "rel20": -10.3,
+  "rel60": 11.7,
+  "volumeRatio20": 0.99
+ },
+ "reasons": [
+  "1pt買い増し 13.4%→14.4%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-09-09",
+   "detail": "13.37% → 14.41%（Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ．）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z130"
+  },
+  {
+   "date": "2026-09-10",
+   "detail": "TREND → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup変化",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-09-10",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-09-25",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-09-25",
+   "detail": "BREAKOUT → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-09-25",
+   "detail": "Watch開始後の値上がりが大きくなった",
+   "kind": "STATUS",
+   "label": "REACTED",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-09-28",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-10-02",
+   "detail": "なし → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-10-09",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-10-14",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-10-27",
+   "detail": "TREND → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-02",
+   "detail": "なし → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-02",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-04",
+   "detail": "BREAKOUT → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-05",
+   "detail": "なし → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-05",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-06",
+   "detail": "BREAKOUT → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-16",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-11",
+   "detail": "観察期限に到達",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-18T00:42:32+09:00"
+}

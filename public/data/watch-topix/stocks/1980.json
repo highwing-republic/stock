@@ -11,7 +11,8 @@
   "overextended": false,
   "setupType": "TREND",
   "setups": [
-   "TREND"
+   "TREND",
+   "RECOVERY"
   ],
   "startedAt": "2026-12-04",
   "status": "WATCH",
@@ -51,12 +52,12 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -2.6,
-  "currentPrice": 3800.0,
+  "benchReturn": -4.2,
+  "currentPrice": 3745.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 11,
+   "pendingDays": 12,
    "stockReturn": null
   },
   "d5": {
@@ -68,16 +69,16 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 51,
+   "pendingDays": 52,
    "stockReturn": null
   },
   "excessReturn": 8.2,
   "initialDate": "2026-12-04",
   "initialPrice": 3600.0,
-  "stockReturn": 5.6
+  "stockReturn": 4.0
  },
  "priceSetup": {
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-16",
   "atrState": "通常",
   "distFrom52wHigh": 0.0,
   "labels": [
@@ -86,19 +87,19 @@
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 3437.4,
-  "ma200": 2837.3,
-  "ma60": 3106.2,
+  "ma20": 3398.2,
+  "ma200": 2834.3,
+  "ma60": 3089.5,
   "rangePos60": 0.99,
-  "rel20": 26.3,
-  "rel60": 41.3,
-  "volumeRatio20": 1.26
+  "rel20": 28.5,
+  "rel60": 45.0,
+  "volumeRatio20": 1.47
  },
  "reasons": [
   "新規大量保有 5.4%（三井住友トラスト・アセットマネジメント株式会社）",
   "60日レンジ上位1%",
   "20日線上向き",
-  "TOPIX連動ETF比 +26.3pt（20日）"
+  "TOPIX連動ETF比 +28.5pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -129,14 +130,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-17",
-   "detail": "60日高値を更新",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-17T22:46:13+09:00"
+ "updatedAt": "2026-12-18T00:42:32+09:00"
 }

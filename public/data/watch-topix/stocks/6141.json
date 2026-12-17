@@ -5,26 +5,20 @@
   "tradingViewSymbol": "TSE:6141"
  },
  "episode": {
-  "closeReason": "NO_SETUP",
-  "closedAt": "2026-12-17",
+  "closeReason": null,
+  "closedAt": null,
   "id": "6141-2026-11-18",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-11-18",
-  "status": "CLOSED",
+  "status": "CANDIDATE",
   "statusHistory": [
    {
     "date": "2026-11-18",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
-   },
-   {
-    "date": "2026-12-17",
-    "from": "CANDIDATE",
-    "reason_code": "NO_SETUP",
-    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -116,23 +110,24 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-16",
   "atrState": "通常",
-  "distFrom52wHigh": 0.34,
+  "distFrom52wHigh": 0.35,
   "labels": [
    "20日線の上"
   ],
-  "ma20": 2558.2,
-  "ma200": 2994.5,
-  "ma60": 2684.5,
-  "rangePos60": 0.48,
-  "rel20": 5.1,
-  "rel60": -0.9,
-  "volumeRatio20": 0.92
+  "ma20": 2552.1,
+  "ma200": 2995.9,
+  "ma60": 2687.6,
+  "rangePos60": 0.38,
+  "rel20": 3.9,
+  "rel60": 0.0,
+  "volumeRatio20": 1.38
  },
  "reasons": [
   "新規大量保有 5%（ブラックロック・ジャパン株式会社）",
-  "TOPIX連動ETF比 +5.1pt（20日）",
+  "20日線を回復",
+  "TOPIX連動ETF比 +3.9pt（20日）",
   "信用買残 -0%"
  ],
  "schemaVersion": 1,
@@ -234,14 +229,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-17",
-   "detail": "期限内にPrice Setupが成立しなかった",
-   "kind": "STATUS",
-   "label": "CLOSED",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-17T22:46:13+09:00"
+ "updatedAt": "2026-12-18T00:42:32+09:00"
 }

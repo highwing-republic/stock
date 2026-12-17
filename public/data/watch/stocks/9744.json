@@ -9,13 +9,12 @@
   "closedAt": null,
   "id": "9744-2026-12-11",
   "overextended": false,
-  "setupType": "TREND",
+  "setupType": "RECOVERY",
   "setups": [
-   "TREND",
    "RECOVERY"
   ],
   "startedAt": "2026-12-11",
-  "status": "STRENGTHENING",
+  "status": "WATCH",
   "statusHistory": [
    {
     "date": "2026-12-11",
@@ -28,12 +27,6 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
-   },
-   {
-    "date": "2026-12-17",
-    "from": "WATCH",
-    "reason_code": "SETUP_IMPROVED",
-    "to": "STRENGTHENING"
    }
   ],
   "watchStartedAt": "2026-12-11"
@@ -56,9 +49,9 @@
   {
    "d1": 1.2,
    "d20": null,
-   "d5": 1.9,
+   "d5": null,
    "eventId": "edinet:S100ZMJY",
-   "excess5": 4.1
+   "excess5": null
   }
  ],
  "margin": {
@@ -82,54 +75,54 @@
   }
  ],
  "performance": {
-  "benchReturn": 1.0,
-  "currentPrice": 3432.0,
+  "benchReturn": -0.8,
+  "currentPrice": 3430.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 16,
+   "pendingDays": 17,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 1,
+   "pendingDays": 2,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 56,
+   "pendingDays": 57,
    "stockReturn": null
   },
-  "excessReturn": -0.4,
+  "excessReturn": 1.4,
   "initialDate": "2026-12-11",
   "initialPrice": 3410.0,
   "stockReturn": 0.6
  },
  "priceSetup": {
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-16",
   "atrState": "通常",
   "distFrom52wHigh": 0.02,
   "labels": [
    "20日線の上",
-   "60日レンジ上位11%",
+   "60日レンジ上位12%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 3320.7,
-  "ma200": 3182.5,
-  "ma60": 3317.6,
-  "rangePos60": 0.89,
-  "rel20": 5.1,
-  "rel60": 8.1,
-  "volumeRatio20": 0.86
+  "ma20": 3312.8,
+  "ma200": 3181.2,
+  "ma60": 3316.1,
+  "rangePos60": 0.88,
+  "rel20": 5.9,
+  "rel60": 9.9,
+  "volumeRatio20": 0.94
  },
  "reasons": [
   "新規大量保有 5%（Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ．）",
-  "60日レンジ上位11%",
+  "60日レンジ上位12%",
   "20日線上向き",
-  "TOPIX連動ETF比 +5.1pt（20日）"
+  "TOPIX連動ETF比 +5.9pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -160,21 +153,7 @@
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-17",
-   "detail": "RECOVERY → TREND",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-17",
-   "detail": "Price Setupが改善",
-   "kind": "STATUS",
-   "label": "STRENGTHENING",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-17T22:45:28+09:00"
+ "updatedAt": "2026-12-18T00:41:44+09:00"
 }

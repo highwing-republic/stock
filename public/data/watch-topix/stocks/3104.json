@@ -1,0 +1,302 @@
+{
+ "company": {
+  "name": "フジボウホールディングス",
+  "securityCode": "3104",
+  "tradingViewSymbol": "TSE:3104"
+ },
+ "episode": {
+  "closeReason": "BROKEN",
+  "closedAt": "2026-12-11",
+  "id": "3104-2026-10-30",
+  "overextended": false,
+  "setupType": "RECOVERY",
+  "setups": [
+   "RECOVERY"
+  ],
+  "startedAt": "2026-10-30",
+  "status": "CLOSED",
+  "statusHistory": [
+   {
+    "date": "2026-10-30",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-09",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
+   },
+   {
+    "date": "2026-12-10",
+    "from": "WATCH",
+    "reason_code": "BELOW_MA60",
+    "to": "BROKEN"
+   },
+   {
+    "date": "2026-12-11",
+    "from": "BROKEN",
+    "reason_code": "BROKEN",
+    "to": "CLOSED"
+   }
+  ],
+  "watchStartedAt": "2026-12-09"
+ },
+ "eventReactions": [
+  {
+   "d1": -5.2,
+   "d20": -15.5,
+   "d5": -5.2,
+   "eventId": "edinet:S100YTXB",
+   "excess5": -8.5
+  },
+  {
+   "d1": 4.8,
+   "d20": -12.5,
+   "d5": 2.4,
+   "eventId": "edinet:S100Z4YH",
+   "excess5": 3.3
+  },
+  {
+   "d1": 0.1,
+   "d20": -22.2,
+   "d5": 7.1,
+   "eventId": "edinet:S100Z8P8",
+   "excess5": 6.9
+  },
+  {
+   "d1": -10.3,
+   "d20": -20.5,
+   "d5": -29.5,
+   "eventId": "edinet:S100Z9OT",
+   "excess5": -21.7
+  },
+  {
+   "d1": 6.3,
+   "d20": 6.5,
+   "d5": 2.6,
+   "eventId": "edinet:S100ZB5F",
+   "excess5": 0.4
+  },
+  {
+   "d1": -7.5,
+   "d20": 2.7,
+   "d5": 9.5,
+   "eventId": "edinet:S100ZBB4",
+   "excess5": 9.8
+  },
+  {
+   "d1": -5.0,
+   "d20": null,
+   "d5": 2.6,
+   "eventId": "edinet:S100ZHVY",
+   "excess5": 2.8
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-16",
+  "buyBalance": 114400,
+  "buyChangePct": -3.7,
+  "labels": [
+   "信用倍率改善"
+  ],
+  "ratio": 3.94,
+  "sellBalance": 29000,
+  "sellChangePct": 15.1
+ },
+ "pastEpisodes": [
+  {
+   "closeReason": "NO_SETUP",
+   "closedAt": "2026-09-04",
+   "id": "3104-2026-08-06",
+   "setupType": null,
+   "startedAt": "2026-08-06"
+  },
+  {
+   "closeReason": "BROKEN",
+   "closedAt": "2026-10-27",
+   "id": "3104-2026-10-06",
+   "setupType": "RECOVERY",
+   "startedAt": "2026-10-06"
+  }
+ ],
+ "performance": {
+  "benchReturn": -2.4,
+  "currentPrice": 2832.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 15,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": -3.1,
+   "excessReturn": 6.0,
+   "pendingDays": 0,
+   "stockReturn": 2.9
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 55,
+   "stockReturn": null
+  },
+  "excessReturn": 1.8,
+  "initialDate": "2026-12-09",
+  "initialPrice": 2848.0,
+  "stockReturn": -0.6
+ },
+ "priceSetup": {
+  "asOf": "2026-12-16",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.36,
+  "labels": [
+   "20日線の上",
+   "20日線が上向き"
+  ],
+  "ma20": 2842.8,
+  "ma200": 3551.7,
+  "ma60": 3149.9,
+  "rangePos60": 0.36,
+  "rel20": 8.7,
+  "rel60": -0.7,
+  "volumeRatio20": 0.62
+ },
+ "reasons": [
+  "1.2pt買い増し 24.3%→25.5%",
+  "30日以内に2回買い増し",
+  "20日線上向き",
+  "TOPIX連動ETF比 +8.7pt（20日）"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-08-06",
+   "detail": "保有割合 5.04%（三井住友トラスト・アセットマネジメント株式会社）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YTXB"
+  },
+  {
+   "date": "2026-10-05",
+   "detail": "19.7% → 20.76%（エフィッシモ　キャピタル　マネージメント　ピーティーイー　エルティーディー（Ｅｆｆｉｓｓｉｍｏ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ　Ｐｔｅ　Ｌｔｄ））",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z4YH"
+  },
+  {
+   "date": "2026-10-22",
+   "detail": "20.76% → 21.82%（エフィッシモ　キャピタル　マネージメント　ピーティーイー　エルティーディー（Ｅｆｆｉｓｓｉｍｏ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ　Ｐｔｅ　Ｌｔｄ））",
+   "kind": "EVENT",
+   "label": "連続の買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z8P8"
+  },
+  {
+   "date": "2026-10-29",
+   "detail": "21.82% → 23.19%（エフィッシモ　キャピタル　マネージメント　ピーティーイー　エルティーディー（Ｅｆｆｉｓｓｉｍｏ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ　Ｐｔｅ　Ｌｔｄ））",
+   "kind": "EVENT",
+   "label": "連続の買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z9OT"
+  },
+  {
+   "date": "2026-10-30",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-06",
+   "detail": "5.04% → 3.9%（三井住友トラスト・アセットマネジメント株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZBB4"
+  },
+  {
+   "date": "2026-11-09",
+   "detail": "23.19% → 24.26%（エフィッシモ　キャピタル　マネージメント　ピーティーイー　エルティーディー（Ｅｆｆｉｓｓｉｍｏ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ　Ｐｔｅ　Ｌｔｄ））",
+   "kind": "EVENT",
+   "label": "連続の買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZB5F"
+  },
+  {
+   "date": "2026-11-19",
+   "detail": "24.26% → 25.48%（エフィッシモ　キャピタル　マネージメント　ピーティーイー　エルティーディー（Ｅｆｆｉｓｓｉｍｏ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ　Ｐｔｅ　Ｌｔｄ））",
+   "kind": "EVENT",
+   "label": "連続の買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZHVY"
+  },
+  {
+   "date": "2026-11-30",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-08",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-10",
+   "detail": "60日線を下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-11",
+   "detail": "Price Setupが崩れた",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-14",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-14",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-16",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-18T00:42:32+09:00"
+}

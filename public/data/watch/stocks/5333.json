@@ -1,0 +1,153 @@
+{
+ "company": {
+  "name": "NGK",
+  "securityCode": "5333",
+  "tradingViewSymbol": "TSE:5333"
+ },
+ "episode": {
+  "closeReason": "NO_SETUP",
+  "closedAt": "2026-12-07",
+  "id": "5333-2026-11-06",
+  "overextended": false,
+  "setupType": null,
+  "setups": [],
+  "startedAt": "2026-11-06",
+  "status": "CLOSED",
+  "statusHistory": [
+   {
+    "date": "2026-11-06",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-07",
+    "from": "CANDIDATE",
+    "reason_code": "NO_SETUP",
+    "to": "CLOSED"
+   }
+  ],
+  "watchStartedAt": null
+ },
+ "eventReactions": [
+  {
+   "d1": -8.8,
+   "d20": -1.8,
+   "d5": 1.6,
+   "eventId": "edinet:S100ZBB8",
+   "excess5": 1.9
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-16",
+  "buyBalance": 360200,
+  "buyChangePct": -4.7,
+  "labels": [],
+  "ratio": 17.07,
+  "sellBalance": 21100,
+  "sellChangePct": 2.4
+ },
+ "pastEpisodes": [],
+ "performance": null,
+ "priceSetup": {
+  "asOf": "2026-12-16",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.41,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 4514.1,
+  "ma200": 5259.3,
+  "ma60": 4895.3,
+  "rangePos60": 0.29,
+  "rel20": 8.0,
+  "rel60": -1.1,
+  "volumeRatio20": 0.62
+ },
+ "reasons": [
+  "新規大量保有 5.2%（三井住友トラスト・アセットマネジメント株式会社）",
+  "TOPIX連動ETF比 +8pt（20日）",
+  "信用買残 -5%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-11-06",
+   "detail": "保有割合 5.21%（三井住友トラスト・アセットマネジメント株式会社）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZBB8"
+  },
+  {
+   "date": "2026-11-13",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-24",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-01",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-01",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "期限内にPrice Setupが成立しなかった",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-11",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-14",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-14",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-18T00:41:44+09:00"
+}
