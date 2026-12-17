@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T04:22:50+09:00",
+  "updatedAt": "2026-12-17T15:30:17+09:00",
   "company": {
     "securityCode": "1383",
     "ticker": "1383.T",
@@ -19,22 +19,23 @@
       "holdingChange": null,
       "purpose": "純投資",
       "importantProposal": true,
-      "priceChange": null,
+      "priceChange": -0.8,
       "volumeRatio": 1.9,
-      "marketExcessReturn": null,
-      "signalScore": 50,
+      "marketExcessReturn": 3.03,
+      "signalScore": 60,
       "signalReasons": [
         "新規大量保有",
-        "重要提案行為あり"
+        "重要提案行為あり",
+        "株価未反応"
       ],
-      "stockUnreacted": false,
+      "stockUnreacted": true,
       "metrics": {
         "return1d": -0.32,
-        "return5d": null,
+        "return5d": -0.8,
         "return20d": null,
-        "returnCurrent": -3.54,
+        "returnCurrent": -0.32,
         "volumeRatio": 1.9,
-        "marketExcessReturn": null
+        "marketExcessReturn": 3.03
       }
     },
     {
@@ -63,7 +64,7 @@
         "return1d": 0.32,
         "return5d": 0.53,
         "return20d": 5.16,
-        "returnCurrent": 5.26,
+        "returnCurrent": 8.77,
         "volumeRatio": 0.43,
         "marketExcessReturn": -1.02
       }
@@ -3346,9 +3347,19 @@
       "open": 3050.0,
       "high": 3135.0,
       "low": 3050.0,
-      "close": null,
-      "adj_close": null,
+      "close": 3085.0,
+      "adj_close": 3085.0,
       "volume": 4600
+    },
+    {
+      "ticker": "1383.T",
+      "trade_date": "2026-12-17",
+      "open": 3100.0,
+      "high": 3100.0,
+      "low": 3070.0,
+      "close": 3100.0,
+      "adj_close": 3100.0,
+      "volume": 1300
     }
   ],
   "benchmark": [
@@ -7618,9 +7629,19 @@
       "open": 392.20001220703125,
       "high": 396.0,
       "low": 388.70001220703125,
-      "close": null,
-      "adj_close": null,
+      "close": 393.8999938964844,
+      "adj_close": 393.8999938964844,
       "volume": 28898570
+    },
+    {
+      "ticker": "1306.T",
+      "trade_date": "2026-12-17",
+      "open": 396.8999938964844,
+      "high": 400.8999938964844,
+      "low": 396.5,
+      "close": 400.70001220703125,
+      "adj_close": 400.70001220703125,
+      "volume": 16401450
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"

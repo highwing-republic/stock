@@ -125,6 +125,10 @@
    "event_id": "edinet:S100Z8YA"
   },
   {
+   "episode_id": "2871-2026-12-17",
+   "event_id": "edinet:S100ZO0E"
+  },
+  {
    "episode_id": "2875-2026-09-24",
    "event_id": "edinet:S100Z338"
   },
@@ -1101,6 +1105,10 @@
    "event_id": "edinet:S100ZKKQ"
   },
   {
+   "episode_id": "8876-2026-12-02",
+   "event_id": "edinet:S100ZNLG"
+  },
+  {
    "episode_id": "8919-2026-11-20",
    "event_id": "edinet:S100ZIGN"
   },
@@ -1892,9 +1900,7 @@
    "primary_trigger_event_id": "edinet:S100Z01Q",
    "security_code": "3626",
    "setup_type": "RECOVERY",
-   "setups": [
-    "RECOVERY"
-   ],
+   "setups": [],
    "started_at": "2026-09-04",
    "status": "REACTED",
    "status_history": [
@@ -3200,9 +3206,7 @@
    "primary_trigger_event_id": "edinet:S100Z2D9",
    "security_code": "3549",
    "setup_type": "TREND",
-   "setups": [
-    "TREND"
-   ],
+   "setups": [],
    "started_at": "2026-09-17",
    "status": "REACTED",
    "status_history": [
@@ -3293,8 +3297,9 @@
    "overextended": false,
    "primary_trigger_event_id": "edinet:S100Z1LN",
    "security_code": "4722",
-   "setup_type": "RECOVERY",
+   "setup_type": "TREND",
    "setups": [
+    "TREND",
     "RECOVERY"
    ],
    "started_at": "2026-09-18",
@@ -3871,9 +3876,7 @@
    "primary_trigger_event_id": "edinet:S100Z3N4",
    "security_code": "6787",
    "setup_type": "RECOVERY",
-   "setups": [
-    "RECOVERY"
-   ],
+   "setups": [],
    "started_at": "2026-09-25",
    "status": "REACTED",
    "status_history": [
@@ -4281,8 +4284,8 @@
   },
   {
    "base_close": 3013.0,
-   "close_reason": null,
-   "closed_at": null,
+   "close_reason": "NO_SETUP",
+   "closed_at": "2026-12-16",
    "company_name": "三浦工業",
    "episode_id": "6005-2026-10-01",
    "event_ids": [
@@ -4299,13 +4302,19 @@
    "setup_type": null,
    "setups": [],
    "started_at": "2026-10-01",
-   "status": "CANDIDATE",
+   "status": "CLOSED",
    "status_history": [
     {
      "date": "2026-10-01",
      "from": null,
      "reason_code": "TRIGGER_EVENT",
      "to": "CANDIDATE"
+    },
+    {
+     "date": "2026-12-16",
+     "from": "CANDIDATE",
+     "reason_code": "NO_SETUP",
+     "to": "CLOSED"
     }
    ],
    "watch_started_at": null
@@ -4848,9 +4857,7 @@
    "primary_trigger_event_id": "edinet:S100Z640",
    "security_code": "5108",
    "setup_type": "TREND",
-   "setups": [
-    "TREND"
-   ],
+   "setups": [],
    "started_at": "2026-10-06",
    "status": "REACTED",
    "status_history": [
@@ -6406,9 +6413,8 @@
    "overextended": false,
    "primary_trigger_event_id": "edinet:S100ZBO5",
    "security_code": "8848",
-   "setup_type": "BREAKOUT",
+   "setup_type": "RECOVERY",
    "setups": [
-    "BREAKOUT",
     "RECOVERY"
    ],
    "started_at": "2026-11-05",
@@ -6877,8 +6883,8 @@
   },
   {
    "base_close": 5443.0,
-   "close_reason": null,
-   "closed_at": null,
+   "close_reason": "NO_SETUP",
+   "closed_at": "2026-12-17",
    "company_name": "TOTO",
    "episode_id": "5332-2026-11-18",
    "event_ids": [
@@ -6893,21 +6899,27 @@
    "setup_type": null,
    "setups": [],
    "started_at": "2026-11-18",
-   "status": "CANDIDATE",
+   "status": "CLOSED",
    "status_history": [
     {
      "date": "2026-11-18",
      "from": null,
      "reason_code": "TRIGGER_EVENT",
      "to": "CANDIDATE"
+    },
+    {
+     "date": "2026-12-17",
+     "from": "CANDIDATE",
+     "reason_code": "NO_SETUP",
+     "to": "CLOSED"
     }
    ],
    "watch_started_at": null
   },
   {
    "base_close": 7949.0,
-   "close_reason": null,
-   "closed_at": null,
+   "close_reason": "NO_SETUP",
+   "closed_at": "2026-12-17",
    "company_name": "DOWAホールディングス",
    "episode_id": "5714-2026-11-18",
    "event_ids": [
@@ -6923,21 +6935,27 @@
    "setup_type": null,
    "setups": [],
    "started_at": "2026-11-18",
-   "status": "CANDIDATE",
+   "status": "CLOSED",
    "status_history": [
     {
      "date": "2026-11-18",
      "from": null,
      "reason_code": "TRIGGER_EVENT",
      "to": "CANDIDATE"
+    },
+    {
+     "date": "2026-12-17",
+     "from": "CANDIDATE",
+     "reason_code": "NO_SETUP",
+     "to": "CLOSED"
     }
    ],
    "watch_started_at": null
   },
   {
    "base_close": 2547.0,
-   "close_reason": null,
-   "closed_at": null,
+   "close_reason": "NO_SETUP",
+   "closed_at": "2026-12-17",
    "company_name": "DMG森精機",
    "episode_id": "6141-2026-11-18",
    "event_ids": [
@@ -6952,13 +6970,19 @@
    "setup_type": null,
    "setups": [],
    "started_at": "2026-11-18",
-   "status": "CANDIDATE",
+   "status": "CLOSED",
    "status_history": [
     {
      "date": "2026-11-18",
      "from": null,
      "reason_code": "TRIGGER_EVENT",
      "to": "CANDIDATE"
+    },
+    {
+     "date": "2026-12-17",
+     "from": "CANDIDATE",
+     "reason_code": "NO_SETUP",
+     "to": "CLOSED"
     }
    ],
    "watch_started_at": null
@@ -7111,9 +7135,7 @@
    "primary_trigger_event_id": "edinet:S100ZIB0",
    "security_code": "2229",
    "setup_type": "TREND",
-   "setups": [
-    "TREND"
-   ],
+   "setups": [],
    "started_at": "2026-11-19",
    "status": "STRENGTHENING",
    "status_history": [
@@ -7259,7 +7281,9 @@
    "primary_trigger_event_id": "edinet:S100ZIW5",
    "security_code": "1893",
    "setup_type": "RECOVERY",
-   "setups": [],
+   "setups": [
+    "RECOVERY"
+   ],
    "started_at": "2026-11-20",
    "status": "STRENGTHENING",
    "status_history": [
@@ -7686,11 +7710,8 @@
    "overextended": false,
    "primary_trigger_event_id": "edinet:S100ZL57",
    "security_code": "1332",
-   "setup_type": "BREAKOUT",
-   "setups": [
-    "BREAKOUT",
-    "RECOVERY"
-   ],
+   "setup_type": "RECOVERY",
+   "setups": [],
    "started_at": "2026-12-01",
    "status": "STRENGTHENING",
    "status_history": [
@@ -7722,7 +7743,8 @@
    "company_name": "リログループ",
    "episode_id": "8876-2026-12-02",
    "event_ids": [
-    "edinet:S100ZKKQ"
+    "edinet:S100ZKKQ",
+    "edinet:S100ZNLG"
    ],
    "initial_bench": 411.8999938964844,
    "initial_price": 2611.0,
@@ -7735,7 +7757,7 @@
     "TREND"
    ],
    "started_at": "2026-12-02",
-   "status": "WATCH",
+   "status": "STRENGTHENING",
    "status_history": [
     {
      "date": "2026-12-02",
@@ -7748,6 +7770,12 @@
      "from": "CANDIDATE",
      "reason_code": "SETUP_OK",
      "to": "WATCH"
+    },
+    {
+     "date": "2026-12-16",
+     "from": "WATCH",
+     "reason_code": "INCREASE_EVENT",
+     "to": "STRENGTHENING"
     }
    ],
    "watch_started_at": "2026-12-02"
@@ -7957,9 +7985,7 @@
    "primary_trigger_event_id": "edinet:S100ZLDY",
    "security_code": "6902",
    "setup_type": "BREAKOUT",
-   "setups": [
-    "BREAKOUT"
-   ],
+   "setups": [],
    "started_at": "2026-12-04",
    "status": "STRENGTHENING",
    "status_history": [
@@ -8016,8 +8042,8 @@
   },
   {
    "base_close": 7238.0,
-   "close_reason": null,
-   "closed_at": null,
+   "close_reason": "BROKEN",
+   "closed_at": "2026-12-16",
    "company_name": "SOMPOホールディングス",
    "episode_id": "8630-2026-12-04",
    "event_ids": [
@@ -8032,7 +8058,7 @@
    "setup_type": "TREND",
    "setups": [],
    "started_at": "2026-12-04",
-   "status": "BROKEN",
+   "status": "CLOSED",
    "status_history": [
     {
      "date": "2026-12-04",
@@ -8051,6 +8077,12 @@
      "from": "WATCH",
      "reason_code": "BELOW_MA20",
      "to": "BROKEN"
+    },
+    {
+     "date": "2026-12-16",
+     "from": "BROKEN",
+     "reason_code": "BROKEN",
+     "to": "CLOSED"
     }
    ],
    "watch_started_at": "2026-12-04"
@@ -8070,9 +8102,9 @@
    "overextended": false,
    "primary_trigger_event_id": "edinet:S100ZM1Y",
    "security_code": "5101",
-   "setup_type": "TREND",
+   "setup_type": "BREAKOUT",
    "setups": [
-    "TREND"
+    "BREAKOUT"
    ],
    "started_at": "2026-12-07",
    "status": "STRENGTHENING",
@@ -8261,9 +8293,7 @@
    "primary_trigger_event_id": "edinet:S100ZMB4",
    "security_code": "9009",
    "setup_type": "TREND",
-   "setups": [
-    "TREND"
-   ],
+   "setups": [],
    "started_at": "2026-12-07",
    "status": "STRENGTHENING",
    "status_history": [
@@ -8440,12 +8470,13 @@
    "overextended": false,
    "primary_trigger_event_id": "edinet:S100ZMJY",
    "security_code": "9744",
-   "setup_type": "RECOVERY",
+   "setup_type": "TREND",
    "setups": [
+    "TREND",
     "RECOVERY"
    ],
    "started_at": "2026-12-11",
-   "status": "WATCH",
+   "status": "STRENGTHENING",
    "status_history": [
     {
      "date": "2026-12-11",
@@ -8458,9 +8489,52 @@
      "from": "CANDIDATE",
      "reason_code": "SETUP_OK",
      "to": "WATCH"
+    },
+    {
+     "date": "2026-12-17",
+     "from": "WATCH",
+     "reason_code": "SETUP_IMPROVED",
+     "to": "STRENGTHENING"
     }
    ],
    "watch_started_at": "2026-12-11"
+  },
+  {
+   "base_close": 2328.5,
+   "close_reason": null,
+   "closed_at": null,
+   "company_name": "ニチレイ",
+   "episode_id": "2871-2026-12-17",
+   "event_ids": [
+    "edinet:S100ZO0E"
+   ],
+   "initial_bench": 400.5,
+   "initial_price": 2338.5,
+   "last_trigger_at": "2026-12-17",
+   "overextended": false,
+   "primary_trigger_event_id": "edinet:S100ZO0E",
+   "security_code": "2871",
+   "setup_type": "TREND",
+   "setups": [
+    "TREND"
+   ],
+   "started_at": "2026-12-17",
+   "status": "WATCH",
+   "status_history": [
+    {
+     "date": "2026-12-17",
+     "from": null,
+     "reason_code": "TRIGGER_EVENT",
+     "to": "CANDIDATE"
+    },
+    {
+     "date": "2026-12-17",
+     "from": "CANDIDATE",
+     "reason_code": "SETUP_OK",
+     "to": "WATCH"
+    }
+   ],
+   "watch_started_at": "2026-12-17"
   }
  ],
  "schema_version": 1

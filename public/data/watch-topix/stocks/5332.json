@@ -5,20 +5,26 @@
   "tradingViewSymbol": "TSE:5332"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "NO_SETUP",
+  "closedAt": "2026-12-17",
   "id": "5332-2026-11-18",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-11-18",
-  "status": "CANDIDATE",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-11-18",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-17",
+    "from": "CANDIDATE",
+    "reason_code": "NO_SETUP",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -26,7 +32,7 @@
  "eventReactions": [
   {
    "d1": -1.3,
-   "d20": null,
+   "d20": -4.9,
    "d5": -5.3,
    "eventId": "edinet:S100ZI5X",
    "excess5": -2.9
@@ -44,20 +50,23 @@
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-17",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.45,
-  "labels": [],
-  "ma20": 5329.0,
-  "ma200": 6302.3,
-  "ma60": 5639.5,
-  "rangePos60": 0.09,
-  "rel20": -3.6,
-  "rel60": -2.2,
-  "volumeRatio20": 1.01
+  "distFrom52wHigh": 0.43,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 5314.2,
+  "ma200": 6294.6,
+  "ma60": 5627.6,
+  "rangePos60": 0.21,
+  "rel20": -0.2,
+  "rel60": 0.3,
+  "volumeRatio20": 1.0
  },
  "reasons": [
-  "新規大量保有 5%（ブラックロック・ジャパン株式会社）"
+  "新規大量保有 5%（ブラックロック・ジャパン株式会社）",
+  "20日線を回復"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -88,7 +97,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-17",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-17",
+   "detail": "期限内にPrice Setupが成立しなかった",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-17T04:24:02+09:00"
+ "updatedAt": "2026-12-17T15:31:24+09:00"
 }

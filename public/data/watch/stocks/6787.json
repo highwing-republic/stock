@@ -10,9 +10,7 @@
   "id": "6787-2026-09-25",
   "overextended": false,
   "setupType": "RECOVERY",
-  "setups": [
-   "RECOVERY"
-  ],
+  "setups": [],
   "startedAt": "2026-09-25",
   "status": "REACTED",
   "statusHistory": [
@@ -99,8 +97,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -7.4,
-  "currentPrice": 9550.0,
+  "benchReturn": -6.9,
+  "currentPrice": 10810.0,
   "d20": {
    "benchReturn": -2.8,
    "excessReturn": -18.9,
@@ -116,34 +114,35 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 6,
+   "pendingDays": 4,
    "stockReturn": null
   },
-  "excessReturn": -12.3,
+  "excessReturn": -2.2,
   "initialDate": "2026-09-25",
   "initialPrice": 11893.8,
-  "stockReturn": -19.7
+  "stockReturn": -9.1
  },
  "priceSetup": {
-  "asOf": "2026-12-15",
-  "atrState": "高ボラ",
-  "distFrom52wHigh": 0.58,
+  "asOf": "2026-12-17",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.52,
   "labels": [
    "20日線の上",
-   "20日線が上向き"
+   "20日線が上向き",
+   "60日線の上"
   ],
-  "ma20": 9533.5,
-  "ma200": 12398.5,
-  "ma60": 10045.8,
-  "rangePos60": 0.48,
-  "rel20": 31.6,
-  "rel60": 3.3,
-  "volumeRatio20": 0.56
+  "ma20": 9775.5,
+  "ma200": 12396.3,
+  "ma60": 10024.8,
+  "rangePos60": 0.63,
+  "rel20": 38.2,
+  "rel60": 3.9,
+  "volumeRatio20": 0.77
  },
  "reasons": [
   "新規大量保有 5%（株式会社みずほ銀行）",
-  "20日線上向き",
-  "TOPIX連動ETF比 +31.6pt（20日）",
+  "20日線を回復",
+  "TOPIX連動ETF比 +38.2pt（20日）",
   "信用買残 -2%"
  ],
  "schemaVersion": 1,
@@ -308,7 +307,28 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-16",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-17",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-17",
+   "detail": "60日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-17T04:23:06+09:00"
+ "updatedAt": "2026-12-17T15:30:30+09:00"
 }

@@ -14,7 +14,7 @@
    "TREND"
   ],
   "startedAt": "2026-12-02",
-  "status": "WATCH",
+  "status": "STRENGTHENING",
   "statusHistory": [
    {
     "date": "2026-12-02",
@@ -27,6 +27,12 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
+   },
+   {
+    "date": "2026-12-16",
+    "from": "WATCH",
+    "reason_code": "INCREASE_EVENT",
+    "to": "STRENGTHENING"
    }
   ],
   "watchStartedAt": "2026-12-02"
@@ -45,6 +51,13 @@
    "d5": 6.1,
    "eventId": "edinet:S100ZKKQ",
    "excess5": 6.4
+  },
+  {
+   "d1": -4.6,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZNLG",
+   "excess5": null
   }
  ],
  "margin": {
@@ -58,12 +71,12 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -3.3,
-  "currentPrice": 2694.5,
+  "benchReturn": -2.8,
+  "currentPrice": 2586.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 11,
+   "pendingDays": 9,
    "stockReturn": null
   },
   "d5": {
@@ -75,37 +88,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 51,
+   "pendingDays": 49,
    "stockReturn": null
   },
-  "excessReturn": 6.5,
+  "excessReturn": 1.8,
   "initialDate": "2026-12-02",
   "initialPrice": 2611.0,
-  "stockReturn": 3.2
+  "stockReturn": -1.0
  },
  "priceSetup": {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-17",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.01,
+  "distFrom52wHigh": 0.05,
   "labels": [
    "20日線の上",
-   "60日レンジ上位6%",
+   "60日レンジ上位25%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2505.8,
-  "ma200": 2085.5,
-  "ma60": 2415.8,
-  "rangePos60": 0.94,
-  "rel20": 17.1,
-  "rel60": 32.5,
-  "volumeRatio20": 1.12
+  "ma20": 2530.6,
+  "ma200": 2093.7,
+  "ma60": 2430.3,
+  "rangePos60": 0.75,
+  "rel20": 11.7,
+  "rel60": 26.7,
+  "volumeRatio20": 0.42
  },
  "reasons": [
   "新規大量保有 5%（ダルトン　インベストメンツ　インク）",
-  "60日レンジ上位6%",
+  "60日レンジ上位25%",
   "20日線上向き",
-  "TOPIX連動ETF比 +17.1pt（20日）"
+  "TOPIX連動ETF比 +11.7pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -150,7 +163,14 @@
    "kind": "EVENT",
    "label": "買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZNLG"
+  },
+  {
+   "date": "2026-12-16",
+   "detail": "大量保有の買い増しを確認",
+   "kind": "STATUS",
+   "label": "STRENGTHENING",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-17T04:24:02+09:00"
+ "updatedAt": "2026-12-17T15:31:24+09:00"
 }

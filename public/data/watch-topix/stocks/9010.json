@@ -5,14 +5,14 @@
   "tradingViewSymbol": "TSE:9010"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "BROKEN",
+  "closedAt": "2026-12-16",
   "id": "9010-2026-12-08",
   "overextended": false,
   "setupType": "BREAKOUT",
   "setups": [],
   "startedAt": "2026-12-08",
-  "status": "BROKEN",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-12-08",
@@ -31,6 +31,12 @@
     "from": "WATCH",
     "reason_code": "BELOW_MA20",
     "to": "BROKEN"
+   },
+   {
+    "date": "2026-12-16",
+    "from": "BROKEN",
+    "reason_code": "BROKEN",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-12-10"
@@ -77,49 +83,47 @@
   }
  ],
  "performance": {
-  "benchReturn": -2.8,
-  "currentPrice": 2729.0,
+  "benchReturn": -3.9,
+  "currentPrice": 2616.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 17,
+   "pendingDays": 15,
    "stockReturn": null
   },
   "d5": {
-   "benchReturn": null,
-   "excessReturn": null,
-   "pendingDays": 2,
-   "stockReturn": null
+   "benchReturn": -2.3,
+   "excessReturn": -6.1,
+   "pendingDays": 0,
+   "stockReturn": -8.4
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 57,
+   "pendingDays": 55,
    "stockReturn": null
   },
-  "excessReturn": -2.2,
+  "excessReturn": -5.0,
   "initialDate": "2026-12-10",
   "initialPrice": 2873.0,
-  "stockReturn": -5.0
+  "stockReturn": -8.9
  },
  "priceSetup": {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-17",
   "atrState": "通常",
-  "distFrom52wHigh": 0.07,
-  "labels": [
-   "60日線の上"
-  ],
-  "ma20": 2810.4,
-  "ma200": 2529.9,
-  "ma60": 2713.3,
-  "rangePos60": 0.47,
-  "rel20": -0.7,
-  "rel60": 10.8,
-  "volumeRatio20": 0.8
+  "distFrom52wHigh": 0.1,
+  "labels": [],
+  "ma20": 2797.4,
+  "ma200": 2533.7,
+  "ma60": 2713.6,
+  "rangePos60": 0.2,
+  "rel20": -3.0,
+  "rel60": 5.6,
+  "volumeRatio20": 0.83
  },
  "reasons": [
   "1pt買い増し 6%→7%",
-  "52週高値まで7%",
+  "52週高値まで10%",
   "信用買残 -4%"
  ],
  "schemaVersion": 1,
@@ -193,7 +197,14 @@
    "kind": "STATUS",
    "label": "BROKEN",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-16",
+   "detail": "Price Setupが崩れた",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-17T04:24:02+09:00"
+ "updatedAt": "2026-12-17T15:31:24+09:00"
 }
