@@ -47,7 +47,7 @@
   },
   {
    "d1": -1.1,
-   "d20": -2.0,
+   "d20": -1.5,
    "d5": -6.8,
    "eventId": "edinet:S100ZIJB",
    "excess5": -5.0
@@ -61,15 +61,15 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-15",
-  "buyBalance": 669000,
-  "buyChangePct": 7.2,
+  "asOf": "2026-12-16",
+  "buyBalance": 685600,
+  "buyChangePct": -3.7,
   "labels": [
    "信用倍率悪化"
   ],
-  "ratio": 50.68,
-  "sellBalance": 13200,
-  "sellChangePct": -36.8
+  "ratio": 55.74,
+  "sellBalance": 12300,
+  "sellChangePct": -50.8
  },
  "pastEpisodes": [
   {
@@ -85,17 +85,21 @@
   "asOf": "2026-12-17",
   "atrState": "通常",
   "distFrom52wHigh": 0.45,
-  "labels": [],
-  "ma20": 3089.0,
-  "ma200": 4084.2,
-  "ma60": 3449.4,
-  "rangePos60": 0.2,
-  "rel20": -1.6,
-  "rel60": -12.5,
-  "volumeRatio20": 0.55
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 3089.9,
+  "ma200": 4084.3,
+  "ma60": 3449.6,
+  "rangePos60": 0.21,
+  "rel20": -1.2,
+  "rel60": -12.1,
+  "volumeRatio20": 0.73
  },
  "reasons": [
-  "新規大量保有 5%（株式会社三菱ＵＦＪフィナンシャル・グループ）"
+  "新規大量保有 5%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
+  "20日線を回復",
+  "信用買残 -4%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -154,7 +158,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-17",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-17T15:31:24+09:00"
+ "updatedAt": "2026-12-17T19:32:41+09:00"
 }

@@ -47,7 +47,7 @@
    "excess5": 3.9
   },
   {
-   "d1": 0.0,
+   "d1": 0.8,
    "d20": null,
    "d5": null,
    "eventId": "edinet:S100ZN1D",
@@ -55,20 +55,21 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-15",
-  "buyBalance": 17100,
-  "buyChangePct": 15.5,
+  "asOf": "2026-12-16",
+  "buyBalance": 20000,
+  "buyChangePct": 36.1,
   "labels": [
+   "信用買残急増",
    "信用倍率悪化"
   ],
-  "ratio": 0.63,
-  "sellBalance": 27000,
-  "sellChangePct": -8.5
+  "ratio": 0.74,
+  "sellBalance": 27200,
+  "sellChangePct": -9.3
  },
  "pastEpisodes": [],
  "performance": {
   "benchReturn": 0.0,
-  "currentPrice": 5230.0,
+  "currentPrice": 5270.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
@@ -89,7 +90,7 @@
   },
   "excessReturn": 0.0,
   "initialDate": "2026-12-17",
-  "initialPrice": 5230.0,
+  "initialPrice": 5270.0,
   "stockReturn": 0.0
  },
  "priceSetup": {
@@ -98,23 +99,23 @@
   "distFrom52wHigh": 0.04,
   "labels": [
    "20日線の上",
-   "60日レンジ上位24%",
+   "60日レンジ上位20%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 5027.8,
-  "ma200": 4502.0,
-  "ma60": 5018.8,
-  "rangePos60": 0.76,
-  "rel20": 6.9,
-  "rel60": 7.7,
-  "volumeRatio20": 1.2
+  "ma20": 5029.8,
+  "ma200": 4502.2,
+  "ma60": 5019.4,
+  "rangePos60": 0.8,
+  "rel20": 7.6,
+  "rel60": 8.4,
+  "volumeRatio20": 1.59
  },
  "reasons": [
   "新規大量保有 5.1%（株式会社ストラテジックキャピタル）",
-  "60日レンジ上位24%",
-  "20日線上向き",
-  "TOPIX連動ETF比 +6.9pt（20日）"
+  "出来高 1.6倍で60日高値更新",
+  "60日レンジ上位20%",
+  "20日線上向き"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -176,11 +177,18 @@
   },
   {
    "date": "2026-12-17",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-17",
    "detail": "Price Setupが成立",
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-17T15:31:24+09:00"
+ "updatedAt": "2026-12-17T19:32:41+09:00"
 }
