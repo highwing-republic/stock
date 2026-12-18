@@ -5,14 +5,14 @@
   "tradingViewSymbol": "TSE:2175"
  },
  "episode": {
-  "closeReason": "EXPIRED",
-  "closedAt": "2026-12-18",
+  "closeReason": null,
+  "closedAt": null,
   "id": "2175-2026-08-07",
   "overextended": true,
   "setupType": "TREND",
   "setups": [],
   "startedAt": "2026-08-07",
-  "status": "CLOSED",
+  "status": "REACTED",
   "statusHistory": [
    {
     "date": "2026-08-07",
@@ -37,12 +37,6 @@
     "from": "STRENGTHENING",
     "reason_code": "EXCESS_THRESHOLD",
     "to": "REACTED"
-   },
-   {
-    "date": "2026-12-18",
-    "from": "REACTED",
-    "reason_code": "EXPIRED",
-    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-08-21"
@@ -141,8 +135,8 @@
   }
  ],
  "performance": {
-  "benchReturn": -4.7,
-  "currentPrice": 2559.0,
+  "benchReturn": -5.5,
+  "currentPrice": 2580.0,
   "d20": {
    "benchReturn": 0.5,
    "excessReturn": 12.5,
@@ -161,30 +155,30 @@
    "pendingDays": 0,
    "stockReturn": 0.5
   },
-  "excessReturn": 12.9,
+  "excessReturn": 14.5,
   "initialDate": "2026-08-21",
   "initialPrice": 2366.0,
-  "stockReturn": 8.2
+  "stockReturn": 9.0
  },
  "priceSetup": {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-17",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.14,
+  "distFrom52wHigh": 0.13,
   "labels": [
    "20日線が上向き"
   ],
-  "ma20": 2628.1,
-  "ma200": 2210.6,
-  "ma60": 2589.1,
-  "rangePos60": 0.43,
-  "rel20": 8.2,
-  "rel60": 1.0,
-  "volumeRatio20": 1.76
+  "ma20": 2617.8,
+  "ma200": 2206.0,
+  "ma60": 2591.0,
+  "rangePos60": 0.46,
+  "rel20": 11.0,
+  "rel60": 2.8,
+  "volumeRatio20": 4.98
  },
  "reasons": [
   "1pt買い増し 25.9%→27%",
   "30日以内に2回買い増し",
-  "TOPIX連動ETF比 +8.2pt（20日）"
+  "TOPIX連動ETF比 +11pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -481,14 +475,7 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-18",
-   "detail": "観察期限に到達",
-   "kind": "STATUS",
-   "label": "CLOSED",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-18T22:19:19+09:00"
+ "updatedAt": "2026-12-19T00:41:07+09:00"
 }

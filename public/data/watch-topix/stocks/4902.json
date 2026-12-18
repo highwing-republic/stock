@@ -7,33 +7,39 @@
  "episode": {
   "closeReason": null,
   "closedAt": null,
-  "id": "4902-2026-06-22",
-  "overextended": true,
+  "id": "4902-2026-10-06",
+  "overextended": false,
   "setupType": "BREAKOUT",
   "setups": [],
-  "startedAt": "2026-06-22",
+  "startedAt": "2026-10-06",
   "status": "REACTED",
   "statusHistory": [
    {
-    "date": "2026-06-22",
+    "date": "2026-10-06",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
    },
    {
-    "date": "2026-07-15",
+    "date": "2026-10-09",
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
    },
    {
-    "date": "2026-07-27",
+    "date": "2026-10-13",
     "from": "WATCH",
+    "reason_code": "SETUP_IMPROVED",
+    "to": "STRENGTHENING"
+   },
+   {
+    "date": "2026-10-27",
+    "from": "STRENGTHENING",
     "reason_code": "EXCESS_THRESHOLD",
     "to": "REACTED"
    }
   ],
-  "watchStartedAt": "2026-07-15"
+  "watchStartedAt": "2026-10-09"
  },
  "eventReactions": [
   {
@@ -90,49 +96,48 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -5.0,
-  "currentPrice": 568.9,
+  "benchReturn": -7.4,
+  "currentPrice": 560.4,
   "d20": {
-   "benchReturn": 2.9,
-   "excessReturn": 8.8,
+   "benchReturn": -5.1,
+   "excessReturn": -4.1,
    "pendingDays": 0,
-   "stockReturn": 11.7
+   "stockReturn": -9.2
   },
   "d5": {
-   "benchReturn": -0.8,
-   "excessReturn": 3.7,
+   "benchReturn": -1.2,
+   "excessReturn": 5.8,
    "pendingDays": 0,
-   "stockReturn": 2.9
+   "stockReturn": 4.6
   },
   "d60": {
-   "benchReturn": -1.1,
-   "excessReturn": 9.1,
-   "pendingDays": 0,
-   "stockReturn": 8.0
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 14,
+   "stockReturn": null
   },
-  "excessReturn": -1.8,
-  "initialDate": "2026-07-15",
-  "initialPrice": 610.3,
-  "stockReturn": -6.8
+  "excessReturn": -4.9,
+  "initialDate": "2026-10-09",
+  "initialPrice": 639.2,
+  "stockReturn": -12.3
  },
  "priceSetup": {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-17",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.21,
+  "distFrom52wHigh": 0.22,
   "labels": [
    "20日線の上"
   ],
-  "ma20": 550.9,
-  "ma200": 587.1,
-  "ma60": 607.5,
-  "rangePos60": 0.34,
-  "rel20": 4.7,
-  "rel60": -6.4,
-  "volumeRatio20": 1.23
+  "ma20": 549.4,
+  "ma200": 587.2,
+  "ma60": 608.8,
+  "rangePos60": 0.29,
+  "rel20": -0.6,
+  "rel60": -6.7,
+  "volumeRatio20": 0.69
  },
  "reasons": [
-  "新規大量保有 5.1%（野村證券株式会社）",
-  "TOPIX連動ETF比 +4.7pt（20日）"
+  "新規大量保有 5.1%（野村證券株式会社）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -142,230 +147,6 @@
    "kind": "EVENT",
    "label": "新規大量保有",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YFX0"
-  },
-  {
-   "date": "2026-06-25",
-   "detail": "60日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-06",
-   "detail": "20日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-06",
-   "detail": "60日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-14",
-   "detail": "TOPIX連動ETFを上回りに転換",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-15",
-   "detail": "なし → RECOVERY",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-15",
-   "detail": "Price Setupが成立",
-   "kind": "STATUS",
-   "label": "WATCH",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-27",
-   "detail": "RECOVERY → BREAKOUT",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-27",
-   "detail": "60日高値を更新",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-27",
-   "detail": "TOPIX連動ETFとの差が大きくなった",
-   "kind": "STATUS",
-   "label": "REACTED",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-28",
-   "detail": "BREAKOUT → TREND",
-   "kind": "SETUP",
-   "label": "Price Setup変化",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-30",
-   "detail": "60日高値を更新",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-07-31",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-08-05",
-   "detail": "60日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-08-07",
-   "detail": "なし → TREND",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-08-07",
-   "detail": "20日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-08-18",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-08-21",
-   "detail": "20日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-08-21",
-   "detail": "TOPIX連動ETFを上回りに転換",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-08-26",
-   "detail": "なし → TREND",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-08-31",
-   "detail": "TOPIX連動ETFを上回りに転換",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-08-31",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-09-01",
-   "detail": "なし → TREND",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-09-04",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-09-15",
-   "detail": "60日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-09-15",
-   "detail": "TOPIX連動ETFを上回りに転換",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-09-16",
-   "detail": "20日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-09-17",
-   "detail": "なし → TREND",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-09-18",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-09-24",
-   "detail": "なし → TREND",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-09-24",
-   "detail": "TOPIX連動ETFを上回りに転換",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-09-29",
-   "detail": "TOPIX連動ETFを上回りに転換",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-10-05",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
   },
   {
    "date": "2026-10-06",
@@ -396,10 +177,24 @@
    "sourceUrl": null
   },
   {
+   "date": "2026-10-09",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  },
+  {
    "date": "2026-10-13",
    "detail": "RECOVERY → TREND",
    "kind": "SETUP",
    "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-10-13",
+   "detail": "Price Setupが改善",
+   "kind": "STATUS",
+   "label": "STRENGTHENING",
    "sourceUrl": null
   },
   {
@@ -452,6 +247,13 @@
    "sourceUrl": null
   },
   {
+   "date": "2026-10-27",
+   "detail": "TOPIX連動ETFとの差が大きくなった",
+   "kind": "STATUS",
+   "label": "REACTED",
+   "sourceUrl": null
+  },
+  {
    "date": "2026-11-02",
    "detail": "BREAKOUT → なし",
    "kind": "SETUP",
@@ -485,14 +287,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-18",
-   "detail": "TOPIX連動ETFを上回りに転換",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-18T22:19:19+09:00"
+ "updatedAt": "2026-12-19T00:41:07+09:00"
 }

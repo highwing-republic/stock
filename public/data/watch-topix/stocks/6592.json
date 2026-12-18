@@ -16,7 +16,7 @@
    "RECOVERY"
   ],
   "startedAt": "2026-12-03",
-  "status": "CONFIRMED",
+  "status": "STRENGTHENING",
   "statusHistory": [
    {
     "date": "2026-12-03",
@@ -35,12 +35,6 @@
     "from": "WATCH",
     "reason_code": "REL20_POSITIVE",
     "to": "STRENGTHENING"
-   },
-   {
-    "date": "2026-12-18",
-    "from": "STRENGTHENING",
-    "reason_code": "NEW_HIGH60_VOLUME",
-    "to": "CONFIRMED"
    }
   ],
   "watchStartedAt": "2026-12-07"
@@ -93,12 +87,12 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -1.2,
-  "currentPrice": 1870.0,
+  "benchReturn": -2.1,
+  "currentPrice": 1851.5,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 11,
+   "pendingDays": 12,
    "stockReturn": null
   },
   "d5": {
@@ -110,37 +104,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 51,
+   "pendingDays": 52,
    "stockReturn": null
   },
-  "excessReturn": 4.3,
+  "excessReturn": 4.1,
   "initialDate": "2026-12-07",
   "initialPrice": 1814.5,
-  "stockReturn": 3.1
+  "stockReturn": 2.0
  },
  "priceSetup": {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-17",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.0,
+  "distFrom52wHigh": 0.01,
   "labels": [
    "20日線の上",
-   "60日レンジ上位3%",
+   "60日レンジ上位7%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1795.9,
-  "ma200": 1662.3,
-  "ma60": 1766.8,
-  "rangePos60": 0.97,
-  "rel20": 7.7,
-  "rel60": 13.7,
-  "volumeRatio20": 2.32
+  "ma20": 1788.8,
+  "ma200": 1662.0,
+  "ma60": 1764.4,
+  "rangePos60": 0.93,
+  "rel20": 6.6,
+  "rel60": 14.5,
+  "volumeRatio20": 1.23
  },
  "reasons": [
   "新規大量保有 7%（馬渕　誠也）",
-  "出来高 2.3倍で60日高値更新",
-  "60日レンジ上位3%",
-  "20日線上向き"
+  "60日レンジ上位7%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +6.6pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -213,21 +207,7 @@
    "kind": "EVENT",
    "label": "保有割合の減少",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZN1U"
-  },
-  {
-   "date": "2026-12-18",
-   "detail": "60日高値を更新",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-18",
-   "detail": "60日高値を出来高増で更新",
-   "kind": "STATUS",
-   "label": "CONFIRMED",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-18T22:19:19+09:00"
+ "updatedAt": "2026-12-19T00:41:07+09:00"
 }

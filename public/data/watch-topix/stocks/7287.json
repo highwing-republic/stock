@@ -5,26 +5,20 @@
   "tradingViewSymbol": "TSE:7287"
  },
  "episode": {
-  "closeReason": "NO_SETUP",
-  "closedAt": "2026-12-18",
+  "closeReason": null,
+  "closedAt": null,
   "id": "7287-2026-11-19",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-11-19",
-  "status": "CLOSED",
+  "status": "CANDIDATE",
   "statusHistory": [
    {
     "date": "2026-11-19",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
-   },
-   {
-    "date": "2026-12-18",
-    "from": "CANDIDATE",
-    "reason_code": "NO_SETUP",
-    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -50,17 +44,17 @@
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-17",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.22,
+  "distFrom52wHigh": 0.21,
   "labels": [],
-  "ma20": 2252.7,
-  "ma200": 2473.3,
-  "ma60": 2404.1,
-  "rangePos60": 0.16,
-  "rel20": -4.2,
-  "rel60": -13.3,
-  "volumeRatio20": 2.01
+  "ma20": 2256.9,
+  "ma200": 2475.6,
+  "ma60": 2412.6,
+  "rangePos60": 0.21,
+  "rel20": -0.7,
+  "rel60": -11.0,
+  "volumeRatio20": 0.89
  },
  "reasons": [
   "新規大量保有 5%（三井住友信託銀行株式会社）",
@@ -130,14 +124,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-18",
-   "detail": "期限内にPrice Setupが成立しなかった",
-   "kind": "STATUS",
-   "label": "CLOSED",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-18T22:19:19+09:00"
+ "updatedAt": "2026-12-19T00:41:07+09:00"
 }

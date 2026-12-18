@@ -10,9 +10,7 @@
   "id": "7733-2026-11-20",
   "overextended": false,
   "setupType": "BREAKOUT",
-  "setups": [
-   "BREAKOUT"
-  ],
+  "setups": [],
   "startedAt": "2026-11-20",
   "status": "STRENGTHENING",
   "statusHistory": [
@@ -47,7 +45,7 @@
   },
   {
    "d1": -0.8,
-   "d20": 7.4,
+   "d20": null,
    "d5": 5.5,
    "eventId": "edinet:S100ZJ94",
    "excess5": 5.7
@@ -72,12 +70,12 @@
   }
  ],
  "performance": {
-  "benchReturn": 4.7,
-  "currentPrice": 1985.5,
+  "benchReturn": 3.8,
+  "currentPrice": 1971.5,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 1,
+   "pendingDays": 2,
    "stockReturn": null
   },
   "d5": {
@@ -89,37 +87,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 41,
+   "pendingDays": 42,
    "stockReturn": null
   },
-  "excessReturn": 3.6,
+  "excessReturn": 3.8,
   "initialDate": "2026-11-20",
   "initialPrice": 1833.0,
-  "stockReturn": 8.3
+  "stockReturn": 7.6
  },
  "priceSetup": {
-  "asOf": "2026-12-18",
-  "atrState": "低ボラ",
-  "distFrom52wHigh": 0.1,
+  "asOf": "2026-12-17",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.11,
   "labels": [
    "20日線の上",
-   "60日レンジ上位17%",
+   "60日レンジ上位20%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1967.0,
-  "ma200": 1772.9,
-  "ma60": 1883.2,
-  "rangePos60": 0.83,
-  "rel20": 6.9,
-  "rel60": 3.5,
-  "volumeRatio20": 0.91
+  "ma20": 1960.1,
+  "ma200": 1770.0,
+  "ma60": 1883.8,
+  "rangePos60": 0.8,
+  "rel20": 9.9,
+  "rel60": 4.8,
+  "volumeRatio20": 0.64
  },
  "reasons": [
   "1.2pt買い増し 5.6%→6.9%",
-  "60日レンジ上位17%",
+  "60日レンジ上位20%",
   "20日線上向き",
-  "TOPIX連動ETF比 +6.9pt（20日）"
+  "TOPIX連動ETF比 +9.9pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -171,14 +169,7 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-18",
-   "detail": "なし → BREAKOUT",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-18T22:19:19+09:00"
+ "updatedAt": "2026-12-19T00:41:07+09:00"
 }

@@ -12,7 +12,7 @@
   "setupType": "BREAKOUT",
   "setups": [],
   "startedAt": "2026-12-04",
-  "status": "BROKEN",
+  "status": "STRENGTHENING",
   "statusHistory": [
    {
     "date": "2026-12-04",
@@ -31,12 +31,6 @@
     "from": "WATCH",
     "reason_code": "REL20_POSITIVE",
     "to": "STRENGTHENING"
-   },
-   {
-    "date": "2026-12-18",
-    "from": "STRENGTHENING",
-    "reason_code": "BELOW_MA20",
-    "to": "BROKEN"
    }
   ],
   "watchStartedAt": "2026-12-04"
@@ -68,12 +62,12 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -1.7,
-  "currentPrice": 1947.0,
+  "benchReturn": -2.6,
+  "currentPrice": 1937.5,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 10,
+   "pendingDays": 11,
    "stockReturn": null
   },
   "d5": {
@@ -85,34 +79,33 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 50,
+   "pendingDays": 51,
    "stockReturn": null
   },
-  "excessReturn": 0.2,
+  "excessReturn": 0.6,
   "initialDate": "2026-12-04",
   "initialPrice": 1977.0,
-  "stockReturn": -1.5
+  "stockReturn": -2.0
  },
  "priceSetup": {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-17",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.12,
+  "distFrom52wHigh": 0.13,
   "labels": [
-   "60日レンジ上位27%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1956.5,
-  "ma200": 1896.1,
-  "ma60": 1899.1,
-  "rangePos60": 0.73,
-  "rel20": -0.2,
-  "rel60": 7.7,
-  "volumeRatio20": 1.95
+  "ma20": 1956.2,
+  "ma200": 1897.1,
+  "ma60": 1898.4,
+  "rangePos60": 0.69,
+  "rel20": 0.4,
+  "rel60": 8.7,
+  "volumeRatio20": 1.26
  },
  "reasons": [
   "1.7pt買い増し 5%→6.7%",
-  "60日レンジ上位27%"
+  "TOPIX連動ETF比 +0.4pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -157,14 +150,7 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-18",
-   "detail": "20日線を連続で下回った",
-   "kind": "STATUS",
-   "label": "BROKEN",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-18T22:18:42+09:00"
+ "updatedAt": "2026-12-19T00:40:27+09:00"
 }
