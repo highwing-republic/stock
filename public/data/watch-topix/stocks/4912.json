@@ -10,7 +10,9 @@
   "id": "4912-2026-12-07",
   "overextended": false,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND"
+  ],
   "startedAt": "2026-12-07",
   "status": "WATCH",
   "statusHistory": [
@@ -60,22 +62,22 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-16",
-  "buyBalance": 75700,
-  "buyChangePct": -16.4,
+  "asOf": "2026-12-17",
+  "buyBalance": 67700,
+  "buyChangePct": -22.8,
   "labels": [
    "信用買残減少",
    "信用倍率改善",
    "売残増加"
   ],
-  "ratio": 0.36,
-  "sellBalance": 211300,
-  "sellChangePct": 22.8
+  "ratio": 0.31,
+  "sellBalance": 221100,
+  "sellChangePct": 24.5
  },
  "pastEpisodes": [],
  "performance": {
   "benchReturn": -1.2,
-  "currentPrice": 2348.5,
+  "currentPrice": 2353.5,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
@@ -94,33 +96,34 @@
    "pendingDays": 51,
    "stockReturn": null
   },
-  "excessReturn": 0.8,
+  "excessReturn": 1.0,
   "initialDate": "2026-12-07",
   "initialPrice": 2358.5,
-  "stockReturn": -0.4
+  "stockReturn": -0.2
  },
  "priceSetup": {
   "asOf": "2026-12-18",
   "atrState": "通常",
-  "distFrom52wHigh": 0.05,
+  "distFrom52wHigh": 0.04,
   "labels": [
-   "60日レンジ上位15%",
+   "20日線の上",
+   "60日レンジ上位14%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2348.6,
+  "ma20": 2348.8,
   "ma200": 1792.8,
-  "ma60": 2041.0,
-  "rangePos60": 0.85,
-  "rel20": 2.9,
-  "rel60": 40.2,
-  "volumeRatio20": 0.66
+  "ma60": 2041.1,
+  "rangePos60": 0.86,
+  "rel20": 3.2,
+  "rel60": 40.5,
+  "volumeRatio20": 1.47
  },
  "reasons": [
   "新規大量保有 5.1%（株式会社みずほ銀行）",
-  "60日レンジ上位15%",
-  "TOPIX連動ETF比 +2.9pt（20日）",
-  "52週高値まで5%"
+  "60日レンジ上位14%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +3.2pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -165,14 +168,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-18",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-18T14:52:05+09:00"
+ "updatedAt": "2026-12-18T19:09:52+09:00"
 }
