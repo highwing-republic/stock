@@ -10,7 +10,9 @@
   "id": "4565-2026-08-21",
   "overextended": true,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND"
+  ],
   "startedAt": "2026-08-21",
   "status": "REACTED",
   "statusHistory": [
@@ -78,21 +80,21 @@
   },
   {
    "d1": -2.6,
-   "d20": null,
+   "d20": 20.1,
    "d5": 13.6,
    "eventId": "edinet:S100ZIK0",
    "excess5": 15.4
   },
   {
    "d1": -3.8,
-   "d20": null,
+   "d20": 25.7,
    "d5": 23.3,
    "eventId": "edinet:S100ZISD",
    "excess5": 23.5
   },
   {
    "d1": -3.8,
-   "d20": null,
+   "d20": 25.7,
    "d5": 23.3,
    "eventId": "edinet:S100ZIWU",
    "excess5": 23.5
@@ -125,8 +127,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -7.1,
-  "currentPrice": 1999.0,
+  "benchReturn": -4.6,
+  "currentPrice": 2092.0,
   "d20": {
    "benchReturn": 0.5,
    "excessReturn": 17.3,
@@ -145,34 +147,34 @@
    "pendingDays": 0,
    "stockReturn": 45.1
   },
-  "excessReturn": 88.3,
+  "excessReturn": 94.3,
   "initialDate": "2026-08-21",
   "initialPrice": 1103.0,
-  "stockReturn": 81.2
+  "stockReturn": 89.7
  },
  "priceSetup": {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-18",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.13,
+  "distFrom52wHigh": 0.09,
   "labels": [
    "20日線の上",
-   "60日レンジ上位26%",
+   "60日レンジ上位18%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1994.8,
-  "ma200": 1179.1,
-  "ma60": 1593.4,
-  "rangePos60": 0.74,
-  "rel20": 17.2,
-  "rel60": 68.6,
-  "volumeRatio20": 0.98
+  "ma20": 2033.4,
+  "ma200": 1190.8,
+  "ma60": 1621.5,
+  "rangePos60": 0.82,
+  "rel20": 25.2,
+  "rel60": 70.6,
+  "volumeRatio20": 0.45
  },
  "reasons": [
   "新規大量保有 5.3%（Ｃｈｒｉｓｔｏｐｈｅｒ　Ｒｏｂｅｒｔ　Ｃａｒｇｉｌｌ）",
-  "60日レンジ上位26%",
+  "60日レンジ上位18%",
   "20日線上向き",
-  "TOPIX連動ETF比 +17.2pt（20日）"
+  "TOPIX連動ETF比 +25.2pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -574,7 +576,14 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-18",
+   "detail": "なし → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-18T00:42:32+09:00"
+ "updatedAt": "2026-12-18T14:52:05+09:00"
 }

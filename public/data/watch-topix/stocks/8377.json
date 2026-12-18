@@ -5,20 +5,26 @@
   "tradingViewSymbol": "TSE:8377"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "NO_SETUP",
+  "closedAt": "2026-12-17",
   "id": "8377-2026-11-18",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-11-18",
-  "status": "CANDIDATE",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-11-18",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-17",
+    "from": "CANDIDATE",
+    "reason_code": "NO_SETUP",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -51,17 +57,17 @@
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-18",
   "atrState": "通常",
-  "distFrom52wHigh": 0.31,
+  "distFrom52wHigh": 0.29,
   "labels": [],
-  "ma20": 694.8,
-  "ma200": 663.0,
-  "ma60": 750.3,
-  "rangePos60": 0.08,
-  "rel20": -8.0,
-  "rel60": -8.3,
-  "volumeRatio20": 0.97
+  "ma20": 689.8,
+  "ma200": 664.0,
+  "ma60": 747.0,
+  "rangePos60": 0.13,
+  "rel20": -7.1,
+  "rel60": -8.1,
+  "volumeRatio20": 0.4
  },
  "reasons": [
   "1pt買い増し 5.3%→6.4%"
@@ -109,7 +115,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-17",
+   "detail": "期限内にPrice Setupが成立しなかった",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-18T00:42:32+09:00"
+ "updatedAt": "2026-12-18T14:52:05+09:00"
 }

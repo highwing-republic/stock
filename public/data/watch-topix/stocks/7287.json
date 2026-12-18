@@ -5,20 +5,26 @@
   "tradingViewSymbol": "TSE:7287"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "NO_SETUP",
+  "closedAt": "2026-12-18",
   "id": "7287-2026-11-19",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-11-19",
-  "status": "CANDIDATE",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-11-19",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-18",
+    "from": "CANDIDATE",
+    "reason_code": "NO_SETUP",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -26,7 +32,7 @@
  "eventReactions": [
   {
    "d1": 1.2,
-   "d20": null,
+   "d20": -1.0,
    "d5": -3.0,
    "eventId": "edinet:S100ZI7Y",
    "excess5": -1.2
@@ -44,21 +50,20 @@
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-18",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.21,
+  "distFrom52wHigh": 0.22,
   "labels": [],
-  "ma20": 2258.1,
-  "ma200": 2477.8,
-  "ma60": 2420.0,
-  "rangePos60": 0.21,
-  "rel20": 3.4,
-  "rel60": -8.5,
-  "volumeRatio20": 0.74
+  "ma20": 2252.9,
+  "ma200": 2473.3,
+  "ma60": 2404.2,
+  "rangePos60": 0.17,
+  "rel20": -4.1,
+  "rel60": -13.2,
+  "volumeRatio20": 0.76
  },
  "reasons": [
   "新規大量保有 5%（三井住友信託銀行株式会社）",
-  "TOPIX連動ETF比 +3.4pt（20日）",
   "信用買残 -7%"
  ],
  "schemaVersion": 1,
@@ -125,7 +130,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-18",
+   "detail": "期限内にPrice Setupが成立しなかった",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-18T00:42:32+09:00"
+ "updatedAt": "2026-12-18T14:52:05+09:00"
 }

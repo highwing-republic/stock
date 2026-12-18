@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T00:41:30+09:00",
+  "updatedAt": "2026-12-18T14:50:57+09:00",
   "company": {
     "securityCode": "2438",
     "ticker": "2438.T",
@@ -20,21 +20,23 @@
       "purpose": "安定株主として保有",
       "importantProposal": true,
       "priceChange": null,
-      "volumeRatio": null,
+      "volumeRatio": 4.3,
       "marketExcessReturn": null,
       "signalScore": 0,
       "signalReasons": [
         "重要提案行為あり",
+        "出来高2倍以上",
+        "出来高3倍以上",
         "保有割合減少",
         "大幅売却"
       ],
       "stockUnreacted": false,
       "metrics": {
-        "return1d": null,
+        "return1d": -1.63,
         "return5d": null,
         "return20d": null,
-        "returnCurrent": -1.22,
-        "volumeRatio": null,
+        "returnCurrent": 10.98,
+        "volumeRatio": 4.3,
         "marketExcessReturn": null
       }
     }
@@ -2716,9 +2718,19 @@
       "open": 245.0,
       "high": 245.0,
       "low": 240.0,
-      "close": null,
-      "adj_close": null,
+      "close": 242.0,
+      "adj_close": 242.0,
       "volume": 29600
+    },
+    {
+      "ticker": "2438.T",
+      "trade_date": "2026-12-18",
+      "open": 266.0,
+      "high": 291.0,
+      "low": 262.0,
+      "close": 273.0,
+      "adj_close": 273.0,
+      "volume": 1435300
     }
   ],
   "benchmark": [
@@ -6998,9 +7010,19 @@
       "open": 396.8999938964844,
       "high": 400.8999938964844,
       "low": 396.5,
-      "close": null,
-      "adj_close": null,
+      "close": 400.70001220703125,
+      "adj_close": 400.70001220703125,
       "volume": 19376710
+    },
+    {
+      "ticker": "1306.T",
+      "trade_date": "2026-12-18",
+      "open": 403.8999938964844,
+      "high": 407.20001220703125,
+      "low": 403.70001220703125,
+      "close": 404.3999938964844,
+      "adj_close": 404.3999938964844,
+      "volume": 15532120
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"

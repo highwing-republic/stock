@@ -9,19 +9,28 @@
   "closedAt": null,
   "id": "4634-2026-11-24",
   "overextended": false,
-  "setupType": null,
-  "setups": [],
+  "setupType": "BREAKOUT",
+  "setups": [
+   "BREAKOUT",
+   "TREND"
+  ],
   "startedAt": "2026-11-24",
-  "status": "CANDIDATE",
+  "status": "WATCH",
   "statusHistory": [
    {
     "date": "2026-11-24",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-17",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
    }
   ],
-  "watchStartedAt": null
+  "watchStartedAt": "2026-12-17"
  },
  "eventReactions": [
   {
@@ -37,6 +46,13 @@
    "d5": 0.4,
    "eventId": "edinet:S100ZMD8",
    "excess5": 3.9
+  },
+  {
+   "d1": 0.8,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZN1D",
+   "excess5": null
   }
  ],
  "margin": {
@@ -52,30 +68,55 @@
   "sellChangePct": -9.3
  },
  "pastEpisodes": [],
- "performance": null,
+ "performance": {
+  "benchReturn": 0.9,
+  "currentPrice": 5300.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 19,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 4,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 59,
+   "stockReturn": null
+  },
+  "excessReturn": -0.3,
+  "initialDate": "2026-12-17",
+  "initialPrice": 5270.0,
+  "stockReturn": 0.6
+ },
  "priceSetup": {
-  "asOf": "2026-12-16",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.01,
+  "asOf": "2026-12-18",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.03,
   "labels": [
    "20日線の上",
-   "60日レンジ上位4%",
+   "60日レンジ上位17%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 5011.8,
-  "ma200": 4496.4,
-  "ma60": 5016.9,
-  "rangePos60": 0.96,
-  "rel20": 5.6,
-  "rel60": 11.5,
-  "volumeRatio20": 1.07
+  "ma20": 5051.8,
+  "ma200": 4507.6,
+  "ma60": 5021.6,
+  "rangePos60": 0.83,
+  "rel20": 8.5,
+  "rel60": 7.9,
+  "volumeRatio20": 0.38
  },
  "reasons": [
-  "新規大量保有 5.2%（モラント・ライト・マネジメント・リミテッド）",
-  "60日レンジ上位4%",
+  "新規大量保有 5.1%（株式会社ストラテジックキャピタル）",
+  "60日レンジ上位17%",
   "20日線上向き",
-  "TOPIX連動ETF比 +5.6pt（20日）"
+  "TOPIX連動ETF比 +8.5pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -127,7 +168,35 @@
    "kind": "EVENT",
    "label": "新規大量保有",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZN1D"
+  },
+  {
+   "date": "2026-12-17",
+   "detail": "なし → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-17",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-17",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-18",
+   "detail": "TREND → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup変化",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-18T00:42:32+09:00"
+ "updatedAt": "2026-12-18T14:52:05+09:00"
 }

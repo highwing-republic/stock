@@ -1,0 +1,168 @@
+{
+ "company": {
+  "name": "関東電化工業",
+  "securityCode": "4047",
+  "tradingViewSymbol": "TSE:4047"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "4047-2026-12-18",
+  "overextended": false,
+  "setupType": "RECOVERY",
+  "setups": [
+   "RECOVERY"
+  ],
+  "startedAt": "2026-12-18",
+  "status": "WATCH",
+  "statusHistory": [
+   {
+    "date": "2026-12-18",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-18",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
+   }
+  ],
+  "watchStartedAt": "2026-12-18"
+ },
+ "eventReactions": [
+  {
+   "d1": 0.4,
+   "d20": 3.3,
+   "d5": -1.1,
+   "eventId": "edinet:S100YXKT",
+   "excess5": -3.2
+  },
+  {
+   "d1": 4.2,
+   "d20": 18.2,
+   "d5": -0.3,
+   "eventId": "edinet:S100Z0M8",
+   "excess5": 1.5
+  },
+  {
+   "d1": -1.0,
+   "d20": -24.5,
+   "d5": -1.1,
+   "eventId": "edinet:S100Z94H",
+   "excess5": -1.1
+  },
+  {
+   "d1": -0.5,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZOQ8",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-16",
+  "buyBalance": 937700,
+  "buyChangePct": -0.1,
+  "labels": [],
+  "ratio": 16.22,
+  "sellBalance": 57800,
+  "sellChangePct": -1.4
+ },
+ "pastEpisodes": [],
+ "performance": {
+  "benchReturn": 0.0,
+  "currentPrice": 1688.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 20,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 5,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 60,
+   "stockReturn": null
+  },
+  "excessReturn": 0.0,
+  "initialDate": "2026-12-18",
+  "initialPrice": 1688.0,
+  "stockReturn": 0.0
+ },
+ "priceSetup": {
+  "asOf": "2026-12-18",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.61,
+  "labels": [
+   "20日線の上",
+   "20日線が上向き"
+  ],
+  "ma20": 1600.8,
+  "ma200": 2293.8,
+  "ma60": 1911.0,
+  "rangePos60": 0.27,
+  "rel20": 9.8,
+  "rel60": -15.0,
+  "volumeRatio20": 0.91
+ },
+ "reasons": [
+  "新規大量保有 5.1%（ジェー・ピー・モルガン・セキュリティーズ・ピーエルシー）",
+  "20日線上向き",
+  "TOPIX連動ETF比 +9.8pt（20日）",
+  "信用買残 -0%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-08-24",
+   "detail": "19.83% → 19.83%（エフィッシモ　キャピタル　マネージメント　ピーティーイー　エルティーディー（Ｅｆｆｉｓｓｉｍｏ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ　Ｐｔｅ　Ｌｔｄ））",
+   "kind": "EVENT",
+   "label": "変更報告（増減不明）",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YXKT"
+  },
+  {
+   "date": "2026-09-04",
+   "detail": "6.2% → 6.47%（朝日生命保険相互会社）",
+   "kind": "EVENT",
+   "label": "買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z0M8"
+  },
+  {
+   "date": "2026-10-23",
+   "detail": "19.83% → 19.83%（エフィッシモ　キャピタル　マネージメント　ピーティーイー　エルティーディー（Ｅｆｆｉｓｓｉｍｏ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ　Ｐｔｅ　Ｌｔｄ））",
+   "kind": "EVENT",
+   "label": "変更報告（増減不明）",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z94H"
+  },
+  {
+   "date": "2026-12-18",
+   "detail": "保有割合 5.07%（ジェー・ピー・モルガン・セキュリティーズ・ピーエルシー）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOQ8"
+  },
+  {
+   "date": "2026-12-18",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-18",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-18T14:52:05+09:00"
+}

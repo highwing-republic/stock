@@ -5,17 +5,14 @@
   "tradingViewSymbol": "TSE:2175"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "EXPIRED",
+  "closedAt": "2026-12-18",
   "id": "2175-2026-08-07",
   "overextended": true,
   "setupType": "TREND",
-  "setups": [
-   "TREND",
-   "RECOVERY"
-  ],
+  "setups": [],
   "startedAt": "2026-08-07",
-  "status": "REACTED",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-08-07",
@@ -40,6 +37,12 @@
     "from": "STRENGTHENING",
     "reason_code": "EXCESS_THRESHOLD",
     "to": "REACTED"
+   },
+   {
+    "date": "2026-12-18",
+    "from": "REACTED",
+    "reason_code": "EXPIRED",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-08-21"
@@ -138,8 +141,8 @@
   }
  ],
  "performance": {
-  "benchReturn": -7.1,
-  "currentPrice": 2967.0,
+  "benchReturn": -4.6,
+  "currentPrice": 2555.0,
   "d20": {
    "benchReturn": 0.5,
    "excessReturn": 12.5,
@@ -158,34 +161,30 @@
    "pendingDays": 0,
    "stockReturn": 0.5
   },
-  "excessReturn": 32.5,
+  "excessReturn": 12.6,
   "initialDate": "2026-08-21",
   "initialPrice": 2366.0,
-  "stockReturn": 25.4
+  "stockReturn": 8.0
  },
  "priceSetup": {
-  "asOf": "2026-12-16",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.0,
+  "asOf": "2026-12-18",
+  "atrState": "高ボラ",
+  "distFrom52wHigh": 0.14,
   "labels": [
-   "20日線の上",
-   "60日レンジ上位0%",
-   "20日線が上向き",
-   "60日線の上"
+   "20日線が上向き"
   ],
-  "ma20": 2605.3,
-  "ma200": 2201.5,
-  "ma60": 2592.2,
-  "rangePos60": 1.0,
-  "rel20": 27.5,
-  "rel60": 17.8,
-  "volumeRatio20": 1.29
+  "ma20": 2627.8,
+  "ma200": 2210.6,
+  "ma60": 2589.0,
+  "rangePos60": 0.43,
+  "rel20": 8.0,
+  "rel60": 0.9,
+  "volumeRatio20": 1.24
  },
  "reasons": [
   "1pt買い増し 25.9%→27%",
   "30日以内に2回買い増し",
-  "60日レンジ上位0%",
-  "20日線を回復"
+  "TOPIX連動ETF比 +8pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -475,7 +474,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-17",
+   "detail": "TREND → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-18",
+   "detail": "観察期限に到達",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-18T00:42:32+09:00"
+ "updatedAt": "2026-12-18T14:52:05+09:00"
 }

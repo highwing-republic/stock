@@ -5,43 +5,23 @@
   "tradingViewSymbol": "TSE:6269"
  },
  "episode": {
-  "closeReason": "BROKEN",
-  "closedAt": "2026-12-07",
-  "id": "6269-2026-12-03",
+  "closeReason": null,
+  "closedAt": null,
+  "id": "6269-2026-12-18",
   "overextended": false,
-  "setupType": "RECOVERY",
-  "setups": [
-   "RECOVERY"
-  ],
-  "startedAt": "2026-12-03",
-  "status": "CLOSED",
+  "setupType": null,
+  "setups": [],
+  "startedAt": "2026-12-18",
+  "status": "CANDIDATE",
   "statusHistory": [
    {
-    "date": "2026-12-03",
+    "date": "2026-12-18",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
-   },
-   {
-    "date": "2026-12-03",
-    "from": "CANDIDATE",
-    "reason_code": "SETUP_OK",
-    "to": "WATCH"
-   },
-   {
-    "date": "2026-12-04",
-    "from": "WATCH",
-    "reason_code": "BELOW_MA60",
-    "to": "BROKEN"
-   },
-   {
-    "date": "2026-12-07",
-    "from": "BROKEN",
-    "reason_code": "BROKEN",
-    "to": "CLOSED"
    }
   ],
-  "watchStartedAt": "2026-12-03"
+  "watchStartedAt": null
  },
  "eventReactions": [
   {
@@ -92,6 +72,13 @@
    "d5": -1.5,
    "eventId": "edinet:S100ZLG4",
    "excess5": -0.2
+  },
+  {
+   "d1": 1.1,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZOPA",
+   "excess5": null
   }
  ],
  "margin": {
@@ -110,49 +97,31 @@
    "id": "6269-2026-09-24",
    "setupType": null,
    "startedAt": "2026-09-24"
+  },
+  {
+   "closeReason": "BROKEN",
+   "closedAt": "2026-12-07",
+   "id": "6269-2026-12-03",
+   "setupType": "RECOVERY",
+   "startedAt": "2026-12-03"
   }
  ],
- "performance": {
-  "benchReturn": -2.3,
-  "currentPrice": 8112.0,
-  "d20": {
-   "benchReturn": null,
-   "excessReturn": null,
-   "pendingDays": 11,
-   "stockReturn": null
-  },
-  "d5": {
-   "benchReturn": -2.1,
-   "excessReturn": 0.3,
-   "pendingDays": 0,
-   "stockReturn": -1.8
-  },
-  "d60": {
-   "benchReturn": null,
-   "excessReturn": null,
-   "pendingDays": 51,
-   "stockReturn": null
-  },
-  "excessReturn": -2.9,
-  "initialDate": "2026-12-03",
-  "initialPrice": 8560.0,
-  "stockReturn": -5.2
- },
+ "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-18",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.55,
+  "distFrom52wHigh": 0.53,
   "labels": [],
-  "ma20": 8035.9,
-  "ma200": 10431.6,
-  "ma60": 8260.4,
-  "rangePos60": 0.19,
-  "rel20": -5.9,
-  "rel60": -11.8,
-  "volumeRatio20": 1.55
+  "ma20": 8003.4,
+  "ma200": 10368.0,
+  "ma60": 8210.6,
+  "rangePos60": 0.33,
+  "rel20": -3.2,
+  "rel60": -10.3,
+  "volumeRatio20": 1.23
  },
  "reasons": [
-  "0.1pt買い増し 6.7%→6.8%",
+  "2.3pt買い増し 6.8%→9.1%",
   "30日以内に2回買い増し"
  ],
  "schemaVersion": 1,
@@ -207,68 +176,12 @@
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLG4"
   },
   {
-   "date": "2026-12-03",
-   "detail": "なし → RECOVERY",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-03",
-   "detail": "60日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-03",
-   "detail": "Price Setupが成立",
-   "kind": "STATUS",
-   "label": "WATCH",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-04",
-   "detail": "60日線を下回った",
-   "kind": "STATUS",
-   "label": "BROKEN",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-07",
-   "detail": "Price Setupが崩れた",
-   "kind": "STATUS",
-   "label": "CLOSED",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-09",
-   "detail": "RECOVERY → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-10",
-   "detail": "20日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-10",
-   "detail": "60日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-10",
-   "detail": "TOPIX連動ETFを上回りに転換",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
+   "date": "2026-12-18",
+   "detail": "6.82% → 9.12%（ＪＰモルガン・アセット・マネジメント株式会社）",
+   "kind": "EVENT",
+   "label": "連続の買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOPA"
   }
  ],
- "updatedAt": "2026-12-18T00:41:44+09:00"
+ "updatedAt": "2026-12-18T14:51:13+09:00"
 }

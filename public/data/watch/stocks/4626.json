@@ -5,20 +5,26 @@
   "tradingViewSymbol": "TSE:4626"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "NO_SETUP",
+  "closedAt": "2026-12-18",
   "id": "4626-2026-11-19",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-11-19",
-  "status": "CANDIDATE",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-11-19",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-18",
+    "from": "CANDIDATE",
+    "reason_code": "NO_SETUP",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -26,7 +32,7 @@
  "eventReactions": [
   {
    "d1": -0.3,
-   "d20": null,
+   "d20": -0.9,
    "d5": -0.3,
    "eventId": "edinet:S100ZITW",
    "excess5": 1.5
@@ -47,21 +53,23 @@
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-18",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.28,
-  "labels": [],
-  "ma20": 4573.9,
-  "ma200": 4853.9,
-  "ma60": 4674.9,
-  "rangePos60": 0.04,
-  "rel20": 1.4,
-  "rel60": 2.4,
-  "volumeRatio20": 0.81
+  "distFrom52wHigh": 0.27,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 4571.6,
+  "ma200": 4839.2,
+  "ma60": 4669.4,
+  "rangePos60": 0.17,
+  "rel20": -0.6,
+  "rel60": 2.2,
+  "volumeRatio20": 0.46
  },
  "reasons": [
   "新規大量保有 5.3%（モルガン・スタンレーＭＵＦＧ証券株式会社）",
-  "TOPIX連動ETF比 +1.4pt（20日）"
+  "20日線を回復"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -78,7 +86,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-18",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-18",
+   "detail": "期限内にPrice Setupが成立しなかった",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-18T00:41:44+09:00"
+ "updatedAt": "2026-12-18T14:51:13+09:00"
 }

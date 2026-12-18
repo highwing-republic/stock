@@ -9,8 +9,9 @@
   "closedAt": null,
   "id": "2154-2026-11-19",
   "overextended": false,
-  "setupType": "TREND",
+  "setupType": "BREAKOUT",
   "setups": [
+   "BREAKOUT",
    "TREND"
   ],
   "startedAt": "2026-11-19",
@@ -41,7 +42,7 @@
   },
   {
    "d1": 0.9,
-   "d20": null,
+   "d20": 2.4,
    "d5": 0.3,
    "eventId": "edinet:S100ZIJF",
    "excess5": 2.1
@@ -58,54 +59,54 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -3.9,
-  "currentPrice": 2054.0,
+  "benchReturn": -1.3,
+  "currentPrice": 2066.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 16,
+   "pendingDays": 14,
    "stockReturn": null
   },
   "d5": {
-   "benchReturn": null,
-   "excessReturn": null,
-   "pendingDays": 1,
-   "stockReturn": null
+   "benchReturn": -2.2,
+   "excessReturn": 0.9,
+   "pendingDays": 0,
+   "stockReturn": -1.3
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 56,
+   "pendingDays": 54,
    "stockReturn": null
   },
-  "excessReturn": 2.6,
+  "excessReturn": 0.5,
   "initialDate": "2026-12-10",
   "initialPrice": 2082.0,
-  "stockReturn": -1.3
+  "stockReturn": -0.8
  },
  "priceSetup": {
-  "asOf": "2026-12-16",
-  "atrState": "通常",
+  "asOf": "2026-12-18",
+  "atrState": "低ボラ",
   "distFrom52wHigh": 0.02,
   "labels": [
    "20日線の上",
-   "60日レンジ上位30%",
+   "60日レンジ上位23%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2028.5,
-  "ma200": 1907.9,
-  "ma60": 2020.5,
-  "rangePos60": 0.7,
-  "rel20": 2.8,
-  "rel60": 9.0,
-  "volumeRatio20": 0.73
+  "ma20": 2032.8,
+  "ma200": 1910.5,
+  "ma60": 2021.6,
+  "rangePos60": 0.77,
+  "rel20": 1.4,
+  "rel60": 6.5,
+  "volumeRatio20": 0.59
  },
  "reasons": [
   "新規大量保有 5%（野村證券株式会社）",
-  "60日レンジ上位30%",
+  "60日レンジ上位23%",
   "20日線上向き",
-  "TOPIX連動ETF比 +2.8pt（20日）"
+  "TOPIX連動ETF比 +1.4pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -185,7 +186,14 @@
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-17",
+   "detail": "TREND → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup変化",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-18T00:41:44+09:00"
+ "updatedAt": "2026-12-18T14:51:13+09:00"
 }

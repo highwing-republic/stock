@@ -5,20 +5,26 @@
   "tradingViewSymbol": "TSE:8818"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "NO_SETUP",
+  "closedAt": "2026-12-17",
   "id": "8818-2026-11-18",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-11-18",
-  "status": "CANDIDATE",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-11-18",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-17",
+    "from": "CANDIDATE",
+    "reason_code": "NO_SETUP",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -136,20 +142,23 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-18",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.28,
-  "labels": [],
-  "ma20": 856.8,
-  "ma200": 1003.3,
-  "ma60": 928.4,
-  "rangePos60": 0.03,
-  "rel20": -3.7,
-  "rel60": -15.5,
-  "volumeRatio20": 0.73
+  "distFrom52wHigh": 0.26,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 853.8,
+  "ma200": 1001.9,
+  "ma60": 920.0,
+  "rangePos60": 0.11,
+  "rel20": -3.1,
+  "rel60": -17.6,
+  "volumeRatio20": 0.41
  },
  "reasons": [
   "1.2pt買い増し 5.1%→6.2%",
+  "20日線を回復",
   "信用買残 -1%"
  ],
  "schemaVersion": 1,
@@ -237,7 +246,21 @@
    "kind": "EVENT",
    "label": "保有割合の減少",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKEW"
+  },
+  {
+   "date": "2026-12-17",
+   "detail": "期限内にPrice Setupが成立しなかった",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-18",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-18T00:42:32+09:00"
+ "updatedAt": "2026-12-18T14:52:05+09:00"
 }

@@ -12,7 +12,7 @@
   "setupType": "TREND",
   "setups": [],
   "startedAt": "2026-12-07",
-  "status": "STRENGTHENING",
+  "status": "BROKEN",
   "statusHistory": [
    {
     "date": "2026-12-07",
@@ -31,6 +31,12 @@
     "from": "WATCH",
     "reason_code": "SETUP_IMPROVED",
     "to": "STRENGTHENING"
+   },
+   {
+    "date": "2026-12-18",
+    "from": "STRENGTHENING",
+    "reason_code": "BELOW_MA20",
+    "to": "BROKEN"
    }
   ],
   "watchStartedAt": "2026-12-07"
@@ -55,12 +61,12 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -3.7,
-  "currentPrice": 1567.5,
+  "benchReturn": -1.2,
+  "currentPrice": 1555.5,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 13,
+   "pendingDays": 11,
    "stockReturn": null
   },
   "d5": {
@@ -72,36 +78,36 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 53,
+   "pendingDays": 51,
    "stockReturn": null
   },
-  "excessReturn": 0.8,
+  "excessReturn": -2.5,
   "initialDate": "2026-12-07",
   "initialPrice": 1615.0,
-  "stockReturn": -2.9
+  "stockReturn": -3.7
  },
  "priceSetup": {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-18",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.05,
+  "distFrom52wHigh": 0.06,
   "labels": [
-   "60日レンジ上位21%",
+   "60日レンジ上位24%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1572.3,
-  "ma200": 1276.7,
-  "ma60": 1449.3,
-  "rangePos60": 0.79,
-  "rel20": 5.6,
-  "rel60": 20.4,
-  "volumeRatio20": 0.67
+  "ma20": 1576.2,
+  "ma200": 1279.2,
+  "ma60": 1455.4,
+  "rangePos60": 0.76,
+  "rel20": 2.0,
+  "rel60": 17.9,
+  "volumeRatio20": 0.38
  },
  "reasons": [
   "新規大量保有 5.2%（株式会社みずほ銀行）",
-  "60日レンジ上位21%",
-  "TOPIX連動ETF比 +5.6pt（20日）",
-  "52週高値まで5%"
+  "60日レンジ上位24%",
+  "TOPIX連動ETF比 +2pt（20日）",
+  "52週高値まで6%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -174,7 +180,14 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-18",
+   "detail": "20日線を連続で下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-18T00:41:44+09:00"
+ "updatedAt": "2026-12-18T14:51:13+09:00"
 }
