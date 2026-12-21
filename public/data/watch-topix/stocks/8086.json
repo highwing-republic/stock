@@ -95,16 +95,16 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-17",
-  "buyBalance": 125900,
-  "buyChangePct": -12.6,
+  "asOf": "2026-12-18",
+  "buyBalance": 122200,
+  "buyChangePct": -11.6,
   "labels": [
    "信用買残減少",
    "信用倍率改善"
   ],
-  "ratio": 6.17,
-  "sellBalance": 20400,
-  "sellChangePct": 4.1
+  "ratio": 6.08,
+  "sellBalance": 20100,
+  "sellChangePct": 4.7
  },
  "pastEpisodes": [
   {
@@ -116,8 +116,8 @@
   }
  ],
  "performance": {
-  "benchReturn": 2.3,
-  "currentPrice": 1458.5,
+  "benchReturn": 2.4,
+  "currentPrice": 1463.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
@@ -125,10 +125,10 @@
    "stockReturn": null
   },
   "d5": {
-   "benchReturn": 2.3,
-   "excessReturn": -4.1,
+   "benchReturn": 2.4,
+   "excessReturn": -3.9,
    "pendingDays": 0,
-   "stockReturn": -1.8
+   "stockReturn": -1.5
   },
   "d60": {
    "benchReturn": null,
@@ -136,30 +136,32 @@
    "pendingDays": 55,
    "stockReturn": null
   },
-  "excessReturn": -4.1,
+  "excessReturn": -3.9,
   "initialDate": "2026-12-14",
   "initialPrice": 1485.0,
-  "stockReturn": -1.8
+  "stockReturn": -1.5
  },
  "priceSetup": {
   "asOf": "2026-12-21",
   "atrState": "高ボラ",
   "distFrom52wHigh": 0.16,
   "labels": [
+   "20日線の上",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1459.8,
+  "ma20": 1460.1,
   "ma200": 1520.8,
-  "ma60": 1403.8,
-  "rangePos60": 0.67,
-  "rel20": -6.2,
-  "rel60": 5.6,
-  "volumeRatio20": 0.31
+  "ma60": 1403.9,
+  "rangePos60": 0.69,
+  "rel20": -6.0,
+  "rel60": 5.8,
+  "volumeRatio20": 0.58
  },
  "reasons": [
   "新規大量保有 5.6%（野村證券株式会社）",
-  "信用買残 -13%"
+  "20日線を回復",
+  "信用買残 -12%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -260,7 +262,14 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-21T15:08:04+09:00"
+ "updatedAt": "2026-12-21T20:12:43+09:00"
 }

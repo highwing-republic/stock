@@ -10,7 +10,9 @@
   "id": "7552-2026-09-17",
   "overextended": true,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND"
+  ],
   "startedAt": "2026-09-17",
   "status": "REACTED",
   "statusHistory": [
@@ -65,20 +67,18 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-17",
-  "buyBalance": 122600,
-  "buyChangePct": -14.6,
-  "labels": [
-   "信用買残減少"
-  ],
-  "ratio": 0.72,
-  "sellBalance": 171100,
-  "sellChangePct": -5.5
+  "asOf": "2026-12-18",
+  "buyBalance": 128900,
+  "buyChangePct": -7.3,
+  "labels": [],
+  "ratio": 0.76,
+  "sellBalance": 168800,
+  "sellChangePct": -2.8
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -3.9,
-  "currentPrice": 6670.0,
+  "benchReturn": -3.8,
+  "currentPrice": 6730.0,
   "d20": {
    "benchReturn": -0.4,
    "excessReturn": 42.8,
@@ -97,32 +97,33 @@
    "pendingDays": 0,
    "stockReturn": 64.1
   },
-  "excessReturn": 68.8,
+  "excessReturn": 70.1,
   "initialDate": "2026-09-17",
   "initialPrice": 4045.8,
-  "stockReturn": 64.9
+  "stockReturn": 66.3
  },
  "priceSetup": {
   "asOf": "2026-12-21",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.09,
+  "distFrom52wHigh": 0.08,
   "labels": [
-   "60日レンジ上位20%",
+   "20日線の上",
+   "60日レンジ上位18%",
    "60日線の上"
   ],
-  "ma20": 6707.5,
-  "ma200": 3951.4,
-  "ma60": 6109.5,
-  "rangePos60": 0.8,
-  "rel20": -9.0,
-  "rel60": 67.9,
-  "volumeRatio20": 0.44
+  "ma20": 6710.5,
+  "ma200": 3951.7,
+  "ma60": 6110.5,
+  "rangePos60": 0.82,
+  "rel20": -8.2,
+  "rel60": 69.3,
+  "volumeRatio20": 0.6
  },
  "reasons": [
   "2.2pt買い増し 11.4%→13.7%",
-  "60日レンジ上位20%",
-  "52週高値まで9%",
-  "信用買残 -15%"
+  "60日レンジ上位18%",
+  "20日線を回復",
+  "52週高値まで8%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -293,7 +294,21 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "なし → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-21T15:08:04+09:00"
+ "updatedAt": "2026-12-21T20:12:43+09:00"
 }

@@ -9,10 +9,8 @@
   "closedAt": null,
   "id": "4549-2026-11-06",
   "overextended": false,
-  "setupType": "BREAKOUT",
-  "setups": [
-   "BREAKOUT"
-  ],
+  "setupType": "RECOVERY",
+  "setups": [],
   "startedAt": "2026-11-06",
   "status": "REACTED",
   "statusHistory": [
@@ -87,7 +85,7 @@
    "excess5": -1.7
   },
   {
-   "d1": 0.4,
+   "d1": 0.0,
    "d20": null,
    "d5": null,
    "eventId": "edinet:S100ZOSO",
@@ -95,13 +93,16 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-17",
-  "buyBalance": 245600,
-  "buyChangePct": 2.9,
-  "labels": [],
-  "ratio": 8.41,
-  "sellBalance": 29200,
-  "sellChangePct": 12.7
+  "asOf": "2026-12-18",
+  "buyBalance": 245900,
+  "buyChangePct": 3.1,
+  "labels": [
+   "信用倍率改善",
+   "売残増加"
+  ],
+  "ratio": 8.12,
+  "sellBalance": 30300,
+  "sellChangePct": 20.2
  },
  "pastEpisodes": [
   {
@@ -113,8 +114,8 @@
   }
  ],
  "performance": {
-  "benchReturn": -1.9,
-  "currentPrice": 2431.0,
+  "benchReturn": -1.8,
+  "currentPrice": 2421.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
@@ -133,10 +134,10 @@
    "pendingDays": 48,
    "stockReturn": null
   },
-  "excessReturn": 6.6,
+  "excessReturn": 6.1,
   "initialDate": "2026-12-03",
   "initialPrice": 2321.0,
-  "stockReturn": 4.7
+  "stockReturn": 4.3
  },
  "priceSetup": {
   "asOf": "2026-12-21",
@@ -144,23 +145,21 @@
   "distFrom52wHigh": 0.3,
   "labels": [
    "20日線の上",
-   "60日レンジ上位29%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2363.1,
+  "ma20": 2362.6,
   "ma200": 2583.4,
-  "ma60": 2338.1,
-  "rangePos60": 0.71,
-  "rel20": 2.4,
-  "rel60": 7.5,
-  "volumeRatio20": 0.31
+  "ma60": 2337.9,
+  "rangePos60": 0.68,
+  "rel20": 1.9,
+  "rel60": 7.0,
+  "volumeRatio20": 0.59
  },
  "reasons": [
   "新規大量保有 5.2%（野村證券株式会社）",
-  "60日レンジ上位29%",
   "20日線上向き",
-  "TOPIX連動ETF比 +2.4pt（20日）"
+  "TOPIX連動ETF比 +1.9pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -292,11 +291,11 @@
   },
   {
    "date": "2026-12-21",
-   "detail": "RECOVERY → BREAKOUT",
+   "detail": "RECOVERY → なし",
    "kind": "SETUP",
-   "label": "Price Setup改善",
+   "label": "Price Setup解消",
    "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-21T15:08:04+09:00"
+ "updatedAt": "2026-12-21T20:12:43+09:00"
 }
