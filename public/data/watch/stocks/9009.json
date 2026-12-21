@@ -5,14 +5,14 @@
   "tradingViewSymbol": "TSE:9009"
  },
  "episode": {
-  "closeReason": "BROKEN",
-  "closedAt": "2026-12-21",
+  "closeReason": null,
+  "closedAt": null,
   "id": "9009-2026-12-07",
   "overextended": false,
   "setupType": "TREND",
   "setups": [],
   "startedAt": "2026-12-07",
-  "status": "CLOSED",
+  "status": "BROKEN",
   "statusHistory": [
    {
     "date": "2026-12-07",
@@ -37,12 +37,6 @@
     "from": "STRENGTHENING",
     "reason_code": "BELOW_MA20",
     "to": "BROKEN"
-   },
-   {
-    "date": "2026-12-21",
-    "from": "BROKEN",
-    "reason_code": "BROKEN",
-    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-12-07"
@@ -70,12 +64,12 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.5,
-  "currentPrice": 1538.5,
+  "benchReturn": -1.2,
+  "currentPrice": 1564.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 10,
+   "pendingDays": 11,
    "stockReturn": null
   },
   "d5": {
@@ -87,36 +81,36 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 50,
+   "pendingDays": 51,
    "stockReturn": null
   },
-  "excessReturn": -5.2,
+  "excessReturn": -2.0,
   "initialDate": "2026-12-07",
   "initialPrice": 1615.0,
-  "stockReturn": -4.7
+  "stockReturn": -3.2
  },
  "priceSetup": {
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-18",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.07,
+  "distFrom52wHigh": 0.05,
   "labels": [
-   "60日レンジ上位28%",
+   "60日レンジ上位22%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1577.5,
-  "ma200": 1280.5,
-  "ma60": 1458.4,
-  "rangePos60": 0.72,
-  "rel20": -5.3,
-  "rel60": 16.3,
-  "volumeRatio20": 0.87
+  "ma20": 1576.7,
+  "ma200": 1279.2,
+  "ma60": 1455.5,
+  "rangePos60": 0.78,
+  "rel20": 2.6,
+  "rel60": 18.6,
+  "volumeRatio20": 0.94
  },
  "reasons": [
   "新規大量保有 5.2%（株式会社みずほ銀行）",
-  "60日レンジ上位28%",
-  "52週高値まで7%",
-  "信用買残 -11%"
+  "60日レンジ上位22%",
+  "TOPIX連動ETF比 +2.6pt（20日）",
+  "52週高値まで5%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -196,14 +190,7 @@
    "kind": "STATUS",
    "label": "BROKEN",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-21",
-   "detail": "Price Setupが崩れた",
-   "kind": "STATUS",
-   "label": "CLOSED",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-21T20:11:44+09:00"
+ "updatedAt": "2026-12-22T01:05:48+09:00"
 }

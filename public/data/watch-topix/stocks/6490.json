@@ -1,0 +1,297 @@
+{
+ "company": {
+  "name": "PILLAR",
+  "securityCode": "6490",
+  "tradingViewSymbol": "TSE:6490"
+ },
+ "episode": {
+  "closeReason": "BROKEN",
+  "closedAt": "2026-12-14",
+  "id": "6490-2026-11-17",
+  "overextended": true,
+  "setupType": "RECOVERY",
+  "setups": [],
+  "startedAt": "2026-11-17",
+  "status": "CLOSED",
+  "statusHistory": [
+   {
+    "date": "2026-11-17",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-01",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
+   },
+   {
+    "date": "2026-12-07",
+    "from": "WATCH",
+    "reason_code": "INCREASE_EVENT",
+    "to": "STRENGTHENING"
+   },
+   {
+    "date": "2026-12-11",
+    "from": "STRENGTHENING",
+    "reason_code": "BELOW_MA60",
+    "to": "BROKEN"
+   },
+   {
+    "date": "2026-12-14",
+    "from": "BROKEN",
+    "reason_code": "BROKEN",
+    "to": "CLOSED"
+   }
+  ],
+  "watchStartedAt": "2026-12-01"
+ },
+ "eventReactions": [
+  {
+   "d1": 2.2,
+   "d20": -11.9,
+   "d5": -6.1,
+   "eventId": "edinet:S100Z8QF",
+   "excess5": -5.8
+  },
+  {
+   "d1": -3.6,
+   "d20": 7.7,
+   "d5": -5.8,
+   "eventId": "edinet:S100ZB3G",
+   "excess5": -5.2
+  },
+  {
+   "d1": -5.9,
+   "d20": 12.7,
+   "d5": 5.0,
+   "eventId": "edinet:S100ZE2P",
+   "excess5": 8.7
+  },
+  {
+   "d1": -4.0,
+   "d20": null,
+   "d5": 12.8,
+   "eventId": "edinet:S100ZICG",
+   "excess5": 9.0
+  },
+  {
+   "d1": 0.7,
+   "d20": null,
+   "d5": -2.4,
+   "eventId": "edinet:S100ZJEO",
+   "excess5": -2.7
+  },
+  {
+   "d1": 0.7,
+   "d20": null,
+   "d5": -4.2,
+   "eventId": "edinet:S100ZLW2",
+   "excess5": -0.7
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-18",
+  "buyBalance": 87700,
+  "buyChangePct": 3.8,
+  "labels": [],
+  "ratio": 5.93,
+  "sellBalance": 14800,
+  "sellChangePct": 4.2
+ },
+ "pastEpisodes": [],
+ "performance": {
+  "benchReturn": -2.3,
+  "currentPrice": 10280.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 7,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": -0.3,
+   "excessReturn": -0.3,
+   "pendingDays": 0,
+   "stockReturn": -0.6
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 47,
+   "stockReturn": null
+  },
+  "excessReturn": -2.7,
+  "initialDate": "2026-12-01",
+  "initialPrice": 10820.0,
+  "stockReturn": -5.0
+ },
+ "priceSetup": {
+  "asOf": "2026-12-18",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.17,
+  "labels": [
+   "20日線の上",
+   "20日線が上向き",
+   "60日線の上"
+  ],
+  "ma20": 10298.0,
+  "ma200": 9589.3,
+  "ma60": 10393.2,
+  "rangePos60": 0.61,
+  "rel20": 13.4,
+  "rel60": 23.9,
+  "volumeRatio20": 0.84
+ },
+ "reasons": [
+  "1.2pt買い増し 6.7%→7.9%",
+  "30日以内に2回買い増し",
+  "20日線上向き",
+  "TOPIX連動ETF比 +13.4pt（20日）"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-10-21",
+   "detail": "5.3% → 4.24%（三井住友信託銀行株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z8QF"
+  },
+  {
+   "date": "2026-11-04",
+   "detail": "7.02% → 7.12%（岩波　清久）",
+   "kind": "EVENT",
+   "label": "買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZB3G"
+  },
+  {
+   "date": "2026-11-16",
+   "detail": "保有割合 5.61%（エフィッシモ　キャピタル　マネージメント　ピーティーイー　エルティーディー（Ｅｆｆｉｓｓｉｍｏ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ　Ｐｔｅ　Ｌｔｄ））",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZE2P"
+  },
+  {
+   "date": "2026-11-24",
+   "detail": "5.61% → 6.7%（エフィッシモ　キャピタル　マネージメント　ピーティーイー　エルティーディー（Ｅｆｆｉｓｓｉｍｏ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ　Ｐｔｅ　Ｌｔｄ））",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZICG"
+  },
+  {
+   "date": "2026-11-24",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-24",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-26",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-27",
+   "detail": "60日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-30",
+   "detail": "6.7% → 7.86%（エフィッシモ　キャピタル　マネージメント　ピーティーイー　エルティーディー（Ｅｆｆｉｓｓｉｍｏ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ　Ｐｔｅ　Ｌｔｄ））",
+   "kind": "EVENT",
+   "label": "連続の買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZJEO"
+  },
+  {
+   "date": "2026-12-01",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-01",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "保有割合 5.13%（ゴールドマン・サックス証券株式会社）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLW2"
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "大量保有の買い増しを確認",
+   "kind": "STATUS",
+   "label": "STRENGTHENING",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-11",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-11",
+   "detail": "60日線を下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-14",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-14",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-14",
+   "detail": "Price Setupが崩れた",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-17",
+   "detail": "60日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-17",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-22T01:06:36+09:00"
+}
