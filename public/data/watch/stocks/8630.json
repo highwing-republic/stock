@@ -69,7 +69,7 @@
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 11,
+   "pendingDays": 9,
    "stockReturn": null
   },
   "d5": {
@@ -81,7 +81,7 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 51,
+   "pendingDays": 49,
    "stockReturn": null
   },
   "excessReturn": -4.5,
@@ -90,21 +90,23 @@
   "stockReturn": -8.7
  },
  "priceSetup": {
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-21",
   "atrState": "通常",
-  "distFrom52wHigh": 0.08,
-  "labels": [],
-  "ma20": 7120.3,
-  "ma200": 6435.5,
-  "ma60": 6977.8,
-  "rangePos60": 0.36,
-  "rel20": -3.2,
-  "rel60": 6.3,
-  "volumeRatio20": 0.8
+  "distFrom52wHigh": 0.05,
+  "labels": [
+   "60日線の上"
+  ],
+  "ma20": 7124.9,
+  "ma200": 6447.3,
+  "ma60": 6982.1,
+  "rangePos60": 0.6,
+  "rel20": -5.8,
+  "rel60": 7.2,
+  "volumeRatio20": 0.42
  },
  "reasons": [
   "1.2pt買い増し 7.4%→8.6%",
-  "52週高値まで8%"
+  "52週高値まで5%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -142,7 +144,21 @@
    "kind": "STATUS",
    "label": "CLOSED",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-18",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "60日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-19T00:40:27+09:00"
+ "updatedAt": "2026-12-21T15:07:25+09:00"
 }

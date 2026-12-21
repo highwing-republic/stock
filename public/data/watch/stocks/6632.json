@@ -45,20 +45,6 @@
  },
  "eventReactions": [
   {
-   "d1": -0.9,
-   "d20": 1.2,
-   "d5": -2.7,
-   "eventId": "edinet:S100YFF1",
-   "excess5": -0.5
-  },
-  {
-   "d1": -0.9,
-   "d20": 1.2,
-   "d5": -2.7,
-   "eventId": "edinet:S100YGBB",
-   "excess5": -0.5
-  },
-  {
    "d1": 1.7,
    "d20": 0.8,
    "d5": -0.0,
@@ -88,7 +74,7 @@
   },
   {
    "d1": -3.2,
-   "d20": null,
+   "d20": 5.5,
    "d5": 0.4,
    "eventId": "edinet:S100ZIWE",
    "excess5": 0.6
@@ -119,7 +105,7 @@
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 14,
+   "pendingDays": 12,
    "stockReturn": null
   },
   "d5": {
@@ -131,7 +117,7 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 54,
+   "pendingDays": 52,
    "stockReturn": null
   },
   "excessReturn": -1.4,
@@ -140,41 +126,29 @@
   "stockReturn": -3.8
  },
  "priceSetup": {
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-21",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.4,
+  "distFrom52wHigh": 0.37,
   "labels": [
-   "20日線の上"
+   "20日線の上",
+   "20日線が上向き"
   ],
-  "ma20": 792.2,
-  "ma200": 1043.5,
-  "ma60": 879.9,
-  "rangePos60": 0.19,
-  "rel20": 3.1,
-  "rel60": -12.8,
-  "volumeRatio20": 0.84
+  "ma20": 798.7,
+  "ma200": 1039.4,
+  "ma60": 874.5,
+  "rangePos60": 0.32,
+  "rel20": 5.1,
+  "rel60": -11.1,
+  "volumeRatio20": 0.74
  },
  "reasons": [
   "新規大量保有 5.1%（野村證券株式会社）",
-  "TOPIX連動ETF比 +3.1pt（20日）",
+  "20日線上向き",
+  "TOPIX連動ETF比 +5.1pt（20日）",
   "信用買残 -2%"
  ],
  "schemaVersion": 1,
  "timeline": [
-  {
-   "date": "2026-06-22",
-   "detail": "7.64% → 6.56%（アセットマネジメントＯｎｅ株式会社）",
-   "kind": "EVENT",
-   "label": "保有割合の減少",
-   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YFF1"
-  },
-  {
-   "date": "2026-06-22",
-   "detail": "5.25% → 6.17%（野村證券株式会社）",
-   "kind": "EVENT",
-   "label": "買い増し",
-   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YGBB"
-  },
   {
    "date": "2026-07-06",
    "detail": "保有割合 5.09%（三井住友トラスト・アセットマネジメント株式会社）",
@@ -279,7 +253,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-18",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-19T00:40:27+09:00"
+ "updatedAt": "2026-12-21T15:07:25+09:00"
 }

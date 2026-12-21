@@ -39,13 +39,6 @@
  },
  "eventReactions": [
   {
-   "d1": 5.7,
-   "d20": 12.9,
-   "d5": 9.3,
-   "eventId": "edinet:S100YE4Q",
-   "excess5": 9.1
-  },
-  {
    "d1": -0.4,
    "d20": 1.8,
    "d5": 3.2,
@@ -72,22 +65,14 @@
   "sellBalance": 404600,
   "sellChangePct": -0.9
  },
- "pastEpisodes": [
-  {
-   "closeReason": "EXPIRED",
-   "closedAt": "2026-09-29",
-   "id": "9468-2026-06-24",
-   "setupType": "TREND",
-   "startedAt": "2026-06-24"
-  }
- ],
+ "pastEpisodes": [],
  "performance": {
-  "benchReturn": -2.2,
-  "currentPrice": 3608.0,
+  "benchReturn": 0.2,
+  "currentPrice": 3688.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 15,
+   "pendingDays": 13,
    "stockReturn": null
   },
   "d5": {
@@ -99,45 +84,39 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 55,
+   "pendingDays": 53,
    "stockReturn": null
   },
-  "excessReturn": -1.3,
+  "excessReturn": -1.5,
   "initialDate": "2026-12-10",
   "initialPrice": 3738.0,
-  "stockReturn": -3.5
+  "stockReturn": -1.3
  },
  "priceSetup": {
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-21",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.09,
+  "distFrom52wHigh": 0.07,
   "labels": [
    "20日線の上",
-   "20日線が上向き"
+   "20日線が上向き",
+   "60日線の上"
   ],
-  "ma20": 3526.9,
-  "ma200": 3507.4,
-  "ma60": 3618.6,
-  "rangePos60": 0.49,
-  "rel20": 6.2,
-  "rel60": 4.7,
-  "volumeRatio20": 0.59
+  "ma20": 3550.2,
+  "ma200": 3516.7,
+  "ma60": 3619.2,
+  "rangePos60": 0.63,
+  "rel20": 2.0,
+  "rel60": 5.1,
+  "volumeRatio20": 0.28
  },
  "reasons": [
   "1pt買い増し 15.2%→16.3%",
   "20日線上向き",
-  "TOPIX連動ETF比 +6.2pt（20日）",
-  "52週高値まで9%"
+  "TOPIX連動ETF比 +2pt（20日）",
+  "52週高値まで7%"
  ],
  "schemaVersion": 1,
  "timeline": [
-  {
-   "date": "2026-06-23",
-   "detail": "13.76% → 15.25%（Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ．）",
-   "kind": "EVENT",
-   "label": "大幅な買い増し",
-   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YE4Q"
-  },
   {
    "date": "2026-08-20",
    "detail": "7.91% → 6.91%（三井住友トラスト・アセットマネジメント株式会社）",
@@ -186,7 +165,14 @@
    "kind": "STATUS",
    "label": "STRENGTHENING",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-18",
+   "detail": "60日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-19T00:41:07+09:00"
+ "updatedAt": "2026-12-21T15:08:04+09:00"
 }

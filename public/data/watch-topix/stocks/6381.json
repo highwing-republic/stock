@@ -10,9 +10,7 @@
   "id": "6381-2026-11-04",
   "overextended": false,
   "setupType": "RECOVERY",
-  "setups": [
-   "RECOVERY"
-  ],
+  "setups": [],
   "startedAt": "2026-11-04",
   "status": "WATCH",
   "statusHistory": [
@@ -58,12 +56,12 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -4.3,
-  "currentPrice": 1804.0,
+  "benchReturn": -1.9,
+  "currentPrice": 1853.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 10,
+   "pendingDays": 8,
    "stockReturn": null
   },
   "d5": {
@@ -75,36 +73,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 50,
+   "pendingDays": 48,
    "stockReturn": null
   },
-  "excessReturn": 5.6,
+  "excessReturn": 5.9,
   "initialDate": "2026-12-03",
   "initialPrice": 1781.0,
-  "stockReturn": 1.3
+  "stockReturn": 4.0
  },
  "priceSetup": {
-  "asOf": "2026-12-17",
-  "atrState": "高ボラ",
-  "distFrom52wHigh": 0.09,
+  "asOf": "2026-12-21",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.06,
   "labels": [
    "20日線の上",
+   "60日レンジ上位19%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1760.5,
-  "ma200": 1709.3,
-  "ma60": 1776.3,
-  "rangePos60": 0.65,
-  "rel20": 8.5,
-  "rel60": 2.2,
-  "volumeRatio20": 0.6
+  "ma20": 1780.2,
+  "ma200": 1710.9,
+  "ma60": 1775.2,
+  "rangePos60": 0.81,
+  "rel20": 7.2,
+  "rel60": 2.6,
+  "volumeRatio20": 0.28
  },
  "reasons": [
   "新規大量保有 5%（脇　伸一郎）",
+  "60日レンジ上位19%",
   "20日線上向き",
-  "TOPIX連動ETF比 +8.5pt（20日）",
-  "52週高値まで9%"
+  "TOPIX連動ETF比 +7.2pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -156,7 +155,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-19T00:41:07+09:00"
+ "updatedAt": "2026-12-21T15:08:04+09:00"
 }

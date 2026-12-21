@@ -9,8 +9,9 @@
   "closedAt": null,
   "id": "4634-2026-11-24",
   "overextended": false,
-  "setupType": "TREND",
+  "setupType": "BREAKOUT",
   "setups": [
+   "BREAKOUT",
    "TREND"
   ],
   "startedAt": "2026-11-24",
@@ -34,7 +35,7 @@
  "eventReactions": [
   {
    "d1": 1.5,
-   "d20": null,
+   "d20": 11.2,
    "d5": 6.8,
    "eventId": "edinet:S100ZI2Q",
    "excess5": 1.2
@@ -68,54 +69,54 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.0,
-  "currentPrice": 5270.0,
+  "benchReturn": 2.5,
+  "currentPrice": 5300.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 20,
+   "pendingDays": 18,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 5,
+   "pendingDays": 3,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 60,
+   "pendingDays": 58,
    "stockReturn": null
   },
-  "excessReturn": 0.0,
+  "excessReturn": -1.9,
   "initialDate": "2026-12-17",
   "initialPrice": 5270.0,
-  "stockReturn": 0.0
+  "stockReturn": 0.6
  },
  "priceSetup": {
-  "asOf": "2026-12-17",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.04,
+  "asOf": "2026-12-21",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.03,
   "labels": [
    "20日線の上",
-   "60日レンジ上位20%",
+   "60日レンジ上位17%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 5029.8,
-  "ma200": 4502.2,
-  "ma60": 5019.4,
-  "rangePos60": 0.8,
-  "rel20": 7.6,
-  "rel60": 8.4,
-  "volumeRatio20": 1.59
+  "ma20": 5076.5,
+  "ma200": 4512.6,
+  "ma60": 5023.4,
+  "rangePos60": 0.83,
+  "rel20": 4.9,
+  "rel60": 6.5,
+  "volumeRatio20": 0.4
  },
  "reasons": [
   "新規大量保有 5.1%（株式会社ストラテジックキャピタル）",
-  "出来高 1.6倍で60日高値更新",
-  "60日レンジ上位20%",
-  "20日線上向き"
+  "60日レンジ上位17%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +4.9pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -188,7 +189,14 @@
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-18",
+   "detail": "TREND → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup変化",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-19T00:41:07+09:00"
+ "updatedAt": "2026-12-21T15:08:04+09:00"
 }

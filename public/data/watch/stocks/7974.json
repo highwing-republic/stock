@@ -1,0 +1,102 @@
+{
+ "company": {
+  "name": "任天堂",
+  "securityCode": "7974",
+  "tradingViewSymbol": "TSE:7974"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "7974-2026-12-21",
+  "overextended": false,
+  "setupType": null,
+  "setups": [],
+  "startedAt": "2026-12-21",
+  "status": "CANDIDATE",
+  "statusHistory": [
+   {
+    "date": "2026-12-21",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   }
+  ],
+  "watchStartedAt": null
+ },
+ "eventReactions": [
+  {
+   "d1": -1.0,
+   "d20": -12.0,
+   "d5": -8.4,
+   "eventId": "edinet:S100Z0EE",
+   "excess5": -6.6
+  },
+  {
+   "d1": 2.2,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZOBZ",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-17",
+  "buyBalance": 6462600,
+  "buyChangePct": 10.8,
+  "labels": [
+   "信用倍率悪化"
+  ],
+  "ratio": 10.68,
+  "sellBalance": 604900,
+  "sellChangePct": -18.7
+ },
+ "pastEpisodes": [
+  {
+   "closeReason": "NO_SETUP",
+   "closedAt": "2026-10-08",
+   "id": "7974-2026-09-07",
+   "setupType": null,
+   "startedAt": "2026-09-07"
+  }
+ ],
+ "performance": null,
+ "priceSetup": {
+  "asOf": "2026-12-21",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.25,
+  "labels": [
+   "20日線の上",
+   "60日レンジ上位10%",
+   "60日線の上"
+  ],
+  "ma20": 8745.6,
+  "ma200": 8143.9,
+  "ma60": 8492.8,
+  "rangePos60": 0.9,
+  "rel20": -2.3,
+  "rel60": 13.9,
+  "volumeRatio20": 0.9
+ },
+ "reasons": [
+  "新規大量保有 5%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
+  "60日レンジ上位10%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-09-07",
+   "detail": "保有割合 8.29259e+06%（キャピタル・リサーチ・アンド・マネージメント・カンパニー）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z0EE"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "保有割合 5.05%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOBZ"
+  }
+ ],
+ "updatedAt": "2026-12-21T15:07:25+09:00"
+}

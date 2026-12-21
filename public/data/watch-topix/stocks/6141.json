@@ -31,13 +31,6 @@
  },
  "eventReactions": [
   {
-   "d1": 1.8,
-   "d20": -7.4,
-   "d5": -5.3,
-   "eventId": "edinet:S100YG9C",
-   "excess5": -3.1
-  },
-  {
    "d1": 0.7,
    "d20": -0.3,
    "d5": 0.1,
@@ -116,34 +109,30 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-17",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.34,
+  "asOf": "2026-12-21",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.32,
   "labels": [
-   "20日線の上"
+   "20日線の上",
+   "20日線が上向き",
+   "60日線の上"
   ],
-  "ma20": 2558.2,
-  "ma200": 2994.5,
-  "ma60": 2684.5,
-  "rangePos60": 0.48,
-  "rel20": 5.1,
-  "rel60": -0.9,
-  "volumeRatio20": 0.92
+  "ma20": 2584.4,
+  "ma200": 2991.9,
+  "ma60": 2679.9,
+  "rangePos60": 0.61,
+  "rel20": 9.0,
+  "rel60": 0.2,
+  "volumeRatio20": 0.62
  },
  "reasons": [
   "新規大量保有 5%（ブラックロック・ジャパン株式会社）",
-  "TOPIX連動ETF比 +5.1pt（20日）",
+  "20日線上向き",
+  "TOPIX連動ETF比 +9pt（20日）",
   "信用買残 -7%"
  ],
  "schemaVersion": 1,
  "timeline": [
-  {
-   "date": "2026-06-22",
-   "detail": "5.11% → 4.07%（レオス・キャピタルワークス株式会社）",
-   "kind": "EVENT",
-   "label": "保有割合の減少",
-   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YG9C"
-  },
   {
    "date": "2026-07-06",
    "detail": "保有割合 5.3%（野村證券株式会社）",
@@ -241,7 +230,21 @@
    "kind": "STATUS",
    "label": "CLOSED",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-18",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "60日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-19T00:41:07+09:00"
+ "updatedAt": "2026-12-21T15:08:04+09:00"
 }

@@ -5,14 +5,14 @@
   "tradingViewSymbol": "TSE:9009"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "BROKEN",
+  "closedAt": "2026-12-21",
   "id": "9009-2026-12-07",
   "overextended": false,
   "setupType": "TREND",
   "setups": [],
   "startedAt": "2026-12-07",
-  "status": "STRENGTHENING",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-12-07",
@@ -31,6 +31,18 @@
     "from": "WATCH",
     "reason_code": "SETUP_IMPROVED",
     "to": "STRENGTHENING"
+   },
+   {
+    "date": "2026-12-18",
+    "from": "STRENGTHENING",
+    "reason_code": "BELOW_MA20",
+    "to": "BROKEN"
+   },
+   {
+    "date": "2026-12-21",
+    "from": "BROKEN",
+    "reason_code": "BROKEN",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-12-07"
@@ -55,12 +67,12 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -2.1,
-  "currentPrice": 1552.5,
+  "benchReturn": 0.4,
+  "currentPrice": 1537.5,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 12,
+   "pendingDays": 10,
    "stockReturn": null
   },
   "d5": {
@@ -72,36 +84,36 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 52,
+   "pendingDays": 50,
    "stockReturn": null
   },
-  "excessReturn": -1.8,
+  "excessReturn": -5.2,
   "initialDate": "2026-12-07",
   "initialPrice": 1615.0,
-  "stockReturn": -3.9
+  "stockReturn": -4.8
  },
  "priceSetup": {
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-21",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.06,
+  "distFrom52wHigh": 0.07,
   "labels": [
-   "60日レンジ上位25%",
+   "60日レンジ上位29%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1574.3,
-  "ma200": 1277.9,
-  "ma60": 1452.5,
-  "rangePos60": 0.75,
-  "rel20": 2.9,
-  "rel60": 19.4,
-  "volumeRatio20": 0.55
+  "ma20": 1577.5,
+  "ma200": 1280.5,
+  "ma60": 1458.4,
+  "rangePos60": 0.71,
+  "rel20": -5.3,
+  "rel60": 16.3,
+  "volumeRatio20": 0.48
  },
  "reasons": [
   "新規大量保有 5.2%（株式会社みずほ銀行）",
-  "60日レンジ上位25%",
-  "TOPIX連動ETF比 +2.9pt（20日）",
-  "52週高値まで6%"
+  "60日レンジ上位29%",
+  "52週高値まで7%",
+  "信用買残 -1%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -174,7 +186,21 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-18",
+   "detail": "20日線を連続で下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "Price Setupが崩れた",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-19T00:40:27+09:00"
+ "updatedAt": "2026-12-21T15:07:25+09:00"
 }

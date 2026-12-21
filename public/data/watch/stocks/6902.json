@@ -5,14 +5,14 @@
   "tradingViewSymbol": "TSE:6902"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "BROKEN",
+  "closedAt": "2026-12-21",
   "id": "6902-2026-12-04",
   "overextended": false,
   "setupType": "BREAKOUT",
   "setups": [],
   "startedAt": "2026-12-04",
-  "status": "STRENGTHENING",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-12-04",
@@ -31,6 +31,18 @@
     "from": "WATCH",
     "reason_code": "REL20_POSITIVE",
     "to": "STRENGTHENING"
+   },
+   {
+    "date": "2026-12-18",
+    "from": "STRENGTHENING",
+    "reason_code": "BELOW_MA20",
+    "to": "BROKEN"
+   },
+   {
+    "date": "2026-12-21",
+    "from": "BROKEN",
+    "reason_code": "BROKEN",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-12-04"
@@ -62,12 +74,12 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -2.6,
-  "currentPrice": 1937.5,
+  "benchReturn": -0.1,
+  "currentPrice": 1982.5,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 11,
+   "pendingDays": 9,
    "stockReturn": null
   },
   "d5": {
@@ -79,33 +91,36 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 51,
+   "pendingDays": 49,
    "stockReturn": null
   },
-  "excessReturn": 0.6,
+  "excessReturn": 0.4,
   "initialDate": "2026-12-04",
   "initialPrice": 1977.0,
-  "stockReturn": -2.0
+  "stockReturn": 0.3
  },
  "priceSetup": {
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-21",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.13,
+  "distFrom52wHigh": 0.11,
   "labels": [
+   "20日線の上",
+   "60日レンジ上位13%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1956.2,
-  "ma200": 1897.1,
-  "ma60": 1898.4,
-  "rangePos60": 0.69,
-  "rel20": 0.4,
-  "rel60": 8.7,
-  "volumeRatio20": 1.26
+  "ma20": 1960.6,
+  "ma200": 1895.3,
+  "ma60": 1900.8,
+  "rangePos60": 0.87,
+  "rel20": -2.1,
+  "rel60": 9.2,
+  "volumeRatio20": 0.38
  },
  "reasons": [
   "1.7pt買い増し 5%→6.7%",
-  "TOPIX連動ETF比 +0.4pt（20日）"
+  "60日レンジ上位13%",
+  "20日線を回復"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -150,7 +165,35 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-18",
+   "detail": "20日線を連続で下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "なし → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "Price Setupが崩れた",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-19T00:40:27+09:00"
+ "updatedAt": "2026-12-21T15:07:25+09:00"
 }

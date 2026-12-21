@@ -27,8 +27,15 @@
   {
    "d1": 2.7,
    "d20": null,
-   "d5": null,
+   "d5": 1.4,
    "eventId": "edinet:S100ZNLH",
+   "excess5": -0.5
+  },
+  {
+   "d1": -0.3,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZOJ9",
    "excess5": null
   }
  ],
@@ -44,21 +51,23 @@
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-17",
-  "atrState": "高ボラ",
-  "distFrom52wHigh": 0.12,
-  "labels": [],
-  "ma20": 6088.5,
-  "ma200": 5709.2,
-  "ma60": 6270.5,
-  "rangePos60": 0.46,
-  "rel20": 2.2,
-  "rel60": 11.5,
-  "volumeRatio20": 1.78
+  "asOf": "2026-12-21",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.13,
+  "labels": [
+   "20日線が上向き"
+  ],
+  "ma20": 6127.5,
+  "ma200": 5703.8,
+  "ma60": 6272.6,
+  "rangePos60": 0.42,
+  "rel20": 4.6,
+  "rel60": 4.8,
+  "volumeRatio20": 0.42
  },
  "reasons": [
   "1pt買い増し 7.3%→8.3%",
-  "TOPIX連動ETF比 +2.2pt（20日）"
+  "TOPIX連動ETF比 +4.6pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -75,7 +84,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "5.18% → 3.34%（三井住友信託銀行株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOJ9"
   }
  ],
- "updatedAt": "2026-12-19T00:41:07+09:00"
+ "updatedAt": "2026-12-21T15:08:04+09:00"
 }

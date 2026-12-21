@@ -168,6 +168,13 @@
    "d5": -3.2,
    "eventId": "edinet:S100ZMO4",
    "excess5": -0.5
+  },
+  {
+   "d1": 0.0,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZP4Z",
+   "excess5": null
   }
  ],
  "margin": {
@@ -206,8 +213,8 @@
   }
  ],
  "performance": {
-  "benchReturn": -4.7,
-  "currentPrice": 2877.5,
+  "benchReturn": -2.3,
+  "currentPrice": 2912.0,
   "d20": {
    "benchReturn": -6.2,
    "excessReturn": 21.9,
@@ -223,29 +230,29 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 25,
+   "pendingDays": 23,
    "stockReturn": null
   },
-  "excessReturn": 8.1,
+  "excessReturn": 6.9,
   "initialDate": "2026-10-27",
   "initialPrice": 2784.0,
-  "stockReturn": 3.4
+  "stockReturn": 4.6
  },
  "priceSetup": {
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-21",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.2,
+  "distFrom52wHigh": 0.19,
   "labels": [],
-  "ma20": 3104.1,
-  "ma200": 2716.3,
-  "ma60": 2904.6,
-  "rangePos60": 0.47,
-  "rel20": -5.6,
-  "rel60": 13.2,
-  "volumeRatio20": 0.67
+  "ma20": 3083.5,
+  "ma200": 2719.4,
+  "ma60": 2912.1,
+  "rangePos60": 0.51,
+  "rel20": -11.8,
+  "rel60": 12.8,
+  "volumeRatio20": 0.46
  },
  "reasons": [
-  "1.2pt買い増し 16%→17.2%",
+  "1.2pt買い増し 17.2%→18.3%",
   "30日以内に2回買い増し"
  ],
  "schemaVersion": 1,
@@ -466,7 +473,14 @@
    "kind": "EVENT",
    "label": "連続の買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZP4Z"
+  },
+  {
+   "date": "2026-12-18",
+   "detail": "60日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-19T00:41:07+09:00"
+ "updatedAt": "2026-12-21T15:08:04+09:00"
 }

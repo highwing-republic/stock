@@ -10,7 +10,9 @@
   "id": "7733-2026-11-20",
   "overextended": false,
   "setupType": "BREAKOUT",
-  "setups": [],
+  "setups": [
+   "BREAKOUT"
+  ],
   "startedAt": "2026-11-20",
   "status": "STRENGTHENING",
   "statusHistory": [
@@ -45,7 +47,7 @@
   },
   {
    "d1": -0.8,
-   "d20": null,
+   "d20": 7.4,
    "d5": 5.5,
    "eventId": "edinet:S100ZJ94",
    "excess5": 5.7
@@ -62,13 +64,13 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 3.8,
-  "currentPrice": 1971.5,
+  "benchReturn": 6.4,
+  "currentPrice": 1984.5,
   "d20": {
-   "benchReturn": null,
-   "excessReturn": null,
-   "pendingDays": 2,
-   "stockReturn": null
+   "benchReturn": 6.4,
+   "excessReturn": 1.9,
+   "pendingDays": 0,
+   "stockReturn": 8.3
   },
   "d5": {
    "benchReturn": 5.6,
@@ -79,37 +81,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 42,
+   "pendingDays": 40,
    "stockReturn": null
   },
-  "excessReturn": 3.8,
+  "excessReturn": 1.9,
   "initialDate": "2026-11-20",
   "initialPrice": 1833.0,
-  "stockReturn": 7.6
+  "stockReturn": 8.3
  },
  "priceSetup": {
-  "asOf": "2026-12-17",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.11,
+  "asOf": "2026-12-21",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.1,
   "labels": [
    "20日線の上",
-   "60日レンジ上位20%",
+   "60日レンジ上位17%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1960.1,
-  "ma200": 1770.0,
-  "ma60": 1883.8,
-  "rangePos60": 0.8,
-  "rel20": 9.9,
-  "rel60": 4.8,
-  "volumeRatio20": 0.64
+  "ma20": 1974.5,
+  "ma200": 1775.7,
+  "ma60": 1882.8,
+  "rangePos60": 0.83,
+  "rel20": 1.9,
+  "rel60": 2.6,
+  "volumeRatio20": 0.29
  },
  "reasons": [
   "1.2pt買い増し 5.6%→6.9%",
-  "60日レンジ上位20%",
+  "60日レンジ上位17%",
   "20日線上向き",
-  "TOPIX連動ETF比 +9.9pt（20日）"
+  "TOPIX連動ETF比 +1.9pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -161,7 +163,14 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-18",
+   "detail": "なし → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-19T00:40:27+09:00"
+ "updatedAt": "2026-12-21T15:07:25+09:00"
 }

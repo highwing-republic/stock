@@ -9,19 +9,27 @@
   "closedAt": null,
   "id": "9962-2026-11-20",
   "overextended": false,
-  "setupType": null,
-  "setups": [],
+  "setupType": "RECOVERY",
+  "setups": [
+   "RECOVERY"
+  ],
   "startedAt": "2026-11-20",
-  "status": "CANDIDATE",
+  "status": "WATCH",
   "statusHistory": [
    {
     "date": "2026-11-20",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-18",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
    }
   ],
-  "watchStartedAt": null
+  "watchStartedAt": "2026-12-18"
  },
  "eventReactions": [
   {
@@ -68,7 +76,7 @@
   },
   {
    "d1": -8.0,
-   "d20": null,
+   "d20": 4.0,
    "d5": -5.4,
    "eventId": "edinet:S100ZISH",
    "excess5": -5.2
@@ -94,27 +102,54 @@
    "startedAt": "2026-08-19"
   }
  ],
- "performance": null,
+ "performance": {
+  "benchReturn": 1.6,
+  "currentPrice": 4019.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 19,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 4,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 59,
+   "stockReturn": null
+  },
+  "excessReturn": 2.4,
+  "initialDate": "2026-12-18",
+  "initialPrice": 3863.0,
+  "stockReturn": 4.0
+ },
  "priceSetup": {
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-21",
   "atrState": "通常",
-  "distFrom52wHigh": 0.11,
+  "distFrom52wHigh": 0.08,
   "labels": [
    "20日線の上",
+   "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 3684.8,
-  "ma200": 3536.4,
-  "ma60": 3825.3,
-  "rangePos60": 0.51,
-  "rel20": 5.7,
-  "rel60": 13.4,
-  "volumeRatio20": 0.73
+  "ma20": 3722.3,
+  "ma200": 3545.1,
+  "ma60": 3837.8,
+  "rangePos60": 0.68,
+  "rel20": 11.3,
+  "rel60": 15.2,
+  "volumeRatio20": 0.33
  },
  "reasons": [
   "新規大量保有 5.2%（ゴールドマン・サックス証券株式会社）",
-  "TOPIX連動ETF比 +5.7pt（20日）",
-  "信用買残 -4%"
+  "20日線上向き",
+  "TOPIX連動ETF比 +11.3pt（20日）",
+  "52週高値まで8%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -222,7 +257,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-18",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-18",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-19T00:41:07+09:00"
+ "updatedAt": "2026-12-21T15:08:04+09:00"
 }

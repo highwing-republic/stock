@@ -12,7 +12,7 @@
   "setupType": "TREND",
   "setups": [],
   "startedAt": "2026-11-19",
-  "status": "STRENGTHENING",
+  "status": "BROKEN",
   "statusHistory": [
    {
     "date": "2026-11-19",
@@ -31,6 +31,12 @@
     "from": "WATCH",
     "reason_code": "INCREASE_EVENT",
     "to": "STRENGTHENING"
+   },
+   {
+    "date": "2026-12-21",
+    "from": "STRENGTHENING",
+    "reason_code": "BELOW_MA20",
+    "to": "BROKEN"
    }
   ],
   "watchStartedAt": "2026-11-19"
@@ -93,13 +99,13 @@
   }
  ],
  "performance": {
-  "benchReturn": -0.4,
-  "currentPrice": 3373.0,
+  "benchReturn": 2.1,
+  "currentPrice": 3389.0,
   "d20": {
-   "benchReturn": null,
-   "excessReturn": null,
-   "pendingDays": 1,
-   "stockReturn": null
+   "benchReturn": 0.5,
+   "excessReturn": 0.6,
+   "pendingDays": 0,
+   "stockReturn": 1.1
   },
   "d5": {
    "benchReturn": -0.2,
@@ -110,36 +116,36 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 41,
+   "pendingDays": 39,
    "stockReturn": null
   },
-  "excessReturn": 1.0,
+  "excessReturn": -1.0,
   "initialDate": "2026-11-19",
   "initialPrice": 3353.0,
-  "stockReturn": 0.6
+  "stockReturn": 1.1
  },
  "priceSetup": {
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-21",
   "atrState": "高ボラ",
   "distFrom52wHigh": 0.03,
   "labels": [
-   "60日レンジ上位21%",
+   "60日レンジ上位18%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 3388.6,
-  "ma200": 3053.1,
-  "ma60": 3208.0,
-  "rangePos60": 0.79,
-  "rel20": 2.2,
-  "rel60": 16.8,
-  "volumeRatio20": 0.87
+  "ma20": 3393.4,
+  "ma200": 3057.1,
+  "ma60": 3219.3,
+  "rangePos60": 0.82,
+  "rel20": -4.6,
+  "rel60": 15.6,
+  "volumeRatio20": 0.47
  },
  "reasons": [
   "1pt買い増し 8.2%→9.2%",
   "30日以内に2回買い増し",
-  "60日レンジ上位21%",
-  "TOPIX連動ETF比 +2.2pt（20日）"
+  "60日レンジ上位18%",
+  "52週高値まで3%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -205,7 +211,14 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "20日線を連続で下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-19T00:41:07+09:00"
+ "updatedAt": "2026-12-21T15:08:04+09:00"
 }

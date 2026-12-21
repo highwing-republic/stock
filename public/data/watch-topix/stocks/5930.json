@@ -1,0 +1,154 @@
+{
+ "company": {
+  "name": "文化シヤッター",
+  "securityCode": "5930",
+  "tradingViewSymbol": "TSE:5930"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "5930-2026-12-18",
+  "overextended": false,
+  "setupType": null,
+  "setups": [],
+  "startedAt": "2026-12-18",
+  "status": "CANDIDATE",
+  "statusHistory": [
+   {
+    "date": "2026-12-18",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   }
+  ],
+  "watchStartedAt": null
+ },
+ "eventReactions": [
+  {
+   "d1": 1.8,
+   "d20": -2.5,
+   "d5": -1.3,
+   "eventId": "edinet:S100YRDQ",
+   "excess5": -1.2
+  },
+  {
+   "d1": -1.8,
+   "d20": 0.1,
+   "d5": -4.4,
+   "eventId": "edinet:S100YT83",
+   "excess5": -6.3
+  },
+  {
+   "d1": 0.1,
+   "d20": -1.0,
+   "d5": 1.3,
+   "eventId": "edinet:S100Z7D3",
+   "excess5": 3.8
+  },
+  {
+   "d1": -0.6,
+   "d20": -5.0,
+   "d5": -0.6,
+   "eventId": "edinet:S100ZI8M",
+   "excess5": -6.2
+  },
+  {
+   "d1": -0.6,
+   "d20": -5.0,
+   "d5": -0.6,
+   "eventId": "edinet:S100ZJ3F",
+   "excess5": -6.2
+  },
+  {
+   "d1": 0.7,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZO1W",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-17",
+  "buyBalance": 40800,
+  "buyChangePct": 47.3,
+  "labels": [
+   "信用買残急増",
+   "信用倍率悪化"
+  ],
+  "ratio": 1.28,
+  "sellBalance": 31900,
+  "sellChangePct": -0.3
+ },
+ "pastEpisodes": [
+  {
+   "closeReason": "BROKEN",
+   "closedAt": "2026-12-10",
+   "id": "5930-2026-11-24",
+   "setupType": "TREND",
+   "startedAt": "2026-11-24"
+  }
+ ],
+ "performance": null,
+ "priceSetup": {
+  "asOf": "2026-12-21",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.13,
+  "labels": [],
+  "ma20": 1867.3,
+  "ma200": 1858.6,
+  "ma60": 1869.8,
+  "rangePos60": 0.11,
+  "rel20": -11.4,
+  "rel60": -0.3,
+  "volumeRatio20": 0.74
+ },
+ "reasons": [
+  "1.6pt買い増し 19%→20.6%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-07-24",
+   "detail": "20.55% → 18.97%（ＮＩＰＰＯＮ　ＡＣＴＩＶＥ　ＶＡＬＵＥ　ＦＵＮＤ　ＰＬＣ）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YRDQ"
+  },
+  {
+   "date": "2026-07-31",
+   "detail": "20.55% → 18.97%（ＮＩＰＰＯＮ　ＡＣＴＩＶＥ　ＶＡＬＵＥ　ＦＵＮＤ　ＰＬＣ）",
+   "kind": "EVENT",
+   "label": "訂正報告",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YT83"
+  },
+  {
+   "date": "2026-10-13",
+   "detail": "18.97% → 18.97%（ＮＩＰＰＯＮ　ＡＣＴＩＶＥ　ＶＡＬＵＥ　ＦＵＮＤ　ＰＬＣ）",
+   "kind": "EVENT",
+   "label": "変更報告（増減不明）",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z7D3"
+  },
+  {
+   "date": "2026-11-20",
+   "detail": "18.97% → 0%（ＮＩＰＰＯＮ　ＡＣＴＩＶＥ　ＶＡＬＵＥ　ＦＵＮＤ　ＰＬＣ）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZI8M"
+  },
+  {
+   "date": "2026-11-20",
+   "detail": "保有割合 18.97%（伊藤忠商事株式会社）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZJ3F"
+  },
+  {
+   "date": "2026-12-17",
+   "detail": "18.97% → 20.6%（伊藤忠商事株式会社）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZO1W"
+  }
+ ],
+ "updatedAt": "2026-12-21T15:08:04+09:00"
+}

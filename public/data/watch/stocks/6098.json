@@ -1,0 +1,101 @@
+{
+ "company": {
+  "name": "リクルートホールディングス",
+  "securityCode": "6098",
+  "tradingViewSymbol": "TSE:6098"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "6098-2026-12-21",
+  "overextended": false,
+  "setupType": null,
+  "setups": [],
+  "startedAt": "2026-12-21",
+  "status": "CANDIDATE",
+  "statusHistory": [
+   {
+    "date": "2026-12-21",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   }
+  ],
+  "watchStartedAt": null
+ },
+ "eventReactions": [
+  {
+   "d1": -5.5,
+   "d20": -6.8,
+   "d5": -6.3,
+   "eventId": "edinet:S100ZIHR",
+   "excess5": -6.1
+  },
+  {
+   "d1": -5.5,
+   "d20": -6.8,
+   "d5": -6.3,
+   "eventId": "edinet:S100ZINV",
+   "excess5": -6.1
+  },
+  {
+   "d1": -0.4,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZORN",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-17",
+  "buyBalance": 376500,
+  "buyChangePct": 9.6,
+  "labels": [],
+  "ratio": 0.93,
+  "sellBalance": 404800,
+  "sellChangePct": -3.6
+ },
+ "pastEpisodes": [],
+ "performance": null,
+ "priceSetup": {
+  "asOf": "2026-12-21",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.15,
+  "labels": [],
+  "ma20": 17032.8,
+  "ma200": 12850.1,
+  "ma60": 17503.9,
+  "rangePos60": 0.15,
+  "rel20": -8.2,
+  "rel60": -1.0,
+  "volumeRatio20": 0.36
+ },
+ "reasons": [
+  "1.3pt買い増し 7.2%→8.5%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-11-20",
+   "detail": "5.3% → 3.98%（キャピタル・リサーチ・アンド・マネージメント・カンパニー）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZIHR"
+  },
+  {
+   "date": "2026-11-20",
+   "detail": "キャピタル・リサーチ・アンド・マネージメント・カンパニー",
+   "kind": "EVENT",
+   "label": "訂正報告",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZINV"
+  },
+  {
+   "date": "2026-12-18",
+   "detail": "7.18% → 8.46%（ブラックロック・ジャパン株式会社）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZORN"
+  }
+ ],
+ "updatedAt": "2026-12-21T15:07:25+09:00"
+}

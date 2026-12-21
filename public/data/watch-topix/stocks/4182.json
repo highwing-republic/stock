@@ -58,6 +58,13 @@
    "d5": 3.9,
    "eventId": "edinet:S100ZJTD",
    "excess5": 1.5
+  },
+  {
+   "d1": 1.5,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZORM",
+   "excess5": null
   }
  ],
  "margin": {
@@ -82,23 +89,23 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-21",
   "atrState": "通常",
-  "distFrom52wHigh": 0.45,
+  "distFrom52wHigh": 0.44,
   "labels": [
    "20日線の上"
   ],
-  "ma20": 3089.9,
-  "ma200": 4084.3,
-  "ma60": 3449.6,
-  "rangePos60": 0.21,
-  "rel20": -1.2,
-  "rel60": -12.1,
-  "volumeRatio20": 0.73
+  "ma20": 3101.2,
+  "ma200": 4072.2,
+  "ma60": 3429.3,
+  "rangePos60": 0.25,
+  "rel20": 1.5,
+  "rel60": -11.8,
+  "volumeRatio20": 0.46
  },
  "reasons": [
-  "新規大量保有 5%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
-  "20日線を回復",
+  "新規大量保有 5%（ブラックロック・ジャパン株式会社）",
+  "TOPIX連動ETF比 +1.5pt（20日）",
   "信用買残 -10%"
  ],
  "schemaVersion": 1,
@@ -172,7 +179,14 @@
    "kind": "EVENT",
    "label": "新規大量保有",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZORM"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-19T00:41:07+09:00"
+ "updatedAt": "2026-12-21T15:08:04+09:00"
 }

@@ -9,8 +9,9 @@
   "closedAt": null,
   "id": "1893-2026-11-20",
   "overextended": false,
-  "setupType": "RECOVERY",
+  "setupType": "BREAKOUT",
   "setups": [
+   "BREAKOUT",
    "RECOVERY"
   ],
   "startedAt": "2026-11-20",
@@ -61,7 +62,7 @@
   },
   {
    "d1": -5.6,
-   "d20": null,
+   "d20": 9.8,
    "d5": -0.6,
    "eventId": "edinet:S100ZIW5",
    "excess5": -0.4
@@ -93,12 +94,12 @@
   }
  ],
  "performance": {
-  "benchReturn": -4.3,
-  "currentPrice": 1441.0,
+  "benchReturn": -1.9,
+  "currentPrice": 1492.5,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 10,
+   "pendingDays": 8,
    "stockReturn": null
   },
   "d5": {
@@ -110,36 +111,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 50,
+   "pendingDays": 48,
    "stockReturn": null
   },
-  "excessReturn": 4.9,
+  "excessReturn": 6.1,
   "initialDate": "2026-12-03",
   "initialPrice": 1432.5,
-  "stockReturn": 0.6
+  "stockReturn": 4.2
  },
  "priceSetup": {
-  "asOf": "2026-12-17",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.34,
+  "asOf": "2026-12-21",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.32,
   "labels": [
    "20日線の上",
+   "60日レンジ上位22%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1362.6,
-  "ma200": 1572.0,
-  "ma60": 1387.4,
-  "rangePos60": 0.59,
-  "rel20": 8.4,
-  "rel60": -1.9,
-  "volumeRatio20": 0.88
+  "ma20": 1381.5,
+  "ma200": 1566.8,
+  "ma60": 1384.6,
+  "rangePos60": 0.78,
+  "rel20": 13.5,
+  "rel60": -0.4,
+  "volumeRatio20": 0.64
  },
  "reasons": [
   "1pt買い増し 5.5%→6.6%",
+  "60日レンジ上位22%",
   "20日線上向き",
-  "TOPIX連動ETF比 +8.4pt（20日）",
-  "信用買残 -3%"
+  "TOPIX連動ETF比 +13.5pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -261,7 +263,14 @@
    "kind": "SETUP",
    "label": "Price Setup改善",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "RECOVERY → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-19T00:41:07+09:00"
+ "updatedAt": "2026-12-21T15:08:04+09:00"
 }
