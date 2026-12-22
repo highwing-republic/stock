@@ -5,14 +5,14 @@
   "tradingViewSymbol": "TSE:6902"
  },
  "episode": {
-  "closeReason": "BROKEN",
-  "closedAt": "2026-12-22",
+  "closeReason": null,
+  "closedAt": null,
   "id": "6902-2026-12-04",
   "overextended": false,
   "setupType": "BREAKOUT",
   "setups": [],
   "startedAt": "2026-12-04",
-  "status": "CLOSED",
+  "status": "BROKEN",
   "statusHistory": [
    {
     "date": "2026-12-04",
@@ -37,24 +37,11 @@
     "from": "STRENGTHENING",
     "reason_code": "BELOW_MA20",
     "to": "BROKEN"
-   },
-   {
-    "date": "2026-12-22",
-    "from": "BROKEN",
-    "reason_code": "BROKEN",
-    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-12-04"
  },
  "eventReactions": [
-  {
-   "d1": 0.8,
-   "d20": 6.3,
-   "d5": 3.9,
-   "eventId": "edinet:S100YHFA",
-   "excess5": 3.8
-  },
   {
    "d1": -0.1,
    "d20": null,
@@ -74,12 +61,12 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.3,
-  "currentPrice": 2034.0,
+  "benchReturn": -1.7,
+  "currentPrice": 1947.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 9,
+   "pendingDays": 10,
    "stockReturn": null
   },
   "d5": {
@@ -91,47 +78,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 49,
+   "pendingDays": 50,
    "stockReturn": null
   },
-  "excessReturn": 2.6,
+  "excessReturn": 0.2,
   "initialDate": "2026-12-04",
   "initialPrice": 1977.0,
-  "stockReturn": 2.9
+  "stockReturn": -1.5
  },
  "priceSetup": {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-18",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.09,
+  "distFrom52wHigh": 0.12,
   "labels": [
-   "20日線の上",
-   "60日レンジ上位0%",
+   "60日レンジ上位27%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1966.2,
-  "ma200": 1894.8,
-  "ma60": 1903.5,
-  "rangePos60": 1.0,
-  "rel20": -1.1,
-  "rel60": 11.8,
-  "volumeRatio20": 1.2
+  "ma20": 1956.5,
+  "ma200": 1896.1,
+  "ma60": 1899.1,
+  "rangePos60": 0.73,
+  "rel20": -0.2,
+  "rel60": 7.7,
+  "volumeRatio20": 1.95
  },
  "reasons": [
   "1.7pt買い増し 5%→6.7%",
-  "60日レンジ上位0%",
-  "20日線上向き",
-  "52週高値まで9%"
+  "60日レンジ上位27%"
  ],
  "schemaVersion": 1,
  "timeline": [
-  {
-   "date": "2026-06-25",
-   "detail": "10.93% → 4.58%（株式会社豊田自動織機）",
-   "kind": "EVENT",
-   "label": "保有割合の減少",
-   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YHFA"
-  },
   {
    "date": "2026-12-03",
    "detail": "5.04% → 6.71%（ブラックロック・ジャパン株式会社）",
@@ -173,21 +150,7 @@
    "kind": "STATUS",
    "label": "BROKEN",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-22",
-   "detail": "60日高値を更新",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-22",
-   "detail": "Price Setupが崩れた",
-   "kind": "STATUS",
-   "label": "CLOSED",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-22T23:39:03+09:00"
+ "updatedAt": "2026-12-23T01:36:23+09:00"
 }

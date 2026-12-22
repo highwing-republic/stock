@@ -10,7 +10,9 @@
   "id": "4549-2026-11-06",
   "overextended": false,
   "setupType": "RECOVERY",
-  "setups": [],
+  "setups": [
+   "RECOVERY"
+  ],
   "startedAt": "2026-11-06",
   "status": "REACTED",
   "statusHistory": [
@@ -83,13 +85,6 @@
    "d5": -2.0,
    "eventId": "edinet:S100ZBW1",
    "excess5": -1.7
-  },
-  {
-   "d1": -0.2,
-   "d20": null,
-   "d5": null,
-   "eventId": "edinet:S100ZOSO",
-   "excess5": null
   }
  ],
  "margin": {
@@ -113,12 +108,12 @@
   }
  ],
  "performance": {
-  "benchReturn": -1.6,
-  "currentPrice": 2415.0,
+  "benchReturn": -3.5,
+  "currentPrice": 2421.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 8,
+   "pendingDays": 9,
    "stockReturn": null
   },
   "d5": {
@@ -130,16 +125,16 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 48,
+   "pendingDays": 49,
    "stockReturn": null
   },
-  "excessReturn": 5.6,
+  "excessReturn": 7.8,
   "initialDate": "2026-12-03",
   "initialPrice": 2321.0,
-  "stockReturn": 4.0
+  "stockReturn": 4.3
  },
  "priceSetup": {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-18",
   "atrState": "低ボラ",
   "distFrom52wHigh": 0.3,
   "labels": [
@@ -147,17 +142,18 @@
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2369.6,
-  "ma200": 2579.9,
-  "ma60": 2338.9,
-  "rangePos60": 0.67,
-  "rel20": -0.6,
-  "rel60": 5.7,
-  "volumeRatio20": 0.57
+  "ma20": 2353.3,
+  "ma200": 2587.2,
+  "ma60": 2336.6,
+  "rangePos60": 0.68,
+  "rel20": 5.9,
+  "rel60": 9.2,
+  "volumeRatio20": 0.8
  },
  "reasons": [
   "新規大量保有 5.2%（野村證券株式会社）",
-  "20日線上向き"
+  "20日線上向き",
+  "TOPIX連動ETF比 +5.9pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -286,14 +282,7 @@
    "kind": "EVENT",
    "label": "買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOSO"
-  },
-  {
-   "date": "2026-12-22",
-   "detail": "RECOVERY → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-22T23:40:01+09:00"
+ "updatedAt": "2026-12-23T01:37:23+09:00"
 }

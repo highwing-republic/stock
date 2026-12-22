@@ -5,26 +5,20 @@
   "tradingViewSymbol": "TSE:8308"
  },
  "episode": {
-  "closeReason": "NO_SETUP",
-  "closedAt": "2026-12-22",
+  "closeReason": null,
+  "closedAt": null,
   "id": "8308-2026-10-22",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-10-22",
-  "status": "CLOSED",
+  "status": "CANDIDATE",
   "statusHistory": [
    {
     "date": "2026-10-22",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
-   },
-   {
-    "date": "2026-12-22",
-    "from": "CANDIDATE",
-    "reason_code": "NO_SETUP",
-    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -59,17 +53,17 @@
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-18",
   "atrState": "通常",
-  "distFrom52wHigh": 0.26,
+  "distFrom52wHigh": 0.27,
   "labels": [],
-  "ma20": 2000.7,
-  "ma200": 2137.5,
-  "ma60": 2200.0,
-  "rangePos60": 0.21,
-  "rel20": -12.1,
-  "rel60": -16.0,
-  "volumeRatio20": 0.89
+  "ma20": 2007.3,
+  "ma200": 2136.4,
+  "ma60": 2215.8,
+  "rangePos60": 0.19,
+  "rel20": -8.6,
+  "rel60": -16.8,
+  "volumeRatio20": 1.16
  },
  "reasons": [
   "新規大量保有 5.1%（野村證券株式会社）",
@@ -132,14 +126,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-22",
-   "detail": "期限内にPrice Setupが成立しなかった",
-   "kind": "STATUS",
-   "label": "CLOSED",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-22T23:39:03+09:00"
+ "updatedAt": "2026-12-23T01:36:23+09:00"
 }

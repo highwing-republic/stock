@@ -1,0 +1,267 @@
+{
+ "company": {
+  "name": "JVCケンウッド",
+  "securityCode": "6632",
+  "tradingViewSymbol": "TSE:6632"
+ },
+ "episode": {
+  "closeReason": "BROKEN",
+  "closedAt": "2026-12-11",
+  "id": "6632-2026-12-07",
+  "overextended": false,
+  "setupType": "RECOVERY",
+  "setups": [
+   "RECOVERY"
+  ],
+  "startedAt": "2026-12-07",
+  "status": "CLOSED",
+  "statusHistory": [
+   {
+    "date": "2026-12-07",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-09",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
+   },
+   {
+    "date": "2026-12-10",
+    "from": "WATCH",
+    "reason_code": "BELOW_MA60",
+    "to": "BROKEN"
+   },
+   {
+    "date": "2026-12-11",
+    "from": "BROKEN",
+    "reason_code": "BROKEN",
+    "to": "CLOSED"
+   }
+  ],
+  "watchStartedAt": "2026-12-09"
+ },
+ "eventReactions": [
+  {
+   "d1": 1.7,
+   "d20": 0.8,
+   "d5": -0.0,
+   "eventId": "edinet:S100YO7V",
+   "excess5": 0.3
+  },
+  {
+   "d1": 0.2,
+   "d20": 1.5,
+   "d5": -2.4,
+   "eventId": "edinet:S100Z0J7",
+   "excess5": -0.6
+  },
+  {
+   "d1": -7.1,
+   "d20": -2.9,
+   "d5": -1.8,
+   "eventId": "edinet:S100ZBBB",
+   "excess5": -1.5
+  },
+  {
+   "d1": -0.6,
+   "d20": 2.8,
+   "d5": -1.5,
+   "eventId": "edinet:S100ZISZ",
+   "excess5": 0.3
+  },
+  {
+   "d1": -3.2,
+   "d20": 5.5,
+   "d5": 0.4,
+   "eventId": "edinet:S100ZIWE",
+   "excess5": 0.6
+  },
+  {
+   "d1": -0.5,
+   "d20": null,
+   "d5": -4.2,
+   "eventId": "edinet:S100ZM7D",
+   "excess5": -0.7
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-21",
+  "buyBalance": 903000,
+  "buyChangePct": -9.9,
+  "labels": [
+   "信用倍率改善",
+   "売残増加"
+  ],
+  "ratio": 12.49,
+  "sellBalance": 72300,
+  "sellChangePct": 26.4
+ },
+ "pastEpisodes": [],
+ "performance": {
+  "benchReturn": -2.4,
+  "currentPrice": 783.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 13,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": -3.1,
+   "excessReturn": 1.6,
+   "pendingDays": 0,
+   "stockReturn": -1.5
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 53,
+   "stockReturn": null
+  },
+  "excessReturn": -1.4,
+  "initialDate": "2026-12-09",
+  "initialPrice": 814.0,
+  "stockReturn": -3.8
+ },
+ "priceSetup": {
+  "asOf": "2026-12-18",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.39,
+  "labels": [
+   "20日線の上",
+   "20日線が上向き"
+  ],
+  "ma20": 794.4,
+  "ma200": 1041.4,
+  "ma60": 876.9,
+  "rangePos60": 0.25,
+  "rel20": 5.0,
+  "rel60": -12.2,
+  "volumeRatio20": 1.47
+ },
+ "reasons": [
+  "新規大量保有 5.1%（野村證券株式会社）",
+  "20日線上向き",
+  "TOPIX連動ETF比 +5pt（20日）",
+  "信用買残 -10%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-07-06",
+   "detail": "保有割合 5.09%（三井住友トラスト・アセットマネジメント株式会社）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YO7V"
+  },
+  {
+   "date": "2026-09-07",
+   "detail": "6.56% → 5.09%（アセットマネジメントＯｎｅ株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z0J7"
+  },
+  {
+   "date": "2026-11-06",
+   "detail": "5.09% → 3.93%（三井住友トラスト・アセットマネジメント株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZBBB"
+  },
+  {
+   "date": "2026-11-19",
+   "detail": "6.17% → 4.98%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZISZ"
+  },
+  {
+   "date": "2026-11-20",
+   "detail": "5.09% → 3.96%（アセットマネジメントＯｎｅ株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZIWE"
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "保有割合 5.11%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM7D"
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-10",
+   "detail": "60日線を下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-11",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-11",
+   "detail": "Price Setupが崩れた",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-14",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-14",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-18",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-23T01:36:23+09:00"
+}
