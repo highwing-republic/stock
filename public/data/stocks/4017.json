@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T03:45:25+09:00",
+  "updatedAt": "2026-12-22T16:02:39+09:00",
   "company": {
     "securityCode": "4017",
     "ticker": "4017.T",
@@ -19,9 +19,9 @@
       "holdingChange": -1.56,
       "purpose": "当社が無限責任組合員となっているSBI AI&amp;Blockchain 投資事業有限責任組合の保有目的は純投資です。 / 証券業務に係る商品在庫として保有している。",
       "importantProposal": true,
-      "priceChange": null,
-      "volumeRatio": 0.31,
-      "marketExcessReturn": null,
+      "priceChange": 0.0,
+      "volumeRatio": 0.37,
+      "marketExcessReturn": -2.72,
       "signalScore": 0,
       "signalReasons": [
         "重要提案行為あり",
@@ -30,11 +30,11 @@
       "stockUnreacted": false,
       "metrics": {
         "return1d": 1.74,
-        "return5d": null,
+        "return5d": 0.0,
         "return20d": null,
-        "returnCurrent": 1.16,
-        "volumeRatio": 0.31,
-        "marketExcessReturn": null
+        "returnCurrent": 0.0,
+        "volumeRatio": 0.37,
+        "marketExcessReturn": -2.72
       }
     },
     {
@@ -50,22 +50,23 @@
       "holdingChange": null,
       "purpose": "当社が無限責任組合員となっているSBI AI&amp;Blockchain 投資事業有限責任組合の保有目的は純投資です。 / 証券業務に係る商品在庫として保有している。",
       "importantProposal": true,
-      "priceChange": null,
-      "volumeRatio": 0.29,
-      "marketExcessReturn": null,
-      "signalScore": 50,
+      "priceChange": -0.58,
+      "volumeRatio": 0.32,
+      "marketExcessReturn": -4.46,
+      "signalScore": 60,
       "signalReasons": [
         "新規大量保有",
-        "重要提案行為あり"
+        "重要提案行為あり",
+        "株価未反応"
       ],
-      "stockUnreacted": false,
+      "stockUnreacted": true,
       "metrics": {
         "return1d": 1.16,
-        "return5d": null,
+        "return5d": -0.58,
         "return20d": null,
-        "returnCurrent": 0.58,
-        "volumeRatio": 0.29,
-        "marketExcessReturn": null
+        "returnCurrent": -0.58,
+        "volumeRatio": 0.32,
+        "marketExcessReturn": -4.46
       }
     },
     {
@@ -93,7 +94,7 @@
         "return1d": 0.47,
         "return5d": 0.0,
         "return20d": -0.47,
-        "returnCurrent": -19.07,
+        "returnCurrent": -20.0,
         "volumeRatio": 0.43,
         "marketExcessReturn": -2.88
       }
@@ -124,7 +125,7 @@
         "return1d": 0.49,
         "return5d": 1.46,
         "return20d": 5.34,
-        "returnCurrent": -15.53,
+        "returnCurrent": -16.5,
         "volumeRatio": 1.74,
         "marketExcessReturn": 2.84
       }
@@ -154,7 +155,7 @@
         "return1d": 0.0,
         "return5d": 2.04,
         "return20d": 7.14,
-        "returnCurrent": -11.22,
+        "returnCurrent": -12.24,
         "volumeRatio": 1.19,
         "marketExcessReturn": 3.9
       }
@@ -3467,9 +3468,19 @@
       "open": 173.0,
       "high": 174.0,
       "low": 172.0,
-      "close": null,
-      "adj_close": null,
+      "close": 172.0,
+      "adj_close": 172.0,
       "volume": 5500
+    },
+    {
+      "ticker": "4017.T",
+      "trade_date": "2026-12-22",
+      "open": 172.0,
+      "high": 173.0,
+      "low": 171.0,
+      "close": 172.0,
+      "adj_close": 172.0,
+      "volume": 6800
     }
   ],
   "benchmark": [
@@ -7772,6 +7783,16 @@
       "close": null,
       "adj_close": null,
       "volume": 11188450
+    },
+    {
+      "ticker": "1306.T",
+      "trade_date": "2026-12-22",
+      "open": 412.1000061035156,
+      "high": 414.3999938964844,
+      "low": 411.5,
+      "close": 412.29998779296875,
+      "adj_close": 412.29998779296875,
+      "volume": 18378730
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"

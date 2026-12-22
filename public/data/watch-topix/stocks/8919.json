@@ -5,20 +5,26 @@
   "tradingViewSymbol": "TSE:8919"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "NO_SETUP",
+  "closedAt": "2026-12-22",
   "id": "8919-2026-11-20",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-11-20",
-  "status": "CANDIDATE",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-11-20",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-22",
+    "from": "CANDIDATE",
+    "reason_code": "NO_SETUP",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -47,30 +53,30 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-18",
-  "buyBalance": 96300,
-  "buyChangePct": 2.2,
+  "asOf": "2026-12-21",
+  "buyBalance": 107100,
+  "buyChangePct": 9.5,
   "labels": [
-   "信用倍率改善"
+   "信用倍率悪化"
   ],
-  "ratio": 1.6,
-  "sellBalance": 60300,
-  "sellChangePct": 15.3
+  "ratio": 2.2,
+  "sellBalance": 48600,
+  "sellChangePct": -11.5
  },
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-22",
   "atrState": "低ボラ",
   "distFrom52wHigh": 0.29,
   "labels": [],
-  "ma20": 2840.8,
-  "ma200": 3292.7,
-  "ma60": 3205.1,
-  "rangePos60": 0.04,
-  "rel20": -10.6,
-  "rel60": -15.2,
-  "volumeRatio20": 0.66
+  "ma20": 2821.3,
+  "ma200": 3285.4,
+  "ma60": 3179.3,
+  "rangePos60": 0.02,
+  "rel20": -13.8,
+  "rel60": -19.8,
+  "volumeRatio20": 0.75
  },
  "reasons": [
   "1.6pt買い増し 5.2%→6.9%"
@@ -97,7 +103,14 @@
    "kind": "EVENT",
    "label": "買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL98"
+  },
+  {
+   "date": "2026-12-22",
+   "detail": "期限内にPrice Setupが成立しなかった",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-22T03:46:53+09:00"
+ "updatedAt": "2026-12-22T16:03:30+09:00"
 }

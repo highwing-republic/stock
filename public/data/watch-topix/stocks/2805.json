@@ -1,0 +1,115 @@
+{
+ "company": {
+  "name": "ヱスビー食品",
+  "securityCode": "2805",
+  "tradingViewSymbol": "TSE:2805"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "2805-2026-12-22",
+  "overextended": false,
+  "setupType": null,
+  "setups": [],
+  "startedAt": "2026-12-22",
+  "status": "CANDIDATE",
+  "statusHistory": [
+   {
+    "date": "2026-12-22",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   }
+  ],
+  "watchStartedAt": null
+ },
+ "eventReactions": [
+  {
+   "d1": -3.1,
+   "d20": -1.2,
+   "d5": -5.2,
+   "eventId": "edinet:S100ZEWT",
+   "excess5": 1.9
+  },
+  {
+   "d1": -0.5,
+   "d20": null,
+   "d5": -2.1,
+   "eventId": "edinet:S100ZKQS",
+   "excess5": -4.5
+  },
+  {
+   "d1": 0.3,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZOBM",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-21",
+  "buyBalance": 29500,
+  "buyChangePct": 235.2,
+  "labels": [
+   "信用買残急増",
+   "信用倍率悪化"
+  ],
+  "ratio": 3.6,
+  "sellBalance": 8200,
+  "sellChangePct": -8.9
+ },
+ "pastEpisodes": [
+  {
+   "closeReason": "BROKEN",
+   "closedAt": "2026-11-25",
+   "id": "2805-2026-11-16",
+   "setupType": "RECOVERY",
+   "startedAt": "2026-11-16"
+  }
+ ],
+ "performance": null,
+ "priceSetup": {
+  "asOf": "2026-12-22",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.1,
+  "labels": [
+   "20日線が上向き",
+   "60日線の上"
+  ],
+  "ma20": 7380.0,
+  "ma200": 6023.4,
+  "ma60": 7049.7,
+  "rangePos60": 0.63,
+  "rel20": -5.5,
+  "rel60": -2.3,
+  "volumeRatio20": 0.78
+ },
+ "reasons": [
+  "1pt買い増し 5.6%→6.6%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-11-16",
+   "detail": "保有割合 5.61%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZEWT"
+  },
+  {
+   "date": "2026-11-30",
+   "detail": "8.81% → 6.97%（山崎　由真子）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKQS"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "5.61% → 6.63%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOBM"
+  }
+ ],
+ "updatedAt": "2026-12-22T16:03:30+09:00"
+}

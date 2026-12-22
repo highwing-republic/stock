@@ -109,20 +109,21 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-18",
-  "buyBalance": 56800,
-  "buyChangePct": -10.1,
+  "asOf": "2026-12-21",
+  "buyBalance": 56200,
+  "buyChangePct": -18.3,
   "labels": [
-   "信用買残減少"
+   "信用買残減少",
+   "信用倍率改善"
   ],
-  "ratio": 0.4,
-  "sellBalance": 140400,
-  "sellChangePct": -3.0
+  "ratio": 0.41,
+  "sellBalance": 137700,
+  "sellChangePct": -3.8
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -6.0,
-  "currentPrice": 3000.0,
+  "benchReturn": -4.2,
+  "currentPrice": 3073.0,
   "d20": {
    "benchReturn": -2.8,
    "excessReturn": 7.5,
@@ -138,37 +139,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 3,
+   "pendingDays": 2,
    "stockReturn": null
   },
-  "excessReturn": 12.8,
+  "excessReturn": 13.6,
   "initialDate": "2026-09-25",
   "initialPrice": 2808.8,
-  "stockReturn": 6.8
+  "stockReturn": 9.4
  },
  "priceSetup": {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-22",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.02,
+  "distFrom52wHigh": 0.0,
   "labels": [
    "20日線の上",
-   "60日レンジ上位21%",
+   "60日レンジ上位0%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2985.9,
-  "ma200": 2658.3,
-  "ma60": 2928.1,
-  "rangePos60": 0.79,
-  "rel20": 1.3,
-  "rel60": 11.1,
-  "volumeRatio20": 1.13
+  "ma20": 3001.5,
+  "ma200": 2662.7,
+  "ma60": 2936.9,
+  "rangePos60": 1.0,
+  "rel20": -0.7,
+  "rel60": 13.3,
+  "volumeRatio20": 0.84
  },
  "reasons": [
   "新規大量保有 5.1%（キャピタル・リサーチ・アンド・マネージメント・カンパニー）",
-  "60日レンジ上位21%",
+  "60日レンジ上位0%",
   "20日線上向き",
-  "TOPIX連動ETF比 +1.3pt（20日）"
+  "信用買残 -18%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -493,7 +494,14 @@
    "kind": "SETUP",
    "label": "Price Setup変化",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-22",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-22T03:45:42+09:00"
+ "updatedAt": "2026-12-22T16:02:51+09:00"
 }

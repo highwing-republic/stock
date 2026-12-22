@@ -5,20 +5,26 @@
   "tradingViewSymbol": "TSE:7734"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "NO_SETUP",
+  "closedAt": "2026-12-22",
   "id": "7734-2026-11-20",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-11-20",
-  "status": "CANDIDATE",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-11-20",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-22",
+    "from": "CANDIDATE",
+    "reason_code": "NO_SETUP",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -40,36 +46,38 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-21",
   "buyBalance": 14200,
-  "buyChangePct": 13.6,
+  "buyChangePct": 17.4,
   "labels": [
    "信用倍率悪化"
   ],
-  "ratio": 1.0,
-  "sellBalance": 14200,
-  "sellChangePct": -28.3
+  "ratio": 3.38,
+  "sellBalance": 4200,
+  "sellChangePct": -77.5
  },
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-22",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.13,
+  "distFrom52wHigh": 0.11,
   "labels": [
-   "20日線の上"
+   "20日線の上",
+   "20日線が上向き",
+   "60日線の上"
   ],
-  "ma20": 3271.0,
-  "ma200": 3409.0,
-  "ma60": 3398.6,
-  "rangePos60": 0.52,
-  "rel20": 6.6,
-  "rel60": 3.1,
-  "volumeRatio20": 1.06
+  "ma20": 3294.8,
+  "ma200": 3407.6,
+  "ma60": 3395.9,
+  "rangePos60": 0.62,
+  "rel20": -0.8,
+  "rel60": 0.3,
+  "volumeRatio20": 0.88
  },
  "reasons": [
   "新規大量保有 5.1%（Ｆｉｄｅｌｉｔｙ　Ｍａｎａｇｅｍｅｎｔ　＆　Ｒｅｓｅａｒｃｈ　Ｃｏｍｐａｎｙ　ＬＬＣ）",
-  "TOPIX連動ETF比 +6.6pt（20日）"
+  "20日線上向き"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -128,7 +136,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-22",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-22",
+   "detail": "期限内にPrice Setupが成立しなかった",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-22T03:46:53+09:00"
+ "updatedAt": "2026-12-22T16:03:30+09:00"
 }

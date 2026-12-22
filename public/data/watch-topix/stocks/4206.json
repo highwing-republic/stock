@@ -1,0 +1,87 @@
+{
+ "company": {
+  "name": "アイカ工業",
+  "securityCode": "4206",
+  "tradingViewSymbol": "TSE:4206"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "4206-2026-12-22",
+  "overextended": false,
+  "setupType": null,
+  "setups": [],
+  "startedAt": "2026-12-22",
+  "status": "CANDIDATE",
+  "statusHistory": [
+   {
+    "date": "2026-12-22",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   }
+  ],
+  "watchStartedAt": null
+ },
+ "eventReactions": [
+  {
+   "d1": -1.1,
+   "d20": 6.1,
+   "d5": -0.5,
+   "eventId": "edinet:S100Z0GC",
+   "excess5": 0.6
+  },
+  {
+   "d1": -0.5,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZP28",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-21",
+  "buyBalance": 43000,
+  "buyChangePct": 12.0,
+  "labels": [],
+  "ratio": 2.85,
+  "sellBalance": 15100,
+  "sellChangePct": 9.4
+ },
+ "pastEpisodes": [],
+ "performance": null,
+ "priceSetup": {
+  "asOf": "2026-12-22",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.12,
+  "labels": [],
+  "ma20": 4094.4,
+  "ma200": 3826.6,
+  "ma60": 4211.5,
+  "rangePos60": 0.02,
+  "rel20": -10.2,
+  "rel60": -2.2,
+  "volumeRatio20": 1.12
+ },
+ "reasons": [
+  "新規大量保有 5%（三井住友ＤＳアセットマネジメント株式会社）"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-09-04",
+   "detail": "5.07% → 4.33%（野村アセットマネジメント株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z0GC"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "保有割合 5.04%（三井住友ＤＳアセットマネジメント株式会社）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZP28"
+  }
+ ],
+ "updatedAt": "2026-12-22T16:03:30+09:00"
+}

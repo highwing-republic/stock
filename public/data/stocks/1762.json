@@ -1,11 +1,42 @@
 {
-  "updatedAt": "2026-12-22T03:45:25+09:00",
+  "updatedAt": "2026-12-22T16:02:39+09:00",
   "company": {
     "securityCode": "1762",
     "ticker": "1762.T",
     "name": "株式会社髙松コンストラクショングループ"
   },
   "events": [
+    {
+      "docId": "S100ZPHM",
+      "ticker": "1762.T",
+      "securityCode": "1762",
+      "companyName": "株式会社髙松コンストラクショングループ",
+      "submitDatetime": "2026-12-22 14:35",
+      "filerName": "髙松　孝之",
+      "reportType": "correction",
+      "holdingRatio": 2022.0,
+      "previousHoldingRatio": 26.13,
+      "holdingChange": 1995.87,
+      "purpose": "安定株主として長期保有する。",
+      "importantProposal": false,
+      "priceChange": null,
+      "volumeRatio": null,
+      "marketExcessReturn": null,
+      "signalScore": 30,
+      "signalReasons": [
+        "1pt以上買い増し",
+        "2pt以上買い増し"
+      ],
+      "stockUnreacted": false,
+      "metrics": {
+        "return1d": null,
+        "return5d": null,
+        "return20d": null,
+        "returnCurrent": 1.81,
+        "volumeRatio": null,
+        "marketExcessReturn": null
+      }
+    },
     {
       "docId": "S100ZNKC",
       "ticker": "1762.T",
@@ -19,22 +50,23 @@
       "holdingChange": 1996.44,
       "purpose": "安定株主として長期保有する。",
       "importantProposal": false,
-      "priceChange": null,
+      "priceChange": 0.23,
       "volumeRatio": 0.44,
-      "marketExcessReturn": null,
-      "signalScore": 30,
+      "marketExcessReturn": -3.65,
+      "signalScore": 40,
       "signalReasons": [
         "1pt以上買い増し",
-        "2pt以上買い増し"
+        "2pt以上買い増し",
+        "株価未反応"
       ],
-      "stockUnreacted": false,
+      "stockUnreacted": true,
       "metrics": {
         "return1d": -1.13,
-        "return5d": null,
+        "return5d": 0.23,
         "return20d": null,
-        "returnCurrent": -1.24,
+        "returnCurrent": 2.04,
         "volumeRatio": 0.44,
-        "marketExcessReturn": null
+        "marketExcessReturn": -3.65
       }
     },
     {
@@ -50,21 +82,22 @@
       "holdingChange": 1.44,
       "purpose": "安定株主として長期保有する。",
       "importantProposal": false,
-      "priceChange": null,
+      "priceChange": 0.23,
       "volumeRatio": 0.44,
-      "marketExcessReturn": null,
-      "signalScore": 20,
+      "marketExcessReturn": -3.65,
+      "signalScore": 30,
       "signalReasons": [
-        "1pt以上買い増し"
+        "1pt以上買い増し",
+        "株価未反応"
       ],
-      "stockUnreacted": false,
+      "stockUnreacted": true,
       "metrics": {
         "return1d": -1.13,
-        "return5d": null,
+        "return5d": 0.23,
         "return20d": null,
-        "returnCurrent": -1.24,
+        "returnCurrent": 2.04,
         "volumeRatio": 0.44,
-        "marketExcessReturn": null
+        "marketExcessReturn": -3.65
       }
     }
   ],
@@ -4285,9 +4318,19 @@
       "open": 4390.0,
       "high": 4430.0,
       "low": 4360.0,
-      "close": null,
-      "adj_close": null,
+      "close": 4430.0,
+      "adj_close": 4430.0,
       "volume": 80600
+    },
+    {
+      "ticker": "1762.T",
+      "trade_date": "2026-12-22",
+      "open": 4430.0,
+      "high": 4545.0,
+      "low": 4430.0,
+      "close": 4510.0,
+      "adj_close": 4510.0,
+      "volume": 89600
     }
   ],
   "benchmark": [
@@ -8590,6 +8633,16 @@
       "close": null,
       "adj_close": null,
       "volume": 11188450
+    },
+    {
+      "ticker": "1306.T",
+      "trade_date": "2026-12-22",
+      "open": 412.1000061035156,
+      "high": 414.3999938964844,
+      "low": 411.5,
+      "close": 412.29998779296875,
+      "adj_close": 412.29998779296875,
+      "volume": 18378730
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"

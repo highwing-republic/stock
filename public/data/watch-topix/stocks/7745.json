@@ -10,9 +10,7 @@
   "id": "7745-2026-12-03",
   "overextended": false,
   "setupType": "RECOVERY",
-  "setups": [
-   "RECOVERY"
-  ],
+  "setups": [],
   "startedAt": "2026-12-03",
   "status": "WATCH",
   "statusHistory": [
@@ -143,16 +141,25 @@
    "d5": 2.1,
    "eventId": "edinet:S100ZK2L",
    "excess5": 3.4
+  },
+  {
+   "d1": -1.6,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZP7T",
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-18",
-  "buyBalance": 309900,
-  "buyChangePct": -9.3,
-  "labels": [],
-  "ratio": 11.03,
-  "sellBalance": 28100,
-  "sellChangePct": -2.1
+  "asOf": "2026-12-21",
+  "buyBalance": 313700,
+  "buyChangePct": -7.1,
+  "labels": [
+   "信用倍率悪化"
+  ],
+  "ratio": 84.78,
+  "sellBalance": 3700,
+  "sellChangePct": -86.6
  },
  "pastEpisodes": [
   {
@@ -178,12 +185,12 @@
   }
  ],
  "performance": {
-  "benchReturn": -1.7,
-  "currentPrice": 2953.0,
+  "benchReturn": 0.3,
+  "currentPrice": 2940.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 10,
+   "pendingDays": 9,
    "stockReturn": null
   },
   "d5": {
@@ -195,37 +202,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 50,
+   "pendingDays": 49,
    "stockReturn": null
   },
-  "excessReturn": 3.4,
+  "excessReturn": 0.9,
   "initialDate": "2026-12-04",
   "initialPrice": 2905.0,
-  "stockReturn": 1.7
+  "stockReturn": 1.2
  },
  "priceSetup": {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-22",
   "atrState": "通常",
   "distFrom52wHigh": 0.13,
   "labels": [
    "20日線の上",
-   "60日レンジ上位19%",
+   "60日レンジ上位20%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2846.9,
-  "ma200": 2800.8,
-  "ma60": 2845.7,
-  "rangePos60": 0.81,
-  "rel20": 15.5,
-  "rel60": 8.4,
-  "volumeRatio20": 0.87
+  "ma20": 2895.2,
+  "ma200": 2803.1,
+  "ma60": 2848.2,
+  "rangePos60": 0.8,
+  "rel20": 8.4,
+  "rel60": 4.2,
+  "volumeRatio20": 0.52
  },
  "reasons": [
   "1.7pt買い増し 17.8%→19.5%",
-  "60日レンジ上位19%",
+  "60日レンジ上位20%",
   "20日線上向き",
-  "TOPIX連動ETF比 +15.5pt（20日）"
+  "TOPIX連動ETF比 +8.4pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -354,7 +361,21 @@
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-22",
+   "detail": "6.29% → 5.26%（野村アセットマネジメント株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZP7T"
+  },
+  {
+   "date": "2026-12-22",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-22T03:46:53+09:00"
+ "updatedAt": "2026-12-22T16:03:30+09:00"
 }

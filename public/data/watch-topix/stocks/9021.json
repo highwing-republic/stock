@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "西日本旅客鉄道",
+  "securityCode": "9021",
+  "tradingViewSymbol": "TSE:9021"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "9021-2026-12-22",
+  "overextended": false,
+  "setupType": "TREND",
+  "setups": [
+   "TREND"
+  ],
+  "startedAt": "2026-12-22",
+  "status": "WATCH",
+  "statusHistory": [
+   {
+    "date": "2026-12-22",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-22",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
+   }
+  ],
+  "watchStartedAt": "2026-12-22"
+ },
+ "eventReactions": [
+  {
+   "d1": 1.5,
+   "d20": 1.1,
+   "d5": 3.2,
+   "eventId": "edinet:S100YODM",
+   "excess5": 5.4
+  },
+  {
+   "d1": -3.1,
+   "d20": -2.8,
+   "d5": 2.2,
+   "eventId": "edinet:S100ZBB0",
+   "excess5": 2.5
+  },
+  {
+   "d1": -1.4,
+   "d20": null,
+   "d5": -2.1,
+   "eventId": "edinet:S100ZJTN",
+   "excess5": -4.5
+  },
+  {
+   "d1": 2.1,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZOJ6",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-21",
+  "buyBalance": 1218700,
+  "buyChangePct": -17.3,
+  "labels": [
+   "信用買残減少",
+   "信用倍率改善"
+  ],
+  "ratio": 11.58,
+  "sellBalance": 105200,
+  "sellChangePct": 2.9
+ },
+ "pastEpisodes": [],
+ "performance": {
+  "benchReturn": 0.0,
+  "currentPrice": 3316.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 20,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 5,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 60,
+   "stockReturn": null
+  },
+  "excessReturn": 0.0,
+  "initialDate": "2026-12-22",
+  "initialPrice": 3316.0,
+  "stockReturn": 0.0
+ },
+ "priceSetup": {
+  "asOf": "2026-12-22",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.04,
+  "labels": [
+   "20日線の上",
+   "60日レンジ上位20%",
+   "60日線の上"
+  ],
+  "ma20": 3238.4,
+  "ma200": 2957.0,
+  "ma60": 3143.5,
+  "rangePos60": 0.8,
+  "rel20": -5.2,
+  "rel60": 15.4,
+  "volumeRatio20": 0.93
+ },
+ "reasons": [
+  "新規大量保有 5%（三井住友信託銀行株式会社）",
+  "60日レンジ上位20%",
+  "52週高値まで4%",
+  "信用買残 -17%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-07-06",
+   "detail": "7.04% → 7.2%（ブラックロック・ジャパン株式会社）",
+   "kind": "EVENT",
+   "label": "買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YODM"
+  },
+  {
+   "date": "2026-11-06",
+   "detail": "5.89% → 4.93%（三井住友信託銀行株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZBB0"
+  },
+  {
+   "date": "2026-11-30",
+   "detail": "5.88% → 5.14%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZJTN"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "保有割合 5.03%（三井住友信託銀行株式会社）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOJ6"
+  },
+  {
+   "date": "2026-12-22",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-22T16:03:30+09:00"
+}

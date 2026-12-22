@@ -1,0 +1,101 @@
+{
+ "company": {
+  "name": "東洋水産",
+  "securityCode": "2875",
+  "tradingViewSymbol": "TSE:2875"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "2875-2026-12-22",
+  "overextended": false,
+  "setupType": null,
+  "setups": [],
+  "startedAt": "2026-12-22",
+  "status": "CANDIDATE",
+  "statusHistory": [
+   {
+    "date": "2026-12-22",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   }
+  ],
+  "watchStartedAt": null
+ },
+ "eventReactions": [
+  {
+   "d1": -0.2,
+   "d20": 13.4,
+   "d5": -0.7,
+   "eventId": "edinet:S100Z338",
+   "excess5": -1.9
+  },
+  {
+   "d1": 0.3,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZPIQ",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-21",
+  "buyBalance": 14900,
+  "buyChangePct": 1.4,
+  "labels": [
+   "信用倍率悪化"
+  ],
+  "ratio": 0.74,
+  "sellBalance": 20100,
+  "sellChangePct": -18.3
+ },
+ "pastEpisodes": [
+  {
+   "closeReason": "BROKEN",
+   "closedAt": "2026-11-11",
+   "id": "2875-2026-09-24",
+   "setupType": "RECOVERY",
+   "startedAt": "2026-09-24"
+  }
+ ],
+ "performance": null,
+ "priceSetup": {
+  "asOf": "2026-12-22",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.08,
+  "labels": [
+   "20日線が上向き",
+   "60日線の上"
+  ],
+  "ma20": 11419.2,
+  "ma200": 10615.8,
+  "ma60": 10757.3,
+  "rangePos60": 0.66,
+  "rel20": -0.7,
+  "rel60": 20.1,
+  "volumeRatio20": 0.82
+ },
+ "reasons": [
+  "1.1pt買い増し 5.1%→6.2%",
+  "52週高値まで8%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-09-24",
+   "detail": "5.07% → 6.16%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z338"
+  },
+  {
+   "date": "2026-12-22",
+   "detail": "5.1% → 6.15%（三井住友ＤＳアセットマネジメント株式会社）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPIQ"
+  }
+ ],
+ "updatedAt": "2026-12-22T16:02:51+09:00"
+}

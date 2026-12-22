@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T03:45:25+09:00",
+  "updatedAt": "2026-12-22T16:02:39+09:00",
   "company": {
     "securityCode": "2762",
     "ticker": "2762.T",
@@ -19,21 +19,22 @@
       "holdingChange": -1.02,
       "purpose": "純投資。特定の状況は想定されていないが、第１提出者は発行者に対しその時々の状況に応じて適切な助言を行う場合がある。 / 純投資（投資一任契約に基づく運用を目的としている。）",
       "importantProposal": false,
-      "priceChange": null,
-      "volumeRatio": 1.42,
-      "marketExcessReturn": null,
+      "priceChange": -5.17,
+      "volumeRatio": 2.13,
+      "marketExcessReturn": -9.05,
       "signalScore": 0,
       "signalReasons": [
+        "出来高2倍以上",
         "保有割合減少"
       ],
       "stockUnreacted": false,
       "metrics": {
         "return1d": -3.45,
-        "return5d": null,
+        "return5d": -5.17,
         "return20d": null,
         "returnCurrent": -5.17,
-        "volumeRatio": 1.42,
-        "marketExcessReturn": null
+        "volumeRatio": 2.13,
+        "marketExcessReturn": -9.05
       }
     },
     {
@@ -3524,9 +3525,19 @@
       "open": 55.0,
       "high": 56.0,
       "low": 55.0,
-      "close": null,
-      "adj_close": null,
+      "close": 55.0,
+      "adj_close": 55.0,
       "volume": 745600
+    },
+    {
+      "ticker": "2762.T",
+      "trade_date": "2026-12-22",
+      "open": 56.0,
+      "high": 56.0,
+      "low": 55.0,
+      "close": 55.0,
+      "adj_close": 55.0,
+      "volume": 130100
     }
   ],
   "benchmark": [
@@ -7829,6 +7840,16 @@
       "close": null,
       "adj_close": null,
       "volume": 11188450
+    },
+    {
+      "ticker": "1306.T",
+      "trade_date": "2026-12-22",
+      "open": 412.1000061035156,
+      "high": 414.3999938964844,
+      "low": 411.5,
+      "close": 412.29998779296875,
+      "adj_close": 412.29998779296875,
+      "volume": 18378730
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"

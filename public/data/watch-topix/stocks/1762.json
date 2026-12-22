@@ -41,77 +41,87 @@
   {
    "d1": -2.5,
    "d20": null,
-   "d5": null,
+   "d5": -1.1,
    "eventId": "edinet:S100ZN7Y",
    "excess5": null
   },
   {
    "d1": -2.5,
    "d20": null,
-   "d5": null,
+   "d5": -1.1,
    "eventId": "edinet:S100ZNKC",
+   "excess5": null
+  },
+  {
+   "d1": 1.8,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZPHM",
    "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-18",
-  "buyBalance": 31000,
-  "buyChangePct": -18.2,
+  "asOf": "2026-12-21",
+  "buyBalance": 31200,
+  "buyChangePct": -12.4,
   "labels": [
    "信用買残減少",
    "信用倍率悪化"
   ],
-  "ratio": 0.8,
-  "sellBalance": 38700,
-  "sellChangePct": -42.8
+  "ratio": 1.31,
+  "sellBalance": 23900,
+  "sellChangePct": -50.2
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 1.5,
-  "currentPrice": 4365.0,
+  "benchReturn": 3.5,
+  "currentPrice": 4510.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 17,
+   "pendingDays": 16,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 2,
+   "pendingDays": 1,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 57,
+   "pendingDays": 56,
    "stockReturn": null
   },
-  "excessReturn": -1.6,
+  "excessReturn": -0.3,
   "initialDate": "2026-12-15",
   "initialPrice": 4370.0,
-  "stockReturn": -0.1
+  "stockReturn": 3.2
  },
  "priceSetup": {
-  "asOf": "2026-12-18",
-  "atrState": "高ボラ",
-  "distFrom52wHigh": 0.06,
+  "asOf": "2026-12-22",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.03,
   "labels": [
    "20日線の上",
+   "60日レンジ上位18%",
+   "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 4352.8,
-  "ma200": 3800.6,
-  "ma60": 4190.2,
-  "rangePos60": 0.66,
-  "rel20": -1.2,
-  "rel60": 9.2,
-  "volumeRatio20": 0.53
+  "ma20": 4370.8,
+  "ma200": 3807.3,
+  "ma60": 4200.0,
+  "rangePos60": 0.82,
+  "rel20": -2.1,
+  "rel60": 11.6,
+  "volumeRatio20": 0.5
  },
  "reasons": [
   "1996.4pt買い増し 25.6%→2022%",
-  "52週高値まで6%",
-  "信用買残 -18%"
+  "60日レンジ上位18%",
+  "20日線上向き",
+  "52週高値まで3%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -163,7 +173,14 @@
    "kind": "STATUS",
    "label": "STRENGTHENING",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-22",
+   "detail": "26.13% → 2022%（髙松　孝之）",
+   "kind": "EVENT",
+   "label": "訂正報告",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPHM"
   }
  ],
- "updatedAt": "2026-12-22T03:46:53+09:00"
+ "updatedAt": "2026-12-22T16:03:30+09:00"
 }

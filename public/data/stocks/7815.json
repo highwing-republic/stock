@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T03:45:25+09:00",
+  "updatedAt": "2026-12-22T16:02:39+09:00",
   "company": {
     "securityCode": "7815",
     "ticker": "7815.T",
@@ -20,7 +20,7 @@
       "purpose": "対象会社との中長期的な資本関係の維持・強化を目的とする政策保有であります。",
       "importantProposal": true,
       "priceChange": null,
-      "volumeRatio": null,
+      "volumeRatio": 0.25,
       "marketExcessReturn": null,
       "signalScore": 50,
       "signalReasons": [
@@ -29,11 +29,11 @@
       ],
       "stockUnreacted": false,
       "metrics": {
-        "return1d": null,
+        "return1d": -0.73,
         "return5d": null,
         "return20d": null,
-        "returnCurrent": 0.0,
-        "volumeRatio": null,
+        "returnCurrent": -0.73,
+        "volumeRatio": 0.25,
         "marketExcessReturn": null
       }
     }
@@ -2695,9 +2695,19 @@
       "open": 273.0,
       "high": 273.0,
       "low": 272.0,
-      "close": null,
-      "adj_close": null,
+      "close": 273.0,
+      "adj_close": 273.0,
       "volume": 1000
+    },
+    {
+      "ticker": "7815.T",
+      "trade_date": "2026-12-22",
+      "open": 277.0,
+      "high": 277.0,
+      "low": 271.0,
+      "close": 271.0,
+      "adj_close": 271.0,
+      "volume": 1700
     }
   ],
   "benchmark": [
@@ -7000,6 +7010,16 @@
       "close": null,
       "adj_close": null,
       "volume": 11188450
+    },
+    {
+      "ticker": "1306.T",
+      "trade_date": "2026-12-22",
+      "open": 412.1000061035156,
+      "high": 414.3999938964844,
+      "low": 411.5,
+      "close": 412.29998779296875,
+      "adj_close": 412.29998779296875,
+      "volume": 18378730
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"

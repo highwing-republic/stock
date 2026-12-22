@@ -9,8 +9,9 @@
   "closedAt": null,
   "id": "6745-2026-09-17",
   "overextended": true,
-  "setupType": "TREND",
+  "setupType": "BREAKOUT",
   "setups": [
+   "BREAKOUT",
    "TREND",
    "RECOVERY"
   ],
@@ -61,18 +62,20 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-18",
-  "buyBalance": 55400,
-  "buyChangePct": 9.9,
-  "labels": [],
-  "ratio": 0.73,
-  "sellBalance": 75900,
-  "sellChangePct": -4.5
+  "asOf": "2026-12-21",
+  "buyBalance": 56000,
+  "buyChangePct": 10.5,
+  "labels": [
+   "信用倍率悪化"
+  ],
+  "ratio": 1.62,
+  "sellBalance": 34500,
+  "sellChangePct": -56.5
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -8.2,
-  "currentPrice": 2308.0,
+  "benchReturn": -6.4,
+  "currentPrice": 2301.0,
   "d20": {
    "benchReturn": -5.6,
    "excessReturn": 6.6,
@@ -88,37 +91,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 10,
+   "pendingDays": 9,
    "stockReturn": null
   },
-  "excessReturn": 24.5,
+  "excessReturn": 22.3,
   "initialDate": "2026-10-06",
   "initialPrice": 1985.0,
-  "stockReturn": 16.3
+  "stockReturn": 15.9
  },
  "priceSetup": {
-  "asOf": "2026-12-18",
-  "atrState": "通常",
+  "asOf": "2026-12-22",
+  "atrState": "低ボラ",
   "distFrom52wHigh": 0.02,
   "labels": [
    "20日線の上",
-   "60日レンジ上位7%",
+   "60日レンジ上位9%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2175.8,
-  "ma200": 2016.0,
-  "ma60": 2063.8,
-  "rangePos60": 0.93,
-  "rel20": 16.5,
-  "rel60": 25.6,
-  "volumeRatio20": 0.95
+  "ma20": 2214.1,
+  "ma200": 2018.9,
+  "ma60": 2075.6,
+  "rangePos60": 0.91,
+  "rel20": 11.7,
+  "rel60": 22.0,
+  "volumeRatio20": 0.59
  },
  "reasons": [
   "1.3pt買い増し 6.8%→8.2%",
-  "60日レンジ上位7%",
+  "60日レンジ上位9%",
   "20日線上向き",
-  "TOPIX連動ETF比 +16.5pt（20日）"
+  "TOPIX連動ETF比 +11.7pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -359,7 +362,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-22",
+   "detail": "TREND → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup変化",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-22T03:46:53+09:00"
+ "updatedAt": "2026-12-22T16:03:30+09:00"
 }

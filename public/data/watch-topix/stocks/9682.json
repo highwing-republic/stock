@@ -9,10 +9,10 @@
   "closedAt": null,
   "id": "9682-2026-10-07",
   "overextended": false,
-  "setupType": "TREND",
+  "setupType": "BREAKOUT",
   "setups": [
-   "TREND",
-   "RECOVERY"
+   "BREAKOUT",
+   "TREND"
   ],
   "startedAt": "2026-10-07",
   "status": "REACTED",
@@ -75,13 +75,15 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-18",
-  "buyBalance": 55600,
-  "buyChangePct": 0.2,
-  "labels": [],
-  "ratio": 1.98,
-  "sellBalance": 28100,
-  "sellChangePct": -5.4
+  "asOf": "2026-12-21",
+  "buyBalance": 65100,
+  "buyChangePct": 18.8,
+  "labels": [
+   "信用倍率悪化"
+  ],
+  "ratio": 2.42,
+  "sellBalance": 26900,
+  "sellChangePct": -8.8
  },
  "pastEpisodes": [
   {
@@ -93,8 +95,8 @@
   }
  ],
  "performance": {
-  "benchReturn": -6.5,
-  "currentPrice": 1203.0,
+  "benchReturn": -4.7,
+  "currentPrice": 1217.0,
   "d20": {
    "benchReturn": -4.3,
    "excessReturn": 6.6,
@@ -110,37 +112,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 14,
+   "pendingDays": 13,
    "stockReturn": null
   },
-  "excessReturn": 11.7,
+  "excessReturn": 11.1,
   "initialDate": "2026-10-13",
   "initialPrice": 1144.0,
-  "stockReturn": 5.2
+  "stockReturn": 6.4
  },
  "priceSetup": {
-  "asOf": "2026-12-18",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.04,
+  "asOf": "2026-12-22",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.03,
   "labels": [
    "20日線の上",
-   "60日レンジ上位28%",
+   "60日レンジ上位20%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1189.1,
-  "ma200": 1081.2,
-  "ma60": 1171.5,
-  "rangePos60": 0.72,
-  "rel20": 2.4,
-  "rel60": 14.9,
-  "volumeRatio20": 0.82
+  "ma20": 1195.9,
+  "ma200": 1082.5,
+  "ma60": 1175.0,
+  "rangePos60": 0.8,
+  "rel20": -0.4,
+  "rel60": 11.3,
+  "volumeRatio20": 0.62
  },
  "reasons": [
   "新規大量保有 5.1%（株式会社みずほ銀行）",
-  "60日レンジ上位28%",
+  "60日レンジ上位20%",
   "20日線上向き",
-  "TOPIX連動ETF比 +2.4pt（20日）"
+  "52週高値まで3%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -374,7 +376,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-22",
+   "detail": "TREND → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup変化",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-22T03:46:53+09:00"
+ "updatedAt": "2026-12-22T16:03:30+09:00"
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T03:45:25+09:00",
+  "updatedAt": "2026-12-22T16:02:39+09:00",
   "company": {
     "securityCode": "4594",
     "ticker": "4594.T",
@@ -7,13 +7,13 @@
   },
   "events": [
     {
-      "docId": "S100ZP5I",
+      "docId": "S100ZPWY",
       "ticker": "4594.T",
       "securityCode": "4594",
       "companyName": "ブライトパス・バイオ株式会社",
-      "submitDatetime": "2026-12-18 16:40",
+      "submitDatetime": "2026-12-22 15:29",
       "filerName": "フィリップ・キャピタル証券株式会社",
-      "reportType": "change",
+      "reportType": "correction",
       "holdingRatio": 16.12,
       "previousHoldingRatio": 17.19,
       "holdingChange": -1.07,
@@ -32,8 +32,70 @@
         "return1d": null,
         "return5d": null,
         "return20d": null,
-        "returnCurrent": -8.89,
+        "returnCurrent": 2.44,
         "volumeRatio": null,
+        "marketExcessReturn": null
+      }
+    },
+    {
+      "docId": "S100ZPUE",
+      "ticker": "4594.T",
+      "securityCode": "4594",
+      "companyName": "ブライトパス・バイオ株式会社",
+      "submitDatetime": "2026-12-22 14:51",
+      "filerName": "フィリップ・キャピタル証券株式会社",
+      "reportType": "correction",
+      "holdingRatio": 17.19,
+      "previousHoldingRatio": 18.34,
+      "holdingChange": -1.15,
+      "purpose": "純投資",
+      "importantProposal": true,
+      "priceChange": null,
+      "volumeRatio": null,
+      "marketExcessReturn": null,
+      "signalScore": 0,
+      "signalReasons": [
+        "重要提案行為あり",
+        "保有割合減少"
+      ],
+      "stockUnreacted": false,
+      "metrics": {
+        "return1d": null,
+        "return5d": null,
+        "return20d": null,
+        "returnCurrent": 2.44,
+        "volumeRatio": null,
+        "marketExcessReturn": null
+      }
+    },
+    {
+      "docId": "S100ZP5I",
+      "ticker": "4594.T",
+      "securityCode": "4594",
+      "companyName": "ブライトパス・バイオ株式会社",
+      "submitDatetime": "2026-12-18 16:40",
+      "filerName": "フィリップ・キャピタル証券株式会社",
+      "reportType": "change",
+      "holdingRatio": 16.12,
+      "previousHoldingRatio": 17.19,
+      "holdingChange": -1.07,
+      "purpose": "純投資",
+      "importantProposal": true,
+      "priceChange": null,
+      "volumeRatio": 0.62,
+      "marketExcessReturn": null,
+      "signalScore": 0,
+      "signalReasons": [
+        "重要提案行為あり",
+        "保有割合減少"
+      ],
+      "stockUnreacted": false,
+      "metrics": {
+        "return1d": -8.89,
+        "return5d": null,
+        "return20d": null,
+        "returnCurrent": -6.67,
+        "volumeRatio": 0.62,
         "marketExcessReturn": null
       }
     },
@@ -63,7 +125,7 @@
         "return1d": -4.76,
         "return5d": 2.38,
         "return20d": null,
-        "returnCurrent": -2.38,
+        "returnCurrent": 0.0,
         "volumeRatio": 1.02,
         "marketExcessReturn": 4.76
       }
@@ -94,7 +156,7 @@
         "return1d": -2.56,
         "return5d": -7.69,
         "return20d": 10.26,
-        "returnCurrent": 5.13,
+        "returnCurrent": 7.69,
         "volumeRatio": 0.58,
         "marketExcessReturn": -0.91
       }
@@ -126,7 +188,7 @@
         "return1d": -6.52,
         "return5d": -8.7,
         "return20d": -19.57,
-        "returnCurrent": -10.87,
+        "returnCurrent": -8.7,
         "volumeRatio": 0.59,
         "marketExcessReturn": -4.29
       }
@@ -3289,9 +3351,19 @@
       "open": 40.0,
       "high": 41.0,
       "low": 40.0,
-      "close": null,
-      "adj_close": null,
+      "close": 41.0,
+      "adj_close": 41.0,
       "volume": 243900
+    },
+    {
+      "ticker": "4594.T",
+      "trade_date": "2026-12-22",
+      "open": 41.0,
+      "high": 43.0,
+      "low": 40.0,
+      "close": 42.0,
+      "adj_close": 42.0,
+      "volume": 1996800
     }
   ],
   "benchmark": [
@@ -7594,6 +7666,16 @@
       "close": null,
       "adj_close": null,
       "volume": 11188450
+    },
+    {
+      "ticker": "1306.T",
+      "trade_date": "2026-12-22",
+      "open": 412.1000061035156,
+      "high": 414.3999938964844,
+      "low": 411.5,
+      "close": 412.29998779296875,
+      "adj_close": 412.29998779296875,
+      "volume": 18378730
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"

@@ -1,0 +1,105 @@
+{
+ "company": {
+  "name": "任天堂",
+  "securityCode": "7974",
+  "tradingViewSymbol": "TSE:7974"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "7974-2026-12-22",
+  "overextended": false,
+  "setupType": null,
+  "setups": [],
+  "startedAt": "2026-12-22",
+  "status": "CANDIDATE",
+  "statusHistory": [
+   {
+    "date": "2026-12-22",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   }
+  ],
+  "watchStartedAt": null
+ },
+ "eventReactions": [
+  {
+   "d1": -1.0,
+   "d20": -12.0,
+   "d5": -8.4,
+   "eventId": "edinet:S100Z0EE",
+   "excess5": -6.6
+  },
+  {
+   "d1": -0.9,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZOBZ",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-21",
+  "buyBalance": 5264400,
+  "buyChangePct": -18.2,
+  "labels": [
+   "信用買残減少",
+   "信用倍率改善",
+   "売残増加"
+  ],
+  "ratio": 6.41,
+  "sellBalance": 821500,
+  "sellChangePct": 38.2
+ },
+ "pastEpisodes": [
+  {
+   "closeReason": "NO_SETUP",
+   "closedAt": "2026-10-08",
+   "id": "7974-2026-09-07",
+   "setupType": null,
+   "startedAt": "2026-09-07"
+  }
+ ],
+ "performance": null,
+ "priceSetup": {
+  "asOf": "2026-12-22",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.23,
+  "labels": [
+   "20日線の上",
+   "60日レンジ上位11%",
+   "60日線の上"
+  ],
+  "ma20": 8775.0,
+  "ma200": 8147.3,
+  "ma60": 8510.3,
+  "rangePos60": 0.89,
+  "rel20": -0.7,
+  "rel60": 15.3,
+  "volumeRatio20": 0.8
+ },
+ "reasons": [
+  "新規大量保有 5%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
+  "60日レンジ上位11%",
+  "信用買残 -18%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-09-07",
+   "detail": "保有割合 8.29259e+06%（キャピタル・リサーチ・アンド・マネージメント・カンパニー）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z0EE"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "保有割合 5.05%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOBZ"
+  }
+ ],
+ "updatedAt": "2026-12-22T16:02:51+09:00"
+}
