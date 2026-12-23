@@ -10,9 +10,7 @@
   "id": "4549-2026-11-06",
   "overextended": false,
   "setupType": "RECOVERY",
-  "setups": [
-   "RECOVERY"
-  ],
+  "setups": [],
   "startedAt": "2026-11-06",
   "status": "REACTED",
   "statusHistory": [
@@ -85,6 +83,13 @@
    "d5": -2.0,
    "eventId": "edinet:S100ZBW1",
    "excess5": -1.7
+  },
+  {
+   "d1": 0.2,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZOSO",
+   "excess5": null
   }
  ],
  "margin": {
@@ -108,12 +113,12 @@
   }
  ],
  "performance": {
-  "benchReturn": -3.5,
-  "currentPrice": 2421.0,
+  "benchReturn": -2.2,
+  "currentPrice": 2419.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 9,
+   "pendingDays": 8,
    "stockReturn": null
   },
   "d5": {
@@ -125,16 +130,16 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 49,
+   "pendingDays": 48,
    "stockReturn": null
   },
-  "excessReturn": 7.8,
+  "excessReturn": 6.4,
   "initialDate": "2026-12-03",
   "initialPrice": 2321.0,
-  "stockReturn": 4.3
+  "stockReturn": 4.2
  },
  "priceSetup": {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-23",
   "atrState": "低ボラ",
   "distFrom52wHigh": 0.3,
   "labels": [
@@ -142,18 +147,17 @@
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2353.3,
-  "ma200": 2587.2,
-  "ma60": 2336.6,
+  "ma20": 2372.9,
+  "ma200": 2576.7,
+  "ma60": 2339.8,
   "rangePos60": 0.68,
-  "rel20": 5.9,
-  "rel60": 9.2,
-  "volumeRatio20": 0.8
+  "rel20": -3.2,
+  "rel60": 6.4,
+  "volumeRatio20": 0.34
  },
  "reasons": [
   "新規大量保有 5.2%（野村證券株式会社）",
-  "20日線上向き",
-  "TOPIX連動ETF比 +5.9pt（20日）"
+  "20日線上向き"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -284,5 +288,5 @@
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOSO"
   }
  ],
- "updatedAt": "2026-12-23T01:37:23+09:00"
+ "updatedAt": "2026-12-23T15:34:39+09:00"
 }

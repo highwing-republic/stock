@@ -5,20 +5,26 @@
   "tradingViewSymbol": "TSE:4180"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "NO_SETUP",
+  "closedAt": "2026-12-23",
   "id": "4180-2026-11-20",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-11-20",
-  "status": "CANDIDATE",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-11-20",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-23",
+    "from": "CANDIDATE",
+    "reason_code": "NO_SETUP",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -51,6 +57,13 @@
    "d5": 5.4,
    "eventId": "edinet:S100ZIBU",
    "excess5": 5.6
+  },
+  {
+   "d1": -0.6,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZPVM",
+   "excess5": null
   }
  ],
  "margin": {
@@ -67,17 +80,19 @@
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-23",
   "atrState": "通常",
-  "distFrom52wHigh": 0.23,
-  "labels": [],
+  "distFrom52wHigh": 0.18,
+  "labels": [
+   "20日線の上"
+  ],
   "ma20": 1348.8,
-  "ma200": 1095.6,
-  "ma60": 1400.2,
-  "rangePos60": 0.18,
-  "rel20": -7.1,
-  "rel60": -9.1,
-  "volumeRatio20": 0.67
+  "ma200": 1104.6,
+  "ma60": 1395.3,
+  "rangePos60": 0.35,
+  "rel20": -7.3,
+  "rel60": -2.0,
+  "volumeRatio20": 0.59
  },
  "reasons": [
   "新規大量保有 5.5%（ベイリー・ギフォード・アンド・カンパニー）",
@@ -126,7 +141,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "6.79% → 4.84%（Ｐｅａｋ　ＸＶ　Ｐａｒｔｎｅｒｓ　Ｉｎｖｅｓｔｍｅｎｔｓ　ＩＶ）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPVM"
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "期限内にPrice Setupが成立しなかった",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-23T01:37:23+09:00"
+ "updatedAt": "2026-12-23T15:34:39+09:00"
 }

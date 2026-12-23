@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:36:05+09:00",
+  "updatedAt": "2026-12-23T15:33:18+09:00",
   "company": {
     "securityCode": "4634",
     "ticker": "4634.T",
@@ -20,17 +20,17 @@
       "purpose": "政策投資（インキ等材料の主要仕入先であり業務上緊密な関係を保持するために保有している。）ただし、（６）「当該株券等に関する担保契約等重要な契約」に記載の通り、提出者は、2026年11月13日付で、発行者との間で公開買付応募契約を締結し、発行者による発行者の普通株式に対する公開買付け（以下「本公開買付け」という。）に提出者が保有する発行者株式10,446,988株を一定の条件の下で応募することについて、発行者と合意しました。上記の合意に基づいて、提出者は、提出者が保有する発行者普通株式10,446,988株について本公開買付けに応募しました。本公開買付けは、2026年12月14日に終了し、提出者が保有する発行者普通株式10,446,988株について買付けが成立しました。なお、本公開買付けの決済日は2027年１月７日を予定しております。",
       "importantProposal": false,
       "priceChange": null,
-      "volumeRatio": null,
+      "volumeRatio": 0.54,
       "marketExcessReturn": null,
       "signalScore": 0,
       "signalReasons": [],
       "stockUnreacted": false,
       "metrics": {
-        "return1d": null,
+        "return1d": 1.52,
         "return5d": null,
         "return20d": null,
-        "returnCurrent": 0.57,
-        "volumeRatio": null,
+        "returnCurrent": 1.9,
+        "volumeRatio": 0.54,
         "marketExcessReturn": null
       }
     },
@@ -47,21 +47,22 @@
       "holdingChange": null,
       "purpose": "株主価値向上のために発行者との建設的対話及び発行者への重要提案行為等を行うこと、並びに純投資。重要提案行為等：当該目的を達成するため、2027年3月末迄に、資本政策に関する重要な変更（有利子負債の活用及び株主資本の抑制を通じて資本構成を改善すること）、増配及び政策保有株式の売却の重要提案行為等を行う予定です。買付開始前に、買付開始日から大量保有報告書提出日までの間に株券等保有割合が5%超となる買付けを行うことについての決定を行っております（5%を超えて具体的に何%まで買うという決定までは行っておりません。）。本報告書の提出義務発生日現在においては、大量保有報告書提出日まで、買付価格の上限を5,200円とし、日々の市場関与率の上限を35%として買い付けることをその内容としております。",
       "importantProposal": false,
-      "priceChange": null,
-      "volumeRatio": 1.13,
-      "marketExcessReturn": null,
-      "signalScore": 30,
+      "priceChange": 2.49,
+      "volumeRatio": 0.89,
+      "marketExcessReturn": -0.35,
+      "signalScore": 40,
       "signalReasons": [
-        "新規大量保有"
+        "新規大量保有",
+        "株価未反応"
       ],
-      "stockUnreacted": false,
+      "stockUnreacted": true,
       "metrics": {
         "return1d": 0.76,
-        "return5d": null,
+        "return5d": 2.49,
         "return20d": null,
-        "returnCurrent": 1.15,
-        "volumeRatio": 1.13,
-        "marketExcessReturn": null
+        "returnCurrent": 2.49,
+        "volumeRatio": 0.89,
+        "marketExcessReturn": -0.35
       }
     },
     {
@@ -90,7 +91,7 @@
         "return1d": 0.0,
         "return5d": 3.19,
         "return20d": null,
-        "returnCurrent": 5.38,
+        "returnCurrent": 6.77,
         "volumeRatio": 0.71,
         "marketExcessReturn": 5.57
       }
@@ -121,7 +122,7 @@
         "return1d": -0.51,
         "return5d": 4.73,
         "return20d": 8.85,
-        "returnCurrent": 8.85,
+        "returnCurrent": 10.29,
         "volumeRatio": 1.12,
         "marketExcessReturn": 3.31
       }
@@ -4354,9 +4355,19 @@
       "open": 5310.0,
       "high": 5360.0,
       "low": 5290.0,
-      "close": null,
-      "adj_close": null,
+      "close": 5340.0,
+      "adj_close": 5340.0,
       "volume": 104800
+    },
+    {
+      "ticker": "4634.T",
+      "trade_date": "2026-12-23",
+      "open": 5340.0,
+      "high": 5380.0,
+      "low": 5330.0,
+      "close": 5360.0,
+      "adj_close": 5360.0,
+      "volume": 34800
     }
   ],
   "benchmark": [
@@ -8669,6 +8680,16 @@
       "close": null,
       "adj_close": null,
       "volume": 18378730
+    },
+    {
+      "ticker": "1306.T",
+      "trade_date": "2026-12-23",
+      "open": 411.3999938964844,
+      "high": 413.0,
+      "low": 409.1000061035156,
+      "close": 409.70001220703125,
+      "adj_close": 409.70001220703125,
+      "volume": 12902390
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"

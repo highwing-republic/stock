@@ -10,9 +10,7 @@
   "id": "8876-2026-12-02",
   "overextended": false,
   "setupType": "TREND",
-  "setups": [
-   "TREND"
-  ],
+  "setups": [],
   "startedAt": "2026-12-02",
   "status": "STRENGTHENING",
   "statusHistory": [
@@ -55,7 +53,7 @@
   {
    "d1": -4.6,
    "d20": null,
-   "d5": null,
+   "d5": -4.0,
    "eventId": "edinet:S100ZNLG",
    "excess5": null
   }
@@ -73,12 +71,12 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -1.8,
-  "currentPrice": 2562.0,
+  "benchReturn": -0.6,
+  "currentPrice": 2559.5,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 8,
+   "pendingDays": 7,
    "stockReturn": null
   },
   "d5": {
@@ -90,36 +88,35 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 48,
+   "pendingDays": 47,
    "stockReturn": null
   },
-  "excessReturn": -0.1,
+  "excessReturn": -1.4,
   "initialDate": "2026-12-02",
   "initialPrice": 2611.0,
-  "stockReturn": -1.9
+  "stockReturn": -2.0
  },
  "priceSetup": {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-23",
   "atrState": "高ボラ",
   "distFrom52wHigh": 0.06,
   "labels": [
-   "20日線の上",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2541.2,
-  "ma200": 2097.7,
-  "ma60": 2436.0,
-  "rangePos60": 0.68,
-  "rel20": 8.4,
-  "rel60": 20.5,
-  "volumeRatio20": 0.98
+  "ma20": 2572.6,
+  "ma200": 2109.1,
+  "ma60": 2451.4,
+  "rangePos60": 0.66,
+  "rel20": 0.3,
+  "rel60": 16.1,
+  "volumeRatio20": 0.56
  },
  "reasons": [
   "新規大量保有 5%（ダルトン　インベストメンツ　インク）",
-  "20日線上向き",
-  "TOPIX連動ETF比 +8.4pt（20日）",
-  "52週高値まで6%"
+  "TOPIX連動ETF比 +0.3pt（20日）",
+  "52週高値まで6%",
+  "信用買残 -8%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -171,7 +168,14 @@
    "kind": "STATUS",
    "label": "STRENGTHENING",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "TREND → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-23T01:36:23+09:00"
+ "updatedAt": "2026-12-23T15:33:34+09:00"
 }

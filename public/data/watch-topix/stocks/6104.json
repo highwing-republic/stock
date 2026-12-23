@@ -9,19 +9,27 @@
   "closedAt": null,
   "id": "6104-2026-11-09",
   "overextended": false,
-  "setupType": null,
-  "setups": [],
+  "setupType": "RECOVERY",
+  "setups": [
+   "RECOVERY"
+  ],
   "startedAt": "2026-11-09",
-  "status": "CANDIDATE",
+  "status": "WATCH",
   "statusHistory": [
    {
     "date": "2026-11-09",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-23",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
    }
   ],
-  "watchStartedAt": null
+  "watchStartedAt": "2026-12-23"
  },
  "eventReactions": [
   {
@@ -143,26 +151,52 @@
    "startedAt": "2026-10-28"
   }
  ],
- "performance": null,
+ "performance": {
+  "benchReturn": 0.0,
+  "currentPrice": 4055.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 20,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 5,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 60,
+   "stockReturn": null
+  },
+  "excessReturn": 0.0,
+  "initialDate": "2026-12-23",
+  "initialPrice": 4055.0,
+  "stockReturn": 0.0
+ },
  "priceSetup": {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-23",
   "atrState": "通常",
-  "distFrom52wHigh": 0.21,
+  "distFrom52wHigh": 0.2,
   "labels": [
-   "20日線の上"
+   "20日線の上",
+   "20日線が上向き"
   ],
-  "ma20": 3972.2,
-  "ma200": 4286.6,
-  "ma60": 4451.7,
-  "rangePos60": 0.21,
-  "rel20": 0.5,
-  "rel60": -4.5,
-  "volumeRatio20": 0.85
+  "ma20": 4005.2,
+  "ma200": 4281.7,
+  "ma60": 4428.2,
+  "rangePos60": 0.24,
+  "rel20": -1.1,
+  "rel60": -8.2,
+  "volumeRatio20": 0.33
  },
  "reasons": [
   "1.1pt買い増し 13.7%→14.8%",
   "30日以内に2回買い増し",
-  "TOPIX連動ETF比 +0.5pt（20日）",
+  "20日線上向き",
   "信用買残 -9%"
  ],
  "schemaVersion": 1,
@@ -285,7 +319,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-23T01:37:23+09:00"
+ "updatedAt": "2026-12-23T15:34:39+09:00"
 }

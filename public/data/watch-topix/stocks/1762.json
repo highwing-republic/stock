@@ -51,6 +51,13 @@
    "d5": -1.1,
    "eventId": "edinet:S100ZNKC",
    "excess5": null
+  },
+  {
+   "d1": -1.1,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZPHM",
+   "excess5": null
   }
  ],
  "margin": {
@@ -67,51 +74,54 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 1.5,
-  "currentPrice": 4365.0,
+  "benchReturn": 2.8,
+  "currentPrice": 4460.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 17,
+   "pendingDays": 16,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 2,
+   "pendingDays": 1,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 57,
+   "pendingDays": 56,
    "stockReturn": null
   },
-  "excessReturn": -1.6,
+  "excessReturn": -0.7,
   "initialDate": "2026-12-15",
   "initialPrice": 4370.0,
-  "stockReturn": -0.1
+  "stockReturn": 2.1
  },
  "priceSetup": {
-  "asOf": "2026-12-18",
-  "atrState": "高ボラ",
-  "distFrom52wHigh": 0.06,
+  "asOf": "2026-12-23",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.04,
   "labels": [
    "20日線の上",
+   "60日レンジ上位23%",
+   "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 4352.8,
-  "ma200": 3800.6,
-  "ma60": 4190.2,
-  "rangePos60": 0.66,
-  "rel20": -1.2,
-  "rel60": 9.2,
-  "volumeRatio20": 0.53
+  "ma20": 4369.8,
+  "ma200": 3809.3,
+  "ma60": 4205.2,
+  "rangePos60": 0.77,
+  "rel20": -6.5,
+  "rel60": 11.4,
+  "volumeRatio20": 0.28
  },
  "reasons": [
   "1996.4pt買い増し 25.6%→2022%",
-  "52週高値まで6%",
-  "信用買残 -12%"
+  "60日レンジ上位23%",
+  "20日線上向き",
+  "52週高値まで4%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -172,5 +182,5 @@
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPHM"
   }
  ],
- "updatedAt": "2026-12-23T01:37:23+09:00"
+ "updatedAt": "2026-12-23T15:34:39+09:00"
 }

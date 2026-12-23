@@ -14,7 +14,7 @@
    "TREND"
   ],
   "startedAt": "2026-12-04",
-  "status": "WATCH",
+  "status": "REACTED",
   "statusHistory": [
    {
     "date": "2026-12-04",
@@ -27,6 +27,12 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
+   },
+   {
+    "date": "2026-12-23",
+    "from": "WATCH",
+    "reason_code": "EXCESS_THRESHOLD",
+    "to": "REACTED"
    }
   ],
   "watchStartedAt": "2026-12-04"
@@ -54,12 +60,12 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -1.7,
-  "currentPrice": 3870.0,
+  "benchReturn": -0.4,
+  "currentPrice": 3985.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 10,
+   "pendingDays": 9,
    "stockReturn": null
   },
   "d5": {
@@ -71,37 +77,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 50,
+   "pendingDays": 49,
    "stockReturn": null
   },
-  "excessReturn": 9.2,
+  "excessReturn": 11.1,
   "initialDate": "2026-12-04",
   "initialPrice": 3600.0,
-  "stockReturn": 7.5
+  "stockReturn": 10.7
  },
  "priceSetup": {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-23",
   "atrState": "通常",
-  "distFrom52wHigh": 0.01,
+  "distFrom52wHigh": 0.02,
   "labels": [
    "20日線の上",
-   "60日レンジ上位3%",
+   "60日レンジ上位4%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 3480.2,
-  "ma200": 2840.3,
-  "ma60": 3122.9,
-  "rangePos60": 0.97,
-  "rel20": 27.8,
-  "rel60": 40.5,
-  "volumeRatio20": 1.05
+  "ma20": 3625.5,
+  "ma200": 2847.8,
+  "ma60": 3176.7,
+  "rangePos60": 0.96,
+  "rel20": 20.9,
+  "rel60": 41.2,
+  "volumeRatio20": 0.37
  },
  "reasons": [
   "新規大量保有 5.4%（三井住友トラスト・アセットマネジメント株式会社）",
-  "60日レンジ上位3%",
+  "60日レンジ上位4%",
   "20日線上向き",
-  "TOPIX連動ETF比 +27.8pt（20日）"
+  "TOPIX連動ETF比 +20.9pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -146,7 +152,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "TOPIX連動ETFとの差が大きくなった",
+   "kind": "STATUS",
+   "label": "REACTED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-23T01:36:23+09:00"
+ "updatedAt": "2026-12-23T15:33:34+09:00"
 }

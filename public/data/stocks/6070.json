@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:36:05+09:00",
+  "updatedAt": "2026-12-23T15:33:18+09:00",
   "company": {
     "securityCode": "6070",
     "ticker": "6070.T",
@@ -20,7 +20,7 @@
       "purpose": "当該有価証券は、グループの資産運用および管理機能に関連して保有されているものです。 / 当該有価証券は、当社の投資運用および資産管理機能に関連して保有されています。 / 信託契約および投資一任契約に基づき顧客資産を運用する目的で保有。当該証券の名義は当社ではなく、顧客指定のカストディアンバンクの名義となります。",
       "importantProposal": false,
       "priceChange": null,
-      "volumeRatio": null,
+      "volumeRatio": 0.6,
       "marketExcessReturn": null,
       "signalScore": 30,
       "signalReasons": [
@@ -28,11 +28,11 @@
       ],
       "stockUnreacted": false,
       "metrics": {
-        "return1d": null,
+        "return1d": 1.18,
         "return5d": null,
         "return20d": null,
-        "returnCurrent": 0.0,
-        "volumeRatio": null,
+        "returnCurrent": 1.18,
+        "volumeRatio": 0.6,
         "marketExcessReturn": null
       }
     }
@@ -3354,9 +3354,19 @@
       "open": 2880.0,
       "high": 2937.0,
       "low": 2880.0,
-      "close": null,
-      "adj_close": null,
+      "close": 2920.0,
+      "adj_close": 2920.0,
       "volume": 24200
+    },
+    {
+      "ticker": "6070.T",
+      "trade_date": "2026-12-23",
+      "open": 2936.0,
+      "high": 2950.0,
+      "low": 2906.0,
+      "close": 2925.0,
+      "adj_close": 2925.0,
+      "volume": 16800
     }
   ],
   "benchmark": [
@@ -7669,6 +7679,16 @@
       "close": null,
       "adj_close": null,
       "volume": 18378730
+    },
+    {
+      "ticker": "1306.T",
+      "trade_date": "2026-12-23",
+      "open": 411.3999938964844,
+      "high": 413.0,
+      "low": 409.1000061035156,
+      "close": 409.70001220703125,
+      "adj_close": 409.70001220703125,
+      "volume": 12902390
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"
