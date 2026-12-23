@@ -12,7 +12,7 @@
   "setupType": "TREND",
   "setups": [],
   "startedAt": "2026-12-17",
-  "status": "BROKEN",
+  "status": "WATCH",
   "statusHistory": [
    {
     "date": "2026-12-17",
@@ -25,12 +25,6 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
-   },
-   {
-    "date": "2026-12-23",
-    "from": "WATCH",
-    "reason_code": "BELOW_MA20",
-    "to": "BROKEN"
    }
   ],
   "watchStartedAt": "2026-12-17"
@@ -102,9 +96,9 @@
   {
    "d1": 0.8,
    "d20": null,
-   "d5": -2.8,
+   "d5": null,
    "eventId": "edinet:S100ZO0E",
-   "excess5": -6.8
+   "excess5": null
   }
  ],
  "margin": {
@@ -137,45 +131,45 @@
   }
  ],
  "performance": {
-  "benchReturn": 2.2,
-  "currentPrice": 2264.0,
+  "benchReturn": 2.9,
+  "currentPrice": 2268.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 17,
+   "pendingDays": 18,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 2,
+   "pendingDays": 3,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 57,
+   "pendingDays": 58,
    "stockReturn": null
   },
-  "excessReturn": -5.7,
+  "excessReturn": -6.2,
   "initialDate": "2026-12-17",
   "initialPrice": 2346.5,
-  "stockReturn": -3.5
+  "stockReturn": -3.3
  },
  "priceSetup": {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-22",
   "atrState": "通常",
   "distFrom52wHigh": 0.07,
   "labels": [
    "60日線の上"
   ],
-  "ma20": 2315.1,
-  "ma200": 2084.4,
-  "ma60": 2230.1,
-  "rangePos60": 0.56,
-  "rel20": -7.5,
-  "rel60": 6.8,
-  "volumeRatio20": 0.83
+  "ma20": 2319.9,
+  "ma200": 2083.4,
+  "ma60": 2228.9,
+  "rangePos60": 0.57,
+  "rel20": -8.5,
+  "rel60": 7.4,
+  "volumeRatio20": 1.07
  },
  "reasons": [
   "1pt買い増し 8.4%→9.4%",
@@ -266,14 +260,7 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-23",
-   "detail": "20日線を連続で下回った",
-   "kind": "STATUS",
-   "label": "BROKEN",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-23T23:19:41+09:00"
+ "updatedAt": "2026-12-24T01:23:32+09:00"
 }

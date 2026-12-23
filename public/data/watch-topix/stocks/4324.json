@@ -5,14 +5,14 @@
   "tradingViewSymbol": "TSE:4324"
  },
  "episode": {
-  "closeReason": "EXPIRED",
-  "closedAt": "2026-12-23",
+  "closeReason": null,
+  "closedAt": null,
   "id": "4324-2026-07-06",
   "overextended": true,
   "setupType": "TREND",
   "setups": [],
   "startedAt": "2026-07-06",
-  "status": "CLOSED",
+  "status": "REACTED",
   "statusHistory": [
    {
     "date": "2026-07-06",
@@ -43,12 +43,6 @@
     "from": "CONFIRMED",
     "reason_code": "EXCESS_THRESHOLD",
     "to": "REACTED"
-   },
-   {
-    "date": "2026-12-23",
-    "from": "REACTED",
-    "reason_code": "EXPIRED",
-    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-07-06"
@@ -138,8 +132,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -4.1,
-  "currentPrice": 3466.0,
+  "benchReturn": -3.5,
+  "currentPrice": 3522.0,
   "d20": {
    "benchReturn": -3.5,
    "excessReturn": 8.8,
@@ -158,23 +152,23 @@
    "pendingDays": 0,
    "stockReturn": 7.0
   },
-  "excessReturn": 9.0,
+  "excessReturn": 10.1,
   "initialDate": "2026-07-06",
   "initialPrice": 3305.0,
-  "stockReturn": 4.9
+  "stockReturn": 6.6
  },
  "priceSetup": {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-22",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.16,
+  "distFrom52wHigh": 0.14,
   "labels": [],
-  "ma20": 3540.4,
-  "ma200": 3346.6,
-  "ma60": 3676.3,
-  "rangePos60": 0.16,
-  "rel20": -10.3,
-  "rel60": 0.3,
-  "volumeRatio20": 0.56
+  "ma20": 3553.2,
+  "ma200": 3343.9,
+  "ma60": 3678.3,
+  "rangePos60": 0.23,
+  "rel20": -10.1,
+  "rel60": 2.2,
+  "volumeRatio20": 0.79
  },
  "reasons": [
   "0.1pt買い増し 7.7%→7.8%",
@@ -182,6 +176,13 @@
  ],
  "schemaVersion": 1,
  "timeline": [
+  {
+   "date": "2026-07-06",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  },
   {
    "date": "2026-07-07",
    "detail": "60日高値を更新",
@@ -594,14 +595,7 @@
    "kind": "EVENT",
    "label": "保有割合の減少",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM6H"
-  },
-  {
-   "date": "2026-12-23",
-   "detail": "観察期限に到達",
-   "kind": "STATUS",
-   "label": "CLOSED",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-23T23:20:18+09:00"
+ "updatedAt": "2026-12-24T01:24:17+09:00"
 }

@@ -10,7 +10,10 @@
   "id": "4565-2026-08-21",
   "overextended": true,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND",
+   "RECOVERY"
+  ],
   "startedAt": "2026-08-21",
   "status": "REACTED",
   "statusHistory": [
@@ -99,7 +102,7 @@
   },
   {
    "d1": 4.1,
-   "d20": 9.7,
+   "d20": null,
    "d5": 14.8,
    "eventId": "edinet:S100ZJYB",
    "excess5": 10.4
@@ -123,8 +126,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -3.4,
-  "currentPrice": 2044.0,
+  "benchReturn": -2.8,
+  "currentPrice": 2180.0,
   "d20": {
    "benchReturn": 0.5,
    "excessReturn": 17.3,
@@ -143,32 +146,34 @@
    "pendingDays": 0,
    "stockReturn": 45.1
   },
-  "excessReturn": 88.7,
+  "excessReturn": 100.4,
   "initialDate": "2026-08-21",
   "initialPrice": 1103.0,
-  "stockReturn": 85.3
+  "stockReturn": 97.6
  },
  "priceSetup": {
-  "asOf": "2026-12-23",
-  "atrState": "高ボラ",
-  "distFrom52wHigh": 0.11,
+  "asOf": "2026-12-22",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.05,
   "labels": [
-   "60日レンジ上位22%",
+   "20日線の上",
+   "60日レンジ上位10%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2091.1,
-  "ma200": 1208.1,
-  "ma60": 1662.5,
-  "rangePos60": 0.78,
-  "rel20": 6.2,
-  "rel60": 65.8,
-  "volumeRatio20": 0.9
+  "ma20": 2082.1,
+  "ma200": 1202.7,
+  "ma60": 1649.5,
+  "rangePos60": 0.9,
+  "rel20": 23.5,
+  "rel60": 75.3,
+  "volumeRatio20": 0.94
  },
  "reasons": [
   "新規大量保有 5.3%（Ｃｈｒｉｓｔｏｐｈｅｒ　Ｒｏｂｅｒｔ　Ｃａｒｇｉｌｌ）",
-  "60日レンジ上位22%",
-  "TOPIX連動ETF比 +6.2pt（20日）"
+  "60日レンジ上位10%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +23.5pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -577,14 +582,7 @@
    "kind": "SETUP",
    "label": "Price Setup改善",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-23",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-23T23:20:18+09:00"
+ "updatedAt": "2026-12-24T01:24:17+09:00"
 }

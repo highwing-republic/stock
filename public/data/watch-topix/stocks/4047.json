@@ -5,8 +5,8 @@
   "tradingViewSymbol": "TSE:4047"
  },
  "episode": {
-  "closeReason": "BROKEN",
-  "closedAt": "2026-12-23",
+  "closeReason": null,
+  "closedAt": null,
   "id": "4047-2026-12-18",
   "overextended": false,
   "setupType": "RECOVERY",
@@ -14,7 +14,7 @@
    "RECOVERY"
   ],
   "startedAt": "2026-12-18",
-  "status": "CLOSED",
+  "status": "BROKEN",
   "statusHistory": [
    {
     "date": "2026-12-18",
@@ -33,12 +33,6 @@
     "from": "WATCH",
     "reason_code": "BELOW_MA60",
     "to": "BROKEN"
-   },
-   {
-    "date": "2026-12-23",
-    "from": "BROKEN",
-    "reason_code": "BROKEN",
-    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-12-18"
@@ -87,49 +81,51 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 1.3,
-  "currentPrice": 1633.0,
+  "benchReturn": 2.0,
+  "currentPrice": 1649.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 18,
+   "pendingDays": 19,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 3,
+   "pendingDays": 4,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 58,
+   "pendingDays": 59,
    "stockReturn": null
   },
-  "excessReturn": -4.8,
+  "excessReturn": -4.5,
   "initialDate": "2026-12-18",
   "initialPrice": 1692.0,
-  "stockReturn": -3.5
+  "stockReturn": -2.5
  },
  "priceSetup": {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-22",
   "atrState": "通常",
-  "distFrom52wHigh": 0.63,
+  "distFrom52wHigh": 0.62,
   "labels": [
+   "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 1636.8,
-  "ma200": 2292.9,
-  "ma60": 1875.8,
-  "rangePos60": 0.22,
-  "rel20": 15.5,
-  "rel60": -27.9,
-  "volumeRatio20": 1.03
+  "ma20": 1623.8,
+  "ma200": 2293.4,
+  "ma60": 1888.3,
+  "rangePos60": 0.24,
+  "rel20": 3.5,
+  "rel60": -27.5,
+  "volumeRatio20": 1.22
  },
  "reasons": [
   "新規大量保有 5.1%（ジェー・ピー・モルガン・セキュリティーズ・ピーエルシー）",
-  "TOPIX連動ETF比 +15.5pt（20日）"
+  "20日線上向き",
+  "TOPIX連動ETF比 +3.5pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -181,21 +177,7 @@
    "kind": "STATUS",
    "label": "BROKEN",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-23",
-   "detail": "RECOVERY → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-23",
-   "detail": "Price Setupが崩れた",
-   "kind": "STATUS",
-   "label": "CLOSED",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-23T23:20:18+09:00"
+ "updatedAt": "2026-12-24T01:24:17+09:00"
 }
