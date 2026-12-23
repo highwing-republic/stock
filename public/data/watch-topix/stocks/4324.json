@@ -5,14 +5,14 @@
   "tradingViewSymbol": "TSE:4324"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "EXPIRED",
+  "closedAt": "2026-12-23",
   "id": "4324-2026-07-06",
   "overextended": true,
   "setupType": "TREND",
   "setups": [],
   "startedAt": "2026-07-06",
-  "status": "REACTED",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-07-06",
@@ -43,6 +43,12 @@
     "from": "CONFIRMED",
     "reason_code": "EXCESS_THRESHOLD",
     "to": "REACTED"
+   },
+   {
+    "date": "2026-12-23",
+    "from": "REACTED",
+    "reason_code": "EXPIRED",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-07-06"
@@ -120,20 +126,20 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-21",
-  "buyBalance": 148600,
-  "buyChangePct": 4.9,
+  "asOf": "2026-12-22",
+  "buyBalance": 146300,
+  "buyChangePct": 5.8,
   "labels": [
    "信用倍率悪化"
   ],
-  "ratio": 0.37,
-  "sellBalance": 404500,
-  "sellChangePct": -23.6
+  "ratio": 0.34,
+  "sellBalance": 430100,
+  "sellChangePct": -12.5
  },
  "pastEpisodes": [],
  "performance": {
   "benchReturn": -4.1,
-  "currentPrice": 3453.0,
+  "currentPrice": 3466.0,
   "d20": {
    "benchReturn": -3.5,
    "excessReturn": 8.8,
@@ -152,23 +158,23 @@
    "pendingDays": 0,
    "stockReturn": 7.0
   },
-  "excessReturn": 8.6,
+  "excessReturn": 9.0,
   "initialDate": "2026-07-06",
   "initialPrice": 3305.0,
-  "stockReturn": 4.5
+  "stockReturn": 4.9
  },
  "priceSetup": {
   "asOf": "2026-12-23",
   "atrState": "低ボラ",
   "distFrom52wHigh": 0.16,
   "labels": [],
-  "ma20": 3539.8,
-  "ma200": 3346.5,
-  "ma60": 3676.1,
-  "rangePos60": 0.14,
-  "rel20": -13.3,
-  "rel60": 0.2,
-  "volumeRatio20": 0.33
+  "ma20": 3540.4,
+  "ma200": 3346.6,
+  "ma60": 3676.3,
+  "rangePos60": 0.16,
+  "rel20": -10.3,
+  "rel60": 0.3,
+  "volumeRatio20": 0.56
  },
  "reasons": [
   "0.1pt買い増し 7.7%→7.8%",
@@ -176,13 +182,6 @@
  ],
  "schemaVersion": 1,
  "timeline": [
-  {
-   "date": "2026-07-06",
-   "detail": "Price Setupが成立",
-   "kind": "STATUS",
-   "label": "WATCH",
-   "sourceUrl": null
-  },
   {
    "date": "2026-07-07",
    "detail": "60日高値を更新",
@@ -595,7 +594,14 @@
    "kind": "EVENT",
    "label": "保有割合の減少",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM6H"
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "観察期限に到達",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-23T15:34:39+09:00"
+ "updatedAt": "2026-12-23T19:52:47+09:00"
 }

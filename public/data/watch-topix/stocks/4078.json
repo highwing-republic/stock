@@ -7,17 +7,17 @@
  "episode": {
   "closeReason": null,
   "closedAt": null,
-  "id": "4078-2026-12-23",
+  "id": "4078-2026-12-22",
   "overextended": false,
   "setupType": "RECOVERY",
   "setups": [
    "RECOVERY"
   ],
-  "startedAt": "2026-12-23",
+  "startedAt": "2026-12-22",
   "status": "WATCH",
   "statusHistory": [
    {
-    "date": "2026-12-23",
+    "date": "2026-12-22",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
@@ -159,7 +159,7 @@
    "excess5": 0.8
   },
   {
-   "d1": 1.1,
+   "d1": -0.6,
    "d20": null,
    "d5": null,
    "eventId": "edinet:S100ZO8M",
@@ -167,16 +167,16 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-21",
-  "buyBalance": 433800,
-  "buyChangePct": -17.1,
+  "asOf": "2026-12-22",
+  "buyBalance": 429400,
+  "buyChangePct": -17.5,
   "labels": [
    "信用買残減少",
    "信用倍率改善"
   ],
-  "ratio": 17.71,
-  "sellBalance": 24500,
-  "sellChangePct": -3.9
+  "ratio": 18.04,
+  "sellBalance": 23800,
+  "sellChangePct": -7.0
  },
  "pastEpisodes": [
   {
@@ -225,15 +225,15 @@
   "ma200": 3755.6,
   "ma60": 3376.7,
   "rangePos60": 0.46,
-  "rel20": 3.8,
-  "rel60": -4.6,
-  "volumeRatio20": 0.57
+  "rel20": 6.4,
+  "rel60": -4.9,
+  "volumeRatio20": 0.67
  },
  "reasons": [
   "1.1pt買い増し 5.1%→6.2%",
   "20日線上向き",
-  "TOPIX連動ETF比 +3.8pt（20日）",
-  "信用買残 -17%"
+  "TOPIX連動ETF比 +6.4pt（20日）",
+  "信用買残 -18%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -371,6 +371,27 @@
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZO8M"
   },
   {
+   "date": "2026-12-22",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
    "date": "2026-12-23",
    "detail": "Price Setupが成立",
    "kind": "STATUS",
@@ -378,5 +399,5 @@
    "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-23T15:34:39+09:00"
+ "updatedAt": "2026-12-23T19:52:47+09:00"
 }

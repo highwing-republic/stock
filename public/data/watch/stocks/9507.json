@@ -9,19 +9,33 @@
   "closedAt": null,
   "id": "9507-2026-12-07",
   "overextended": false,
-  "setupType": null,
-  "setups": [],
+  "setupType": "RECOVERY",
+  "setups": [
+   "RECOVERY"
+  ],
   "startedAt": "2026-12-07",
-  "status": "CANDIDATE",
+  "status": "STRENGTHENING",
   "statusHistory": [
    {
     "date": "2026-12-07",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-22",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
+   },
+   {
+    "date": "2026-12-23",
+    "from": "WATCH",
+    "reason_code": "REL20_POSITIVE",
+    "to": "STRENGTHENING"
    }
   ],
-  "watchStartedAt": null
+  "watchStartedAt": "2026-12-22"
  },
  "eventReactions": [
   {
@@ -82,15 +96,15 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-21",
-  "buyBalance": 193900,
-  "buyChangePct": 1.3,
+  "asOf": "2026-12-22",
+  "buyBalance": 192100,
+  "buyChangePct": 1.1,
   "labels": [
    "信用倍率悪化"
   ],
-  "ratio": 1.88,
-  "sellBalance": 103000,
-  "sellChangePct": -32.9
+  "ratio": 1.85,
+  "sellBalance": 104000,
+  "sellChangePct": -28.5
  },
  "pastEpisodes": [
   {
@@ -108,7 +122,32 @@
    "startedAt": "2026-10-13"
   }
  ],
- "performance": null,
+ "performance": {
+  "benchReturn": -0.7,
+  "currentPrice": 1979.5,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 19,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 4,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 59,
+   "stockReturn": null
+  },
+  "excessReturn": -0.7,
+  "initialDate": "2026-12-22",
+  "initialPrice": 2008.0,
+  "stockReturn": -1.4
+ },
  "priceSetup": {
   "asOf": "2026-12-23",
   "atrState": "低ボラ",
@@ -117,17 +156,18 @@
    "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 1959.8,
-  "ma200": 1774.6,
+  "ma20": 1959.9,
+  "ma200": 1774.7,
   "ma60": 2036.2,
-  "rangePos60": 0.27,
-  "rel20": -1.8,
-  "rel60": -1.4,
-  "volumeRatio20": 0.53
+  "rangePos60": 0.28,
+  "rel20": 0.8,
+  "rel60": -1.7,
+  "volumeRatio20": 0.97
  },
  "reasons": [
   "新規大量保有 5.1%（ＦＩＡＭ　ＬＬＣ）",
-  "20日線上向き"
+  "20日線上向き",
+  "TOPIX連動ETF比 +0.8pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -209,12 +249,33 @@
    "sourceUrl": null
   },
   {
-   "date": "2026-12-23",
-   "detail": "RECOVERY → なし",
+   "date": "2026-12-22",
+   "detail": "なし → RECOVERY",
    "kind": "SETUP",
-   "label": "Price Setup解消",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-22",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "STATUS",
+   "label": "STRENGTHENING",
    "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-23T15:33:34+09:00"
+ "updatedAt": "2026-12-23T19:51:47+09:00"
 }

@@ -59,7 +59,7 @@
    "excess5": 1.7
   },
   {
-   "d1": -0.4,
+   "d1": -0.6,
    "d20": null,
    "d5": null,
    "eventId": "edinet:S100ZPES",
@@ -67,13 +67,16 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-21",
-  "buyBalance": 1977000,
-  "buyChangePct": -2.5,
-  "labels": [],
-  "ratio": 34.03,
-  "sellBalance": 58100,
-  "sellChangePct": -17.8
+  "asOf": "2026-12-22",
+  "buyBalance": 2572000,
+  "buyChangePct": 27.8,
+  "labels": [
+   "信用買残急増",
+   "信用倍率悪化"
+  ],
+  "ratio": 44.73,
+  "sellBalance": 57500,
+  "sellChangePct": -21.4
  },
  "pastEpisodes": [],
  "performance": null,
@@ -84,17 +87,17 @@
   "labels": [
    "20日線が上向き"
   ],
-  "ma20": 1957.2,
+  "ma20": 1957.3,
   "ma200": 2992.2,
   "ma60": 2547.8,
   "rangePos60": 0.07,
-  "rel20": -1.2,
-  "rel60": -32.8,
-  "volumeRatio20": 0.62
+  "rel20": 1.5,
+  "rel60": -33.1,
+  "volumeRatio20": 0.74
  },
  "reasons": [
   "2.3pt買い増し 5.8%→8.1%",
-  "信用買残 -2%"
+  "TOPIX連動ETF比 +1.5pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -153,7 +156,14 @@
    "kind": "EVENT",
    "label": "保有割合の減少",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPES"
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-23T15:33:34+09:00"
+ "updatedAt": "2026-12-23T19:51:47+09:00"
 }

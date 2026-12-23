@@ -7,15 +7,15 @@
  "episode": {
   "closeReason": null,
   "closedAt": null,
-  "id": "9757-2026-12-23",
+  "id": "9757-2026-12-22",
   "overextended": false,
   "setupType": null,
   "setups": [],
-  "startedAt": "2026-12-23",
+  "startedAt": "2026-12-22",
   "status": "CANDIDATE",
   "statusHistory": [
    {
-    "date": "2026-12-23",
+    "date": "2026-12-22",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
@@ -39,7 +39,7 @@
    "excess5": 5.7
   },
   {
-   "d1": -0.5,
+   "d1": 1.0,
    "d20": null,
    "d5": null,
    "eventId": "edinet:S100ZPIN",
@@ -47,17 +47,17 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-21",
-  "buyBalance": 195700,
-  "buyChangePct": -28.7,
+  "asOf": "2026-12-22",
+  "buyBalance": 195100,
+  "buyChangePct": -27.0,
   "labels": [
    "信用買残減少",
    "信用倍率改善",
    "売残増加"
   ],
   "ratio": 0.04,
-  "sellBalance": 4659500,
-  "sellChangePct": 25.1
+  "sellBalance": 4857600,
+  "sellChangePct": 25.3
  },
  "pastEpisodes": [
   {
@@ -76,18 +76,18 @@
   "labels": [
    "20日線の上"
   ],
-  "ma20": 1160.6,
+  "ma20": 1160.5,
   "ma200": 1130.9,
-  "ma60": 1184.9,
-  "rangePos60": 0.25,
-  "rel20": -8.4,
-  "rel60": 1.7,
-  "volumeRatio20": 0.69
+  "ma60": 1184.8,
+  "rangePos60": 0.23,
+  "rel20": -6.0,
+  "rel60": 1.2,
+  "volumeRatio20": 0.97
  },
  "reasons": [
   "新規大量保有 6.6%（三井住友ＤＳアセットマネジメント株式会社）",
   "52週高値まで8%",
-  "信用買残 -29%"
+  "信用買残 -27%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -111,7 +111,14 @@
    "kind": "EVENT",
    "label": "新規大量保有",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPIN"
+  },
+  {
+   "date": "2026-12-22",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-23T15:34:39+09:00"
+ "updatedAt": "2026-12-23T19:52:47+09:00"
 }

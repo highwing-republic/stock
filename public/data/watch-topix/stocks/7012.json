@@ -5,8 +5,8 @@
   "tradingViewSymbol": "TSE:7012"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "BROKEN",
+  "closedAt": "2026-12-23",
   "id": "7012-2026-12-04",
   "overextended": false,
   "setupType": "RECOVERY",
@@ -14,7 +14,7 @@
    "RECOVERY"
   ],
   "startedAt": "2026-12-04",
-  "status": "WATCH",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-12-04",
@@ -27,6 +27,18 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
+   },
+   {
+    "date": "2026-12-22",
+    "from": "WATCH",
+    "reason_code": "BELOW_MA60",
+    "to": "BROKEN"
+   },
+   {
+    "date": "2026-12-23",
+    "from": "BROKEN",
+    "reason_code": "BROKEN",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-12-18"
@@ -69,64 +81,61 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-21",
-  "buyBalance": 16496600,
-  "buyChangePct": -4.0,
-  "labels": [
-   "信用倍率改善",
-   "売残増加"
-  ],
-  "ratio": 30.87,
-  "sellBalance": 534400,
-  "sellChangePct": 36.7
+  "asOf": "2026-12-22",
+  "buyBalance": 16543100,
+  "buyChangePct": -3.7,
+  "labels": [],
+  "ratio": 40.78,
+  "sellBalance": 405700,
+  "sellChangePct": 5.6
  },
  "pastEpisodes": [],
  "performance": {
   "benchReturn": 1.3,
-  "currentPrice": 1949.5,
+  "currentPrice": 1943.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 19,
+   "pendingDays": 18,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 4,
+   "pendingDays": 3,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 59,
+   "pendingDays": 58,
    "stockReturn": null
   },
-  "excessReturn": 7.8,
+  "excessReturn": 7.5,
   "initialDate": "2026-12-18",
   "initialPrice": 1786.5,
-  "stockReturn": 9.1
+  "stockReturn": 8.8
  },
  "priceSetup": {
   "asOf": "2026-12-23",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.47,
+  "distFrom52wHigh": 0.48,
   "labels": [
    "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 1768.0,
-  "ma200": 2623.0,
-  "ma60": 1982.9,
+  "ma20": 1767.7,
+  "ma200": 2622.9,
+  "ma60": 1982.8,
   "rangePos60": 0.49,
-  "rel20": 25.7,
-  "rel60": -14.4,
-  "volumeRatio20": 0.62
+  "rel20": 27.9,
+  "rel60": -15.0,
+  "volumeRatio20": 0.73
  },
  "reasons": [
   "1.1pt買い増し 5.3%→6.4%",
   "20日線上向き",
-  "TOPIX連動ETF比 +25.7pt（20日）",
+  "TOPIX連動ETF比 +27.9pt（20日）",
   "信用買残 -4%"
  ],
  "schemaVersion": 1,
@@ -186,7 +195,21 @@
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-22",
+   "detail": "60日線を下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "Price Setupが崩れた",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-23T15:34:39+09:00"
+ "updatedAt": "2026-12-23T19:52:47+09:00"
 }

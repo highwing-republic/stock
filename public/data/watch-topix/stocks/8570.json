@@ -47,13 +47,15 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-21",
-  "buyBalance": 1249200,
-  "buyChangePct": 2.3,
-  "labels": [],
-  "ratio": 58.65,
-  "sellBalance": 21300,
-  "sellChangePct": 7.0
+  "asOf": "2026-12-22",
+  "buyBalance": 1241100,
+  "buyChangePct": -2.5,
+  "labels": [
+   "信用倍率悪化"
+  ],
+  "ratio": 59.1,
+  "sellBalance": 21000,
+  "sellChangePct": -39.7
  },
  "pastEpisodes": [
   {
@@ -83,12 +85,13 @@
   "ma200": 1516.8,
   "ma60": 1437.5,
   "rangePos60": 0.26,
-  "rel20": -5.6,
-  "rel60": -10.1,
-  "volumeRatio20": 0.44
+  "rel20": -3.0,
+  "rel60": -10.4,
+  "volumeRatio20": 0.75
  },
  "reasons": [
-  "1pt買い増し 11.8%→12.8%"
+  "1pt買い増し 11.8%→12.8%",
+  "信用買残 -2%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -112,7 +115,14 @@
    "kind": "EVENT",
    "label": "大幅な買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKHQ"
+  },
+  {
+   "date": "2026-12-22",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-23T15:34:39+09:00"
+ "updatedAt": "2026-12-23T19:52:47+09:00"
 }

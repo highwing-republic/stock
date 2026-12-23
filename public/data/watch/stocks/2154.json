@@ -9,8 +9,9 @@
   "closedAt": null,
   "id": "2154-2026-11-19",
   "overextended": false,
-  "setupType": "TREND",
+  "setupType": "BREAKOUT",
   "setups": [
+   "BREAKOUT",
    "TREND"
   ],
   "startedAt": "2026-11-19",
@@ -48,22 +49,22 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-21",
-  "buyBalance": 29900,
-  "buyChangePct": 5.7,
+  "asOf": "2026-12-22",
+  "buyBalance": 30000,
+  "buyChangePct": 4.9,
   "labels": [],
-  "ratio": 1.55,
-  "sellBalance": 19300,
-  "sellChangePct": -4.5
+  "ratio": 1.6,
+  "sellBalance": 18700,
+  "sellChangePct": -8.8
  },
  "pastEpisodes": [],
  "performance": {
   "benchReturn": -0.1,
-  "currentPrice": 2052.0,
+  "currentPrice": 2055.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 13,
+   "pendingDays": 12,
    "stockReturn": null
   },
   "d5": {
@@ -75,35 +76,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 53,
+   "pendingDays": 52,
    "stockReturn": null
   },
-  "excessReturn": -1.3,
+  "excessReturn": -1.2,
   "initialDate": "2026-12-10",
   "initialPrice": 2082.0,
-  "stockReturn": -1.4
+  "stockReturn": -1.3
  },
  "priceSetup": {
   "asOf": "2026-12-23",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.03,
+  "distFrom52wHigh": 0.02,
   "labels": [
    "20日線の上",
+   "60日レンジ上位29%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2041.5,
+  "ma20": 2041.6,
   "ma200": 1914.0,
-  "ma60": 2023.2,
-  "rangePos60": 0.69,
-  "rel20": -5.0,
-  "rel60": 4.7,
-  "volumeRatio20": 0.98
+  "ma60": 2023.3,
+  "rangePos60": 0.71,
+  "rel20": -2.3,
+  "rel60": 4.5,
+  "volumeRatio20": 1.18
  },
  "reasons": [
   "新規大量保有 5%（野村證券株式会社）",
+  "60日レンジ上位29%",
   "20日線上向き",
-  "52週高値まで3%"
+  "52週高値まで2%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -190,14 +193,7 @@
    "kind": "SETUP",
    "label": "Price Setup変化",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-23",
-   "detail": "BREAKOUT → TREND",
-   "kind": "SETUP",
-   "label": "Price Setup変化",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-23T15:33:34+09:00"
+ "updatedAt": "2026-12-23T19:51:47+09:00"
 }

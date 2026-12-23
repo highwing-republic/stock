@@ -7,29 +7,29 @@
  "episode": {
   "closeReason": null,
   "closedAt": null,
-  "id": "6674-2026-12-23",
+  "id": "6674-2026-12-22",
   "overextended": false,
   "setupType": "RECOVERY",
   "setups": [
    "RECOVERY"
   ],
-  "startedAt": "2026-12-23",
+  "startedAt": "2026-12-22",
   "status": "WATCH",
   "statusHistory": [
    {
-    "date": "2026-12-23",
+    "date": "2026-12-22",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
    },
    {
-    "date": "2026-12-23",
+    "date": "2026-12-22",
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
    }
   ],
-  "watchStartedAt": "2026-12-23"
+  "watchStartedAt": "2026-12-22"
  },
  "eventReactions": [
   {
@@ -54,7 +54,7 @@
    "excess5": 7.5
   },
   {
-   "d1": 1.6,
+   "d1": -1.1,
    "d20": null,
    "d5": null,
    "eventId": "edinet:S100ZOWS",
@@ -62,15 +62,13 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-21",
-  "buyBalance": 680700,
-  "buyChangePct": -1.7,
-  "labels": [
-   "信用倍率悪化"
-  ],
-  "ratio": 47.94,
-  "sellBalance": 14200,
-  "sellChangePct": -24.1
+  "asOf": "2026-12-22",
+  "buyBalance": 684800,
+  "buyChangePct": -0.9,
+  "labels": [],
+  "ratio": 48.91,
+  "sellBalance": 14000,
+  "sellChangePct": -2.8
  },
  "pastEpisodes": [
   {
@@ -89,52 +87,52 @@
   }
  ],
  "performance": {
-  "benchReturn": 0.0,
-  "currentPrice": 4601.0,
+  "benchReturn": -0.7,
+  "currentPrice": 4594.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 20,
+   "pendingDays": 19,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 5,
+   "pendingDays": 4,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 60,
+   "pendingDays": 59,
    "stockReturn": null
   },
-  "excessReturn": 0.0,
-  "initialDate": "2026-12-23",
-  "initialPrice": 4601.0,
-  "stockReturn": 0.0
+  "excessReturn": 2.2,
+  "initialDate": "2026-12-22",
+  "initialPrice": 4527.0,
+  "stockReturn": 1.5
  },
  "priceSetup": {
   "asOf": "2026-12-23",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.41,
+  "distFrom52wHigh": 0.42,
   "labels": [
    "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 4330.8,
+  "ma20": 4330.4,
   "ma200": 5505.4,
-  "ma60": 4653.8,
+  "ma60": 4653.6,
   "rangePos60": 0.43,
-  "rel20": 17.1,
-  "rel60": -10.3,
-  "volumeRatio20": 0.65
+  "rel20": 19.5,
+  "rel60": -10.8,
+  "volumeRatio20": 0.82
  },
  "reasons": [
   "新規大量保有 5.2%（野村アセットマネジメント株式会社）",
   "20日線上向き",
-  "TOPIX連動ETF比 +17.1pt（20日）",
-  "信用買残 -2%"
+  "TOPIX連動ETF比 +19.5pt（20日）",
+  "信用買残 -1%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -167,12 +165,12 @@
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOWS"
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-22",
    "detail": "Price Setupが成立",
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-23T15:33:34+09:00"
+ "updatedAt": "2026-12-23T19:51:47+09:00"
 }
