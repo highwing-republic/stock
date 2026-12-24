@@ -39,6 +39,13 @@
    "d5": 3.6,
    "eventId": "edinet:S100ZMH8",
    "excess5": 6.3
+  },
+  {
+   "d1": 1.1,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZPZS",
+   "excess5": null
   }
  ],
  "margin": {
@@ -52,12 +59,12 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 1.4,
-  "currentPrice": 5510.0,
+  "benchReturn": 1.6,
+  "currentPrice": 5580.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 12,
+   "pendingDays": 10,
    "stockReturn": null
   },
   "d5": {
@@ -69,37 +76,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 52,
+   "pendingDays": 50,
    "stockReturn": null
   },
-  "excessReturn": 3.4,
+  "excessReturn": 4.5,
   "initialDate": "2026-12-09",
   "initialPrice": 5260.0,
-  "stockReturn": 4.8
+  "stockReturn": 6.1
  },
  "priceSetup": {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-24",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.02,
+  "distFrom52wHigh": 0.01,
   "labels": [
    "20日線の上",
-   "60日レンジ上位7%",
+   "60日レンジ上位1%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 5341.0,
-  "ma200": 4982.9,
-  "ma60": 5193.1,
-  "rangePos60": 0.93,
-  "rel20": 1.1,
-  "rel60": 11.1,
-  "volumeRatio20": 0.9
+  "ma20": 5383.5,
+  "ma200": 4988.5,
+  "ma60": 5206.9,
+  "rangePos60": 0.99,
+  "rel20": 5.2,
+  "rel60": 13.0,
+  "volumeRatio20": 0.46
  },
  "reasons": [
   "4pt買い増し 33.6%→37.7%",
-  "60日レンジ上位7%",
+  "60日レンジ上位1%",
   "20日線上向き",
-  "TOPIX連動ETF比 +1.1pt（20日）"
+  "TOPIX連動ETF比 +5.2pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -116,7 +123,14 @@
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "37.66% → 26.82%（中国電力株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPZS"
   }
  ],
- "updatedAt": "2026-12-24T01:24:17+09:00"
+ "updatedAt": "2026-12-24T15:43:24+09:00"
 }

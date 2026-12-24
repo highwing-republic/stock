@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:23:22+09:00",
+  "updatedAt": "2026-12-24T15:42:22+09:00",
   "company": {
     "securityCode": "4371",
     "ticker": "4371.T",
@@ -19,21 +19,22 @@
       "holdingChange": 1.02,
       "purpose": "提出者は、2026年４月13日開催の取締役会において、発行者とのデジタル・トランスフォーメーションをはじめとした幅広い分野での協業を含めた資本業務提携の検討を開始することを決議いたしました。現在、 提出者は市場内買付けの方法により発行者の普通株式取得を進めております。現在の友好的な関係を維持し発展させながら、2027年３月末までに発行者が提出者の持分法適用となる水準まで議決権比率を引き上げたい意向です。ただし、取得方法などの詳細は現時点では未定です。",
       "importantProposal": false,
-      "priceChange": null,
-      "volumeRatio": 0.82,
-      "marketExcessReturn": null,
-      "signalScore": 20,
+      "priceChange": 1.63,
+      "volumeRatio": 0.91,
+      "marketExcessReturn": -2.01,
+      "signalScore": 30,
       "signalReasons": [
-        "1pt以上買い増し"
+        "1pt以上買い増し",
+        "株価未反応"
       ],
-      "stockUnreacted": false,
+      "stockUnreacted": true,
       "metrics": {
         "return1d": 0.94,
-        "return5d": null,
+        "return5d": 1.63,
         "return20d": null,
-        "returnCurrent": 0.44,
-        "volumeRatio": 0.82,
-        "marketExcessReturn": null
+        "returnCurrent": 1.69,
+        "volumeRatio": 0.91,
+        "marketExcessReturn": -2.01
       }
     },
     {
@@ -62,7 +63,7 @@
         "return1d": -0.27,
         "return5d": 0.61,
         "return20d": 4.38,
-        "returnCurrent": 7.88,
+        "returnCurrent": 9.23,
         "volumeRatio": 0.54,
         "marketExcessReturn": 0.26
       }
@@ -93,7 +94,7 @@
         "return1d": -4.17,
         "return5d": -3.27,
         "return20d": -4.38,
-        "returnCurrent": 11.33,
+        "returnCurrent": 12.72,
         "volumeRatio": 1.26,
         "marketExcessReturn": -4.37
       }
@@ -124,7 +125,7 @@
         "return1d": 0.55,
         "return5d": -4.3,
         "return20d": -4.85,
-        "returnCurrent": 11.1,
+        "returnCurrent": 12.48,
         "volumeRatio": 0.49,
         "marketExcessReturn": -1.55
       }
@@ -3457,9 +3458,19 @@
       "open": 1629.0,
       "high": 1666.0,
       "low": 1570.0,
-      "close": null,
-      "adj_close": null,
+      "close": 1621.0,
+      "adj_close": 1621.0,
       "volume": 35800
+    },
+    {
+      "ticker": "4371.T",
+      "trade_date": "2026-12-24",
+      "open": 1601.0,
+      "high": 1650.0,
+      "low": 1601.0,
+      "close": 1622.0,
+      "adj_close": 1622.0,
+      "volume": 20200
     }
   ],
   "benchmark": [
@@ -7779,9 +7790,19 @@
       "open": 411.3999938964844,
       "high": 413.0,
       "low": 409.1000061035156,
-      "close": null,
-      "adj_close": null,
+      "close": 409.5,
+      "adj_close": 409.5,
       "volume": 14718730
+    },
+    {
+      "ticker": "1306.T",
+      "trade_date": "2026-12-24",
+      "open": 412.1000061035156,
+      "high": 413.0,
+      "low": 411.20001220703125,
+      "close": 412.8999938964844,
+      "adj_close": 412.8999938964844,
+      "volume": 11312570
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"

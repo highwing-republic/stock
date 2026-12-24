@@ -62,9 +62,9 @@
   {
    "d1": 1.5,
    "d20": null,
-   "d5": null,
+   "d5": 9.0,
    "eventId": "edinet:S100ZONI",
-   "excess5": null
+   "excess5": 5.0
   },
   {
    "d1": 1.6,
@@ -97,22 +97,24 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-24",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.34,
+  "distFrom52wHigh": 0.31,
   "labels": [
-   "20日線の上"
+   "20日線の上",
+   "60日線の上"
   ],
-  "ma20": 1534.8,
-  "ma200": 1758.8,
-  "ma60": 1615.0,
-  "rangePos60": 0.36,
-  "rel20": -6.7,
-  "rel60": -1.2,
-  "volumeRatio20": 1.04
+  "ma20": 1540.2,
+  "ma200": 1752.6,
+  "ma60": 1614.6,
+  "rangePos60": 0.59,
+  "rel20": 0.2,
+  "rel60": 3.4,
+  "volumeRatio20": 1.06
  },
  "reasons": [
   "1pt買い増し 8.9%→10%",
+  "TOPIX連動ETF比 +0.2pt（20日）",
   "信用買残 -11%"
  ],
  "schemaVersion": 1,
@@ -165,7 +167,21 @@
    "kind": "EVENT",
    "label": "保有割合の減少",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOT5"
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "60日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-24T01:24:17+09:00"
+ "updatedAt": "2026-12-24T15:43:24+09:00"
 }

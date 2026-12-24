@@ -9,19 +9,25 @@
   "closedAt": null,
   "id": "6269-2026-12-18",
   "overextended": false,
-  "setupType": null,
+  "setupType": "RECOVERY",
   "setups": [],
   "startedAt": "2026-12-18",
-  "status": "CANDIDATE",
+  "status": "WATCH",
   "statusHistory": [
    {
     "date": "2026-12-18",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-23",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
    }
   ],
-  "watchStartedAt": null
+  "watchStartedAt": "2026-12-23"
  },
  "eventReactions": [
   {
@@ -76,9 +82,9 @@
   {
    "d1": 1.0,
    "d20": null,
-   "d5": null,
+   "d5": 7.5,
    "eventId": "edinet:S100ZOPA",
-   "excess5": null
+   "excess5": 4.4
   }
  ],
  "margin": {
@@ -106,24 +112,54 @@
    "startedAt": "2026-12-03"
   }
  ],
- "performance": null,
+ "performance": {
+  "benchReturn": 0.9,
+  "currentPrice": 8256.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 19,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 4,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 59,
+   "stockReturn": null
+  },
+  "excessReturn": 0.3,
+  "initialDate": "2026-12-23",
+  "initialPrice": 8162.0,
+  "stockReturn": 1.2
+ },
  "priceSetup": {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-24",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.51,
-  "labels": [],
-  "ma20": 8036.9,
-  "ma200": 10320.3,
-  "ma60": 8171.3,
-  "rangePos60": 0.48,
-  "rel20": -2.6,
-  "rel60": -9.0,
-  "volumeRatio20": 0.66
+  "distFrom52wHigh": 0.5,
+  "labels": [
+   "20日線の上",
+   "20日線が上向き",
+   "60日線の上"
+  ],
+  "ma20": 8081.3,
+  "ma200": 10268.1,
+  "ma60": 8144.5,
+  "rangePos60": 0.65,
+  "rel20": 0.4,
+  "rel60": -4.0,
+  "volumeRatio20": 0.54
  },
  "reasons": [
   "2.3pt買い増し 6.8%→9.1%",
   "30日以内に2回買い増し",
-  "信用買残 -6%"
+  "20日線上向き",
+  "TOPIX連動ETF比 +0.4pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -182,7 +218,49 @@
    "kind": "EVENT",
    "label": "連続の買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOPA"
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "60日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-24T01:23:32+09:00"
+ "updatedAt": "2026-12-24T15:42:32+09:00"
 }

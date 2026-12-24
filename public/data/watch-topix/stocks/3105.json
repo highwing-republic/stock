@@ -5,8 +5,8 @@
   "tradingViewSymbol": "TSE:3105"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "BROKEN",
+  "closedAt": "2026-12-24",
   "id": "3105-2026-12-22",
   "overextended": false,
   "setupType": "RECOVERY",
@@ -14,7 +14,7 @@
    "RECOVERY"
   ],
   "startedAt": "2026-12-22",
-  "status": "WATCH",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-12-22",
@@ -27,6 +27,18 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
+   },
+   {
+    "date": "2026-12-23",
+    "from": "WATCH",
+    "reason_code": "BELOW_MA60",
+    "to": "BROKEN"
+   },
+   {
+    "date": "2026-12-24",
+    "from": "BROKEN",
+    "reason_code": "BROKEN",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-12-22"
@@ -76,50 +88,51 @@
   }
  ],
  "performance": {
-  "benchReturn": 0.0,
-  "currentPrice": 1960.5,
+  "benchReturn": 0.2,
+  "currentPrice": 1954.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 20,
+   "pendingDays": 18,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 5,
+   "pendingDays": 3,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 60,
+   "pendingDays": 58,
    "stockReturn": null
   },
-  "excessReturn": 0.0,
+  "excessReturn": -0.5,
   "initialDate": "2026-12-22",
   "initialPrice": 1960.5,
-  "stockReturn": 0.0
+  "stockReturn": -0.3
  },
  "priceSetup": {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-24",
   "atrState": "低ボラ",
   "distFrom52wHigh": 0.31,
   "labels": [
    "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 1872.5,
-  "ma200": 2109.2,
-  "ma60": 2163.9,
+  "ma20": 1893.6,
+  "ma200": 2111.1,
+  "ma60": 2142.4,
   "rangePos60": 0.22,
-  "rel20": -0.7,
-  "rel60": -18.9,
-  "volumeRatio20": 1.23
+  "rel20": 8.3,
+  "rel60": -21.0,
+  "volumeRatio20": 0.85
  },
  "reasons": [
   "新規大量保有 5.1%（三井住友ＤＳアセットマネジメント株式会社）",
   "20日線上向き",
+  "TOPIX連動ETF比 +8.3pt（20日）",
   "信用買残 -16%"
  ],
  "schemaVersion": 1,
@@ -151,7 +164,28 @@
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "60日線を下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "Price Setupが崩れた",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-24T01:24:17+09:00"
+ "updatedAt": "2026-12-24T15:43:24+09:00"
 }

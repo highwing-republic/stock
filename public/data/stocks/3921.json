@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:23:22+09:00",
+  "updatedAt": "2026-12-24T15:42:22+09:00",
   "company": {
     "securityCode": "3921",
     "ticker": "3921.T",
@@ -7,13 +7,13 @@
   },
   "events": [
     {
-      "docId": "S100ZPTP",
+      "docId": "S100ZQEX",
       "ticker": "3921.T",
       "securityCode": "3921",
       "companyName": "株式会社ネオジャパン",
-      "submitDatetime": "2026-12-23 15:37",
+      "submitDatetime": "2026-12-24 10:00",
       "filerName": "齊藤　章浩",
-      "reportType": "change",
+      "reportType": "correction",
       "holdingRatio": 45.73,
       "previousHoldingRatio": 45.73,
       "holdingChange": 0.0,
@@ -29,8 +29,36 @@
         "return1d": null,
         "return5d": null,
         "return20d": null,
-        "returnCurrent": 0.0,
+        "returnCurrent": -0.75,
         "volumeRatio": null,
+        "marketExcessReturn": null
+      }
+    },
+    {
+      "docId": "S100ZPTP",
+      "ticker": "3921.T",
+      "securityCode": "3921",
+      "companyName": "株式会社ネオジャパン",
+      "submitDatetime": "2026-12-23 15:37",
+      "filerName": "齊藤　章浩",
+      "reportType": "change",
+      "holdingRatio": 45.73,
+      "previousHoldingRatio": 45.73,
+      "holdingChange": 0.0,
+      "purpose": "発行会社の代表取締役であり、安定株主として長期保有するためであります。 / 安定株主として長期保有を目的としております。",
+      "importantProposal": false,
+      "priceChange": null,
+      "volumeRatio": 1.24,
+      "marketExcessReturn": null,
+      "signalScore": 0,
+      "signalReasons": [],
+      "stockUnreacted": false,
+      "metrics": {
+        "return1d": -0.32,
+        "return5d": null,
+        "return20d": null,
+        "returnCurrent": -0.32,
+        "volumeRatio": 1.24,
         "marketExcessReturn": null
       }
     },
@@ -48,7 +76,7 @@
       "purpose": "安定株主として長期保有。",
       "importantProposal": false,
       "priceChange": null,
-      "volumeRatio": null,
+      "volumeRatio": 0.96,
       "marketExcessReturn": null,
       "signalScore": 0,
       "signalReasons": [
@@ -57,11 +85,11 @@
       ],
       "stockUnreacted": false,
       "metrics": {
-        "return1d": null,
+        "return1d": 1.86,
         "return5d": null,
         "return20d": null,
-        "returnCurrent": 1.42,
-        "volumeRatio": null,
+        "returnCurrent": 1.1,
+        "volumeRatio": 0.96,
         "marketExcessReturn": null
       }
     },
@@ -88,7 +116,7 @@
         "return1d": -0.36,
         "return5d": 3.64,
         "return20d": null,
-        "returnCurrent": 10.37,
+        "returnCurrent": 10.01,
         "volumeRatio": 1.01,
         "marketExcessReturn": 3.22
       }
@@ -2911,9 +2939,19 @@
       "open": 1852.0,
       "high": 1882.0,
       "low": 1846.0,
-      "close": null,
-      "adj_close": null,
+      "close": 1860.0,
+      "adj_close": 1860.0,
       "volume": 14000
+    },
+    {
+      "ticker": "3921.T",
+      "trade_date": "2026-12-24",
+      "open": 1875.0,
+      "high": 1879.0,
+      "low": 1818.0,
+      "close": 1846.0,
+      "adj_close": 1846.0,
+      "volume": 28300
     }
   ],
   "benchmark": [
@@ -7233,9 +7271,19 @@
       "open": 411.3999938964844,
       "high": 413.0,
       "low": 409.1000061035156,
-      "close": null,
-      "adj_close": null,
+      "close": 409.5,
+      "adj_close": 409.5,
       "volume": 14718730
+    },
+    {
+      "ticker": "1306.T",
+      "trade_date": "2026-12-24",
+      "open": 412.1000061035156,
+      "high": 413.0,
+      "low": 411.20001220703125,
+      "close": 412.8999938964844,
+      "adj_close": 412.8999938964844,
+      "volume": 11312570
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"

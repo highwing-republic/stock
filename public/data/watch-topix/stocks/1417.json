@@ -11,7 +11,8 @@
   "overextended": false,
   "setupType": "BREAKOUT",
   "setups": [
-   "BREAKOUT"
+   "BREAKOUT",
+   "RECOVERY"
   ],
   "startedAt": "2026-11-04",
   "status": "STRENGTHENING",
@@ -59,12 +60,12 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.3,
-  "currentPrice": 3647.0,
+  "benchReturn": 0.5,
+  "currentPrice": 3730.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 6,
+   "pendingDays": 4,
    "stockReturn": null
   },
   "d5": {
@@ -76,37 +77,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 46,
+   "pendingDays": 44,
    "stockReturn": null
   },
-  "excessReturn": 3.8,
+  "excessReturn": 5.9,
   "initialDate": "2026-12-01",
   "initialPrice": 3505.0,
-  "stockReturn": 4.1
+  "stockReturn": 6.4
  },
  "priceSetup": {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-24",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.15,
+  "distFrom52wHigh": 0.13,
   "labels": [
    "20日線の上",
-   "60日レンジ上位4%",
+   "60日レンジ上位0%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 3514.9,
-  "ma200": 3601.2,
-  "ma60": 3406.7,
-  "rangePos60": 0.96,
-  "rel20": 4.1,
-  "rel60": 6.5,
-  "volumeRatio20": 0.88
+  "ma20": 3556.9,
+  "ma200": 3598.9,
+  "ma60": 3412.8,
+  "rangePos60": 1.0,
+  "rel20": 8.7,
+  "rel60": 10.2,
+  "volumeRatio20": 0.48
  },
  "reasons": [
   "新規大量保有 5%（Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ．）",
-  "60日レンジ上位4%",
+  "60日レンジ上位0%",
   "20日線上向き",
-  "TOPIX連動ETF比 +4.1pt（20日）"
+  "TOPIX連動ETF比 +8.7pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -193,7 +194,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-24T01:24:17+09:00"
+ "updatedAt": "2026-12-24T15:43:24+09:00"
 }

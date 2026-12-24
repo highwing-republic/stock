@@ -9,8 +9,10 @@
   "closedAt": null,
   "id": "4549-2026-11-06",
   "overextended": false,
-  "setupType": "RECOVERY",
-  "setups": [],
+  "setupType": "BREAKOUT",
+  "setups": [
+   "BREAKOUT"
+  ],
   "startedAt": "2026-11-06",
   "status": "REACTED",
   "statusHistory": [
@@ -113,12 +115,12 @@
   }
  ],
  "performance": {
-  "benchReturn": -1.6,
-  "currentPrice": 2415.0,
+  "benchReturn": -1.4,
+  "currentPrice": 2457.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 8,
+   "pendingDays": 6,
    "stockReturn": null
   },
   "d5": {
@@ -130,34 +132,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 48,
+   "pendingDays": 46,
    "stockReturn": null
   },
-  "excessReturn": 5.6,
+  "excessReturn": 7.3,
   "initialDate": "2026-12-03",
   "initialPrice": 2321.0,
-  "stockReturn": 4.0
+  "stockReturn": 5.9
  },
  "priceSetup": {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-24",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.3,
+  "distFrom52wHigh": 0.29,
   "labels": [
    "20日線の上",
+   "60日レンジ上位23%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2369.6,
-  "ma200": 2579.9,
-  "ma60": 2338.9,
-  "rangePos60": 0.67,
-  "rel20": -0.6,
-  "rel60": 5.7,
-  "volumeRatio20": 0.57
+  "ma20": 2379.3,
+  "ma200": 2573.7,
+  "ma60": 2342.3,
+  "rangePos60": 0.77,
+  "rel20": 0.3,
+  "rel60": 9.8,
+  "volumeRatio20": 0.48
  },
  "reasons": [
   "新規大量保有 5.2%（野村證券株式会社）",
-  "20日線上向き"
+  "60日レンジ上位23%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +0.3pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -293,7 +298,21 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "なし → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-24T01:24:17+09:00"
+ "updatedAt": "2026-12-24T15:43:24+09:00"
 }

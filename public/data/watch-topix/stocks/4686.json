@@ -1,0 +1,188 @@
+{
+ "company": {
+  "name": "ジャストシステム",
+  "securityCode": "4686",
+  "tradingViewSymbol": "TSE:4686"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "4686-2026-12-23",
+  "overextended": false,
+  "setupType": "BREAKOUT",
+  "setups": [
+   "BREAKOUT",
+   "TREND"
+  ],
+  "startedAt": "2026-12-23",
+  "status": "WATCH",
+  "statusHistory": [
+   {
+    "date": "2026-12-23",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-23",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
+   }
+  ],
+  "watchStartedAt": "2026-12-23"
+ },
+ "eventReactions": [
+  {
+   "d1": 1.5,
+   "d20": 7.7,
+   "d5": 4.3,
+   "eventId": "edinet:S100YXA0",
+   "excess5": 2.4
+  },
+  {
+   "d1": 1.6,
+   "d20": 13.3,
+   "d5": 3.2,
+   "eventId": "edinet:S100Z0PM",
+   "excess5": 4.8
+  },
+  {
+   "d1": -0.2,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZOTZ",
+   "excess5": null
+  },
+  {
+   "d1": -0.2,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZPL6",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-22",
+  "buyBalance": 215900,
+  "buyChangePct": -0.6,
+  "labels": [
+   "信用倍率改善"
+  ],
+  "ratio": 10.58,
+  "sellBalance": 20400,
+  "sellChangePct": 16.6
+ },
+ "pastEpisodes": [
+  {
+   "closeReason": "EXPIRED",
+   "closedAt": "2026-12-09",
+   "id": "4686-2026-08-24",
+   "setupType": "TREND",
+   "startedAt": "2026-08-24"
+  }
+ ],
+ "performance": {
+  "benchReturn": 0.9,
+  "currentPrice": 4950.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 19,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 4,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 59,
+   "stockReturn": null
+  },
+  "excessReturn": 0.0,
+  "initialDate": "2026-12-23",
+  "initialPrice": 4905.0,
+  "stockReturn": 0.9
+ },
+ "priceSetup": {
+  "asOf": "2026-12-24",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.06,
+  "labels": [
+   "20日線の上",
+   "60日レンジ上位26%",
+   "20日線が上向き",
+   "60日線の上"
+  ],
+  "ma20": 4823.0,
+  "ma200": 4124.8,
+  "ma60": 4805.1,
+  "rangePos60": 0.74,
+  "rel20": -2.0,
+  "rel60": 16.2,
+  "volumeRatio20": 0.57
+ },
+ "reasons": [
+  "新規大量保有 7.8%（重田　光時）",
+  "60日レンジ上位26%",
+  "20日線上向き",
+  "52週高値まで6%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-08-21",
+   "detail": "15.22% → 16.23%（光通信株式会社）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YXA0"
+  },
+  {
+   "date": "2026-09-08",
+   "detail": "16.23% → 16.41%（光通信株式会社）",
+   "kind": "EVENT",
+   "label": "連続の買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z0PM"
+  },
+  {
+   "date": "2026-12-22",
+   "detail": "7.3% → 0%（重田康光）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPL6"
+  },
+  {
+   "date": "2026-12-22",
+   "detail": "保有割合 7.78%（重田　光時）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOTZ"
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "BREAKOUT → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup変化",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "TREND → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup変化",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-24T15:43:24+09:00"
+}

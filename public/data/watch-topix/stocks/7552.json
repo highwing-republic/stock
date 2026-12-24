@@ -80,8 +80,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -3.5,
-  "currentPrice": 7070.0,
+  "benchReturn": -3.3,
+  "currentPrice": 6880.0,
   "d20": {
    "benchReturn": -0.4,
    "excessReturn": 42.8,
@@ -100,33 +100,34 @@
    "pendingDays": 0,
    "stockReturn": 64.1
   },
-  "excessReturn": 78.2,
+  "excessReturn": 73.4,
   "initialDate": "2026-09-17",
   "initialPrice": 4045.8,
-  "stockReturn": 74.7
+  "stockReturn": 70.1
  },
  "priceSetup": {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-24",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.03,
+  "distFrom52wHigh": 0.06,
   "labels": [
    "20日線の上",
-   "60日レンジ上位8%",
+   "60日レンジ上位15%",
+   "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 6732.0,
-  "ma200": 3972.6,
-  "ma60": 6158.8,
-  "rangePos60": 0.92,
-  "rel20": -0.3,
-  "rel60": 72.6,
-  "volumeRatio20": 1.04
+  "ma20": 6745.0,
+  "ma200": 4011.5,
+  "ma60": 6247.8,
+  "rangePos60": 0.85,
+  "rel20": -4.4,
+  "rel60": 64.9,
+  "volumeRatio20": 0.82
  },
  "reasons": [
   "2.2pt買い増し 11.4%→13.7%",
-  "60日レンジ上位8%",
-  "52週高値まで3%",
-  "信用買残 -16%"
+  "60日レンジ上位15%",
+  "20日線上向き",
+  "52週高値まで6%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -297,7 +298,14 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-24T01:24:17+09:00"
+ "updatedAt": "2026-12-24T15:43:24+09:00"
 }

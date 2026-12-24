@@ -9,19 +9,27 @@
   "closedAt": null,
   "id": "6590-2026-11-06",
   "overextended": true,
-  "setupType": null,
-  "setups": [],
+  "setupType": "RECOVERY",
+  "setups": [
+   "RECOVERY"
+  ],
   "startedAt": "2026-11-06",
-  "status": "CANDIDATE",
+  "status": "WATCH",
   "statusHistory": [
    {
     "date": "2026-11-06",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-24",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
    }
   ],
-  "watchStartedAt": null
+  "watchStartedAt": "2026-12-24"
  },
  "eventReactions": [
   {
@@ -99,26 +107,52 @@
    "startedAt": "2026-08-21"
   }
  ],
- "performance": null,
+ "performance": {
+  "benchReturn": 0.0,
+  "currentPrice": 2556.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 20,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 5,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 60,
+   "stockReturn": null
+  },
+  "excessReturn": 0.0,
+  "initialDate": "2026-12-24",
+  "initialPrice": 2556.0,
+  "stockReturn": 0.0
+ },
  "priceSetup": {
-  "asOf": "2026-12-22",
-  "atrState": "通常",
+  "asOf": "2026-12-24",
+  "atrState": "低ボラ",
   "distFrom52wHigh": 0.6,
   "labels": [
    "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 2518.4,
-  "ma200": 4210.5,
-  "ma60": 3075.5,
-  "rangePos60": 0.21,
-  "rel20": -7.4,
-  "rel60": -30.5,
-  "volumeRatio20": 0.83
+  "ma20": 2541.4,
+  "ma200": 4179.6,
+  "ma60": 3035.1,
+  "rangePos60": 0.22,
+  "rel20": 5.7,
+  "rel60": -26.4,
+  "volumeRatio20": 0.98
  },
  "reasons": [
   "1.7pt買い増し 5.1%→6.9%",
-  "20日線上向き",
+  "20日線を回復",
+  "TOPIX連動ETF比 +5.7pt（20日）",
   "信用買残 -3%"
  ],
  "schemaVersion": 1,
@@ -213,7 +247,35 @@
    "kind": "EVENT",
    "label": "保有割合の減少",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPD1"
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-24T01:24:17+09:00"
+ "updatedAt": "2026-12-24T15:43:24+09:00"
 }

@@ -5,8 +5,8 @@
   "tradingViewSymbol": "TSE:4613"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "EXPIRED",
+  "closedAt": "2026-12-24",
   "id": "4613-2026-09-25",
   "overextended": false,
   "setupType": "BREAKOUT",
@@ -15,7 +15,7 @@
    "TREND"
   ],
   "startedAt": "2026-09-25",
-  "status": "REACTED",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-09-25",
@@ -46,6 +46,12 @@
     "from": "CONFIRMED",
     "reason_code": "EXCESS_THRESHOLD",
     "to": "REACTED"
+   },
+   {
+    "date": "2026-12-24",
+    "from": "REACTED",
+    "reason_code": "EXPIRED",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-09-25"
@@ -129,8 +135,8 @@
   }
  ],
  "performance": {
-  "benchReturn": -4.2,
-  "currentPrice": 3073.0,
+  "benchReturn": -4.0,
+  "currentPrice": 3062.0,
   "d20": {
    "benchReturn": -2.8,
    "excessReturn": 7.5,
@@ -144,39 +150,39 @@
    "stockReturn": -1.7
   },
   "d60": {
-   "benchReturn": null,
-   "excessReturn": null,
-   "pendingDays": 2,
-   "stockReturn": null
+   "benchReturn": -4.0,
+   "excessReturn": 13.0,
+   "pendingDays": 0,
+   "stockReturn": 9.0
   },
-  "excessReturn": 13.6,
+  "excessReturn": 13.0,
   "initialDate": "2026-09-25",
   "initialPrice": 2808.8,
-  "stockReturn": 9.4
+  "stockReturn": 9.0
  },
  "priceSetup": {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-24",
   "atrState": "低ボラ",
   "distFrom52wHigh": 0.0,
   "labels": [
    "20日線の上",
-   "60日レンジ上位0%",
+   "60日レンジ上位3%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 3001.5,
-  "ma200": 2662.7,
-  "ma60": 2936.9,
-  "rangePos60": 1.0,
-  "rel20": -0.7,
+  "ma20": 3011.7,
+  "ma200": 2666.8,
+  "ma60": 2944.9,
+  "rangePos60": 0.97,
+  "rel20": -1.0,
   "rel60": 13.3,
-  "volumeRatio20": 0.84
+  "volumeRatio20": 0.44
  },
  "reasons": [
   "新規大量保有 5.1%（キャピタル・リサーチ・アンド・マネージメント・カンパニー）",
-  "60日レンジ上位0%",
+  "60日レンジ上位3%",
   "20日線上向き",
-  "信用買残 -12%"
+  "52週高値まで0%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -508,7 +514,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "観察期限に到達",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-24T01:24:17+09:00"
+ "updatedAt": "2026-12-24T15:43:24+09:00"
 }

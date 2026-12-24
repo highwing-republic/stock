@@ -97,8 +97,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -4.2,
-  "currentPrice": 10420.0,
+  "benchReturn": -4.0,
+  "currentPrice": 10820.0,
   "d20": {
    "benchReturn": -2.8,
    "excessReturn": -18.9,
@@ -112,37 +112,37 @@
    "stockReturn": 0.3
   },
   "d60": {
-   "benchReturn": null,
-   "excessReturn": null,
-   "pendingDays": 2,
-   "stockReturn": null
+   "benchReturn": -4.0,
+   "excessReturn": -5.0,
+   "pendingDays": 0,
+   "stockReturn": -9.0
   },
-  "excessReturn": -8.2,
+  "excessReturn": -5.0,
   "initialDate": "2026-09-25",
   "initialPrice": 11893.8,
-  "stockReturn": -12.4
+  "stockReturn": -9.0
  },
  "priceSetup": {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-24",
   "atrState": "通常",
-  "distFrom52wHigh": 0.54,
+  "distFrom52wHigh": 0.52,
   "labels": [
    "20日線の上",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 10106.0,
-  "ma200": 12390.0,
-  "ma60": 9984.9,
-  "rangePos60": 0.58,
-  "rel20": 12.6,
-  "rel60": -8.8,
-  "volumeRatio20": 0.84
+  "ma20": 10333.5,
+  "ma200": 12377.6,
+  "ma60": 9946.2,
+  "rangePos60": 0.63,
+  "rel20": 18.0,
+  "rel60": -2.2,
+  "volumeRatio20": 0.77
  },
  "reasons": [
   "新規大量保有 5%（株式会社みずほ銀行）",
   "20日線上向き",
-  "TOPIX連動ETF比 +12.6pt（20日）"
+  "TOPIX連動ETF比 +18pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -327,7 +327,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-24T01:24:17+09:00"
+ "updatedAt": "2026-12-24T15:43:24+09:00"
 }

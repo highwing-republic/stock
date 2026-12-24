@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:23:22+09:00",
+  "updatedAt": "2026-12-24T15:42:22+09:00",
   "company": {
     "securityCode": "6769",
     "ticker": "6769.T",
@@ -7,13 +7,13 @@
   },
   "events": [
     {
-      "docId": "S100ZO0X",
+      "docId": "S100ZQCS",
       "ticker": "6769.T",
       "securityCode": "6769",
       "companyName": "ザインエレクトロニクス株式会社",
-      "submitDatetime": "2026-12-23 15:30",
+      "submitDatetime": "2026-12-24 09:14",
       "filerName": "飯塚　哲哉",
-      "reportType": "change",
+      "reportType": "correction",
       "holdingRatio": 33.29,
       "previousHoldingRatio": 34.04,
       "holdingChange": -0.75,
@@ -31,8 +31,38 @@
         "return1d": null,
         "return5d": null,
         "return20d": null,
-        "returnCurrent": 0.0,
+        "returnCurrent": 1.48,
         "volumeRatio": null,
+        "marketExcessReturn": null
+      }
+    },
+    {
+      "docId": "S100ZO0X",
+      "ticker": "6769.T",
+      "securityCode": "6769",
+      "companyName": "ザインエレクトロニクス株式会社",
+      "submitDatetime": "2026-12-23 15:30",
+      "filerName": "飯塚　哲哉",
+      "reportType": "change",
+      "holdingRatio": 33.29,
+      "previousHoldingRatio": 34.04,
+      "holdingChange": -0.75,
+      "purpose": "発行会社の創業者であり、経営参加を目的とした安定株主として保有しております。 / 創業者の出資会社であり、安定株主として長期保有することを目的としております。",
+      "importantProposal": false,
+      "priceChange": null,
+      "volumeRatio": 0.75,
+      "marketExcessReturn": null,
+      "signalScore": 0,
+      "signalReasons": [
+        "保有割合減少"
+      ],
+      "stockUnreacted": false,
+      "metrics": {
+        "return1d": 0.34,
+        "return5d": null,
+        "return20d": null,
+        "returnCurrent": 0.34,
+        "volumeRatio": 0.75,
         "marketExcessReturn": null
       }
     }
@@ -2704,9 +2734,19 @@
       "open": 881.0,
       "high": 897.0,
       "low": 870.0,
-      "close": null,
-      "adj_close": null,
+      "close": 879.0,
+      "adj_close": 879.0,
       "volume": 55700
+    },
+    {
+      "ticker": "6769.T",
+      "trade_date": "2026-12-24",
+      "open": 882.0,
+      "high": 898.0,
+      "low": 881.0,
+      "close": 892.0,
+      "adj_close": 892.0,
+      "volume": 41900
     }
   ],
   "benchmark": [
@@ -7026,9 +7066,19 @@
       "open": 411.3999938964844,
       "high": 413.0,
       "low": 409.1000061035156,
-      "close": null,
-      "adj_close": null,
+      "close": 409.5,
+      "adj_close": 409.5,
       "volume": 14718730
+    },
+    {
+      "ticker": "1306.T",
+      "trade_date": "2026-12-24",
+      "open": 412.1000061035156,
+      "high": 413.0,
+      "low": 411.20001220703125,
+      "close": 412.8999938964844,
+      "adj_close": 412.8999938964844,
+      "volume": 11312570
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"
