@@ -5,8 +5,8 @@
   "tradingViewSymbol": "TSE:7014"
  },
  "episode": {
-  "closeReason": "EXPIRED",
-  "closedAt": "2026-12-24",
+  "closeReason": null,
+  "closedAt": null,
   "id": "7014-2026-07-23",
   "overextended": true,
   "setupType": "RECOVERY",
@@ -14,7 +14,7 @@
    "RECOVERY"
   ],
   "startedAt": "2026-07-23",
-  "status": "CLOSED",
+  "status": "REACTED",
   "statusHistory": [
    {
     "date": "2026-07-23",
@@ -39,12 +39,6 @@
     "from": "STRENGTHENING",
     "reason_code": "EXCESS_THRESHOLD",
     "to": "REACTED"
-   },
-   {
-    "date": "2026-12-24",
-    "from": "REACTED",
-    "reason_code": "EXPIRED",
-    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-07-23"
@@ -106,8 +100,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -2.2,
-  "currentPrice": 3840.0,
+  "benchReturn": -3.0,
+  "currentPrice": 3850.0,
   "d20": {
    "benchReturn": 0.5,
    "excessReturn": 3.7,
@@ -126,31 +120,31 @@
    "pendingDays": 0,
    "stockReturn": -1.0
   },
-  "excessReturn": -6.7,
+  "excessReturn": -5.6,
   "initialDate": "2026-07-23",
   "initialPrice": 4213.4,
-  "stockReturn": -8.9
+  "stockReturn": -8.6
  },
  "priceSetup": {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-23",
   "atrState": "低ボラ",
   "distFrom52wHigh": 0.36,
   "labels": [
    "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 3656.5,
-  "ma200": 4121.8,
-  "ma60": 3931.7,
-  "rangePos60": 0.42,
-  "rel20": 17.5,
-  "rel60": -15.2,
-  "volumeRatio20": 0.51
+  "ma20": 3621.8,
+  "ma200": 4130.2,
+  "ma60": 3946.9,
+  "rangePos60": 0.41,
+  "rel20": 17.1,
+  "rel60": -17.0,
+  "volumeRatio20": 0.63
  },
  "reasons": [
   "新規大量保有 5.3%（野村證券株式会社）",
   "20日線上向き",
-  "TOPIX連動ETF比 +17.5pt（20日）",
+  "TOPIX連動ETF比 +17.1pt（20日）",
   "信用買残 -3%"
  ],
  "schemaVersion": 1,
@@ -427,14 +421,7 @@
    "kind": "SETUP",
    "label": "Price Setup改善",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-24",
-   "detail": "観察期限に到達",
-   "kind": "STATUS",
-   "label": "CLOSED",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-24T23:26:38+09:00"
+ "updatedAt": "2026-12-25T01:15:36+09:00"
 }

@@ -3642,8 +3642,8 @@
   },
   {
    "base_close": 2793.152099609375,
-   "close_reason": "EXPIRED",
-   "closed_at": "2026-12-24",
+   "close_reason": null,
+   "closed_at": null,
    "company_name": "関西ペイント",
    "episode_id": "4613-2026-09-25",
    "event_ids": [
@@ -3667,7 +3667,7 @@
     "TREND"
    ],
    "started_at": "2026-09-25",
-   "status": "CLOSED",
+   "status": "REACTED",
    "status_history": [
     {
      "date": "2026-09-25",
@@ -3698,12 +3698,6 @@
      "from": "CONFIRMED",
      "reason_code": "EXCESS_THRESHOLD",
      "to": "REACTED"
-    },
-    {
-     "date": "2026-12-24",
-     "from": "REACTED",
-     "reason_code": "EXPIRED",
-     "to": "CLOSED"
     }
    ],
    "watch_started_at": "2026-09-25"
@@ -3829,7 +3823,9 @@
    "primary_trigger_event_id": "edinet:S100Z3N4",
    "security_code": "6787",
    "setup_type": "RECOVERY",
-   "setups": [],
+   "setups": [
+    "RECOVERY"
+   ],
    "started_at": "2026-09-25",
    "status": "REACTED",
    "status_history": [
@@ -4365,9 +4361,8 @@
    "overextended": true,
    "primary_trigger_event_id": "edinet:S100Z66E",
    "security_code": "4307",
-   "setup_type": "BREAKOUT",
+   "setup_type": "TREND",
    "setups": [
-    "BREAKOUT",
     "TREND"
    ],
    "started_at": "2026-10-05",
@@ -6661,33 +6656,25 @@
     "edinet:S100ZOWP",
     "edinet:S100ZPD1"
    ],
-   "initial_bench": 412.8999938964844,
-   "initial_price": 2550.0,
+   "initial_bench": null,
+   "initial_price": null,
    "last_trigger_at": "2026-12-22",
    "overextended": true,
    "primary_trigger_event_id": "edinet:S100ZBBA",
    "security_code": "6590",
-   "setup_type": "RECOVERY",
-   "setups": [
-    "RECOVERY"
-   ],
+   "setup_type": null,
+   "setups": [],
    "started_at": "2026-11-06",
-   "status": "WATCH",
+   "status": "CANDIDATE",
    "status_history": [
     {
      "date": "2026-11-06",
      "from": null,
      "reason_code": "TRIGGER_EVENT",
      "to": "CANDIDATE"
-    },
-    {
-     "date": "2026-12-24",
-     "from": "CANDIDATE",
-     "reason_code": "SETUP_OK",
-     "to": "WATCH"
     }
    ],
-   "watch_started_at": "2026-12-24"
+   "watch_started_at": null
   },
   {
    "base_close": 1110.0,
@@ -7518,9 +7505,7 @@
    "primary_trigger_event_id": "edinet:S100ZJ94",
    "security_code": "7733",
    "setup_type": "BREAKOUT",
-   "setups": [
-    "BREAKOUT"
-   ],
+   "setups": [],
    "started_at": "2026-11-20",
    "status": "STRENGTHENING",
    "status_history": [
@@ -7700,8 +7685,8 @@
   },
   {
    "base_close": 26585.0,
-   "close_reason": "BROKEN",
-   "closed_at": "2026-12-24",
+   "close_reason": null,
+   "closed_at": null,
    "company_name": "アドバンテスト",
    "episode_id": "6857-2026-11-30",
    "event_ids": [
@@ -7716,7 +7701,7 @@
    "setup_type": "RECOVERY",
    "setups": [],
    "started_at": "2026-11-30",
-   "status": "CLOSED",
+   "status": "BROKEN",
    "status_history": [
     {
      "date": "2026-11-30",
@@ -7735,12 +7720,6 @@
      "from": "WATCH",
      "reason_code": "BELOW_MA60",
      "to": "BROKEN"
-    },
-    {
-     "date": "2026-12-24",
-     "from": "BROKEN",
-     "reason_code": "BROKEN",
-     "to": "CLOSED"
     }
    ],
    "watch_started_at": "2026-12-22"
@@ -7815,9 +7794,7 @@
    "primary_trigger_event_id": "edinet:S100ZKKQ",
    "security_code": "8876",
    "setup_type": "TREND",
-   "setups": [
-    "TREND"
-   ],
+   "setups": [],
    "started_at": "2026-12-02",
    "status": "STRENGTHENING",
    "status_history": [
@@ -7937,8 +7914,7 @@
    "security_code": "1980",
    "setup_type": "TREND",
    "setups": [
-    "TREND",
-    "RECOVERY"
+    "TREND"
    ],
    "started_at": "2026-12-04",
    "status": "REACTED",
@@ -8026,7 +8002,9 @@
    "primary_trigger_event_id": "edinet:S100ZLJ0",
    "security_code": "3402",
    "setup_type": "TREND",
-   "setups": [],
+   "setups": [
+    "TREND"
+   ],
    "started_at": "2026-12-04",
    "status": "STRENGTHENING",
    "status_history": [
@@ -8219,7 +8197,8 @@
    "setup_type": "BREAKOUT",
    "setups": [
     "BREAKOUT",
-    "TREND"
+    "TREND",
+    "RECOVERY"
    ],
    "started_at": "2026-12-07",
    "status": "STRENGTHENING",
@@ -8641,8 +8620,8 @@
   },
   {
    "base_close": 2328.5,
-   "close_reason": "BROKEN",
-   "closed_at": "2026-12-24",
+   "close_reason": null,
+   "closed_at": null,
    "company_name": "ニチレイ",
    "episode_id": "2871-2026-12-17",
    "event_ids": [
@@ -8657,7 +8636,7 @@
    "setup_type": "TREND",
    "setups": [],
    "started_at": "2026-12-17",
-   "status": "CLOSED",
+   "status": "BROKEN",
    "status_history": [
     {
      "date": "2026-12-17",
@@ -8676,12 +8655,6 @@
      "from": "WATCH",
      "reason_code": "BELOW_MA20",
      "to": "BROKEN"
-    },
-    {
-     "date": "2026-12-24",
-     "from": "BROKEN",
-     "reason_code": "BROKEN",
-     "to": "CLOSED"
     }
    ],
    "watch_started_at": "2026-12-17"
@@ -8702,7 +8675,9 @@
    "primary_trigger_event_id": "edinet:S100ZOPA",
    "security_code": "6269",
    "setup_type": "RECOVERY",
-   "setups": [],
+   "setups": [
+    "RECOVERY"
+   ],
    "started_at": "2026-12-18",
    "status": "WATCH",
    "status_history": [
@@ -8924,8 +8899,8 @@
   },
   {
    "base_close": 4856.0,
-   "close_reason": "BROKEN",
-   "closed_at": "2026-12-24",
+   "close_reason": null,
+   "closed_at": null,
    "company_name": "ダイフク",
    "episode_id": "6383-2026-12-22",
    "event_ids": [
@@ -8942,7 +8917,7 @@
     "RECOVERY"
    ],
    "started_at": "2026-12-22",
-   "status": "CLOSED",
+   "status": "BROKEN",
    "status_history": [
     {
      "date": "2026-12-22",
@@ -8961,12 +8936,6 @@
      "from": "WATCH",
      "reason_code": "BELOW_MA60",
      "to": "BROKEN"
-    },
-    {
-     "date": "2026-12-24",
-     "from": "BROKEN",
-     "reason_code": "BROKEN",
-     "to": "CLOSED"
     }
    ],
    "watch_started_at": "2026-12-22"
@@ -9161,7 +9130,7 @@
     "TREND"
    ],
    "started_at": "2026-12-22",
-   "status": "STRENGTHENING",
+   "status": "WATCH",
    "status_history": [
     {
      "date": "2026-12-22",
@@ -9174,12 +9143,6 @@
      "from": "CANDIDATE",
      "reason_code": "SETUP_OK",
      "to": "WATCH"
-    },
-    {
-     "date": "2026-12-24",
-     "from": "WATCH",
-     "reason_code": "REL20_POSITIVE",
-     "to": "STRENGTHENING"
     }
    ],
    "watch_started_at": "2026-12-22"
@@ -9199,9 +9162,8 @@
    "overextended": false,
    "primary_trigger_event_id": "edinet:S100ZOTZ",
    "security_code": "4686",
-   "setup_type": "BREAKOUT",
+   "setup_type": "TREND",
    "setups": [
-    "BREAKOUT",
     "TREND"
    ],
    "started_at": "2026-12-23",

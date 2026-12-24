@@ -10,7 +10,9 @@
   "id": "4912-2026-12-07",
   "overextended": false,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND"
+  ],
   "startedAt": "2026-12-07",
   "status": "WATCH",
   "statusHistory": [
@@ -72,12 +74,12 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.9,
-  "currentPrice": 2342.5,
+  "benchReturn": 0.1,
+  "currentPrice": 2362.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 8,
+   "pendingDays": 9,
    "stockReturn": null
   },
   "d5": {
@@ -89,35 +91,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 48,
+   "pendingDays": 49,
    "stockReturn": null
   },
-  "excessReturn": -1.6,
+  "excessReturn": 0.0,
   "initialDate": "2026-12-07",
   "initialPrice": 2358.5,
-  "stockReturn": -0.7
+  "stockReturn": 0.1
  },
  "priceSetup": {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-23",
   "atrState": "通常",
-  "distFrom52wHigh": 0.05,
+  "distFrom52wHigh": 0.04,
   "labels": [
-   "60日レンジ上位16%",
+   "20日線の上",
+   "60日レンジ上位13%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2361.8,
-  "ma200": 1803.9,
-  "ma60": 2083.5,
-  "rangePos60": 0.84,
-  "rel20": -3.4,
-  "rel60": 38.7,
-  "volumeRatio20": 0.63
+  "ma20": 2360.4,
+  "ma200": 1801.5,
+  "ma60": 2073.5,
+  "rangePos60": 0.87,
+  "rel20": -2.8,
+  "rel60": 40.1,
+  "volumeRatio20": 0.66
  },
  "reasons": [
   "新規大量保有 5.1%（株式会社みずほ銀行）",
-  "60日レンジ上位16%",
-  "52週高値まで5%"
+  "60日レンジ上位13%",
+  "20日線上向き",
+  "52週高値まで4%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -162,14 +166,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-24",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-24T23:26:38+09:00"
+ "updatedAt": "2026-12-25T01:15:36+09:00"
 }

@@ -1,0 +1,216 @@
+{
+ "company": {
+  "name": "日清オイリオグループ",
+  "securityCode": "2602",
+  "tradingViewSymbol": "TSE:2602"
+ },
+ "episode": {
+  "closeReason": "BROKEN",
+  "closedAt": "2026-12-22",
+  "id": "2602-2026-11-06",
+  "overextended": false,
+  "setupType": "TREND",
+  "setups": [],
+  "startedAt": "2026-11-06",
+  "status": "CLOSED",
+  "statusHistory": [
+   {
+    "date": "2026-11-06",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-11-09",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
+   },
+   {
+    "date": "2026-11-25",
+    "from": "WATCH",
+    "reason_code": "SETUP_IMPROVED",
+    "to": "STRENGTHENING"
+   },
+   {
+    "date": "2026-12-18",
+    "from": "STRENGTHENING",
+    "reason_code": "BELOW_MA20",
+    "to": "BROKEN"
+   },
+   {
+    "date": "2026-12-22",
+    "from": "BROKEN",
+    "reason_code": "BROKEN",
+    "to": "CLOSED"
+   }
+  ],
+  "watchStartedAt": "2026-11-09"
+ },
+ "eventReactions": [
+  {
+   "d1": -3.9,
+   "d20": 2.7,
+   "d5": 0.8,
+   "eventId": "edinet:S100ZC5W",
+   "excess5": 1.1
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-23",
+  "buyBalance": 26800,
+  "buyChangePct": 16.0,
+  "labels": [
+   "信用倍率悪化"
+  ],
+  "ratio": 7.66,
+  "sellBalance": 3500,
+  "sellChangePct": -28.6
+ },
+ "pastEpisodes": [],
+ "performance": {
+  "benchReturn": 2.5,
+  "currentPrice": 2070.0,
+  "d20": {
+   "benchReturn": 1.9,
+   "excessReturn": -1.7,
+   "pendingDays": 0,
+   "stockReturn": 0.2
+  },
+  "d5": {
+   "benchReturn": 2.2,
+   "excessReturn": -1.5,
+   "pendingDays": 0,
+   "stockReturn": 0.7
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 30,
+   "stockReturn": null
+  },
+  "excessReturn": -7.2,
+  "initialDate": "2026-11-09",
+  "initialPrice": 2173.0,
+  "stockReturn": -4.7
+ },
+ "priceSetup": {
+  "asOf": "2026-12-23",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.06,
+  "labels": [],
+  "ma20": 2146.3,
+  "ma200": 1939.9,
+  "ma60": 2094.2,
+  "rangePos60": 0.46,
+  "rel20": -6.6,
+  "rel60": 4.5,
+  "volumeRatio20": 0.84
+ },
+ "reasons": [
+  "1pt買い増し 6.5%→7.6%",
+  "52週高値まで6%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-11-06",
+   "detail": "6.55% → 7.58%（三井住友ＤＳアセットマネジメント株式会社）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZC5W"
+  },
+  {
+   "date": "2026-11-06",
+   "detail": "TREND → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-09",
+   "detail": "なし → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-09",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-09",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-09",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-20",
+   "detail": "TREND → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-25",
+   "detail": "なし → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-25",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-11-25",
+   "detail": "Price Setupが改善",
+   "kind": "STATUS",
+   "label": "STRENGTHENING",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-16",
+   "detail": "TREND → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-18",
+   "detail": "20日線を連続で下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-22",
+   "detail": "Price Setupが崩れた",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-25T01:15:36+09:00"
+}

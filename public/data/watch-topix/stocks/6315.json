@@ -10,9 +10,7 @@
   "id": "6315-2026-11-09",
   "overextended": true,
   "setupType": "RECOVERY",
-  "setups": [
-   "RECOVERY"
-  ],
+  "setups": [],
   "startedAt": "2026-11-09",
   "status": "CANDIDATE",
   "statusHistory": [
@@ -56,7 +54,7 @@
   },
   {
    "d1": 9.8,
-   "d20": 17.9,
+   "d20": null,
    "d5": 23.5,
    "eventId": "edinet:S100ZIZ0",
    "excess5": 17.4
@@ -117,28 +115,25 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-23",
   "atrState": "通常",
-  "distFrom52wHigh": 0.33,
+  "distFrom52wHigh": 0.39,
   "labels": [
-   "20日線の上",
-   "60日レンジ上位25%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2419.5,
-  "ma200": 2576.6,
-  "ma60": 2289.8,
-  "rangePos60": 0.75,
-  "rel20": 13.3,
-  "rel60": 17.2,
-  "volumeRatio20": 1.35
+  "ma20": 2400.6,
+  "ma200": 2578.7,
+  "ma60": 2284.9,
+  "rangePos60": 0.56,
+  "rel20": 0.6,
+  "rel60": 8.0,
+  "volumeRatio20": 0.38
  },
  "reasons": [
   "1.6pt買い増し 9.5%→11.1%",
   "30日以内に2回買い増し",
-  "60日レンジ上位25%",
-  "20日線を回復"
+  "TOPIX連動ETF比 +0.6pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -309,21 +304,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-24",
-   "detail": "なし → RECOVERY",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-24",
-   "detail": "20日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-24T23:26:38+09:00"
+ "updatedAt": "2026-12-25T01:15:36+09:00"
 }
