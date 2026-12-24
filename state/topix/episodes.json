@@ -24462,8 +24462,8 @@
     "edinet:S100ZOWP",
     "edinet:S100ZPD1"
    ],
-   "initial_bench": 413.1000061035156,
-   "initial_price": 2556.0,
+   "initial_bench": 412.8999938964844,
+   "initial_price": 2550.0,
    "last_trigger_at": "2026-12-22",
    "overextended": true,
    "primary_trigger_event_id": "edinet:S100ZBBA",
@@ -27894,33 +27894,25 @@
     "edinet:S100ZME0",
     "edinet:S100ZOVW"
    ],
-   "initial_bench": 413.1000061035156,
-   "initial_price": 2582.0,
+   "initial_bench": null,
+   "initial_price": null,
    "last_trigger_at": "2026-12-03",
    "overextended": false,
    "primary_trigger_event_id": "edinet:S100ZLF2",
    "security_code": "4369",
-   "setup_type": "RECOVERY",
-   "setups": [
-    "RECOVERY"
-   ],
+   "setup_type": null,
+   "setups": [],
    "started_at": "2026-12-03",
-   "status": "WATCH",
+   "status": "CANDIDATE",
    "status_history": [
     {
      "date": "2026-12-03",
      "from": null,
      "reason_code": "TRIGGER_EVENT",
      "to": "CANDIDATE"
-    },
-    {
-     "date": "2026-12-24",
-     "from": "CANDIDATE",
-     "reason_code": "SETUP_OK",
-     "to": "WATCH"
     }
    ],
-   "watch_started_at": "2026-12-24"
+   "watch_started_at": null
   },
   {
    "base_close": 8252.0,
