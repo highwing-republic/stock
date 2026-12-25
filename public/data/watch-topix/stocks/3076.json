@@ -11,7 +11,8 @@
   "overextended": false,
   "setupType": "BREAKOUT",
   "setups": [
-   "BREAKOUT"
+   "BREAKOUT",
+   "TREND"
   ],
   "startedAt": "2026-10-05",
   "status": "REACTED",
@@ -79,8 +80,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -7.0,
-  "currentPrice": 3305.0,
+  "benchReturn": -6.6,
+  "currentPrice": 3320.0,
   "d20": {
    "benchReturn": -5.6,
    "excessReturn": 7.8,
@@ -96,36 +97,36 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 8,
+   "pendingDays": 6,
    "stockReturn": null
   },
-  "excessReturn": 16.6,
+  "excessReturn": 16.7,
   "initialDate": "2026-10-06",
   "initialPrice": 3015.0,
-  "stockReturn": 9.6
+  "stockReturn": 10.1
  },
  "priceSetup": {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-25",
   "atrState": "低ボラ",
   "distFrom52wHigh": 0.04,
   "labels": [
    "20日線の上",
-   "60日レンジ上位27%",
+   "60日レンジ上位25%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 3305.0,
-  "ma200": 2883.7,
-  "ma60": 3144.1,
-  "rangePos60": 0.73,
-  "rel20": -0.8,
-  "rel60": 13.0,
-  "volumeRatio20": 0.96
+  "ma20": 3306.5,
+  "ma200": 2888.9,
+  "ma60": 3155.3,
+  "rangePos60": 0.75,
+  "rel20": -3.4,
+  "rel60": 15.8,
+  "volumeRatio20": 0.56
  },
  "reasons": [
   "新規大量保有 5%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
-  "60日レンジ上位27%",
-  "20日線上向き",
+  "60日レンジ上位25%",
+  "20日線を回復",
   "52週高値まで4%"
  ],
  "schemaVersion": 1,
@@ -353,7 +354,35 @@
    "kind": "SETUP",
    "label": "Price Setup変化",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "BREAKOUT → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-25",
+   "detail": "6.04% → 6.62%（ダルトン　インベストメンツ　インク）",
+   "kind": "EVENT",
+   "label": "買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQGB"
+  },
+  {
+   "date": "2026-12-25",
+   "detail": "なし → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-25",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-25T01:15:36+09:00"
+ "updatedAt": "2026-12-25T15:50:49+09:00"
 }

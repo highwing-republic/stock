@@ -5,8 +5,8 @@
   "tradingViewSymbol": "TSE:4182"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "BROKEN",
+  "closedAt": "2026-12-25",
   "id": "4182-2026-11-30",
   "overextended": false,
   "setupType": "RECOVERY",
@@ -14,7 +14,7 @@
    "RECOVERY"
   ],
   "startedAt": "2026-11-30",
-  "status": "WATCH",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-11-30",
@@ -27,6 +27,18 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
+   },
+   {
+    "date": "2026-12-24",
+    "from": "WATCH",
+    "reason_code": "BELOW_MA60",
+    "to": "BROKEN"
+   },
+   {
+    "date": "2026-12-25",
+    "from": "BROKEN",
+    "reason_code": "BROKEN",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-12-23"
@@ -62,7 +74,7 @@
   },
   {
    "d1": 3.1,
-   "d20": null,
+   "d20": 2.5,
    "d5": 3.9,
    "eventId": "edinet:S100ZJTD",
    "excess5": 1.5
@@ -97,51 +109,50 @@
   }
  ],
  "performance": {
-  "benchReturn": 0.0,
-  "currentPrice": 3138.0,
+  "benchReturn": 0.4,
+  "currentPrice": 3140.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 20,
+   "pendingDays": 18,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 5,
+   "pendingDays": 3,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 60,
+   "pendingDays": 58,
    "stockReturn": null
   },
-  "excessReturn": 0.0,
+  "excessReturn": -0.3,
   "initialDate": "2026-12-23",
   "initialPrice": 3138.0,
-  "stockReturn": 0.0
+  "stockReturn": 0.1
  },
  "priceSetup": {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-25",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.45,
+  "distFrom52wHigh": 0.44,
   "labels": [
    "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 3119.2,
-  "ma200": 4061.1,
-  "ma60": 3406.3,
+  "ma20": 3134.6,
+  "ma200": 4045.3,
+  "ma60": 3385.8,
   "rangePos60": 0.24,
-  "rel20": 6.2,
-  "rel60": -14.9,
-  "volumeRatio20": 0.56
+  "rel20": -1.7,
+  "rel60": -12.8,
+  "volumeRatio20": 0.48
  },
  "reasons": [
   "新規大量保有 5%（ブラックロック・ジャパン株式会社）",
   "20日線上向き",
-  "TOPIX連動ETF比 +6.2pt（20日）",
   "信用買残 -5%"
  ],
  "schemaVersion": 1,
@@ -236,7 +247,21 @@
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "60日線を下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-25",
+   "detail": "Price Setupが崩れた",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-25T01:15:36+09:00"
+ "updatedAt": "2026-12-25T15:50:49+09:00"
 }

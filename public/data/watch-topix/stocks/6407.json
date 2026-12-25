@@ -5,8 +5,8 @@
   "tradingViewSymbol": "TSE:6407"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "BROKEN",
+  "closedAt": "2026-12-25",
   "id": "6407-2026-12-22",
   "overextended": false,
   "setupType": "RECOVERY",
@@ -14,7 +14,7 @@
    "RECOVERY"
   ],
   "startedAt": "2026-12-22",
-  "status": "WATCH",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-12-22",
@@ -27,6 +27,18 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
+   },
+   {
+    "date": "2026-12-24",
+    "from": "WATCH",
+    "reason_code": "BELOW_MA60",
+    "to": "BROKEN"
+   },
+   {
+    "date": "2026-12-25",
+    "from": "BROKEN",
+    "reason_code": "BROKEN",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-12-23"
@@ -82,51 +94,48 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.0,
-  "currentPrice": 4225.0,
+  "benchReturn": 0.4,
+  "currentPrice": 4118.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 20,
+   "pendingDays": 18,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 5,
+   "pendingDays": 3,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 60,
+   "pendingDays": 58,
    "stockReturn": null
   },
-  "excessReturn": 0.0,
+  "excessReturn": -2.9,
   "initialDate": "2026-12-23",
   "initialPrice": 4225.0,
-  "stockReturn": 0.0
+  "stockReturn": -2.5
  },
  "priceSetup": {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-25",
   "atrState": "通常",
-  "distFrom52wHigh": 0.49,
+  "distFrom52wHigh": 0.51,
   "labels": [
-   "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 4140.4,
-  "ma200": 5503.3,
-  "ma60": 4511.8,
-  "rangePos60": 0.3,
-  "rel20": 14.9,
-  "rel60": -15.8,
-  "volumeRatio20": 0.6
+  "ma20": 4178.2,
+  "ma200": 5491.0,
+  "ma60": 4475.8,
+  "rangePos60": 0.26,
+  "rel20": -0.0,
+  "rel60": -19.1,
+  "volumeRatio20": 0.41
  },
  "reasons": [
-  "新規大量保有 5%（三井住友ＤＳアセットマネジメント株式会社）",
-  "20日線上向き",
-  "TOPIX連動ETF比 +14.9pt（20日）"
+  "新規大量保有 5%（三井住友ＤＳアセットマネジメント株式会社）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -185,7 +194,28 @@
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "60日線を下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-25",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-25",
+   "detail": "Price Setupが崩れた",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-25T01:15:36+09:00"
+ "updatedAt": "2026-12-25T15:50:49+09:00"
 }

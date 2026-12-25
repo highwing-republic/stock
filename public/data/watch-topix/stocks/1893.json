@@ -15,7 +15,7 @@
    "RECOVERY"
   ],
   "startedAt": "2026-11-20",
-  "status": "STRENGTHENING",
+  "status": "REACTED",
   "statusHistory": [
    {
     "date": "2026-11-20",
@@ -34,6 +34,12 @@
     "from": "WATCH",
     "reason_code": "SETUP_IMPROVED",
     "to": "STRENGTHENING"
+   },
+   {
+    "date": "2026-12-25",
+    "from": "STRENGTHENING",
+    "reason_code": "EXCESS_THRESHOLD",
+    "to": "REACTED"
    }
   ],
   "watchStartedAt": "2026-12-03"
@@ -98,12 +104,12 @@
   }
  ],
  "performance": {
-  "benchReturn": -2.2,
-  "currentPrice": 1535.0,
+  "benchReturn": -1.8,
+  "currentPrice": 1564.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 7,
+   "pendingDays": 5,
    "stockReturn": null
   },
   "d5": {
@@ -115,37 +121,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 47,
+   "pendingDays": 45,
    "stockReturn": null
   },
-  "excessReturn": 9.4,
+  "excessReturn": 11.0,
   "initialDate": "2026-12-03",
   "initialPrice": 1432.5,
-  "stockReturn": 7.2
+  "stockReturn": 9.2
  },
  "priceSetup": {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-25",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.3,
+  "distFrom52wHigh": 0.28,
   "labels": [
    "20日線の上",
-   "60日レンジ上位5%",
+   "60日レンジ上位4%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1406.4,
-  "ma200": 1561.7,
-  "ma60": 1385.1,
-  "rangePos60": 0.95,
-  "rel20": 15.6,
-  "rel60": 6.4,
-  "volumeRatio20": 0.77
+  "ma20": 1433.7,
+  "ma200": 1557.1,
+  "ma60": 1387.7,
+  "rangePos60": 0.96,
+  "rel20": 15.1,
+  "rel60": 11.3,
+  "volumeRatio20": 0.84
  },
  "reasons": [
   "1pt買い増し 5.5%→6.6%",
-  "60日レンジ上位5%",
+  "60日レンジ上位4%",
   "20日線上向き",
-  "TOPIX連動ETF比 +15.6pt（20日）"
+  "TOPIX連動ETF比 +15.1pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -267,7 +273,21 @@
    "kind": "SETUP",
    "label": "Price Setup改善",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-25",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-25",
+   "detail": "TOPIX連動ETFとの差が大きくなった",
+   "kind": "STATUS",
+   "label": "REACTED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-25T01:15:36+09:00"
+ "updatedAt": "2026-12-25T15:50:49+09:00"
 }

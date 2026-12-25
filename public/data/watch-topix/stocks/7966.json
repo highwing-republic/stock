@@ -14,7 +14,7 @@
    "RECOVERY"
   ],
   "startedAt": "2026-12-22",
-  "status": "WATCH",
+  "status": "STRENGTHENING",
   "statusHistory": [
    {
     "date": "2026-12-22",
@@ -27,6 +27,12 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
+   },
+   {
+    "date": "2026-12-24",
+    "from": "WATCH",
+    "reason_code": "SETUP_IMPROVED",
+    "to": "STRENGTHENING"
    }
   ],
   "watchStartedAt": "2026-12-23"
@@ -111,54 +117,52 @@
   }
  ],
  "performance": {
-  "benchReturn": 0.0,
-  "currentPrice": 5460.0,
+  "benchReturn": 0.4,
+  "currentPrice": 5400.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 20,
+   "pendingDays": 18,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 5,
+   "pendingDays": 3,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 60,
+   "pendingDays": 58,
    "stockReturn": null
   },
-  "excessReturn": 0.0,
+  "excessReturn": -1.5,
   "initialDate": "2026-12-23",
   "initialPrice": 5460.0,
-  "stockReturn": 0.0
+  "stockReturn": -1.1
  },
  "priceSetup": {
-  "asOf": "2026-12-23",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.25,
+  "asOf": "2026-12-25",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.26,
   "labels": [
    "20日線の上",
-   "60日レンジ上位29%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 5314.0,
-  "ma200": 5497.3,
-  "ma60": 5353.8,
-  "rangePos60": 0.71,
-  "rel20": 16.7,
-  "rel60": -0.5,
-  "volumeRatio20": 0.39
+  "ma20": 5379.0,
+  "ma200": 5499.5,
+  "ma60": 5341.2,
+  "rangePos60": 0.68,
+  "rel20": 6.4,
+  "rel60": -4.3,
+  "volumeRatio20": 0.36
  },
  "reasons": [
   "1.1pt買い増し 6.2%→7.3%",
-  "60日レンジ上位29%",
   "20日線上向き",
-  "TOPIX連動ETF比 +16.7pt（20日）"
+  "TOPIX連動ETF比 +6.4pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -224,7 +228,28 @@
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "RECOVERY → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "Price Setupが改善",
+   "kind": "STATUS",
+   "label": "STRENGTHENING",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-25",
+   "detail": "BREAKOUT → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup変化",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-25T01:15:36+09:00"
+ "updatedAt": "2026-12-25T15:50:49+09:00"
 }

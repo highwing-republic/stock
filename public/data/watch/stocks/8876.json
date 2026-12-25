@@ -10,7 +10,9 @@
   "id": "8876-2026-12-02",
   "overextended": false,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND"
+  ],
   "startedAt": "2026-12-02",
   "status": "STRENGTHENING",
   "statusHistory": [
@@ -71,12 +73,12 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -0.6,
-  "currentPrice": 2560.0,
+  "benchReturn": -0.2,
+  "currentPrice": 2625.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 6,
+   "pendingDays": 4,
    "stockReturn": null
   },
   "d5": {
@@ -88,35 +90,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 46,
+   "pendingDays": 44,
    "stockReturn": null
   },
-  "excessReturn": -1.4,
+  "excessReturn": 0.7,
   "initialDate": "2026-12-02",
   "initialPrice": 2611.0,
-  "stockReturn": -2.0
+  "stockReturn": 0.5
  },
  "priceSetup": {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-25",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.06,
+  "distFrom52wHigh": 0.04,
   "labels": [
+   "20日線の上",
+   "60日レンジ上位21%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2572.7,
-  "ma200": 2109.1,
-  "ma60": 2451.4,
-  "rangePos60": 0.66,
-  "rel20": 2.9,
-  "rel60": 15.7,
-  "volumeRatio20": 0.76
+  "ma20": 2595.0,
+  "ma200": 2117.2,
+  "ma60": 2463.0,
+  "rangePos60": 0.79,
+  "rel20": 4.9,
+  "rel60": 19.6,
+  "volumeRatio20": 0.8
  },
  "reasons": [
   "新規大量保有 5%（ダルトン　インベストメンツ　インク）",
-  "TOPIX連動ETF比 +2.9pt（20日）",
-  "52週高値まで6%",
-  "信用買残 -0%"
+  "60日レンジ上位21%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +4.9pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -175,7 +179,28 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "なし → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-25",
+   "detail": "5.05% → 5.04%（ダルトン　インベストメンツ　インク）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOW4"
   }
  ],
- "updatedAt": "2026-12-25T01:14:02+09:00"
+ "updatedAt": "2026-12-25T15:50:10+09:00"
 }

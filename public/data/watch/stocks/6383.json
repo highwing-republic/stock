@@ -5,8 +5,8 @@
   "tradingViewSymbol": "TSE:6383"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "BROKEN",
+  "closedAt": "2026-12-24",
   "id": "6383-2026-12-22",
   "overextended": false,
   "setupType": "RECOVERY",
@@ -14,7 +14,7 @@
    "RECOVERY"
   ],
   "startedAt": "2026-12-22",
-  "status": "BROKEN",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-12-22",
@@ -33,6 +33,12 @@
     "from": "WATCH",
     "reason_code": "BELOW_MA60",
     "to": "BROKEN"
+   },
+   {
+    "date": "2026-12-24",
+    "from": "BROKEN",
+    "reason_code": "BROKEN",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-12-22"
@@ -86,51 +92,51 @@
   }
  ],
  "performance": {
-  "benchReturn": -0.7,
-  "currentPrice": 4675.0,
+  "benchReturn": 0.1,
+  "currentPrice": 4780.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 19,
+   "pendingDays": 17,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 4,
+   "pendingDays": 2,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 59,
+   "pendingDays": 57,
    "stockReturn": null
   },
-  "excessReturn": -1.4,
+  "excessReturn": 0.0,
   "initialDate": "2026-12-22",
   "initialPrice": 4776.0,
-  "stockReturn": -2.1
+  "stockReturn": 0.1
  },
  "priceSetup": {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-25",
   "atrState": "通常",
   "distFrom52wHigh": 0.4,
   "labels": [
    "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 4562.2,
-  "ma200": 5924.9,
-  "ma60": 4980.5,
+  "ma20": 4612.8,
+  "ma200": 5911.4,
+  "ma60": 4954.8,
   "rangePos60": 0.32,
-  "rel20": 10.3,
-  "rel60": -12.1,
-  "volumeRatio20": 1.01
+  "rel20": 4.4,
+  "rel60": -10.8,
+  "volumeRatio20": 0.28
  },
  "reasons": [
   "1.1pt買い増し 8.9%→10%",
   "20日線上向き",
-  "TOPIX連動ETF比 +10.3pt（20日）"
+  "TOPIX連動ETF比 +4.4pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -175,7 +181,14 @@
    "kind": "STATUS",
    "label": "BROKEN",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "Price Setupが崩れた",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-25T01:14:02+09:00"
+ "updatedAt": "2026-12-25T15:50:10+09:00"
 }

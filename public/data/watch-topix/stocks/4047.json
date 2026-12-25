@@ -68,9 +68,9 @@
   {
    "d1": -0.3,
    "d20": null,
-   "d5": null,
+   "d5": -2.3,
    "eventId": "edinet:S100ZOQ8",
-   "excess5": null
+   "excess5": -5.3
   }
  ],
  "margin": {
@@ -91,19 +91,19 @@
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 18,
+   "pendingDays": 16,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 3,
+   "pendingDays": 1,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 58,
+   "pendingDays": 56,
    "stockReturn": null
   },
   "excessReturn": -4.8,
@@ -112,23 +112,22 @@
   "stockReturn": -3.5
  },
  "priceSetup": {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-25",
   "atrState": "通常",
   "distFrom52wHigh": 0.63,
   "labels": [
    "20日線が上向き"
   ],
-  "ma20": 1636.8,
-  "ma200": 2292.9,
-  "ma60": 1875.8,
-  "rangePos60": 0.22,
-  "rel20": 15.5,
-  "rel60": -27.9,
-  "volumeRatio20": 1.03
+  "ma20": 1650.8,
+  "ma200": 2292.2,
+  "ma60": 1853.5,
+  "rangePos60": 0.23,
+  "rel20": -1.6,
+  "rel60": -25.6,
+  "volumeRatio20": 0.63
  },
  "reasons": [
   "新規大量保有 5.1%（ジェー・ピー・モルガン・セキュリティーズ・ピーエルシー）",
-  "TOPIX連動ETF比 +15.5pt（20日）",
   "信用買残 -0%"
  ],
  "schemaVersion": 1,
@@ -195,7 +194,28 @@
    "kind": "STATUS",
    "label": "CLOSED",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-25",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-25T01:15:36+09:00"
+ "updatedAt": "2026-12-25T15:50:49+09:00"
 }

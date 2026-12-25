@@ -112,8 +112,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -2.0,
-  "currentPrice": 4175.0,
+  "benchReturn": -1.6,
+  "currentPrice": 4185.0,
   "d20": {
    "benchReturn": -1.2,
    "excessReturn": 22.3,
@@ -132,33 +132,32 @@
    "pendingDays": 0,
    "stockReturn": 3.3
   },
-  "excessReturn": 7.5,
+  "excessReturn": 7.4,
   "initialDate": "2026-07-01",
   "initialPrice": 3955.9,
-  "stockReturn": 5.5
+  "stockReturn": 5.8
  },
  "priceSetup": {
-  "asOf": "2026-12-23",
-  "atrState": "通常",
+  "asOf": "2026-12-25",
+  "atrState": "低ボラ",
   "distFrom52wHigh": 0.3,
   "labels": [
-   "60日レンジ上位18%",
+   "60日レンジ上位17%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 4178.2,
-  "ma200": 3659.5,
-  "ma60": 4018.8,
-  "rangePos60": 0.82,
-  "rel20": 3.6,
-  "rel60": 6.3,
-  "volumeRatio20": 0.55
+  "ma20": 4205.8,
+  "ma200": 3674.4,
+  "ma60": 4024.5,
+  "rangePos60": 0.83,
+  "rel20": -0.6,
+  "rel60": 7.0,
+  "volumeRatio20": 0.59
  },
  "reasons": [
   "2pt買い増し 17%→18.9%",
   "30日以内に2回買い増し",
-  "60日レンジ上位18%",
-  "TOPIX連動ETF比 +3.6pt（20日）"
+  "60日レンジ上位17%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -546,7 +545,21 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-25",
+   "detail": "5.02% → 5.01%（ダルトン　インベストメンツ　インク）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOVK"
   }
  ],
- "updatedAt": "2026-12-25T01:15:36+09:00"
+ "updatedAt": "2026-12-25T15:50:49+09:00"
 }

@@ -10,7 +10,9 @@
   "id": "9064-2026-11-04",
   "overextended": true,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND"
+  ],
   "startedAt": "2026-11-04",
   "status": "REACTED",
   "statusHistory": [
@@ -75,8 +77,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -1.1,
-  "currentPrice": 2308.5,
+  "benchReturn": -0.7,
+  "currentPrice": 2343.5,
   "d20": {
    "benchReturn": 1.2,
    "excessReturn": 3.7,
@@ -92,35 +94,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 27,
+   "pendingDays": 25,
    "stockReturn": null
   },
-  "excessReturn": 6.3,
+  "excessReturn": 7.5,
   "initialDate": "2026-11-04",
   "initialPrice": 2194.5,
-  "stockReturn": 5.2
+  "stockReturn": 6.8
  },
  "priceSetup": {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-25",
   "atrState": "通常",
-  "distFrom52wHigh": 0.04,
+  "distFrom52wHigh": 0.02,
   "labels": [
-   "60日レンジ上位18%",
+   "20日線の上",
+   "60日レンジ上位11%",
+   "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2315.5,
-  "ma200": 1945.9,
-  "ma60": 2190.9,
-  "rangePos60": 0.82,
-  "rel20": -4.9,
-  "rel60": 19.2,
-  "volumeRatio20": 0.54
+  "ma20": 2320.7,
+  "ma200": 1951.2,
+  "ma60": 2201.8,
+  "rangePos60": 0.89,
+  "rel20": -0.1,
+  "rel60": 21.2,
+  "volumeRatio20": 0.74
  },
  "reasons": [
   "新規大量保有 5%（Ｆａｒａｌｌｏｎ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ，　Ｌ．Ｌ．Ｃ．）",
-  "60日レンジ上位18%",
-  "52週高値まで4%",
-  "信用買残 -9%"
+  "60日レンジ上位11%",
+  "20日線上向き",
+  "52週高値まで2%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -263,7 +267,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "なし → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-25T01:15:36+09:00"
+ "updatedAt": "2026-12-25T15:50:49+09:00"
 }
