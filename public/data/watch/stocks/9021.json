@@ -9,9 +9,8 @@
   "closedAt": null,
   "id": "9021-2026-12-22",
   "overextended": false,
-  "setupType": "BREAKOUT",
+  "setupType": "TREND",
   "setups": [
-   "BREAKOUT",
    "TREND"
   ],
   "startedAt": "2026-12-22",
@@ -49,7 +48,7 @@
   },
   {
    "d1": -1.4,
-   "d20": 2.3,
+   "d20": null,
    "d5": -2.1,
    "eventId": "edinet:S100ZJTN",
    "excess5": -4.5
@@ -75,54 +74,53 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -0.3,
-  "currentPrice": 3335.0,
+  "benchReturn": 0.1,
+  "currentPrice": 3328.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 17,
+   "pendingDays": 18,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 2,
+   "pendingDays": 3,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 57,
+   "pendingDays": 58,
    "stockReturn": null
   },
-  "excessReturn": 0.9,
+  "excessReturn": 0.3,
   "initialDate": "2026-12-22",
   "initialPrice": 3316.0,
-  "stockReturn": 0.6
+  "stockReturn": 0.4
  },
  "priceSetup": {
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-24",
   "atrState": "低ボラ",
   "distFrom52wHigh": 0.03,
   "labels": [
    "20日線の上",
-   "60日レンジ上位17%",
-   "20日線が上向き",
+   "60日レンジ上位18%",
    "60日線の上"
   ],
-  "ma20": 3241.8,
-  "ma200": 2958.3,
-  "ma60": 3161.8,
-  "rangePos60": 0.83,
-  "rel20": -1.9,
-  "rel60": 18.6,
-  "volumeRatio20": 0.38
+  "ma20": 3238.1,
+  "ma200": 2957.6,
+  "ma60": 3154.7,
+  "rangePos60": 0.82,
+  "rel20": -3.8,
+  "rel60": 16.6,
+  "volumeRatio20": 0.85
  },
  "reasons": [
   "新規大量保有 5%（三井住友信託銀行株式会社）",
-  "60日レンジ上位17%",
-  "20日線上向き",
-  "52週高値まで3%"
+  "60日レンジ上位18%",
+  "52週高値まで3%",
+  "信用買残 -21%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -160,14 +158,7 @@
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-25",
-   "detail": "TREND → BREAKOUT",
-   "kind": "SETUP",
-   "label": "Price Setup変化",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-25T23:25:49+09:00"
+ "updatedAt": "2026-12-26T01:23:45+09:00"
 }

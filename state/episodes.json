@@ -3152,7 +3152,8 @@
    "security_code": "3549",
    "setup_type": "TREND",
    "setups": [
-    "TREND"
+    "TREND",
+    "RECOVERY"
    ],
    "started_at": "2026-09-17",
    "status": "REACTED",
@@ -6671,7 +6672,7 @@
     "RECOVERY"
    ],
    "started_at": "2026-11-06",
-   "status": "BROKEN",
+   "status": "WATCH",
    "status_history": [
     {
      "date": "2026-11-06",
@@ -6684,12 +6685,6 @@
      "from": "CANDIDATE",
      "reason_code": "SETUP_OK",
      "to": "WATCH"
-    },
-    {
-     "date": "2026-12-25",
-     "from": "WATCH",
-     "reason_code": "BELOW_MA60",
-     "to": "BROKEN"
     }
    ],
    "watch_started_at": "2026-12-24"
@@ -7041,7 +7036,7 @@
     "TREND"
    ],
    "started_at": "2026-11-18",
-   "status": "REACTED",
+   "status": "STRENGTHENING",
    "status_history": [
     {
      "date": "2026-11-18",
@@ -7060,12 +7055,6 @@
      "from": "WATCH",
      "reason_code": "SETUP_IMPROVED",
      "to": "STRENGTHENING"
-    },
-    {
-     "date": "2026-12-25",
-     "from": "STRENGTHENING",
-     "reason_code": "EXCESS_THRESHOLD",
-     "to": "REACTED"
     }
    ],
    "watch_started_at": "2026-12-02"
@@ -7125,7 +7114,9 @@
    "primary_trigger_event_id": "edinet:S100ZIB0",
    "security_code": "2229",
    "setup_type": "TREND",
-   "setups": [],
+   "setups": [
+    "TREND"
+   ],
    "started_at": "2026-11-19",
    "status": "STRENGTHENING",
    "status_history": [
@@ -7290,7 +7281,7 @@
     "RECOVERY"
    ],
    "started_at": "2026-11-20",
-   "status": "REACTED",
+   "status": "STRENGTHENING",
    "status_history": [
     {
      "date": "2026-11-20",
@@ -7309,12 +7300,6 @@
      "from": "WATCH",
      "reason_code": "SETUP_IMPROVED",
      "to": "STRENGTHENING"
-    },
-    {
-     "date": "2026-12-25",
-     "from": "STRENGTHENING",
-     "reason_code": "EXCESS_THRESHOLD",
-     "to": "REACTED"
     }
    ],
    "watch_started_at": "2026-12-03"
@@ -7480,7 +7465,7 @@
    "initial_bench": 386.20001220703125,
    "initial_price": 12780.0,
    "last_trigger_at": "2026-11-20",
-   "overextended": true,
+   "overextended": false,
    "primary_trigger_event_id": "edinet:S100ZIC7",
    "security_code": "6532",
    "setup_type": "TREND",
@@ -7952,7 +7937,8 @@
    "security_code": "1980",
    "setup_type": "TREND",
    "setups": [
-    "TREND"
+    "TREND",
+    "RECOVERY"
    ],
    "started_at": "2026-12-04",
    "status": "REACTED",
@@ -8715,12 +8701,10 @@
    "overextended": false,
    "primary_trigger_event_id": "edinet:S100ZOPA",
    "security_code": "6269",
-   "setup_type": "BREAKOUT",
-   "setups": [
-    "BREAKOUT"
-   ],
+   "setup_type": "RECOVERY",
+   "setups": [],
    "started_at": "2026-12-18",
-   "status": "STRENGTHENING",
+   "status": "WATCH",
    "status_history": [
     {
      "date": "2026-12-18",
@@ -8733,12 +8717,6 @@
      "from": "CANDIDATE",
      "reason_code": "SETUP_OK",
      "to": "WATCH"
-    },
-    {
-     "date": "2026-12-25",
-     "from": "WATCH",
-     "reason_code": "SETUP_IMPROVED",
-     "to": "STRENGTHENING"
     }
    ],
    "watch_started_at": "2026-12-23"
@@ -8864,11 +8842,9 @@
    "overextended": false,
    "primary_trigger_event_id": "edinet:S100ZOJD",
    "security_code": "3697",
-   "setup_type": "BREAKOUT",
+   "setup_type": "TREND",
    "setups": [
-    "BREAKOUT",
-    "TREND",
-    "RECOVERY"
+    "TREND"
    ],
    "started_at": "2026-12-22",
    "status": "WATCH",
@@ -9114,9 +9090,8 @@
    "overextended": false,
    "primary_trigger_event_id": "edinet:S100ZOJ6",
    "security_code": "9021",
-   "setup_type": "BREAKOUT",
+   "setup_type": "TREND",
    "setups": [
-    "BREAKOUT",
     "TREND"
    ],
    "started_at": "2026-12-22",
@@ -9230,7 +9205,7 @@
     "TREND"
    ],
    "started_at": "2026-12-23",
-   "status": "STRENGTHENING",
+   "status": "WATCH",
    "status_history": [
     {
      "date": "2026-12-23",
@@ -9243,12 +9218,6 @@
      "from": "CANDIDATE",
      "reason_code": "SETUP_OK",
      "to": "WATCH"
-    },
-    {
-     "date": "2026-12-25",
-     "from": "WATCH",
-     "reason_code": "REL20_POSITIVE",
-     "to": "STRENGTHENING"
     }
    ],
    "watch_started_at": "2026-12-23"

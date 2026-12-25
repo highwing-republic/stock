@@ -5,8 +5,8 @@
   "tradingViewSymbol": "TSE:4182"
  },
  "episode": {
-  "closeReason": "BROKEN",
-  "closedAt": "2026-12-25",
+  "closeReason": null,
+  "closedAt": null,
   "id": "4182-2026-11-30",
   "overextended": false,
   "setupType": "RECOVERY",
@@ -14,7 +14,7 @@
    "RECOVERY"
   ],
   "startedAt": "2026-11-30",
-  "status": "CLOSED",
+  "status": "BROKEN",
   "statusHistory": [
    {
     "date": "2026-11-30",
@@ -33,12 +33,6 @@
     "from": "WATCH",
     "reason_code": "BELOW_MA60",
     "to": "BROKEN"
-   },
-   {
-    "date": "2026-12-25",
-    "from": "BROKEN",
-    "reason_code": "BROKEN",
-    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-12-23"
@@ -74,7 +68,7 @@
   },
   {
    "d1": 3.1,
-   "d20": 2.5,
+   "d20": null,
    "d5": 3.9,
    "eventId": "edinet:S100ZJTD",
    "excess5": 1.5
@@ -108,50 +102,51 @@
   }
  ],
  "performance": {
-  "benchReturn": 0.4,
-  "currentPrice": 3140.0,
+  "benchReturn": 0.8,
+  "currentPrice": 3164.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 18,
+   "pendingDays": 19,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 3,
+   "pendingDays": 4,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 58,
+   "pendingDays": 59,
    "stockReturn": null
   },
-  "excessReturn": -0.3,
+  "excessReturn": 0.0,
   "initialDate": "2026-12-23",
   "initialPrice": 3138.0,
-  "stockReturn": 0.1
+  "stockReturn": 0.8
  },
  "priceSetup": {
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-24",
   "atrState": "低ボラ",
   "distFrom52wHigh": 0.44,
   "labels": [
    "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 3134.6,
-  "ma200": 4045.3,
-  "ma60": 3385.8,
-  "rangePos60": 0.24,
-  "rel20": -1.7,
-  "rel60": -12.8,
-  "volumeRatio20": 0.48
+  "ma20": 3130.7,
+  "ma200": 4053.9,
+  "ma60": 3396.3,
+  "rangePos60": 0.26,
+  "rel20": 3.3,
+  "rel60": -11.9,
+  "volumeRatio20": 0.52
  },
  "reasons": [
   "新規大量保有 5%（ブラックロック・ジャパン株式会社）",
-  "20日線上向き"
+  "20日線上向き",
+  "TOPIX連動ETF比 +3.3pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -252,14 +247,7 @@
    "kind": "STATUS",
    "label": "BROKEN",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-25",
-   "detail": "Price Setupが崩れた",
-   "kind": "STATUS",
-   "label": "CLOSED",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-25T23:26:50+09:00"
+ "updatedAt": "2026-12-26T01:24:27+09:00"
 }

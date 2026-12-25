@@ -15,7 +15,7 @@
    "TREND"
   ],
   "startedAt": "2026-12-23",
-  "status": "STRENGTHENING",
+  "status": "WATCH",
   "statusHistory": [
    {
     "date": "2026-12-23",
@@ -28,12 +28,6 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
-   },
-   {
-    "date": "2026-12-25",
-    "from": "WATCH",
-    "reason_code": "REL20_POSITIVE",
-    "to": "STRENGTHENING"
    }
   ],
   "watchStartedAt": "2026-12-23"
@@ -87,54 +81,54 @@
   }
  ],
  "performance": {
-  "benchReturn": 0.4,
-  "currentPrice": 5020.0,
+  "benchReturn": 0.8,
+  "currentPrice": 4940.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 18,
+   "pendingDays": 19,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 3,
+   "pendingDays": 4,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 58,
+   "pendingDays": 59,
    "stockReturn": null
   },
-  "excessReturn": 1.9,
+  "excessReturn": -0.1,
   "initialDate": "2026-12-23",
   "initialPrice": 4905.0,
-  "stockReturn": 2.3
+  "stockReturn": 0.7
  },
  "priceSetup": {
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-24",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.04,
+  "distFrom52wHigh": 0.06,
   "labels": [
    "20日線の上",
-   "60日レンジ上位17%",
+   "60日レンジ上位27%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 4835.0,
-  "ma200": 4132.4,
-  "ma60": 4815.1,
-  "rangePos60": 0.83,
-  "rel20": 1.0,
-  "rel60": 17.8,
-  "volumeRatio20": 0.75
+  "ma20": 4822.5,
+  "ma200": 4124.8,
+  "ma60": 4804.9,
+  "rangePos60": 0.73,
+  "rel20": -2.1,
+  "rel60": 16.1,
+  "volumeRatio20": 0.68
  },
  "reasons": [
   "新規大量保有 7.8%（重田　光時）",
-  "60日レンジ上位17%",
+  "60日レンジ上位27%",
   "20日線上向き",
-  "TOPIX連動ETF比 +1pt（20日）"
+  "52週高値まで6%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -186,21 +180,7 @@
    "kind": "SETUP",
    "label": "Price Setup変化",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-25",
-   "detail": "TOPIX連動ETFを上回りに転換",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-25",
-   "detail": "TOPIX連動ETFを上回りに転換",
-   "kind": "STATUS",
-   "label": "STRENGTHENING",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-25T23:26:50+09:00"
+ "updatedAt": "2026-12-26T01:24:27+09:00"
 }

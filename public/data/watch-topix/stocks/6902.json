@@ -1,0 +1,202 @@
+{
+ "company": {
+  "name": "デンソー",
+  "securityCode": "6902",
+  "tradingViewSymbol": "TSE:6902"
+ },
+ "episode": {
+  "closeReason": "BROKEN",
+  "closedAt": "2026-12-22",
+  "id": "6902-2026-12-04",
+  "overextended": false,
+  "setupType": "BREAKOUT",
+  "setups": [],
+  "startedAt": "2026-12-04",
+  "status": "CLOSED",
+  "statusHistory": [
+   {
+    "date": "2026-12-04",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-04",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
+   },
+   {
+    "date": "2026-12-09",
+    "from": "WATCH",
+    "reason_code": "REL20_POSITIVE",
+    "to": "STRENGTHENING"
+   },
+   {
+    "date": "2026-12-18",
+    "from": "STRENGTHENING",
+    "reason_code": "BELOW_MA20",
+    "to": "BROKEN"
+   },
+   {
+    "date": "2026-12-22",
+    "from": "BROKEN",
+    "reason_code": "BROKEN",
+    "to": "CLOSED"
+   }
+  ],
+  "watchStartedAt": "2026-12-04"
+ },
+ "eventReactions": [
+  {
+   "d1": -0.1,
+   "d20": null,
+   "d5": -0.2,
+   "eventId": "edinet:S100ZLDY",
+   "excess5": 1.9
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-24",
+  "buyBalance": 1594800,
+  "buyChangePct": -6.1,
+  "labels": [
+   "信用倍率改善"
+  ],
+  "ratio": 7.46,
+  "sellBalance": 213700,
+  "sellChangePct": 15.9
+ },
+ "pastEpisodes": [],
+ "performance": {
+  "benchReturn": 0.3,
+  "currentPrice": 2034.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 7,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": -3.5,
+   "excessReturn": 3.2,
+   "pendingDays": 0,
+   "stockReturn": -0.3
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 47,
+   "stockReturn": null
+  },
+  "excessReturn": 2.6,
+  "initialDate": "2026-12-04",
+  "initialPrice": 1977.0,
+  "stockReturn": 2.9
+ },
+ "priceSetup": {
+  "asOf": "2026-12-24",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.07,
+  "labels": [
+   "20日線の上",
+   "60日レンジ上位4%",
+   "20日線が上向き",
+   "60日線の上"
+  ],
+  "ma20": 1977.8,
+  "ma200": 1893.8,
+  "ma60": 1909.3,
+  "rangePos60": 0.96,
+  "rel20": 3.0,
+  "rel60": 14.5,
+  "volumeRatio20": 0.8
+ },
+ "reasons": [
+  "1.7pt買い増し 5%→6.7%",
+  "60日レンジ上位4%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +3pt（20日）"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-12-03",
+   "detail": "5.04% → 6.71%（ブラックロック・ジャパン株式会社）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLDY"
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "STATUS",
+   "label": "STRENGTHENING",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-16",
+   "detail": "BREAKOUT → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-18",
+   "detail": "20日線を連続で下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-22",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-22",
+   "detail": "Price Setupが崩れた",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-26T01:24:27+09:00"
+}

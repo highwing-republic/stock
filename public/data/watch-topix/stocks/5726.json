@@ -9,27 +9,19 @@
   "closedAt": null,
   "id": "5726-2026-11-05",
   "overextended": false,
-  "setupType": "RECOVERY",
-  "setups": [
-   "RECOVERY"
-  ],
+  "setupType": null,
+  "setups": [],
   "startedAt": "2026-11-05",
-  "status": "WATCH",
+  "status": "CANDIDATE",
   "statusHistory": [
    {
     "date": "2026-11-05",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
-   },
-   {
-    "date": "2026-12-25",
-    "from": "CANDIDATE",
-    "reason_code": "SETUP_OK",
-    "to": "WATCH"
    }
   ],
-  "watchStartedAt": "2026-12-25"
+  "watchStartedAt": null
  },
  "eventReactions": [
   {
@@ -113,51 +105,24 @@
   "sellChangePct": -9.4
  },
  "pastEpisodes": [],
- "performance": {
-  "benchReturn": 0.0,
-  "currentPrice": 1940.0,
-  "d20": {
-   "benchReturn": null,
-   "excessReturn": null,
-   "pendingDays": 20,
-   "stockReturn": null
-  },
-  "d5": {
-   "benchReturn": null,
-   "excessReturn": null,
-   "pendingDays": 5,
-   "stockReturn": null
-  },
-  "d60": {
-   "benchReturn": null,
-   "excessReturn": null,
-   "pendingDays": 60,
-   "stockReturn": null
-  },
-  "excessReturn": 0.0,
-  "initialDate": "2026-12-25",
-  "initialPrice": 1940.0,
-  "stockReturn": 0.0
- },
+ "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-24",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.43,
+  "distFrom52wHigh": 0.44,
   "labels": [
-   "20日線の上",
-   "20日線が上向き"
+   "20日線の上"
   ],
-  "ma20": 1886.8,
-  "ma200": 2498.0,
-  "ma60": 2083.4,
-  "rangePos60": 0.21,
-  "rel20": -3.7,
-  "rel60": -17.6,
-  "volumeRatio20": 0.67
+  "ma20": 1886.3,
+  "ma200": 2504.6,
+  "ma60": 2092.4,
+  "rangePos60": 0.19,
+  "rel20": -0.8,
+  "rel60": -18.9,
+  "volumeRatio20": 0.63
  },
  "reasons": [
   "1.1pt買い増し 13.6%→14.7%",
-  "20日線上向き",
   "信用買残 -5%"
  ],
  "schemaVersion": 1,
@@ -273,21 +238,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-25",
-   "detail": "なし → RECOVERY",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-25",
-   "detail": "Price Setupが成立",
-   "kind": "STATUS",
-   "label": "WATCH",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-25T23:26:50+09:00"
+ "updatedAt": "2026-12-26T01:24:27+09:00"
 }

@@ -10,7 +10,9 @@
   "id": "2229-2026-11-19",
   "overextended": false,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND"
+  ],
   "startedAt": "2026-11-19",
   "status": "STRENGTHENING",
   "statusHistory": [
@@ -93,8 +95,8 @@
   }
  ],
  "performance": {
-  "benchReturn": 2.2,
-  "currentPrice": 3401.0,
+  "benchReturn": 2.7,
+  "currentPrice": 3405.0,
   "d20": {
    "benchReturn": 0.5,
    "excessReturn": 0.6,
@@ -110,36 +112,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 36,
+   "pendingDays": 37,
    "stockReturn": null
   },
-  "excessReturn": -0.8,
+  "excessReturn": -1.1,
   "initialDate": "2026-11-19",
   "initialPrice": 3353.0,
-  "stockReturn": 1.4
+  "stockReturn": 1.6
  },
  "priceSetup": {
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-24",
   "atrState": "通常",
   "distFrom52wHigh": 0.02,
   "labels": [
-   "60日レンジ上位16%",
+   "20日線の上",
+   "60日レンジ上位15%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 3402.6,
-  "ma200": 3065.0,
-  "ma60": 3244.6,
-  "rangePos60": 0.84,
-  "rel20": -2.3,
-  "rel60": 17.8,
-  "volumeRatio20": 0.44
+  "ma20": 3399.4,
+  "ma200": 3063.1,
+  "ma60": 3237.7,
+  "rangePos60": 0.85,
+  "rel20": -3.7,
+  "rel60": 16.2,
+  "volumeRatio20": 0.77
  },
  "reasons": [
   "1pt買い増し 8.2%→9.2%",
   "30日以内に2回買い増し",
-  "60日レンジ上位16%",
-  "52週高値まで2%"
+  "60日レンジ上位15%",
+  "20日線上向き"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -212,14 +215,7 @@
    "kind": "EVENT",
    "label": "連続の買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQAT"
-  },
-  {
-   "date": "2026-12-25",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-25T23:25:49+09:00"
+ "updatedAt": "2026-12-26T01:23:45+09:00"
 }

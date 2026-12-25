@@ -15,7 +15,7 @@
    "TREND"
   ],
   "startedAt": "2026-11-18",
-  "status": "REACTED",
+  "status": "STRENGTHENING",
   "statusHistory": [
    {
     "date": "2026-11-18",
@@ -34,12 +34,6 @@
     "from": "WATCH",
     "reason_code": "SETUP_IMPROVED",
     "to": "STRENGTHENING"
-   },
-   {
-    "date": "2026-12-25",
-    "from": "STRENGTHENING",
-    "reason_code": "EXCESS_THRESHOLD",
-    "to": "REACTED"
    }
   ],
   "watchStartedAt": "2026-12-02"
@@ -107,12 +101,12 @@
   }
  ],
  "performance": {
-  "benchReturn": -0.2,
-  "currentPrice": 5621.0,
+  "benchReturn": 0.2,
+  "currentPrice": 5487.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 4,
+   "pendingDays": 5,
    "stockReturn": null
   },
   "d5": {
@@ -124,16 +118,16 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 44,
+   "pendingDays": 45,
    "stockReturn": null
   },
-  "excessReturn": 11.0,
+  "excessReturn": 8.0,
   "initialDate": "2026-12-02",
   "initialPrice": 5073.0,
-  "stockReturn": 10.8
+  "stockReturn": 8.2
  },
  "priceSetup": {
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-24",
   "atrState": "低ボラ",
   "distFrom52wHigh": 0.0,
   "labels": [
@@ -142,19 +136,19 @@
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 5249.9,
-  "ma200": 4667.8,
-  "ma60": 4983.1,
+  "ma20": 5216.1,
+  "ma200": 4661.6,
+  "ma60": 4967.2,
   "rangePos60": 0.98,
-  "rel20": 9.5,
-  "rel60": 24.4,
-  "volumeRatio20": 0.8
+  "rel20": 6.2,
+  "rel60": 21.3,
+  "volumeRatio20": 0.99
  },
  "reasons": [
   "1.5pt買い増し 5%→6.5%",
   "60日レンジ上位2%",
   "20日線上向き",
-  "TOPIX連動ETF比 +9.5pt（20日）"
+  "TOPIX連動ETF比 +6.2pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -248,21 +242,7 @@
    "kind": "STATUS",
    "label": "STRENGTHENING",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-25",
-   "detail": "60日高値を更新",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-25",
-   "detail": "TOPIX連動ETFとの差が大きくなった",
-   "kind": "STATUS",
-   "label": "REACTED",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-25T23:26:50+09:00"
+ "updatedAt": "2026-12-26T01:24:27+09:00"
 }
