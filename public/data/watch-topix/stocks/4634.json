@@ -50,7 +50,7 @@
   {
    "d1": 0.9,
    "d20": null,
-   "d5": null,
+   "d5": 4.0,
    "eventId": "edinet:S100ZMEL",
    "excess5": null
   },
@@ -63,64 +63,64 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-24",
-  "buyBalance": 27300,
-  "buyChangePct": 7.9,
+  "asOf": "2026-12-25",
+  "buyBalance": 24000,
+  "buyChangePct": 0.4,
   "labels": [],
-  "ratio": 0.94,
-  "sellBalance": 29000,
-  "sellChangePct": 2.1
+  "ratio": 0.79,
+  "sellBalance": 30500,
+  "sellChangePct": 10.5
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 3.0,
-  "currentPrice": 5400.0,
+  "benchReturn": 2.9,
+  "currentPrice": 5500.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 16,
+   "pendingDays": 14,
    "stockReturn": null
   },
   "d5": {
-   "benchReturn": null,
-   "excessReturn": null,
-   "pendingDays": 1,
-   "stockReturn": null
+   "benchReturn": 2.6,
+   "excessReturn": 0.4,
+   "pendingDays": 0,
+   "stockReturn": 3.0
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 56,
+   "pendingDays": 54,
    "stockReturn": null
   },
-  "excessReturn": -0.5,
+  "excessReturn": 1.5,
   "initialDate": "2026-12-17",
   "initialPrice": 5270.0,
-  "stockReturn": 2.5
+  "stockReturn": 4.4
  },
  "priceSetup": {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-28",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.01,
+  "distFrom52wHigh": 0.0,
   "labels": [
    "20日線の上",
-   "60日レンジ上位7%",
+   "60日レンジ上位1%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 5156.5,
-  "ma200": 4528.6,
-  "ma60": 5035.6,
-  "rangePos60": 0.93,
-  "rel20": 6.6,
-  "rel60": 10.3,
-  "volumeRatio20": 0.6
+  "ma20": 5199.5,
+  "ma200": 4543.1,
+  "ma60": 5048.1,
+  "rangePos60": 0.99,
+  "rel20": 5.3,
+  "rel60": 11.1,
+  "volumeRatio20": 0.85
  },
  "reasons": [
   "新規大量保有 5.1%（株式会社ストラテジックキャピタル）",
-  "60日レンジ上位7%",
+  "60日レンジ上位1%",
   "20日線上向き",
-  "TOPIX連動ETF比 +6.6pt（20日）"
+  "TOPIX連動ETF比 +5.3pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -207,7 +207,14 @@
    "kind": "EVENT",
    "label": "変更報告（増減不明）",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMEL"
+  },
+  {
+   "date": "2026-12-28",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-26T01:24:27+09:00"
+ "updatedAt": "2026-12-28T16:18:56+09:00"
 }

@@ -78,22 +78,20 @@
   },
   {
    "d1": 1.1,
-   "d20": null,
+   "d20": 6.0,
    "d5": 2.7,
    "eventId": "edinet:S100ZL57",
    "excess5": 2.4
   }
  ],
  "margin": {
-  "asOf": "2026-12-24",
-  "buyBalance": 422200,
-  "buyChangePct": -1.8,
-  "labels": [
-   "信用倍率悪化"
-  ],
-  "ratio": 8.48,
-  "sellBalance": 49800,
-  "sellChangePct": -24.7
+  "asOf": "2026-12-25",
+  "buyBalance": 416200,
+  "buyChangePct": -2.7,
+  "labels": [],
+  "ratio": 7.78,
+  "sellBalance": 53500,
+  "sellChangePct": -16.9
  },
  "pastEpisodes": [
   {
@@ -110,7 +108,7 @@
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 9,
+   "pendingDays": 7,
    "stockReturn": null
   },
   "d5": {
@@ -122,7 +120,7 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 49,
+   "pendingDays": 47,
    "stockReturn": null
   },
   "excessReturn": 1.2,
@@ -131,28 +129,28 @@
   "stockReturn": 1.2
  },
  "priceSetup": {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-28",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.26,
+  "distFrom52wHigh": 0.24,
   "labels": [
    "20日線の上",
-   "60日レンジ上位19%",
+   "60日レンジ上位5%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1116.8,
-  "ma200": 1220.0,
-  "ma60": 1106.5,
-  "rangePos60": 0.81,
-  "rel20": -0.5,
-  "rel60": 4.1,
-  "volumeRatio20": 0.73
+  "ma20": 1123.0,
+  "ma200": 1217.3,
+  "ma60": 1107.7,
+  "rangePos60": 0.95,
+  "rel20": 3.2,
+  "rel60": 6.2,
+  "volumeRatio20": 0.98
  },
  "reasons": [
   "1pt買い増し 10.7%→11.7%",
-  "60日レンジ上位19%",
+  "60日レンジ上位5%",
   "20日線上向き",
-  "信用買残 -2%"
+  "TOPIX連動ETF比 +3.2pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -302,7 +300,14 @@
    "kind": "SETUP",
    "label": "Price Setup改善",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-25",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-26T01:23:45+09:00"
+ "updatedAt": "2026-12-28T16:18:04+09:00"
 }

@@ -47,7 +47,7 @@
   },
   {
    "d1": 3.9,
-   "d20": null,
+   "d20": -3.3,
    "d5": -0.4,
    "eventId": "edinet:S100ZJT4",
    "excess5": -2.8
@@ -58,18 +58,25 @@
    "d5": -3.1,
    "eventId": "edinet:S100ZKTQ",
    "excess5": -1.8
+  },
+  {
+   "d1": 1.1,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZQGX",
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-24",
-  "buyBalance": 526100,
-  "buyChangePct": 2.4,
+  "asOf": "2026-12-25",
+  "buyBalance": 505000,
+  "buyChangePct": -2.2,
   "labels": [
    "信用倍率悪化"
   ],
-  "ratio": 46.56,
-  "sellBalance": 11300,
-  "sellChangePct": -67.8
+  "ratio": 58.05,
+  "sellBalance": 8700,
+  "sellChangePct": -78.3
  },
  "pastEpisodes": [
   {
@@ -82,23 +89,25 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-24",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.21,
+  "asOf": "2026-12-28",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.2,
   "labels": [
-   "20日線が上向き"
+   "20日線の上"
   ],
-  "ma20": 1868.3,
-  "ma200": 1959.5,
-  "ma60": 2020.5,
-  "rangePos60": 0.15,
-  "rel20": -4.3,
-  "rel60": -7.2,
-  "volumeRatio20": 0.67
+  "ma20": 1859.3,
+  "ma200": 1960.5,
+  "ma60": 2012.8,
+  "rangePos60": 0.19,
+  "rel20": -8.7,
+  "rel60": -8.6,
+  "volumeRatio20": 1.04
  },
  "reasons": [
-  "1.1pt買い増し 6.7%→7.8%",
-  "30日以内に2回買い増し"
+  "0.8pt買い増し 7.8%→8.7%",
+  "30日以内に2回買い増し",
+  "20日線を回復",
+  "信用買残 -2%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -150,7 +159,14 @@
    "kind": "EVENT",
    "label": "連続の買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQGX"
+  },
+  {
+   "date": "2026-12-28",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-26T01:24:27+09:00"
+ "updatedAt": "2026-12-28T16:18:56+09:00"
 }

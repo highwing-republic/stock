@@ -5,41 +5,23 @@
   "tradingViewSymbol": "TSE:2871"
  },
  "episode": {
-  "closeReason": "BROKEN",
-  "closedAt": "2026-12-24",
-  "id": "2871-2026-12-17",
+  "closeReason": null,
+  "closedAt": null,
+  "id": "2871-2026-12-28",
   "overextended": false,
-  "setupType": "TREND",
+  "setupType": null,
   "setups": [],
-  "startedAt": "2026-12-17",
-  "status": "CLOSED",
+  "startedAt": "2026-12-28",
+  "status": "CANDIDATE",
   "statusHistory": [
    {
-    "date": "2026-12-17",
+    "date": "2026-12-28",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
-   },
-   {
-    "date": "2026-12-17",
-    "from": "CANDIDATE",
-    "reason_code": "SETUP_OK",
-    "to": "WATCH"
-   },
-   {
-    "date": "2026-12-23",
-    "from": "WATCH",
-    "reason_code": "BELOW_MA20",
-    "to": "BROKEN"
-   },
-   {
-    "date": "2026-12-24",
-    "from": "BROKEN",
-    "reason_code": "BROKEN",
-    "to": "CLOSED"
    }
   ],
-  "watchStartedAt": "2026-12-17"
+  "watchStartedAt": null
  },
  "eventReactions": [
   {
@@ -111,19 +93,26 @@
    "d5": -2.8,
    "eventId": "edinet:S100ZO0E",
    "excess5": -6.8
+  },
+  {
+   "d1": 13.9,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZPQ5",
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-24",
-  "buyBalance": 117600,
-  "buyChangePct": 9.3,
+  "asOf": "2026-12-25",
+  "buyBalance": 110100,
+  "buyChangePct": -0.2,
   "labels": [
    "信用倍率改善",
    "売残増加"
   ],
-  "ratio": 0.43,
-  "sellBalance": 272600,
-  "sellChangePct": 108.4
+  "ratio": 0.31,
+  "sellBalance": 349700,
+  "sellChangePct": 138.9
  },
  "pastEpisodes": [
   {
@@ -146,52 +135,39 @@
    "id": "2871-2026-10-06",
    "setupType": "RECOVERY",
    "startedAt": "2026-10-06"
+  },
+  {
+   "closeReason": "BROKEN",
+   "closedAt": "2026-12-24",
+   "id": "2871-2026-12-17",
+   "setupType": "TREND",
+   "startedAt": "2026-12-17"
   }
  ],
- "performance": {
-  "benchReturn": 3.0,
-  "currentPrice": 2285.0,
-  "d20": {
-   "benchReturn": null,
-   "excessReturn": null,
-   "pendingDays": 16,
-   "stockReturn": null
-  },
-  "d5": {
-   "benchReturn": null,
-   "excessReturn": null,
-   "pendingDays": 1,
-   "stockReturn": null
-  },
-  "d60": {
-   "benchReturn": null,
-   "excessReturn": null,
-   "pendingDays": 56,
-   "stockReturn": null
-  },
-  "excessReturn": -5.6,
-  "initialDate": "2026-12-17",
-  "initialPrice": 2346.5,
-  "stockReturn": -2.6
- },
+ "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-28",
   "atrState": "通常",
-  "distFrom52wHigh": 0.06,
+  "distFrom52wHigh": 0.04,
   "labels": [
+   "20日線の上",
+   "60日レンジ上位17%",
+   "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2313.9,
-  "ma200": 2085.4,
-  "ma60": 2231.6,
-  "rangePos60": 0.61,
-  "rel20": -5.7,
-  "rel60": 8.3,
-  "volumeRatio20": 0.63
+  "ma20": 2334.8,
+  "ma200": 2089.6,
+  "ma60": 2242.3,
+  "rangePos60": 0.83,
+  "rel20": 14.3,
+  "rel60": 26.2,
+  "volumeRatio20": 11.07
  },
  "reasons": [
-  "1pt買い増し 8.4%→9.4%",
-  "52週高値まで6%"
+  "1pt買い増し 9.4%→10.4%",
+  "30日以内に2回買い増し",
+  "出来高 11.1倍で60日高値更新",
+  "60日レンジ上位17%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -266,40 +242,33 @@
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZO0E"
   },
   {
-   "date": "2026-12-17",
-   "detail": "Price Setupが成立",
-   "kind": "STATUS",
-   "label": "WATCH",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-18",
-   "detail": "TREND → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-23",
-   "detail": "20日線を連続で下回った",
-   "kind": "STATUS",
-   "label": "BROKEN",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-24",
-   "detail": "Price Setupが崩れた",
-   "kind": "STATUS",
-   "label": "CLOSED",
-   "sourceUrl": null
-  },
-  {
    "date": "2026-12-25",
    "detail": "9.41% → 10.43%（Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ．）",
    "kind": "EVENT",
    "label": "連続の買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPQ5"
+  },
+  {
+   "date": "2026-12-28",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-28",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-28",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-26T01:24:27+09:00"
+ "updatedAt": "2026-12-28T16:18:56+09:00"
 }

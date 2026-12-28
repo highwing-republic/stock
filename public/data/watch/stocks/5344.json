@@ -1,0 +1,141 @@
+{
+ "company": {
+  "name": "MARUWA",
+  "securityCode": "5344",
+  "tradingViewSymbol": "TSE:5344"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "5344-2026-12-28",
+  "overextended": false,
+  "setupType": null,
+  "setups": [],
+  "startedAt": "2026-12-28",
+  "status": "CANDIDATE",
+  "statusHistory": [
+   {
+    "date": "2026-12-28",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   }
+  ],
+  "watchStartedAt": null
+ },
+ "eventReactions": [
+  {
+   "d1": -12.7,
+   "d20": -16.3,
+   "d5": -11.8,
+   "eventId": "edinet:S100YONI",
+   "excess5": -9.6
+  },
+  {
+   "d1": -2.9,
+   "d20": -31.3,
+   "d5": -9.3,
+   "eventId": "edinet:S100Z631",
+   "excess5": -7.2
+  },
+  {
+   "d1": 14.2,
+   "d20": 4.3,
+   "d5": 13.1,
+   "eventId": "edinet:S100ZKRZ",
+   "excess5": 10.7
+  },
+  {
+   "d1": -3.9,
+   "d20": null,
+   "d5": -7.3,
+   "eventId": "edinet:S100ZLPE",
+   "excess5": -3.8
+  },
+  {
+   "d1": 0.7,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZNRM",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-25",
+  "buyBalance": 72100,
+  "buyChangePct": 12.5,
+  "labels": [
+   "信用倍率悪化"
+  ],
+  "ratio": 9.88,
+  "sellBalance": 7300,
+  "sellChangePct": -37.1
+ },
+ "pastEpisodes": [
+  {
+   "closeReason": "BROKEN",
+   "closedAt": "2026-12-11",
+   "id": "5344-2026-11-30",
+   "setupType": "RECOVERY",
+   "startedAt": "2026-11-30"
+  }
+ ],
+ "performance": null,
+ "priceSetup": {
+  "asOf": "2026-12-28",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.49,
+  "labels": [
+   "20日線が上向き"
+  ],
+  "ma20": 45581.0,
+  "ma200": 58048.5,
+  "ma60": 47325.3,
+  "rangePos60": 0.31,
+  "rel20": -10.8,
+  "rel60": -18.8,
+  "volumeRatio20": 0.36
+ },
+ "reasons": [
+  "2.4pt買い増し 29.5%→31.9%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-07-07",
+   "detail": "6.88% → 5.74%（キャピタル・リサーチ・アンド・マネージメント・カンパニー）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YONI"
+  },
+  {
+   "date": "2026-10-07",
+   "detail": "5.74% → 5.36%（キャピタル・リサーチ・アンド・マネージメント・カンパニー）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z631"
+  },
+  {
+   "date": "2026-11-30",
+   "detail": "保有割合 6.33%（ＶａｌｕｅＡｃｔ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ，　Ｌ．Ｐ．）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZKRZ"
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "5.36% → 3.33%（キャピタル・リサーチ・アンド・マネージメント・カンパニー）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLPE"
+  },
+  {
+   "date": "2026-12-28",
+   "detail": "29.49% → 31.93%（株式会社神戸アート）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZNRM"
+  }
+ ],
+ "updatedAt": "2026-12-28T16:18:04+09:00"
+}

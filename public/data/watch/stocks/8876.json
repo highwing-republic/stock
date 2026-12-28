@@ -10,9 +10,7 @@
   "id": "8876-2026-12-02",
   "overextended": false,
   "setupType": "TREND",
-  "setups": [
-   "TREND"
-  ],
+  "setups": [],
   "startedAt": "2026-12-02",
   "status": "STRENGTHENING",
   "statusHistory": [
@@ -58,27 +56,34 @@
    "d5": -4.0,
    "eventId": "edinet:S100ZNLG",
    "excess5": -7.5
+  },
+  {
+   "d1": -0.8,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZOW4",
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-24",
-  "buyBalance": 55200,
-  "buyChangePct": 11.3,
+  "asOf": "2026-12-25",
+  "buyBalance": 53100,
+  "buyChangePct": 5.8,
   "labels": [
    "信用倍率悪化"
   ],
-  "ratio": 2.08,
-  "sellBalance": 26600,
-  "sellChangePct": -68.6
+  "ratio": 2.04,
+  "sellBalance": 26000,
+  "sellChangePct": -69.5
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.2,
-  "currentPrice": 2625.5,
+  "benchReturn": 0.1,
+  "currentPrice": 2604.5,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 5,
+   "pendingDays": 3,
    "stockReturn": null
   },
   "d5": {
@@ -90,37 +95,36 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 45,
+   "pendingDays": 43,
    "stockReturn": null
   },
-  "excessReturn": 0.4,
+  "excessReturn": -0.3,
   "initialDate": "2026-12-02",
   "initialPrice": 2611.0,
-  "stockReturn": 0.6
+  "stockReturn": -0.2
  },
  "priceSetup": {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-28",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.04,
+  "distFrom52wHigh": 0.05,
   "labels": [
-   "20日線の上",
-   "60日レンジ上位21%",
+   "60日レンジ上位25%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2584.1,
-  "ma200": 2113.1,
-  "ma60": 2457.1,
-  "rangePos60": 0.79,
-  "rel20": 5.0,
-  "rel60": 19.2,
-  "volumeRatio20": 1.07
+  "ma20": 2604.7,
+  "ma200": 2121.3,
+  "ma60": 2468.6,
+  "rangePos60": 0.75,
+  "rel20": 5.3,
+  "rel60": 17.6,
+  "volumeRatio20": 0.79
  },
  "reasons": [
   "新規大量保有 5%（ダルトン　インベストメンツ　インク）",
-  "60日レンジ上位21%",
-  "20日線を回復",
-  "TOPIX連動ETF比 +5pt（20日）"
+  "60日レンジ上位25%",
+  "TOPIX連動ETF比 +5.3pt（20日）",
+  "52週高値まで5%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -200,7 +204,14 @@
    "kind": "EVENT",
    "label": "保有割合の減少",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOW4"
+  },
+  {
+   "date": "2026-12-28",
+   "detail": "TREND → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-26T01:23:45+09:00"
+ "updatedAt": "2026-12-28T16:18:04+09:00"
 }

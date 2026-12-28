@@ -10,7 +10,9 @@
   "id": "4565-2026-08-21",
   "overextended": true,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND"
+  ],
   "startedAt": "2026-08-21",
   "status": "REACTED",
   "statusHistory": [
@@ -113,18 +115,18 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-24",
-  "buyBalance": 9520300,
-  "buyChangePct": 2.8,
+  "asOf": "2026-12-25",
+  "buyBalance": 9559400,
+  "buyChangePct": 3.3,
   "labels": [],
-  "ratio": 77.78,
-  "sellBalance": 122400,
-  "sellChangePct": -0.2
+  "ratio": 79.46,
+  "sellBalance": 120300,
+  "sellChangePct": -4.0
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -2.6,
-  "currentPrice": 2041.0,
+  "benchReturn": -2.7,
+  "currentPrice": 2126.0,
   "d20": {
    "benchReturn": 0.5,
    "excessReturn": 17.3,
@@ -143,49 +145,37 @@
    "pendingDays": 0,
    "stockReturn": 45.1
   },
-  "excessReturn": 87.6,
+  "excessReturn": 95.4,
   "initialDate": "2026-08-21",
   "initialPrice": 1103.0,
-  "stockReturn": 85.0
+  "stockReturn": 92.7
  },
  "priceSetup": {
-  "asOf": "2026-12-24",
-  "atrState": "高ボラ",
-  "distFrom52wHigh": 0.11,
+  "asOf": "2026-12-28",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.07,
   "labels": [
-   "60日レンジ上位22%",
+   "20日線の上",
+   "60日レンジ上位15%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2096.2,
-  "ma200": 1213.6,
-  "ma60": 1676.2,
-  "rangePos60": 0.78,
-  "rel20": 0.6,
-  "rel60": 70.7,
-  "volumeRatio20": 0.98
+  "ma20": 2098.0,
+  "ma200": 1225.8,
+  "ma60": 1704.5,
+  "rangePos60": 0.85,
+  "rel20": 0.4,
+  "rel60": 73.2,
+  "volumeRatio20": 1.19
  },
  "reasons": [
   "新規大量保有 5.3%（Ｃｈｒｉｓｔｏｐｈｅｒ　Ｒｏｂｅｒｔ　Ｃａｒｇｉｌｌ）",
-  "60日レンジ上位22%",
-  "TOPIX連動ETF比 +0.6pt（20日）"
+  "60日レンジ上位15%",
+  "20日線を回復",
+  "TOPIX連動ETF比 +0.4pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
-  {
-   "date": "2026-08-21",
-   "detail": "5.6% → 6.62%（みずほ証券株式会社）",
-   "kind": "EVENT",
-   "label": "大幅な買い増し",
-   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YXTZ"
-  },
-  {
-   "date": "2026-08-21",
-   "detail": "Price Setupが成立",
-   "kind": "STATUS",
-   "label": "WATCH",
-   "sourceUrl": null
-  },
   {
    "date": "2026-08-31",
    "detail": "RECOVERY → TREND",
@@ -584,7 +574,28 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-28",
+   "detail": "なし → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-28",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-28",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-26T01:24:27+09:00"
+ "updatedAt": "2026-12-28T16:18:56+09:00"
 }

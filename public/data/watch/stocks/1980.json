@@ -9,10 +9,10 @@
   "closedAt": null,
   "id": "1980-2026-12-04",
   "overextended": false,
-  "setupType": "TREND",
+  "setupType": "BREAKOUT",
   "setups": [
-   "TREND",
-   "RECOVERY"
+   "BREAKOUT",
+   "TREND"
   ],
   "startedAt": "2026-12-04",
   "status": "REACTED",
@@ -48,25 +48,24 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-24",
-  "buyBalance": 217900,
-  "buyChangePct": 2.8,
+  "asOf": "2026-12-25",
+  "buyBalance": 200800,
+  "buyChangePct": -9.3,
   "labels": [
-   "信用倍率改善",
-   "売残増加"
+   "信用倍率改善"
   ],
-  "ratio": 3.3,
-  "sellBalance": 66100,
-  "sellChangePct": 22.9
+  "ratio": 3.11,
+  "sellBalance": 64500,
+  "sellChangePct": 16.2
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.4,
-  "currentPrice": 3920.0,
+  "benchReturn": 0.3,
+  "currentPrice": 3970.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 7,
+   "pendingDays": 5,
    "stockReturn": null
   },
   "d5": {
@@ -78,37 +77,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 47,
+   "pendingDays": 45,
    "stockReturn": null
   },
-  "excessReturn": 8.5,
+  "excessReturn": 10.0,
   "initialDate": "2026-12-04",
   "initialPrice": 3600.0,
-  "stockReturn": 8.9
+  "stockReturn": 10.3
  },
  "priceSetup": {
-  "asOf": "2026-12-24",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.03,
+  "asOf": "2026-12-28",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.02,
   "labels": [
    "20日線の上",
-   "60日レンジ上位7%",
+   "60日レンジ上位5%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 3665.0,
-  "ma200": 2850.0,
-  "ma60": 3193.9,
-  "rangePos60": 0.93,
-  "rel20": 20.2,
-  "rel60": 39.4,
-  "volumeRatio20": 0.68
+  "ma20": 3714.8,
+  "ma200": 2857.2,
+  "ma60": 3227.1,
+  "rangePos60": 0.95,
+  "rel20": 11.0,
+  "rel60": 37.2,
+  "volumeRatio20": 0.59
  },
  "reasons": [
   "新規大量保有 5.4%（三井住友トラスト・アセットマネジメント株式会社）",
-  "60日レンジ上位7%",
+  "60日レンジ上位5%",
   "20日線上向き",
-  "TOPIX連動ETF比 +20.2pt（20日）"
+  "TOPIX連動ETF比 +11pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -167,7 +166,14 @@
    "kind": "STATUS",
    "label": "REACTED",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-28",
+   "detail": "TREND → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup変化",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-26T01:23:45+09:00"
+ "updatedAt": "2026-12-28T16:18:04+09:00"
 }

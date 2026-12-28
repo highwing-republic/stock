@@ -15,7 +15,7 @@
    "TREND"
   ],
   "startedAt": "2026-11-19",
-  "status": "WATCH",
+  "status": "STRENGTHENING",
   "statusHistory": [
    {
     "date": "2026-11-19",
@@ -28,6 +28,12 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
+   },
+   {
+    "date": "2026-12-28",
+    "from": "WATCH",
+    "reason_code": "REL20_POSITIVE",
+    "to": "STRENGTHENING"
    }
   ],
   "watchStartedAt": "2026-12-10"
@@ -49,22 +55,22 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-24",
-  "buyBalance": 30800,
-  "buyChangePct": 5.5,
+  "asOf": "2026-12-25",
+  "buyBalance": 30100,
+  "buyChangePct": 2.4,
   "labels": [],
-  "ratio": 1.78,
-  "sellBalance": 17300,
-  "sellChangePct": -3.4
+  "ratio": 1.7,
+  "sellBalance": 17700,
+  "sellChangePct": -11.1
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.8,
-  "currentPrice": 2060.0,
+  "benchReturn": 0.7,
+  "currentPrice": 2079.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 11,
+   "pendingDays": 9,
    "stockReturn": null
   },
   "d5": {
@@ -76,37 +82,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 51,
+   "pendingDays": 49,
    "stockReturn": null
   },
-  "excessReturn": -1.9,
+  "excessReturn": -0.8,
   "initialDate": "2026-12-10",
   "initialPrice": 2082.0,
-  "stockReturn": -1.1
+  "stockReturn": -0.1
  },
  "priceSetup": {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-28",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.02,
+  "distFrom52wHigh": 0.01,
   "labels": [
    "20日線の上",
-   "60日レンジ上位26%",
+   "60日レンジ上位16%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2043.9,
-  "ma200": 1915.2,
-  "ma60": 2023.7,
-  "rangePos60": 0.74,
-  "rel20": -2.3,
-  "rel60": 5.3,
-  "volumeRatio20": 0.72
+  "ma20": 2052.9,
+  "ma200": 1918.3,
+  "ma60": 2025.7,
+  "rangePos60": 0.84,
+  "rel20": 2.9,
+  "rel60": 6.2,
+  "volumeRatio20": 0.88
  },
  "reasons": [
   "新規大量保有 5%（野村證券株式会社）",
-  "60日レンジ上位26%",
+  "60日レンジ上位16%",
   "20日線上向き",
-  "52週高値まで2%"
+  "TOPIX連動ETF比 +2.9pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -193,7 +199,21 @@
    "kind": "SETUP",
    "label": "Price Setup変化",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-28",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-28",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "STATUS",
+   "label": "STRENGTHENING",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-26T01:23:45+09:00"
+ "updatedAt": "2026-12-28T16:18:04+09:00"
 }

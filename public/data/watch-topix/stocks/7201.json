@@ -9,19 +9,25 @@
   "closedAt": null,
   "id": "7201-2026-12-03",
   "overextended": false,
-  "setupType": null,
+  "setupType": "RECOVERY",
   "setups": [],
   "startedAt": "2026-12-03",
-  "status": "CANDIDATE",
+  "status": "WATCH",
   "statusHistory": [
    {
     "date": "2026-12-03",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-25",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
    }
   ],
-  "watchStartedAt": null
+  "watchStartedAt": "2026-12-25"
  },
  "eventReactions": [
   {
@@ -33,42 +39,65 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-24",
-  "buyBalance": 73270900,
-  "buyChangePct": -10.0,
+  "asOf": "2026-12-25",
+  "buyBalance": 73089200,
+  "buyChangePct": -13.6,
   "labels": [
    "信用買残減少",
    "信用倍率改善",
    "売残増加"
   ],
-  "ratio": 7.23,
-  "sellBalance": 10140000,
-  "sellChangePct": 76.0
+  "ratio": 8.26,
+  "sellBalance": 8852700,
+  "sellChangePct": 54.8
  },
  "pastEpisodes": [],
- "performance": null,
+ "performance": {
+  "benchReturn": 0.3,
+  "currentPrice": 264.7,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 19,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 4,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 59,
+   "stockReturn": null
+  },
+  "excessReturn": -6.2,
+  "initialDate": "2026-12-25",
+  "initialPrice": 281.3,
+  "stockReturn": -5.9
+ },
  "priceSetup": {
-  "asOf": "2026-12-24",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.38,
+  "asOf": "2026-12-28",
+  "atrState": "高ボラ",
+  "distFrom52wHigh": 0.43,
   "labels": [
    "20日線の上",
-   "60日レンジ上位16%",
-   "60日線の上"
+   "20日線が上向き"
   ],
-  "ma20": 247.7,
-  "ma200": 318.0,
-  "ma60": 265.6,
-  "rangePos60": 0.84,
-  "rel20": 8.3,
-  "rel60": -0.5,
-  "volumeRatio20": 4.39
+  "ma20": 248.4,
+  "ma200": 316.9,
+  "ma60": 264.8,
+  "rangePos60": 0.54,
+  "rel20": -5.3,
+  "rel60": -7.8,
+  "volumeRatio20": 1.34
  },
  "reasons": [
   "新規大量保有 5%（ＪＰモルガン証券株式会社）",
-  "60日レンジ上位16%",
-  "TOPIX連動ETF比 +8.3pt（20日）",
-  "信用買残 -10%"
+  "20日線上向き",
+  "信用買残 -14%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -99,7 +128,28 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-25",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-25",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-28",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-26T01:24:27+09:00"
+ "updatedAt": "2026-12-28T16:18:56+09:00"
 }

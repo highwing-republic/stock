@@ -11,7 +11,8 @@
   "overextended": false,
   "setupType": "TREND",
   "setups": [
-   "TREND"
+   "TREND",
+   "RECOVERY"
   ],
   "startedAt": "2026-12-22",
   "status": "WATCH",
@@ -119,29 +120,29 @@
   {
    "d1": -1.6,
    "d20": null,
-   "d5": null,
+   "d5": 1.5,
    "eventId": "edinet:S100ZOJD",
    "excess5": null
   },
   {
    "d1": -1.6,
    "d20": null,
-   "d5": null,
+   "d5": 1.5,
    "eventId": "edinet:S100ZOVO",
    "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-24",
-  "buyBalance": 3741600,
-  "buyChangePct": -2.7,
+  "asOf": "2026-12-25",
+  "buyBalance": 3655000,
+  "buyChangePct": -4.0,
   "labels": [
    "信用倍率改善",
    "売残増加"
   ],
-  "ratio": 8.11,
-  "sellBalance": 461300,
-  "sellChangePct": 31.8
+  "ratio": 7.82,
+  "sellBalance": 467600,
+  "sellChangePct": 35.1
  },
  "pastEpisodes": [
   {
@@ -153,54 +154,54 @@
   }
  ],
  "performance": {
-  "benchReturn": 0.1,
-  "currentPrice": 1301.0,
+  "benchReturn": 0.0,
+  "currentPrice": 1305.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 18,
+   "pendingDays": 16,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 3,
+   "pendingDays": 1,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 58,
+   "pendingDays": 56,
    "stockReturn": null
   },
-  "excessReturn": 2.8,
+  "excessReturn": 3.2,
   "initialDate": "2026-12-22",
   "initialPrice": 1264.5,
-  "stockReturn": 2.9
+  "stockReturn": 3.2
  },
  "priceSetup": {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-28",
   "atrState": "通常",
-  "distFrom52wHigh": 0.02,
+  "distFrom52wHigh": 0.03,
   "labels": [
    "20日線の上",
-   "60日レンジ上位5%",
+   "60日レンジ上位8%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1206.5,
-  "ma200": 843.5,
-  "ma60": 1092.4,
-  "rangePos60": 0.95,
-  "rel20": 5.8,
-  "rel60": 54.1,
-  "volumeRatio20": 0.83
+  "ma20": 1222.1,
+  "ma200": 850.2,
+  "ma60": 1108.3,
+  "rangePos60": 0.92,
+  "rel20": 9.9,
+  "rel60": 56.5,
+  "volumeRatio20": 0.54
  },
  "reasons": [
   "1.1pt買い増し 5.5%→6.6%",
-  "60日レンジ上位5%",
+  "60日レンジ上位8%",
   "20日線上向き",
-  "TOPIX連動ETF比 +5.8pt（20日）"
+  "TOPIX連動ETF比 +9.9pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -308,7 +309,28 @@
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-25",
+   "detail": "TREND → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup変化",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-25",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-28",
+   "detail": "BREAKOUT → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup変化",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-26T01:23:45+09:00"
+ "updatedAt": "2026-12-28T16:18:04+09:00"
 }

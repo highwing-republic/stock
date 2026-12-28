@@ -9,8 +9,10 @@
   "closedAt": null,
   "id": "8086-2026-12-07",
   "overextended": false,
-  "setupType": "RECOVERY",
-  "setups": [],
+  "setupType": "TREND",
+  "setups": [
+   "TREND"
+  ],
   "startedAt": "2026-12-07",
   "status": "STRENGTHENING",
   "statusHistory": [
@@ -101,17 +103,17 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-24",
-  "buyBalance": 106000,
-  "buyChangePct": -15.8,
+  "asOf": "2026-12-25",
+  "buyBalance": 211700,
+  "buyChangePct": 73.2,
   "labels": [
-   "信用買残減少",
+   "信用買残急増",
    "信用倍率改善",
    "売残増加"
   ],
-  "ratio": 3.17,
-  "sellBalance": 33400,
-  "sellChangePct": 63.7
+  "ratio": 4.76,
+  "sellBalance": 44500,
+  "sellChangePct": 121.4
  },
  "pastEpisodes": [
   {
@@ -123,12 +125,12 @@
   }
  ],
  "performance": {
-  "benchReturn": 2.9,
-  "currentPrice": 1555.5,
+  "benchReturn": 2.8,
+  "currentPrice": 1606.5,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 13,
+   "pendingDays": 11,
    "stockReturn": null
   },
   "d5": {
@@ -140,37 +142,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 53,
+   "pendingDays": 51,
    "stockReturn": null
   },
-  "excessReturn": 1.8,
+  "excessReturn": 5.4,
   "initialDate": "2026-12-14",
   "initialPrice": 1485.0,
-  "stockReturn": 4.7
+  "stockReturn": 8.2
  },
  "priceSetup": {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-28",
   "atrState": "通常",
-  "distFrom52wHigh": 0.11,
+  "distFrom52wHigh": 0.08,
   "labels": [
    "20日線の上",
-   "60日レンジ上位1%",
+   "60日レンジ上位0%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1461.3,
-  "ma200": 1520.1,
-  "ma60": 1407.4,
-  "rangePos60": 0.99,
-  "rel20": 0.5,
-  "rel60": 13.4,
-  "volumeRatio20": 1.49
+  "ma20": 1473.7,
+  "ma200": 1520.8,
+  "ma60": 1415.0,
+  "rangePos60": 1.0,
+  "rel20": 7.5,
+  "rel60": 20.4,
+  "volumeRatio20": 0.81
  },
  "reasons": [
   "新規大量保有 5.6%（野村證券株式会社）",
-  "60日レンジ上位1%",
+  "60日レンジ上位0%",
   "20日線上向き",
-  "TOPIX連動ETF比 +0.5pt（20日）"
+  "TOPIX連動ETF比 +7.5pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -299,7 +301,28 @@
    "kind": "STATUS",
    "label": "STRENGTHENING",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-25",
+   "detail": "なし → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-25",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-28",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-26T01:24:27+09:00"
+ "updatedAt": "2026-12-28T16:18:56+09:00"
 }

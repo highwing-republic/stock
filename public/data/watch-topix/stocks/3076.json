@@ -10,7 +10,10 @@
   "id": "3076-2026-10-05",
   "overextended": false,
   "setupType": "BREAKOUT",
-  "setups": [],
+  "setups": [
+   "BREAKOUT",
+   "TREND"
+  ],
   "startedAt": "2026-10-05",
   "status": "REACTED",
   "statusHistory": [
@@ -61,23 +64,30 @@
    "d5": 0.8,
    "eventId": "edinet:S100Z5CK",
    "excess5": 0.3
+  },
+  {
+   "d1": 0.0,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZQGB",
+   "excess5": null
   }
  ],
  "margin": {
-  "asOf": "2026-12-24",
-  "buyBalance": 83600,
-  "buyChangePct": 8.3,
+  "asOf": "2026-12-25",
+  "buyBalance": 87000,
+  "buyChangePct": 12.1,
   "labels": [
    "信用倍率悪化"
   ],
-  "ratio": 20.9,
-  "sellBalance": 4000,
-  "sellChangePct": -13.0
+  "ratio": 26.36,
+  "sellBalance": 3300,
+  "sellChangePct": -34.0
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -6.2,
-  "currentPrice": 3305.0,
+  "benchReturn": -6.3,
+  "currentPrice": 3320.0,
   "d20": {
    "benchReturn": -5.6,
    "excessReturn": 7.8,
@@ -93,34 +103,36 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 7,
+   "pendingDays": 5,
    "stockReturn": null
   },
-  "excessReturn": 15.8,
+  "excessReturn": 16.4,
   "initialDate": "2026-10-06",
   "initialPrice": 3015.0,
-  "stockReturn": 9.6
+  "stockReturn": 10.1
  },
  "priceSetup": {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-28",
   "atrState": "低ボラ",
   "distFrom52wHigh": 0.04,
   "labels": [
-   "60日レンジ上位27%",
+   "20日線の上",
+   "60日レンジ上位25%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 3305.2,
-  "ma200": 2886.3,
-  "ma60": 3149.4,
-  "rangePos60": 0.73,
-  "rel20": -4.5,
+  "ma20": 3307.8,
+  "ma200": 2892.0,
+  "ma60": 3161.1,
+  "rangePos60": 0.75,
+  "rel20": -2.0,
   "rel60": 14.7,
-  "volumeRatio20": 0.61
+  "volumeRatio20": 1.31
  },
  "reasons": [
   "新規大量保有 5%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
-  "60日レンジ上位27%",
+  "60日レンジ上位25%",
+  "20日線上向き",
   "52週高値まで4%"
  ],
  "schemaVersion": 1,
@@ -362,7 +374,21 @@
    "kind": "EVENT",
    "label": "買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQGB"
+  },
+  {
+   "date": "2026-12-25",
+   "detail": "なし → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-25",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-26T01:24:27+09:00"
+ "updatedAt": "2026-12-28T16:18:56+09:00"
 }
