@@ -40,23 +40,22 @@
   },
   {
    "d1": 1.6,
-   "d20": null,
+   "d20": 3.2,
    "d5": -1.4,
    "eventId": "edinet:S100ZKHQ",
    "excess5": -1.1
   }
  ],
  "margin": {
-  "asOf": "2026-12-25",
-  "buyBalance": 1204800,
-  "buyChangePct": -3.2,
+  "asOf": "2026-12-28",
+  "buyBalance": 1210400,
+  "buyChangePct": -3.1,
   "labels": [
-   "信用倍率改善",
-   "売残増加"
+   "信用倍率改善"
   ],
-  "ratio": 53.07,
-  "sellBalance": 22700,
-  "sellChangePct": 23.4
+  "ratio": 50.86,
+  "sellBalance": 23800,
+  "sellChangePct": 11.7
  },
  "pastEpisodes": [
   {
@@ -76,25 +75,26 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.21,
+  "distFrom52wHigh": 0.2,
   "labels": [
    "20日線の上",
-   "20日線が上向き"
+   "20日線が上向き",
+   "60日線の上"
   ],
-  "ma20": 1383.2,
-  "ma200": 1513.9,
-  "ma60": 1429.9,
-  "rangePos60": 0.5,
-  "rel20": 1.4,
-  "rel60": -5.4,
+  "ma20": 1385.4,
+  "ma200": 1512.9,
+  "ma60": 1428.6,
+  "rangePos60": 0.62,
+  "rel20": 1.6,
+  "rel60": -1.2,
   "volumeRatio20": 0.73
  },
  "reasons": [
   "1pt買い増し 11.8%→12.8%",
   "20日線上向き",
-  "TOPIX連動ETF比 +1.4pt（20日）",
+  "TOPIX連動ETF比 +1.6pt（20日）",
   "信用買残 -3%"
  ],
  "schemaVersion": 1,
@@ -135,12 +135,19 @@
    "sourceUrl": null
   },
   {
-   "date": "2026-12-28",
+   "date": "2026-12-25",
    "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "60日線を回復",
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-28T21:24:09+09:00"
+ "updatedAt": "2026-12-29T16:40:56+09:00"
 }

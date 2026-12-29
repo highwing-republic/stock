@@ -1,0 +1,198 @@
+{
+ "company": {
+  "name": "理研計器",
+  "securityCode": "7734",
+  "tradingViewSymbol": "TSE:7734"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "7734-2026-11-20",
+  "overextended": false,
+  "setupType": "RECOVERY",
+  "setups": [
+   "RECOVERY"
+  ],
+  "startedAt": "2026-11-20",
+  "status": "WATCH",
+  "statusHistory": [
+   {
+    "date": "2026-11-20",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-21",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
+   }
+  ],
+  "watchStartedAt": "2026-12-21"
+ },
+ "eventReactions": [
+  {
+   "d1": -0.6,
+   "d20": 7.1,
+   "d5": 3.3,
+   "eventId": "edinet:S100ZIMU",
+   "excess5": 3.5
+  },
+  {
+   "d1": 0.0,
+   "d20": null,
+   "d5": -3.6,
+   "eventId": "edinet:S100ZLQ0",
+   "excess5": -0.1
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-28",
+  "buyBalance": 13200,
+  "buyChangePct": -7.0,
+  "labels": [
+   "信用倍率悪化"
+  ],
+  "ratio": 4.55,
+  "sellBalance": 2900,
+  "sellChangePct": -31.0
+ },
+ "pastEpisodes": [],
+ "performance": {
+  "benchReturn": 1.6,
+  "currentPrice": 3375.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 14,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": 0.3,
+   "excessReturn": -1.9,
+   "pendingDays": 0,
+   "stockReturn": -1.6
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 54,
+   "stockReturn": null
+  },
+  "excessReturn": -3.1,
+  "initialDate": "2026-12-21",
+  "initialPrice": 3425.0,
+  "stockReturn": -1.5
+ },
+ "priceSetup": {
+  "asOf": "2026-12-29",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.13,
+  "labels": [
+   "20日線の上",
+   "20日線が上向き"
+  ],
+  "ma20": 3329.2,
+  "ma200": 3407.1,
+  "ma60": 3382.1,
+  "rangePos60": 0.5,
+  "rel20": 0.2,
+  "rel60": -2.1,
+  "volumeRatio20": 0.58
+ },
+ "reasons": [
+  "新規大量保有 5.1%（Ｆｉｄｅｌｉｔｙ　Ｍａｎａｇｅｍｅｎｔ　＆　Ｒｅｓｅａｒｃｈ　Ｃｏｍｐａｎｙ　ＬＬＣ）",
+  "20日線上向き",
+  "TOPIX連動ETF比 +0.2pt（20日）",
+  "信用買残 -7%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-11-20",
+   "detail": "保有割合 5.08%（Ｆｉｄｅｌｉｔｙ　Ｍａｎａｇｅｍｅｎｔ　＆　Ｒｅｓｅａｒｃｈ　Ｃｏｍｐａｎｙ　ＬＬＣ）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZIMU"
+  },
+  {
+   "date": "2026-11-20",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-01",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "6.77% → 5.52%（キャピタル・リサーチ・アンド・マネージメント・カンパニー）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLQ0"
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-16",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-17",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-17",
+   "detail": "60日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "60日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "60日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-29T16:40:56+09:00"
+}

@@ -46,23 +46,24 @@
    "excess5": 1.8
   },
   {
-   "d1": 0.3,
+   "d1": -0.2,
    "d20": null,
-   "d5": 3.7,
+   "d5": 2.3,
    "eventId": "edinet:S100ZOBL",
-   "excess5": null
+   "excess5": 0.6
   }
  ],
  "margin": {
-  "asOf": "2026-12-25",
-  "buyBalance": 60300,
-  "buyChangePct": 1.7,
+  "asOf": "2026-12-28",
+  "buyBalance": 59500,
+  "buyChangePct": -0.3,
   "labels": [
-   "信用倍率悪化"
+   "信用倍率改善",
+   "売残増加"
   ],
-  "ratio": 8.61,
-  "sellBalance": 7000,
-  "sellChangePct": -27.8
+  "ratio": 5.41,
+  "sellBalance": 11000,
+  "sellChangePct": 27.9
  },
  "pastEpisodes": [
   {
@@ -82,22 +83,23 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "atrState": "低ボラ",
   "distFrom52wHigh": 0.13,
   "labels": [
    "20日線の上"
   ],
-  "ma20": 1055.6,
-  "ma200": 1082.3,
-  "ma60": 1093.5,
-  "rangePos60": 0.31,
-  "rel20": -1.2,
-  "rel60": -6.3,
-  "volumeRatio20": 1.03
+  "ma20": 1055.3,
+  "ma200": 1082.2,
+  "ma60": 1091.8,
+  "rangePos60": 0.32,
+  "rel20": -2.0,
+  "rel60": -4.6,
+  "volumeRatio20": 2.24
  },
  "reasons": [
-  "新規大量保有 5.1%（株式会社三菱ＵＦＪフィナンシャル・グループ）"
+  "新規大量保有 5.1%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
+  "信用買残 -0%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -135,7 +137,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-28",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-28T21:24:09+09:00"
+ "updatedAt": "2026-12-29T16:40:56+09:00"
 }

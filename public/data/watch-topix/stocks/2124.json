@@ -1,0 +1,263 @@
+{
+ "company": {
+  "name": "ジェイエイシーリクルートメント",
+  "securityCode": "2124",
+  "tradingViewSymbol": "TSE:2124"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "2124-2026-12-29",
+  "overextended": false,
+  "setupType": "TREND",
+  "setups": [
+   "TREND"
+  ],
+  "startedAt": "2026-12-29",
+  "status": "WATCH",
+  "statusHistory": [
+   {
+    "date": "2026-12-29",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-29",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
+   }
+  ],
+  "watchStartedAt": "2026-12-29"
+ },
+ "eventReactions": [
+  {
+   "d1": 0.7,
+   "d20": 9.2,
+   "d5": 2.6,
+   "eventId": "edinet:S100YOBM",
+   "excess5": 2.9
+  },
+  {
+   "d1": 1.3,
+   "d20": 8.1,
+   "d5": 8.2,
+   "eventId": "edinet:S100YS3U",
+   "excess5": 10.4
+  },
+  {
+   "d1": 2.4,
+   "d20": 4.6,
+   "d5": 12.2,
+   "eventId": "edinet:S100YU87",
+   "excess5": 9.7
+  },
+  {
+   "d1": -0.5,
+   "d20": 2.6,
+   "d5": 2.4,
+   "eventId": "edinet:S100YY6V",
+   "excess5": 0.3
+  },
+  {
+   "d1": -1.6,
+   "d20": 4.3,
+   "d5": -2.0,
+   "eventId": "edinet:S100YYR7",
+   "excess5": -1.1
+  },
+  {
+   "d1": 0.4,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZPT6",
+   "excess5": null
+  },
+  {
+   "d1": 0.4,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZQKA",
+   "excess5": null
+  },
+  {
+   "d1": 0.1,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZQVF",
+   "excess5": null
+  },
+  {
+   "d1": 2.0,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZQWC",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-28",
+  "buyBalance": 92000,
+  "buyChangePct": -6.1,
+  "labels": [
+   "信用倍率改善",
+   "売残増加"
+  ],
+  "ratio": 0.82,
+  "sellBalance": 112000,
+  "sellChangePct": 483.3
+ },
+ "pastEpisodes": [
+  {
+   "closeReason": "EXPIRED",
+   "closedAt": "2026-10-05",
+   "id": "2124-2026-07-06",
+   "setupType": "TREND",
+   "startedAt": "2026-07-06"
+  }
+ ],
+ "performance": {
+  "benchReturn": 0.0,
+  "currentPrice": 1140.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 20,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 5,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 60,
+   "stockReturn": null
+  },
+  "excessReturn": 0.0,
+  "initialDate": "2026-12-29",
+  "initialPrice": 1140.0,
+  "stockReturn": 0.0
+ },
+ "priceSetup": {
+  "asOf": "2026-12-29",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.05,
+  "labels": [
+   "20日線の上",
+   "60日線の上"
+  ],
+  "ma20": 1127.0,
+  "ma200": 947.6,
+  "ma60": 1107.3,
+  "rangePos60": 0.67,
+  "rel20": 1.5,
+  "rel60": 13.9,
+  "volumeRatio20": 1.4
+ },
+ "reasons": [
+  "新規大量保有 5.3%（公益財団法人ＪＡＣ環境動物保護財団）",
+  "20日線を回復",
+  "TOPIX連動ETF比 +1.5pt（20日）",
+  "52週高値まで5%"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-07-06",
+   "detail": "保有割合 5.66%（大和アセットマネジメント株式会社）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YOBM"
+  },
+  {
+   "date": "2026-07-24",
+   "detail": "9.76% → 8.73%（金親晋午）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YS3U"
+  },
+  {
+   "date": "2026-08-07",
+   "detail": "8.73% → 7.66%（金親晋午）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YU87"
+  },
+  {
+   "date": "2026-08-25",
+   "detail": "7.66% → 6.65%（金親晋午）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YY6V"
+  },
+  {
+   "date": "2026-08-27",
+   "detail": "7.66% → 6.65%（金親晋午）",
+   "kind": "EVENT",
+   "label": "訂正報告",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YYR7"
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "33.06% → 32.27%（田崎　忠良）",
+   "kind": "EVENT",
+   "label": "訂正報告",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQKA"
+  },
+  {
+   "date": "2026-12-25",
+   "detail": "32.27% → 33.01%（田崎　忠良）",
+   "kind": "EVENT",
+   "label": "訂正報告",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQVF"
+  },
+  {
+   "date": "2026-12-25",
+   "detail": "32.27% → 33.01%（田崎　忠良）",
+   "kind": "EVENT",
+   "label": "買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPT6"
+  },
+  {
+   "date": "2026-12-28",
+   "detail": "保有割合 5.34%（公益財団法人ＪＡＣ環境動物保護財団）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQWC"
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "なし → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-29T16:40:56+09:00"
+}

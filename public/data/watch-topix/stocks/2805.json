@@ -7,15 +7,15 @@
  "episode": {
   "closeReason": null,
   "closedAt": null,
-  "id": "2805-2026-12-22",
+  "id": "2805-2026-12-21",
   "overextended": false,
   "setupType": null,
   "setups": [],
-  "startedAt": "2026-12-22",
+  "startedAt": "2026-12-21",
   "status": "CANDIDATE",
   "statusHistory": [
    {
-    "date": "2026-12-22",
+    "date": "2026-12-21",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
@@ -39,24 +39,21 @@
    "excess5": -4.5
   },
   {
-   "d1": 0.3,
+   "d1": 2.7,
    "d20": null,
-   "d5": -0.6,
+   "d5": 2.7,
    "eventId": "edinet:S100ZOBM",
-   "excess5": null
+   "excess5": 1.0
   }
  ],
  "margin": {
-  "asOf": "2026-12-25",
-  "buyBalance": 26200,
-  "buyChangePct": -17.9,
-  "labels": [
-   "信用買残減少",
-   "信用倍率改善"
-  ],
-  "ratio": 3.16,
-  "sellBalance": 8300,
-  "sellChangePct": 1.2
+  "asOf": "2026-12-28",
+  "buyBalance": 26800,
+  "buyChangePct": -9.2,
+  "labels": [],
+  "ratio": 3.27,
+  "sellBalance": 8200,
+  "sellChangePct": 0.0
  },
  "pastEpisodes": [
   {
@@ -69,23 +66,24 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "atrState": "通常",
-  "distFrom52wHigh": 0.11,
+  "distFrom52wHigh": 0.09,
   "labels": [
    "60日線の上"
   ],
-  "ma20": 7314.5,
-  "ma200": 6073.9,
-  "ma60": 7029.5,
-  "rangePos60": 0.6,
-  "rel20": -8.2,
-  "rel60": 0.3,
-  "volumeRatio20": 0.56
+  "ma20": 7291.0,
+  "ma200": 6087.5,
+  "ma60": 7032.2,
+  "rangePos60": 0.69,
+  "rel20": -7.7,
+  "rel60": 6.1,
+  "volumeRatio20": 0.61
  },
  "reasons": [
   "1pt買い増し 5.6%→6.6%",
-  "信用買残 -18%"
+  "52週高値まで9%",
+  "信用買残 -9%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -111,6 +109,13 @@
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOBM"
   },
   {
+   "date": "2026-12-21",
+   "detail": "60日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
    "date": "2026-12-24",
    "detail": "60日線を回復",
    "kind": "SETUP",
@@ -118,5 +123,5 @@
    "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-28T21:24:09+09:00"
+ "updatedAt": "2026-12-29T16:40:56+09:00"
 }

@@ -21,29 +21,35 @@
     "to": "CANDIDATE"
    },
    {
-    "date": "2026-07-03",
+    "date": "2026-07-13",
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
    },
    {
-    "date": "2026-07-06",
+    "date": "2026-07-17",
     "from": "WATCH",
+    "reason_code": "SETUP_IMPROVED",
+    "to": "STRENGTHENING"
+   },
+   {
+    "date": "2026-07-21",
+    "from": "STRENGTHENING",
     "reason_code": "NEW_HIGH60_VOLUME",
     "to": "CONFIRMED"
    },
    {
-    "date": "2026-07-21",
+    "date": "2026-07-22",
     "from": "CONFIRMED",
     "reason_code": "EXCESS_THRESHOLD",
     "to": "REACTED"
    }
   ],
-  "watchStartedAt": "2026-07-03"
+  "watchStartedAt": "2026-07-13"
  },
  "eventReactions": [
   {
-   "d1": 19.8,
+   "d1": 19.7,
    "d20": 42.3,
    "d5": 24.2,
    "eventId": "edinet:S100YMTO",
@@ -219,63 +225,65 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-25",
-  "buyBalance": 870400,
-  "buyChangePct": -8.9,
+  "asOf": "2026-12-28",
+  "buyBalance": 851900,
+  "buyChangePct": -12.9,
   "labels": [
+   "信用買残減少",
    "信用倍率悪化"
   ],
-  "ratio": 1.13,
-  "sellBalance": 767300,
-  "sellChangePct": -46.3
+  "ratio": 1.0,
+  "sellBalance": 854000,
+  "sellChangePct": -39.8
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -2.6,
-  "currentPrice": 758.0,
+  "benchReturn": -0.1,
+  "currentPrice": 772.0,
   "d20": {
-   "benchReturn": -2.8,
-   "excessReturn": 11.8,
+   "benchReturn": 3.4,
+   "excessReturn": 22.6,
    "pendingDays": 0,
-   "stockReturn": 9.0
+   "stockReturn": 26.0
   },
   "d5": {
-   "benchReturn": -0.3,
-   "excessReturn": 2.6,
+   "benchReturn": 0.1,
+   "excessReturn": 13.1,
    "pendingDays": 0,
-   "stockReturn": 2.3
+   "stockReturn": 13.2
   },
   "d60": {
-   "benchReturn": 1.6,
-   "excessReturn": 52.5,
+   "benchReturn": 3.5,
+   "excessReturn": 52.2,
    "pendingDays": 0,
-   "stockReturn": 54.1
+   "stockReturn": 55.7
   },
-  "excessReturn": 60.8,
-  "initialDate": "2026-07-03",
-  "initialPrice": 479.0,
-  "stockReturn": 58.2
+  "excessReturn": 65.4,
+  "initialDate": "2026-07-13",
+  "initialPrice": 467.0,
+  "stockReturn": 65.3
  },
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.1,
+  "distFrom52wHigh": 0.08,
   "labels": [
    "20日線の上",
    "60日線の上"
   ],
-  "ma20": 741.1,
-  "ma200": 564.2,
-  "ma60": 745.1,
-  "rangePos60": 0.52,
-  "rel20": -11.0,
-  "rel60": 8.3,
-  "volumeRatio20": 0.58
+  "ma20": 737.3,
+  "ma200": 563.6,
+  "ma60": 742.8,
+  "rangePos60": 0.62,
+  "rel20": -3.1,
+  "rel60": 11.6,
+  "volumeRatio20": 0.98
  },
  "reasons": [
   "1.1pt買い増し 23.6%→24.7%",
   "30日以内に2回買い増し",
-  "信用買残 -9%"
+  "52週高値まで8%",
+  "信用買残 -13%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -700,5 +708,5 @@
    "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-28T21:24:09+09:00"
+ "updatedAt": "2026-12-29T16:40:56+09:00"
 }

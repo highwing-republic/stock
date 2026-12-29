@@ -7,30 +7,31 @@
  "episode": {
   "closeReason": null,
   "closedAt": null,
-  "id": "3697-2026-12-22",
+  "id": "3697-2026-12-21",
   "overextended": false,
-  "setupType": "TREND",
+  "setupType": "BREAKOUT",
   "setups": [
+   "BREAKOUT",
    "TREND",
    "RECOVERY"
   ],
-  "startedAt": "2026-12-22",
+  "startedAt": "2026-12-21",
   "status": "WATCH",
   "statusHistory": [
    {
-    "date": "2026-12-22",
+    "date": "2026-12-21",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
    },
    {
-    "date": "2026-12-22",
+    "date": "2026-12-21",
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
    }
   ],
-  "watchStartedAt": "2026-12-22"
+  "watchStartedAt": "2026-12-21"
  },
  "eventReactions": [
   {
@@ -118,31 +119,28 @@
    "excess5": -1.6
   },
   {
-   "d1": -1.6,
+   "d1": 5.6,
    "d20": null,
-   "d5": 1.5,
+   "d5": 10.2,
    "eventId": "edinet:S100ZOJD",
-   "excess5": null
+   "excess5": 8.5
   },
   {
-   "d1": -1.6,
+   "d1": 5.6,
    "d20": null,
-   "d5": 1.5,
+   "d5": 10.2,
    "eventId": "edinet:S100ZOVO",
-   "excess5": null
+   "excess5": 8.5
   }
  ],
  "margin": {
-  "asOf": "2026-12-25",
-  "buyBalance": 3655000,
-  "buyChangePct": -4.0,
-  "labels": [
-   "信用倍率改善",
-   "売残増加"
-  ],
-  "ratio": 7.82,
-  "sellBalance": 467600,
-  "sellChangePct": 35.1
+  "asOf": "2026-12-28",
+  "buyBalance": 3754500,
+  "buyChangePct": 1.1,
+  "labels": [],
+  "ratio": 9.34,
+  "sellBalance": 401900,
+  "sellChangePct": -6.6
  },
  "pastEpisodes": [
   {
@@ -154,54 +152,54 @@
   }
  ],
  "performance": {
-  "benchReturn": 0.0,
-  "currentPrice": 1305.0,
+  "benchReturn": 1.6,
+  "currentPrice": 1325.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 16,
+   "pendingDays": 14,
    "stockReturn": null
   },
   "d5": {
-   "benchReturn": null,
-   "excessReturn": null,
-   "pendingDays": 1,
-   "stockReturn": null
+   "benchReturn": 0.3,
+   "excessReturn": 1.2,
+   "pendingDays": 0,
+   "stockReturn": 1.5
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 56,
+   "pendingDays": 54,
    "stockReturn": null
   },
-  "excessReturn": 3.2,
-  "initialDate": "2026-12-22",
-  "initialPrice": 1264.5,
-  "stockReturn": 3.2
+  "excessReturn": 1.5,
+  "initialDate": "2026-12-21",
+  "initialPrice": 1285.5,
+  "stockReturn": 3.1
  },
  "priceSetup": {
-  "asOf": "2026-12-28",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.03,
+  "asOf": "2026-12-29",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.02,
   "labels": [
    "20日線の上",
-   "60日レンジ上位8%",
+   "60日レンジ上位5%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1222.1,
-  "ma200": 850.2,
-  "ma60": 1108.3,
-  "rangePos60": 0.92,
-  "rel20": 9.9,
-  "rel60": 56.5,
-  "volumeRatio20": 0.54
+  "ma20": 1232.0,
+  "ma200": 853.3,
+  "ma60": 1116.0,
+  "rangePos60": 0.95,
+  "rel20": 16.1,
+  "rel60": 57.7,
+  "volumeRatio20": 0.44
  },
  "reasons": [
   "1.1pt買い増し 5.5%→6.6%",
-  "60日レンジ上位8%",
+  "60日レンジ上位5%",
   "20日線上向き",
-  "TOPIX連動ETF比 +9.9pt（20日）"
+  "TOPIX連動ETF比 +16.1pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -304,7 +302,7 @@
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOJD"
   },
   {
-   "date": "2026-12-22",
+   "date": "2026-12-21",
    "detail": "Price Setupが成立",
    "kind": "STATUS",
    "label": "WATCH",
@@ -330,7 +328,14 @@
    "kind": "SETUP",
    "label": "Price Setup変化",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "TREND → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup変化",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-28T21:23:00+09:00"
+ "updatedAt": "2026-12-29T16:39:48+09:00"
 }

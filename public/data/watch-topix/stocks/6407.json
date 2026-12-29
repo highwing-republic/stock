@@ -77,17 +77,19 @@
    "d20": null,
    "d5": -7.5,
    "eventId": "edinet:S100ZPIE",
-   "excess5": null
+   "excess5": -7.8
   }
  ],
  "margin": {
-  "asOf": "2026-12-25",
-  "buyBalance": 358800,
-  "buyChangePct": 11.5,
-  "labels": [],
-  "ratio": 16.69,
-  "sellBalance": 21500,
-  "sellChangePct": 4.4
+  "asOf": "2026-12-28",
+  "buyBalance": 370400,
+  "buyChangePct": 3.4,
+  "labels": [
+   "信用倍率悪化"
+  ],
+  "ratio": 30.61,
+  "sellBalance": 12100,
+  "sellChangePct": -44.0
  },
  "pastEpisodes": [],
  "performance": {
@@ -96,19 +98,19 @@
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 17,
+   "pendingDays": 16,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 2,
+   "pendingDays": 1,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 57,
+   "pendingDays": 56,
    "stockReturn": null
   },
   "excessReturn": -2.9,
@@ -117,22 +119,25 @@
   "stockReturn": -2.5
  },
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.5,
+  "distFrom52wHigh": 0.47,
   "labels": [
+   "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 4179.4,
-  "ma200": 5487.3,
-  "ma60": 4453.9,
-  "rangePos60": 0.26,
-  "rel20": -2.2,
-  "rel60": -21.1,
-  "volumeRatio20": 0.73
+  "ma20": 4190.5,
+  "ma200": 5484.5,
+  "ma60": 4433.0,
+  "rangePos60": 0.36,
+  "rel20": 3.8,
+  "rel60": -18.3,
+  "volumeRatio20": 0.78
  },
  "reasons": [
-  "新規大量保有 5%（三井住友ＤＳアセットマネジメント株式会社）"
+  "新規大量保有 5%（三井住友ＤＳアセットマネジメント株式会社）",
+  "20日線を回復",
+  "TOPIX連動ETF比 +3.8pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -212,7 +217,28 @@
    "kind": "STATUS",
    "label": "CLOSED",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-28T21:24:09+09:00"
+ "updatedAt": "2026-12-29T16:40:56+09:00"
 }

@@ -6,7 +6,7 @@
  },
  "episode": {
   "closeReason": "EXPIRED",
-  "closedAt": "2026-12-24",
+  "closedAt": "2026-12-23",
   "id": "4613-2026-09-25",
   "overextended": false,
   "setupType": "BREAKOUT",
@@ -48,7 +48,7 @@
     "to": "REACTED"
    },
    {
-    "date": "2026-12-24",
+    "date": "2026-12-23",
     "from": "REACTED",
     "reason_code": "EXPIRED",
     "to": "CLOSED"
@@ -115,20 +115,21 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-25",
-  "buyBalance": 67800,
-  "buyChangePct": 19.4,
+  "asOf": "2026-12-28",
+  "buyBalance": 69500,
+  "buyChangePct": 23.7,
   "labels": [
+   "信用買残急増",
    "信用倍率悪化"
   ],
-  "ratio": 0.52,
-  "sellBalance": 129900,
-  "sellChangePct": -7.5
+  "ratio": 0.57,
+  "sellBalance": 122600,
+  "sellChangePct": -11.0
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -4.0,
-  "currentPrice": 3067.0,
+  "benchReturn": -4.8,
+  "currentPrice": 3028.0,
   "d20": {
    "benchReturn": -2.8,
    "excessReturn": 7.5,
@@ -142,39 +143,39 @@
    "stockReturn": -1.7
   },
   "d60": {
-   "benchReturn": -4.0,
-   "excessReturn": 13.2,
+   "benchReturn": -4.8,
+   "excessReturn": 12.6,
    "pendingDays": 0,
-   "stockReturn": 9.2
+   "stockReturn": 7.8
   },
-  "excessReturn": 13.2,
+  "excessReturn": 12.6,
   "initialDate": "2026-09-25",
   "initialPrice": 2808.8,
-  "stockReturn": 9.2
+  "stockReturn": 7.8
  },
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "atrState": "低ボラ",
   "distFrom52wHigh": 0.01,
   "labels": [
    "20日線の上",
-   "60日レンジ上位7%",
+   "60日レンジ上位6%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 3023.8,
-  "ma200": 2672.1,
-  "ma60": 2953.9,
-  "rangePos60": 0.93,
-  "rel20": 1.9,
-  "rel60": 11.5,
-  "volumeRatio20": 0.37
+  "ma20": 3027.7,
+  "ma200": 2674.9,
+  "ma60": 2958.1,
+  "rangePos60": 0.94,
+  "rel20": 1.0,
+  "rel60": 12.8,
+  "volumeRatio20": 0.31
  },
  "reasons": [
   "新規大量保有 5.1%（キャピタル・リサーチ・アンド・マネージメント・カンパニー）",
-  "60日レンジ上位7%",
+  "60日レンジ上位6%",
   "20日線上向き",
-  "TOPIX連動ETF比 +1.9pt（20日）"
+  "TOPIX連動ETF比 +1pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -508,19 +509,26 @@
    "sourceUrl": null
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-22",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-23",
    "detail": "観察期限に到達",
    "kind": "STATUS",
    "label": "CLOSED",
    "sourceUrl": null
   },
   {
-   "date": "2026-12-28",
+   "date": "2026-12-25",
    "detail": "TOPIX連動ETFを上回りに転換",
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-28T21:23:00+09:00"
+ "updatedAt": "2026-12-29T16:39:48+09:00"
 }

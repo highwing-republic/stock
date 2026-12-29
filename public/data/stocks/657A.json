@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T04:53:21+09:00",
+  "updatedAt": "2026-12-29T16:39:31+09:00",
   "company": {
     "securityCode": "657A",
     "ticker": "657A.T",
@@ -19,22 +19,23 @@
       "holdingChange": -3.26,
       "purpose": "・政策投資目的にて保有するもの / ・投資信託または投資一任契約に基づき投資権限を有するもの",
       "importantProposal": false,
-      "priceChange": null,
-      "volumeRatio": 1.2,
-      "marketExcessReturn": null,
+      "priceChange": 42.16,
+      "volumeRatio": 1.25,
+      "marketExcessReturn": 40.6,
       "signalScore": 0,
       "signalReasons": [
+        "市場超過5%以上",
         "保有割合減少",
         "大幅売却"
       ],
       "stockUnreacted": false,
       "metrics": {
         "return1d": 13.91,
-        "return5d": null,
+        "return5d": 42.16,
         "return20d": null,
-        "returnCurrent": 23.07,
-        "volumeRatio": 1.2,
-        "marketExcessReturn": null
+        "returnCurrent": 42.16,
+        "volumeRatio": 1.25,
+        "marketExcessReturn": 40.6
       }
     },
     {
@@ -346,6 +347,16 @@
       "close": 1115.0,
       "adj_close": 1115.0,
       "volume": 13543900
+    },
+    {
+      "ticker": "657A.T",
+      "trade_date": "2026-12-29",
+      "open": 1194.0,
+      "high": 1338.0,
+      "low": 1163.0,
+      "close": 1288.0,
+      "adj_close": 1288.0,
+      "volume": 10127100
     }
   ],
   "benchmark": [
@@ -4698,6 +4709,16 @@
       "close": 412.5,
       "adj_close": 412.5,
       "volume": 23635510
+    },
+    {
+      "ticker": "1306.T",
+      "trade_date": "2026-12-29",
+      "open": 414.1000061035156,
+      "high": 417.5,
+      "low": 413.3999938964844,
+      "close": 417.5,
+      "adj_close": 417.5,
+      "volume": 11705400
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"

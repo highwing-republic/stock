@@ -9,35 +9,29 @@
   "closedAt": null,
   "id": "9449-2026-12-28",
   "overextended": false,
-  "setupType": null,
-  "setups": [],
+  "setupType": "RECOVERY",
+  "setups": [
+   "RECOVERY"
+  ],
   "startedAt": "2026-12-28",
-  "status": "CANDIDATE",
+  "status": "WATCH",
   "statusHistory": [
    {
     "date": "2026-12-28",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-29",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
    }
   ],
-  "watchStartedAt": null
+  "watchStartedAt": "2026-12-29"
  },
  "eventReactions": [
-  {
-   "d1": 0.8,
-   "d20": 27.4,
-   "d5": 10.0,
-   "eventId": "edinet:S100YIUN",
-   "excess5": 8.1
-  },
-  {
-   "d1": 4.9,
-   "d20": 25.0,
-   "d5": 13.9,
-   "eventId": "edinet:S100YNUK",
-   "excess5": 13.7
-  },
   {
    "d1": -1.9,
    "d20": -1.4,
@@ -61,58 +55,66 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-25",
-  "buyBalance": 166700,
-  "buyChangePct": -14.9,
-  "labels": [
-   "信用買残減少",
-   "信用倍率改善",
-   "売残増加"
-  ],
-  "ratio": 1.6,
-  "sellBalance": 104000,
-  "sellChangePct": 24.4
+  "asOf": "2026-12-28",
+  "buyBalance": 161400,
+  "buyChangePct": -5.7,
+  "labels": [],
+  "ratio": 1.66,
+  "sellBalance": 97300,
+  "sellChangePct": -5.0
  },
  "pastEpisodes": [],
- "performance": null,
+ "performance": {
+  "benchReturn": 0.0,
+  "currentPrice": 3519.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 20,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 5,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 60,
+   "stockReturn": null
+  },
+  "excessReturn": 0.0,
+  "initialDate": "2026-12-29",
+  "initialPrice": 3519.0,
+  "stockReturn": 0.0
+ },
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.21,
+  "distFrom52wHigh": 0.2,
   "labels": [
    "20日線の上",
-   "20日線が上向き"
+   "20日線が上向き",
+   "60日線の上"
   ],
-  "ma20": 3349.7,
-  "ma200": 3477.8,
-  "ma60": 3463.3,
-  "rangePos60": 0.4,
-  "rel20": 5.4,
-  "rel60": -9.3,
-  "volumeRatio20": 0.6
+  "ma20": 3364.4,
+  "ma200": 3481.5,
+  "ma60": 3455.6,
+  "rangePos60": 0.45,
+  "rel20": 7.6,
+  "rel60": -7.7,
+  "volumeRatio20": 3.14
  },
  "reasons": [
   "7.9pt買い増し 41.6%→49.5%",
   "20日線上向き",
-  "TOPIX連動ETF比 +5.4pt（20日）",
-  "信用買残 -15%"
+  "TOPIX連動ETF比 +7.6pt（20日）",
+  "信用買残 -6%"
  ],
  "schemaVersion": 1,
  "timeline": [
-  {
-   "date": "2026-07-01",
-   "detail": "41.65% → 41.65%（株式会社熊谷正寿事務所）",
-   "kind": "EVENT",
-   "label": "変更報告（増減不明）",
-   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YNUK"
-  },
-  {
-   "date": "2026-07-01",
-   "detail": "41.36% → 41.65%（株式会社熊谷正寿事務所）",
-   "kind": "EVENT",
-   "label": "買い増し",
-   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YIUN"
-  },
   {
    "date": "2026-09-07",
    "detail": "9.95% → 8.86%（オービス・インベストメント・マネジメント・リミテッド）",
@@ -133,7 +135,28 @@
    "kind": "EVENT",
    "label": "大幅な買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPSH"
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "60日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-28T21:23:00+09:00"
+ "updatedAt": "2026-12-29T16:39:48+09:00"
 }

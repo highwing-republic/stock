@@ -25,13 +25,6 @@
  },
  "eventReactions": [
   {
-   "d1": 0.8,
-   "d20": -3.8,
-   "d5": 3.5,
-   "eventId": "edinet:S100YM2C",
-   "excess5": 3.3
-  },
-  {
    "d1": -1.0,
    "d20": -5.8,
    "d5": -5.5,
@@ -117,13 +110,13 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-25",
-  "buyBalance": 1424300,
-  "buyChangePct": 0.5,
+  "asOf": "2026-12-28",
+  "buyBalance": 1408700,
+  "buyChangePct": -4.3,
   "labels": [],
-  "ratio": 15.62,
-  "sellBalance": 91200,
-  "sellChangePct": -1.4
+  "ratio": 15.6,
+  "sellBalance": 90300,
+  "sellChangePct": 1.8
  },
  "pastEpisodes": [
   {
@@ -136,31 +129,28 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.37,
-  "labels": [],
-  "ma20": 1217.1,
-  "ma200": 1506.5,
-  "ma60": 1385.2,
-  "rangePos60": 0.11,
-  "rel20": -11.1,
-  "rel60": -28.3,
-  "volumeRatio20": 0.78
+  "distFrom52wHigh": 0.36,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 1214.2,
+  "ma200": 1505.6,
+  "ma60": 1377.1,
+  "rangePos60": 0.15,
+  "rel20": -6.0,
+  "rel60": -24.7,
+  "volumeRatio20": 0.86
  },
  "reasons": [
   "45.5pt買い増し 14.5%→60%",
-  "30日以内に2回買い増し"
+  "30日以内に2回買い増し",
+  "20日線を回復",
+  "信用買残 -4%"
  ],
  "schemaVersion": 1,
  "timeline": [
-  {
-   "date": "2026-07-01",
-   "detail": "5.24% → 6.86%（ありあけキャピタル株式会社）",
-   "kind": "EVENT",
-   "label": "大幅な買い増し",
-   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YM2C"
-  },
   {
    "date": "2026-07-06",
    "detail": "9.32% → 7.35%（三井住友信託銀行株式会社）",
@@ -258,7 +248,14 @@
    "kind": "EVENT",
    "label": "連続の買い増し",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLGR"
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-28T21:23:00+09:00"
+ "updatedAt": "2026-12-29T16:39:48+09:00"
 }

@@ -27,7 +27,7 @@
     "to": "WATCH"
    },
    {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "from": "WATCH",
     "reason_code": "REL20_POSITIVE",
     "to": "STRENGTHENING"
@@ -94,15 +94,13 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-25",
-  "buyBalance": 195400,
-  "buyChangePct": -0.4,
-  "labels": [
-   "信用倍率悪化"
-  ],
-  "ratio": 2.19,
-  "sellBalance": 89400,
-  "sellChangePct": -39.3
+  "asOf": "2026-12-28",
+  "buyBalance": 188700,
+  "buyChangePct": -2.7,
+  "labels": [],
+  "ratio": 2.13,
+  "sellBalance": 88400,
+  "sellChangePct": -14.2
  },
  "pastEpisodes": [
   {
@@ -121,33 +119,33 @@
   }
  ],
  "performance": {
-  "benchReturn": 0.0,
-  "currentPrice": 2008.0,
+  "benchReturn": 1.3,
+  "currentPrice": 2017.5,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 16,
+   "pendingDays": 15,
    "stockReturn": null
   },
   "d5": {
-   "benchReturn": null,
-   "excessReturn": null,
-   "pendingDays": 1,
-   "stockReturn": null
+   "benchReturn": 1.3,
+   "excessReturn": -0.8,
+   "pendingDays": 0,
+   "stockReturn": 0.5
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 56,
+   "pendingDays": 55,
    "stockReturn": null
   },
-  "excessReturn": 0.0,
+  "excessReturn": -0.8,
   "initialDate": "2026-12-22",
   "initialPrice": 2008.0,
-  "stockReturn": 0.0
+  "stockReturn": 0.5
  },
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "atrState": "低ボラ",
   "distFrom52wHigh": 0.12,
   "labels": [
@@ -155,17 +153,17 @@
    "20日線が上向き"
   ],
   "ma20": 1967.1,
-  "ma200": 1780.1,
-  "ma60": 2029.1,
-  "rangePos60": 0.34,
-  "rel20": -2.5,
-  "rel60": -5.0,
-  "volumeRatio20": 0.65
+  "ma200": 1782.2,
+  "ma60": 2027.1,
+  "rangePos60": 0.37,
+  "rel20": -1.6,
+  "rel60": -1.7,
+  "volumeRatio20": 0.78
  },
  "reasons": [
   "新規大量保有 5.1%（ＦＩＡＭ　ＬＬＣ）",
   "20日線上向き",
-  "信用買残 -0%"
+  "信用買残 -3%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -255,32 +253,39 @@
   },
   {
    "date": "2026-12-22",
-   "detail": "Price Setupが成立",
-   "kind": "STATUS",
-   "label": "WATCH",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-23",
    "detail": "TOPIX連動ETFを上回りに転換",
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-22",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-25",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-25",
    "detail": "TOPIX連動ETFを上回りに転換",
    "kind": "STATUS",
    "label": "STRENGTHENING",
    "sourceUrl": null
   },
   {
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "detail": "RECOVERY → なし",
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-28T21:23:00+09:00"
+ "updatedAt": "2026-12-29T16:39:48+09:00"
 }

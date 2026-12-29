@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T04:53:21+09:00",
+  "updatedAt": "2026-12-29T16:39:31+09:00",
   "company": {
     "securityCode": "3181",
     "ticker": "3181.T",
@@ -19,9 +19,9 @@
       "holdingChange": -1.56,
       "purpose": "証券業務に係る商品在庫として保有している。",
       "importantProposal": false,
-      "priceChange": null,
-      "volumeRatio": 0.42,
-      "marketExcessReturn": null,
+      "priceChange": 0.79,
+      "volumeRatio": 0.55,
+      "marketExcessReturn": -0.77,
       "signalScore": 0,
       "signalReasons": [
         "保有割合減少"
@@ -29,11 +29,11 @@
       "stockUnreacted": false,
       "metrics": {
         "return1d": -0.1,
-        "return5d": null,
+        "return5d": 0.79,
         "return20d": null,
-        "returnCurrent": 0.99,
-        "volumeRatio": 0.42,
-        "marketExcessReturn": null
+        "returnCurrent": 0.79,
+        "volumeRatio": 0.55,
+        "marketExcessReturn": -0.77
       }
     },
     {
@@ -62,7 +62,7 @@
         "return1d": 0.75,
         "return5d": 0.28,
         "return20d": -2.63,
-        "returnCurrent": -3.86,
+        "returnCurrent": -4.05,
         "volumeRatio": 0.21,
         "marketExcessReturn": 0.71
       }
@@ -3185,9 +3185,19 @@
       "open": 1021.0,
       "high": 1022.0,
       "low": 1010.0,
-      "close": null,
-      "adj_close": null,
+      "close": 1015.0,
+      "adj_close": 1015.0,
       "volume": 5200
+    },
+    {
+      "ticker": "3181.T",
+      "trade_date": "2026-12-29",
+      "open": 1013.0,
+      "high": 1020.0,
+      "low": 1011.0,
+      "close": 1020.0,
+      "adj_close": 1020.0,
+      "volume": 1000
     }
   ],
   "benchmark": [
@@ -7540,6 +7550,16 @@
       "close": 412.5,
       "adj_close": 412.5,
       "volume": 23635510
+    },
+    {
+      "ticker": "1306.T",
+      "trade_date": "2026-12-29",
+      "open": 414.1000061035156,
+      "high": 417.5,
+      "low": 413.3999938964844,
+      "close": 417.5,
+      "adj_close": 417.5,
+      "volume": 11705400
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"

@@ -7,27 +7,35 @@
  "episode": {
   "closeReason": null,
   "closedAt": null,
-  "id": "9722-2026-12-22",
+  "id": "9722-2026-12-21",
   "overextended": false,
   "setupType": "RECOVERY",
-  "setups": [],
-  "startedAt": "2026-12-22",
-  "status": "WATCH",
+  "setups": [
+   "RECOVERY"
+  ],
+  "startedAt": "2026-12-21",
+  "status": "STRENGTHENING",
   "statusHistory": [
    {
-    "date": "2026-12-22",
+    "date": "2026-12-21",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
    },
    {
-    "date": "2026-12-22",
+    "date": "2026-12-21",
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
+   },
+   {
+    "date": "2026-12-25",
+    "from": "WATCH",
+    "reason_code": "REL20_POSITIVE",
+    "to": "STRENGTHENING"
    }
   ],
-  "watchStartedAt": "2026-12-22"
+  "watchStartedAt": "2026-12-21"
  },
  "eventReactions": [
   {
@@ -38,25 +46,25 @@
    "excess5": 4.6
   },
   {
-   "d1": 1.2,
+   "d1": 0.4,
    "d20": null,
-   "d5": -0.6,
+   "d5": -0.9,
    "eventId": "edinet:S100ZOE4",
-   "excess5": null
+   "excess5": -2.6
   }
  ],
  "margin": {
-  "asOf": "2026-12-25",
-  "buyBalance": 79200,
-  "buyChangePct": 29.0,
+  "asOf": "2026-12-28",
+  "buyBalance": 46900,
+  "buyChangePct": -28.7,
   "labels": [
-   "信用買残急増",
+   "信用買残減少",
    "信用倍率改善",
    "売残増加"
   ],
-  "ratio": 0.06,
-  "sellBalance": 1267100,
-  "sellChangePct": 38.0
+  "ratio": 0.03,
+  "sellBalance": 1627700,
+  "sellChangePct": 66.0
  },
  "pastEpisodes": [
   {
@@ -68,50 +76,52 @@
   }
  ],
  "performance": {
-  "benchReturn": 0.0,
-  "currentPrice": 2850.0,
+  "benchReturn": 1.6,
+  "currentPrice": 2876.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 16,
+   "pendingDays": 14,
    "stockReturn": null
   },
   "d5": {
-   "benchReturn": null,
-   "excessReturn": null,
-   "pendingDays": 1,
-   "stockReturn": null
+   "benchReturn": 0.3,
+   "excessReturn": -0.9,
+   "pendingDays": 0,
+   "stockReturn": -0.6
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 56,
+   "pendingDays": 54,
    "stockReturn": null
   },
-  "excessReturn": -1.7,
-  "initialDate": "2026-12-22",
-  "initialPrice": 2900.0,
-  "stockReturn": -1.7
+  "excessReturn": -0.6,
+  "initialDate": "2026-12-21",
+  "initialPrice": 2846.9,
+  "stockReturn": 1.0
  },
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.11,
+  "distFrom52wHigh": 0.1,
   "labels": [
    "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 2819.5,
-  "ma200": 2380.8,
-  "ma60": 2901.6,
-  "rangePos60": 0.39,
-  "rel20": -0.1,
-  "rel60": 1.5,
-  "volumeRatio20": 2.24
+  "ma20": 2806.8,
+  "ma200": 2367.4,
+  "ma60": 2879.5,
+  "rangePos60": 0.46,
+  "rel20": 3.6,
+  "rel60": 0.4,
+  "volumeRatio20": 2.14
  },
  "reasons": [
   "4.7pt買い増し 24.5%→29.2%",
-  "20日線上向き"
+  "20日線上向き",
+  "TOPIX連動ETF比 +3.6pt（20日）",
+  "信用買残 -29%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -130,17 +140,17 @@
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOE4"
   },
   {
-   "date": "2026-12-22",
-   "detail": "60日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
+   "date": "2026-12-21",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
    "sourceUrl": null
   },
   {
    "date": "2026-12-22",
-   "detail": "Price Setupが成立",
-   "kind": "STATUS",
-   "label": "WATCH",
+   "detail": "60日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
    "sourceUrl": null
   },
   {
@@ -149,7 +159,28 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-25",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-25",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "STATUS",
+   "label": "STRENGTHENING",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-28T21:24:09+09:00"
+ "updatedAt": "2026-12-29T16:40:56+09:00"
 }

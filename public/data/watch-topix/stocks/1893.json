@@ -82,13 +82,15 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-25",
-  "buyBalance": 1034100,
-  "buyChangePct": -7.1,
-  "labels": [],
-  "ratio": 19.19,
-  "sellBalance": 53900,
-  "sellChangePct": -15.8
+  "asOf": "2026-12-28",
+  "buyBalance": 1030200,
+  "buyChangePct": -5.9,
+  "labels": [
+   "信用倍率悪化"
+  ],
+  "ratio": 15.22,
+  "sellBalance": 67700,
+  "sellChangePct": -30.0
  },
  "pastEpisodes": [
   {
@@ -100,12 +102,12 @@
   }
  ],
  "performance": {
-  "benchReturn": -1.5,
-  "currentPrice": 1607.0,
+  "benchReturn": -0.3,
+  "currentPrice": 1640.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 4,
+   "pendingDays": 2,
    "stockReturn": null
   },
   "d5": {
@@ -117,37 +119,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 44,
+   "pendingDays": 42,
    "stockReturn": null
   },
-  "excessReturn": 13.7,
+  "excessReturn": 14.8,
   "initialDate": "2026-12-03",
   "initialPrice": 1432.5,
-  "stockReturn": 12.2
+  "stockReturn": 14.5
  },
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.26,
+  "distFrom52wHigh": 0.25,
   "labels": [
    "20日線の上",
-   "60日レンジ上位1%",
+   "60日レンジ上位0%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1446.6,
-  "ma200": 1555.9,
-  "ma60": 1389.9,
-  "rangePos60": 0.99,
-  "rel20": 16.4,
-  "rel60": 12.1,
-  "volumeRatio20": 1.24
+  "ma20": 1459.6,
+  "ma200": 1555.0,
+  "ma60": 1392.7,
+  "rangePos60": 1.0,
+  "rel20": 17.3,
+  "rel60": 15.3,
+  "volumeRatio20": 0.92
  },
  "reasons": [
   "1pt買い増し 5.5%→6.6%",
-  "60日レンジ上位1%",
+  "60日レンジ上位0%",
   "20日線上向き",
-  "TOPIX連動ETF比 +16.4pt（20日）"
+  "TOPIX連動ETF比 +17.3pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -271,6 +273,13 @@
    "sourceUrl": null
   },
   {
+   "date": "2026-12-21",
+   "detail": "RECOVERY → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
    "date": "2026-12-25",
    "detail": "60日高値を更新",
    "kind": "SETUP",
@@ -290,7 +299,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-28T21:24:09+09:00"
+ "updatedAt": "2026-12-29T16:40:56+09:00"
 }

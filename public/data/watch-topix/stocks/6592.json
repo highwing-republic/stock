@@ -24,7 +24,7 @@
     "to": "CANDIDATE"
    },
    {
-    "date": "2026-12-07",
+    "date": "2026-12-04",
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
@@ -42,7 +42,7 @@
     "to": "CONFIRMED"
    }
   ],
-  "watchStartedAt": "2026-12-07"
+  "watchStartedAt": "2026-12-04"
  },
  "eventReactions": [
   {
@@ -82,67 +82,67 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-25",
-  "buyBalance": 149200,
-  "buyChangePct": 6.5,
+  "asOf": "2026-12-28",
+  "buyBalance": 138800,
+  "buyChangePct": -4.5,
   "labels": [
    "信用倍率改善",
    "売残増加"
   ],
-  "ratio": 0.37,
-  "sellBalance": 405800,
-  "sellChangePct": 107.5
+  "ratio": 0.15,
+  "sellBalance": 949800,
+  "sellChangePct": 304.9
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.8,
-  "currentPrice": 1879.0,
+  "benchReturn": 1.5,
+  "currentPrice": 1857.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 6,
+   "pendingDays": 3,
    "stockReturn": null
   },
   "d5": {
-   "benchReturn": -1.9,
-   "excessReturn": 2.8,
+   "benchReturn": -3.5,
+   "excessReturn": 4.1,
    "pendingDays": 0,
-   "stockReturn": 0.9
+   "stockReturn": 0.6
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 46,
+   "pendingDays": 43,
    "stockReturn": null
   },
-  "excessReturn": 2.8,
-  "initialDate": "2026-12-07",
-  "initialPrice": 1814.5,
-  "stockReturn": 3.6
+  "excessReturn": 3.6,
+  "initialDate": "2026-12-04",
+  "initialPrice": 1767.0,
+  "stockReturn": 5.1
  },
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "atrState": "低ボラ",
   "distFrom52wHigh": 0.01,
   "labels": [
    "20日線の上",
-   "60日レンジ上位11%",
+   "60日レンジ上位6%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1841.8,
-  "ma200": 1665.6,
-  "ma60": 1783.0,
-  "rangePos60": 0.89,
-  "rel20": 3.7,
-  "rel60": 11.7,
-  "volumeRatio20": 1.47
+  "ma20": 1813.0,
+  "ma200": 1635.5,
+  "ma60": 1752.3,
+  "rangePos60": 0.94,
+  "rel20": 4.8,
+  "rel60": 12.8,
+  "volumeRatio20": 1.29
  },
  "reasons": [
   "新規大量保有 7%（馬渕　誠也）",
-  "60日レンジ上位11%",
+  "60日レンジ上位6%",
   "20日線上向き",
-  "TOPIX連動ETF比 +3.7pt（20日）"
+  "TOPIX連動ETF比 +4.8pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -182,17 +182,24 @@
    "sourceUrl": null
   },
   {
-   "date": "2026-12-07",
-   "detail": "なし → BREAKOUT",
+   "date": "2026-12-04",
+   "detail": "なし → TREND",
    "kind": "SETUP",
    "label": "Price Setup改善",
    "sourceUrl": null
   },
   {
-   "date": "2026-12-07",
+   "date": "2026-12-04",
    "detail": "Price Setupが成立",
    "kind": "STATUS",
    "label": "WATCH",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "TREND → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup変化",
    "sourceUrl": null
   },
   {
@@ -245,5 +252,5 @@
    "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-28T21:24:09+09:00"
+ "updatedAt": "2026-12-29T16:40:56+09:00"
 }

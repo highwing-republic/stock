@@ -6,7 +6,7 @@
  },
  "episode": {
   "closeReason": "BROKEN",
-  "closedAt": "2026-12-23",
+  "closedAt": "2026-12-22",
   "id": "1332-2026-12-01",
   "overextended": false,
   "setupType": "RECOVERY",
@@ -33,13 +33,13 @@
     "to": "STRENGTHENING"
    },
    {
-    "date": "2026-12-22",
+    "date": "2026-12-21",
     "from": "STRENGTHENING",
     "reason_code": "BELOW_MA20",
     "to": "BROKEN"
    },
    {
-    "date": "2026-12-23",
+    "date": "2026-12-22",
     "from": "BROKEN",
     "reason_code": "BROKEN",
     "to": "CLOSED"
@@ -85,13 +85,13 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-25",
-  "buyBalance": 416200,
-  "buyChangePct": -2.7,
+  "asOf": "2026-12-28",
+  "buyBalance": 416300,
+  "buyChangePct": -1.9,
   "labels": [],
-  "ratio": 7.78,
-  "sellBalance": 53500,
-  "sellChangePct": -16.9
+  "ratio": 7.6,
+  "sellBalance": 54800,
+  "sellChangePct": -15.6
  },
  "pastEpisodes": [
   {
@@ -103,12 +103,12 @@
   }
  ],
  "performance": {
-  "benchReturn": -0.0,
-  "currentPrice": 1122.5,
+  "benchReturn": 0.7,
+  "currentPrice": 1111.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 7,
+   "pendingDays": 5,
    "stockReturn": null
   },
   "d5": {
@@ -120,37 +120,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 47,
+   "pendingDays": 45,
    "stockReturn": null
   },
-  "excessReturn": 1.2,
+  "excessReturn": -0.5,
   "initialDate": "2026-12-08",
   "initialPrice": 1109.0,
-  "stockReturn": 1.2
+  "stockReturn": 0.2
  },
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.24,
+  "distFrom52wHigh": 0.23,
   "labels": [
    "20日線の上",
-   "60日レンジ上位5%",
+   "60日レンジ上位1%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1123.0,
-  "ma200": 1217.3,
-  "ma60": 1107.7,
-  "rangePos60": 0.95,
-  "rel20": 3.2,
-  "rel60": 6.2,
-  "volumeRatio20": 0.98
+  "ma20": 1126.5,
+  "ma200": 1216.2,
+  "ma60": 1108.6,
+  "rangePos60": 0.99,
+  "rel20": 4.8,
+  "rel60": 8.7,
+  "volumeRatio20": 1.15
  },
  "reasons": [
   "1pt買い増し 10.7%→11.7%",
-  "60日レンジ上位5%",
+  "60日レンジ上位1%",
   "20日線上向き",
-  "TOPIX連動ETF比 +3.2pt（20日）"
+  "TOPIX連動ETF比 +4.8pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -267,6 +267,13 @@
    "sourceUrl": null
   },
   {
+   "date": "2026-12-21",
+   "detail": "20日線を連続で下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
+  },
+  {
    "date": "2026-12-22",
    "detail": "60日線を回復",
    "kind": "SETUP",
@@ -275,9 +282,9 @@
   },
   {
    "date": "2026-12-22",
-   "detail": "20日線を連続で下回った",
+   "detail": "Price Setupが崩れた",
    "kind": "STATUS",
-   "label": "BROKEN",
+   "label": "CLOSED",
    "sourceUrl": null
   },
   {
@@ -285,13 +292,6 @@
    "detail": "20日線を回復",
    "kind": "SETUP",
    "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-23",
-   "detail": "Price Setupが崩れた",
-   "kind": "STATUS",
-   "label": "CLOSED",
    "sourceUrl": null
   },
   {
@@ -307,7 +307,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-28T21:23:00+09:00"
+ "updatedAt": "2026-12-29T16:39:48+09:00"
 }

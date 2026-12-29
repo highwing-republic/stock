@@ -9,8 +9,9 @@
   "closedAt": null,
   "id": "9744-2026-12-11",
   "overextended": false,
-  "setupType": "TREND",
+  "setupType": "BREAKOUT",
   "setups": [
+   "BREAKOUT",
    "TREND"
   ],
   "startedAt": "2026-12-11",
@@ -61,15 +62,15 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-25",
-  "buyBalance": 163400,
-  "buyChangePct": -2.6,
+  "asOf": "2026-12-28",
+  "buyBalance": 164100,
+  "buyChangePct": -4.4,
   "labels": [
    "信用倍率悪化"
   ],
-  "ratio": 10.97,
-  "sellBalance": 14900,
-  "sellChangePct": -66.4
+  "ratio": 10.87,
+  "sellBalance": 15100,
+  "sellChangePct": -65.2
  },
  "pastEpisodes": [
   {
@@ -81,12 +82,12 @@
   }
  ],
  "performance": {
-  "benchReturn": 3.9,
-  "currentPrice": 3482.0,
+  "benchReturn": 5.2,
+  "currentPrice": 3510.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 10,
+   "pendingDays": 8,
    "stockReturn": null
   },
   "d5": {
@@ -98,37 +99,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 50,
+   "pendingDays": 48,
    "stockReturn": null
   },
-  "excessReturn": -1.8,
+  "excessReturn": -2.3,
   "initialDate": "2026-12-11",
   "initialPrice": 3410.0,
-  "stockReturn": 2.1
+  "stockReturn": 2.9
  },
  "priceSetup": {
-  "asOf": "2026-12-28",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.01,
+  "asOf": "2026-12-29",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.0,
   "labels": [
    "20日線の上",
-   "60日レンジ上位3%",
+   "60日レンジ上位1%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 3389.7,
-  "ma200": 3191.7,
-  "ma60": 3327.3,
-  "rangePos60": 0.97,
-  "rel20": 5.9,
-  "rel60": 8.5,
-  "volumeRatio20": 0.43
+  "ma20": 3404.2,
+  "ma200": 3193.3,
+  "ma60": 3331.2,
+  "rangePos60": 0.99,
+  "rel20": 7.5,
+  "rel60": 11.1,
+  "volumeRatio20": 0.61
  },
  "reasons": [
   "新規大量保有 5%（Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ．）",
-  "60日レンジ上位3%",
+  "60日レンジ上位1%",
   "20日線上向き",
-  "TOPIX連動ETF比 +5.9pt（20日）"
+  "TOPIX連動ETF比 +7.5pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -182,12 +183,26 @@
    "sourceUrl": null
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-22",
    "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "TREND → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup変化",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "60日高値を更新",
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-28T21:24:09+09:00"
+ "updatedAt": "2026-12-29T16:40:56+09:00"
 }

@@ -9,8 +9,9 @@
   "closedAt": null,
   "id": "9064-2026-11-04",
   "overextended": true,
-  "setupType": "TREND",
+  "setupType": "BREAKOUT",
   "setups": [
+   "BREAKOUT",
    "TREND"
   ],
   "startedAt": "2026-11-04",
@@ -67,21 +68,21 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-25",
-  "buyBalance": 61500,
-  "buyChangePct": -14.9,
+  "asOf": "2026-12-28",
+  "buyBalance": 70800,
+  "buyChangePct": -11.2,
   "labels": [
    "信用買残減少",
    "信用倍率改善"
   ],
-  "ratio": 0.45,
-  "sellBalance": 135900,
-  "sellChangePct": -0.7
+  "ratio": 0.62,
+  "sellBalance": 114300,
+  "sellChangePct": 4.2
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -0.4,
-  "currentPrice": 2343.5,
+  "benchReturn": 0.8,
+  "currentPrice": 2355.5,
   "d20": {
    "benchReturn": 1.2,
    "excessReturn": 3.7,
@@ -97,37 +98,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 24,
+   "pendingDays": 22,
    "stockReturn": null
   },
-  "excessReturn": 7.2,
+  "excessReturn": 6.5,
   "initialDate": "2026-11-04",
   "initialPrice": 2194.5,
-  "stockReturn": 6.8
+  "stockReturn": 7.3
  },
  "priceSetup": {
-  "asOf": "2026-12-28",
-  "atrState": "通常",
+  "asOf": "2026-12-29",
+  "atrState": "低ボラ",
   "distFrom52wHigh": 0.02,
   "labels": [
    "20日線の上",
-   "60日レンジ上位11%",
+   "60日レンジ上位8%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2326.9,
-  "ma200": 1954.1,
-  "ma60": 2207.1,
-  "rangePos60": 0.89,
-  "rel20": 2.8,
-  "rel60": 18.6,
-  "volumeRatio20": 0.58
+  "ma20": 2332.8,
+  "ma200": 1957.0,
+  "ma60": 2213.3,
+  "rangePos60": 0.92,
+  "rel20": 3.6,
+  "rel60": 22.9,
+  "volumeRatio20": 0.44
  },
  "reasons": [
   "新規大量保有 5%（Ｆａｒａｌｌｏｎ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ，　Ｌ．Ｌ．Ｃ．）",
-  "60日レンジ上位11%",
+  "60日レンジ上位8%",
   "20日線上向き",
-  "TOPIX連動ETF比 +2.8pt（20日）"
+  "TOPIX連動ETF比 +3.6pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -272,6 +273,13 @@
    "sourceUrl": null
   },
   {
+   "date": "2026-12-21",
+   "detail": "TREND → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
    "date": "2026-12-24",
    "detail": "なし → TREND",
    "kind": "SETUP",
@@ -286,12 +294,19 @@
    "sourceUrl": null
   },
   {
-   "date": "2026-12-28",
+   "date": "2026-12-25",
    "detail": "TOPIX連動ETFを上回りに転換",
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "TREND → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup変化",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-28T21:24:09+09:00"
+ "updatedAt": "2026-12-29T16:40:56+09:00"
 }

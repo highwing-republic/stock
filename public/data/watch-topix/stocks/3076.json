@@ -74,20 +74,21 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-25",
-  "buyBalance": 87000,
-  "buyChangePct": 12.1,
+  "asOf": "2026-12-28",
+  "buyBalance": 89400,
+  "buyChangePct": 13.5,
   "labels": [
-   "信用倍率悪化"
+   "信用倍率改善",
+   "売残増加"
   ],
-  "ratio": 26.36,
-  "sellBalance": 3300,
-  "sellChangePct": -34.0
+  "ratio": 3.14,
+  "sellBalance": 28500,
+  "sellChangePct": 630.8
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -6.3,
-  "currentPrice": 3320.0,
+  "benchReturn": -5.2,
+  "currentPrice": 3290.0,
   "d20": {
    "benchReturn": -5.6,
    "excessReturn": 7.8,
@@ -103,37 +104,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 5,
+   "pendingDays": 3,
    "stockReturn": null
   },
-  "excessReturn": 16.4,
+  "excessReturn": 16.7,
   "initialDate": "2026-10-06",
-  "initialPrice": 3015.0,
-  "stockReturn": 10.1
+  "initialPrice": 2951.4,
+  "stockReturn": 11.5
  },
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.04,
+  "distFrom52wHigh": 0.03,
   "labels": [
    "20日線の上",
-   "60日レンジ上位25%",
+   "60日レンジ上位17%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 3307.8,
-  "ma200": 2892.0,
-  "ma60": 3161.1,
-  "rangePos60": 0.75,
-  "rel20": -2.0,
-  "rel60": 14.7,
-  "volumeRatio20": 1.31
+  "ma20": 3241.5,
+  "ma200": 2833.8,
+  "ma60": 3100.2,
+  "rangePos60": 0.83,
+  "rel20": 0.6,
+  "rel60": 15.5,
+  "volumeRatio20": 1.13
  },
  "reasons": [
   "新規大量保有 5%（株式会社三菱ＵＦＪフィナンシャル・グループ）",
-  "60日レンジ上位25%",
+  "60日レンジ上位17%",
   "20日線上向き",
-  "52週高値まで4%"
+  "TOPIX連動ETF比 +0.6pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -355,6 +356,27 @@
    "sourceUrl": null
   },
   {
+   "date": "2026-12-21",
+   "detail": "なし → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-22",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
    "date": "2026-12-23",
    "detail": "TREND → BREAKOUT",
    "kind": "SETUP",
@@ -388,7 +410,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-28T21:24:09+09:00"
+ "updatedAt": "2026-12-29T16:40:56+09:00"
 }

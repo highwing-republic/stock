@@ -10,9 +10,11 @@
   "id": "6810-2026-12-22",
   "overextended": false,
   "setupType": "RECOVERY",
-  "setups": [],
+  "setups": [
+   "RECOVERY"
+  ],
   "startedAt": "2026-12-22",
-  "status": "WATCH",
+  "status": "STRENGTHENING",
   "statusHistory": [
    {
     "date": "2026-12-22",
@@ -25,6 +27,12 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
+   },
+   {
+    "date": "2026-12-29",
+    "from": "WATCH",
+    "reason_code": "SETUP_IMPROVED",
+    "to": "STRENGTHENING"
    }
   ],
   "watchStartedAt": "2026-12-22"
@@ -56,19 +64,17 @@
    "d20": null,
    "d5": -0.4,
    "eventId": "edinet:S100ZPL2",
-   "excess5": null
+   "excess5": -0.7
   }
  ],
  "margin": {
-  "asOf": "2026-12-25",
-  "buyBalance": 79400,
-  "buyChangePct": 11.8,
-  "labels": [
-   "信用倍率悪化"
-  ],
-  "ratio": 2.37,
-  "sellBalance": 33500,
-  "sellChangePct": -35.5
+  "asOf": "2026-12-28",
+  "buyBalance": 77000,
+  "buyChangePct": 6.5,
+  "labels": [],
+  "ratio": 2.29,
+  "sellBalance": 33600,
+  "sellChangePct": 6.0
  },
  "pastEpisodes": [
   {
@@ -87,51 +93,52 @@
   }
  ],
  "performance": {
-  "benchReturn": 0.0,
-  "currentPrice": 2285.0,
+  "benchReturn": 1.3,
+  "currentPrice": 2362.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 16,
+   "pendingDays": 15,
    "stockReturn": null
   },
   "d5": {
-   "benchReturn": null,
-   "excessReturn": null,
-   "pendingDays": 1,
-   "stockReturn": null
+   "benchReturn": 1.3,
+   "excessReturn": 1.5,
+   "pendingDays": 0,
+   "stockReturn": 2.8
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 56,
+   "pendingDays": 55,
    "stockReturn": null
   },
-  "excessReturn": -0.6,
+  "excessReturn": 1.5,
   "initialDate": "2026-12-22",
   "initialPrice": 2298.0,
-  "stockReturn": -0.6
+  "stockReturn": 2.8
  },
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.15,
+  "distFrom52wHigh": 0.12,
   "labels": [
    "20日線の上",
-   "20日線が上向き"
+   "20日線が上向き",
+   "60日線の上"
   ],
-  "ma20": 2231.2,
-  "ma200": 2206.2,
-  "ma60": 2302.9,
-  "rangePos60": 0.45,
-  "rel20": 2.9,
-  "rel60": -8.4,
-  "volumeRatio20": 0.53
+  "ma20": 2240.1,
+  "ma200": 2207.8,
+  "ma60": 2298.9,
+  "rangePos60": 0.56,
+  "rel20": 6.5,
+  "rel60": -5.4,
+  "volumeRatio20": 0.6
  },
  "reasons": [
   "新規大量保有 5.8%（ＳＭＢＣ日興証券株式会社）",
   "20日線上向き",
-  "TOPIX連動ETF比 +2.9pt（20日）"
+  "TOPIX連動ETF比 +6.5pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -183,7 +190,28 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "60日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "Price Setupが改善",
+   "kind": "STATUS",
+   "label": "STRENGTHENING",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-28T21:24:09+09:00"
+ "updatedAt": "2026-12-29T16:40:56+09:00"
 }

@@ -10,9 +10,11 @@
   "id": "7201-2026-12-03",
   "overextended": false,
   "setupType": "RECOVERY",
-  "setups": [],
+  "setups": [
+   "RECOVERY"
+  ],
   "startedAt": "2026-12-03",
-  "status": "WATCH",
+  "status": "STRENGTHENING",
   "statusHistory": [
    {
     "date": "2026-12-03",
@@ -25,6 +27,12 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
+   },
+   {
+    "date": "2026-12-29",
+    "from": "WATCH",
+    "reason_code": "SETUP_IMPROVED",
+    "to": "STRENGTHENING"
    }
   ],
   "watchStartedAt": "2026-12-25"
@@ -39,65 +47,64 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-25",
-  "buyBalance": 73089200,
-  "buyChangePct": -13.6,
+  "asOf": "2026-12-28",
+  "buyBalance": 72176100,
+  "buyChangePct": -9.8,
   "labels": [
-   "信用買残減少",
-   "信用倍率改善",
-   "売残増加"
+   "信用倍率改善"
   ],
-  "ratio": 8.26,
-  "sellBalance": 8852700,
-  "sellChangePct": 54.8
+  "ratio": 8.97,
+  "sellBalance": 8042000,
+  "sellChangePct": 17.4
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.3,
-  "currentPrice": 264.7,
+  "benchReturn": 1.5,
+  "currentPrice": 268.3,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 19,
+   "pendingDays": 18,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 4,
+   "pendingDays": 3,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 59,
+   "pendingDays": 58,
    "stockReturn": null
   },
-  "excessReturn": -6.2,
+  "excessReturn": -6.1,
   "initialDate": "2026-12-25",
   "initialPrice": 281.3,
-  "stockReturn": -5.9
+  "stockReturn": -4.6
  },
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.43,
+  "distFrom52wHigh": 0.42,
   "labels": [
    "20日線の上",
-   "20日線が上向き"
+   "20日線が上向き",
+   "60日線の上"
   ],
-  "ma20": 248.4,
-  "ma200": 316.9,
-  "ma60": 264.8,
-  "rangePos60": 0.54,
-  "rel20": -5.3,
-  "rel60": -7.8,
-  "volumeRatio20": 1.34
+  "ma20": 248.3,
+  "ma200": 316.4,
+  "ma60": 264.4,
+  "rangePos60": 0.63,
+  "rel20": -2.1,
+  "rel60": -5.4,
+  "volumeRatio20": 0.6
  },
  "reasons": [
   "新規大量保有 5%（ＪＰモルガン証券株式会社）",
   "20日線上向き",
-  "信用買残 -14%"
+  "信用買残 -10%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -149,7 +156,28 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "60日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "Price Setupが改善",
+   "kind": "STATUS",
+   "label": "STRENGTHENING",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-28T21:24:09+09:00"
+ "updatedAt": "2026-12-29T16:40:56+09:00"
 }

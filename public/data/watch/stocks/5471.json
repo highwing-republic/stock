@@ -5,8 +5,8 @@
   "tradingViewSymbol": "TSE:5471"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "BROKEN",
+  "closedAt": "2026-12-23",
   "id": "5471-2026-11-19",
   "overextended": false,
   "setupType": "RECOVERY",
@@ -14,7 +14,7 @@
    "RECOVERY"
   ],
   "startedAt": "2026-11-19",
-  "status": "WATCH",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-11-19",
@@ -23,13 +23,25 @@
     "to": "CANDIDATE"
    },
    {
-    "date": "2026-12-23",
+    "date": "2026-12-21",
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
+   },
+   {
+    "date": "2026-12-22",
+    "from": "WATCH",
+    "reason_code": "BELOW_MA60",
+    "to": "BROKEN"
+   },
+   {
+    "date": "2026-12-23",
+    "from": "BROKEN",
+    "reason_code": "BROKEN",
+    "to": "CLOSED"
    }
   ],
-  "watchStartedAt": "2026-12-23"
+  "watchStartedAt": "2026-12-21"
  },
  "eventReactions": [
   {
@@ -48,64 +60,66 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-25",
-  "buyBalance": 555500,
-  "buyChangePct": 0.2,
+  "asOf": "2026-12-28",
+  "buyBalance": 555100,
+  "buyChangePct": -1.2,
   "labels": [
-   "信用倍率悪化"
+   "信用倍率改善",
+   "売残増加"
   ],
-  "ratio": 13.1,
-  "sellBalance": 42400,
-  "sellChangePct": -36.9
+  "ratio": 12.5,
+  "sellBalance": 44400,
+  "sellChangePct": 49.5
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.7,
-  "currentPrice": 2062.5,
+  "benchReturn": -0.4,
+  "currentPrice": 1930.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 17,
+   "pendingDays": 14,
    "stockReturn": null
   },
   "d5": {
-   "benchReturn": null,
-   "excessReturn": null,
-   "pendingDays": 2,
-   "stockReturn": null
+   "benchReturn": 0.3,
+   "excessReturn": 8.3,
+   "pendingDays": 0,
+   "stockReturn": 8.6
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 57,
+   "pendingDays": 54,
    "stockReturn": null
   },
-  "excessReturn": 6.2,
-  "initialDate": "2026-12-23",
-  "initialPrice": 1930.0,
-  "stockReturn": 6.9
+  "excessReturn": 2.1,
+  "initialDate": "2026-12-21",
+  "initialPrice": 1898.5,
+  "stockReturn": 1.7
  },
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.31,
+  "distFrom52wHigh": 0.29,
   "labels": [
    "20日線の上",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1888.6,
-  "ma200": 2139.8,
-  "ma60": 2037.6,
-  "rangePos60": 0.41,
-  "rel20": 12.7,
-  "rel60": -14.5,
-  "volumeRatio20": 1.03
+  "ma20": 1901.3,
+  "ma200": 2140.0,
+  "ma60": 2031.1,
+  "rangePos60": 0.45,
+  "rel20": 12.1,
+  "rel60": -11.7,
+  "volumeRatio20": 0.9
  },
  "reasons": [
   "新規大量保有 5.1%（三井住友信託銀行株式会社）",
   "20日線上向き",
-  "TOPIX連動ETF比 +12.7pt（20日）"
+  "TOPIX連動ETF比 +12.1pt（20日）",
+  "信用買残 -1%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -159,24 +173,31 @@
    "sourceUrl": null
   },
   {
-   "date": "2026-12-22",
-   "detail": "RECOVERY → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-23",
+   "date": "2026-12-21",
    "detail": "なし → RECOVERY",
    "kind": "SETUP",
    "label": "Price Setup改善",
    "sourceUrl": null
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-21",
    "detail": "Price Setupが成立",
    "kind": "STATUS",
    "label": "WATCH",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-22",
+   "detail": "60日線を下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-23",
+   "detail": "Price Setupが崩れた",
+   "kind": "STATUS",
+   "label": "CLOSED",
    "sourceUrl": null
   },
   {
@@ -187,5 +208,5 @@
    "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-28T21:23:00+09:00"
+ "updatedAt": "2026-12-29T16:39:48+09:00"
 }

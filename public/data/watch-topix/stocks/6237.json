@@ -43,13 +43,6 @@
  },
  "eventReactions": [
   {
-   "d1": 6.7,
-   "d20": 22.3,
-   "d5": 11.3,
-   "eventId": "edinet:S100YNEO",
-   "excess5": 9.4
-  },
-  {
    "d1": 1.2,
    "d20": -9.8,
    "d5": 2.3,
@@ -107,20 +100,20 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-25",
-  "buyBalance": 53000,
-  "buyChangePct": 0.8,
+  "asOf": "2026-12-28",
+  "buyBalance": 47800,
+  "buyChangePct": -10.7,
   "labels": [
-   "信用倍率悪化"
+   "信用買残減少"
   ],
-  "ratio": 5.35,
-  "sellBalance": 9900,
-  "sellChangePct": -23.3
+  "ratio": 5.03,
+  "sellBalance": 9500,
+  "sellChangePct": -22.8
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -1.9,
-  "currentPrice": 4120.0,
+  "benchReturn": -0.7,
+  "currentPrice": 4145.0,
   "d20": {
    "benchReturn": 0.6,
    "excessReturn": -6.3,
@@ -139,42 +132,36 @@
    "pendingDays": 0,
    "stockReturn": -16.8
   },
-  "excessReturn": -11.3,
+  "excessReturn": -12.0,
   "initialDate": "2026-07-22",
   "initialPrice": 4747.1,
-  "stockReturn": -13.2
+  "stockReturn": -12.7
  },
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.31,
+  "distFrom52wHigh": 0.3,
   "labels": [
-   "60日レンジ上位24%",
+   "60日レンジ上位21%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 4208.2,
-  "ma200": 3682.3,
-  "ma60": 4025.1,
-  "rangePos60": 0.76,
-  "rel20": -1.5,
-  "rel60": 3.9,
-  "volumeRatio20": 0.82
+  "ma20": 4205.0,
+  "ma200": 3689.8,
+  "ma60": 4026.1,
+  "rangePos60": 0.79,
+  "rel20": -3.1,
+  "rel60": 5.4,
+  "volumeRatio20": 1.04
  },
  "reasons": [
   "2pt買い増し 17%→18.9%",
   "30日以内に2回買い増し",
-  "60日レンジ上位24%"
+  "60日レンジ上位21%",
+  "信用買残 -11%"
  ],
  "schemaVersion": 1,
  "timeline": [
-  {
-   "date": "2026-07-01",
-   "detail": "13.65% → 14.7%（Ｃｈａｒｏｎ　Ｆｉｎａｎｃｅ　ＧｍｂＨ）",
-   "kind": "EVENT",
-   "label": "大幅な買い増し",
-   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YNEO"
-  },
   {
    "date": "2026-07-21",
    "detail": "14.7% → 15.92%（Ｃｈａｒｏｎ　Ｆｉｎａｎｃｅ　ＧｍｂＨ）",
@@ -512,7 +499,7 @@
    "sourceUrl": null
   },
   {
-   "date": "2026-12-22",
+   "date": "2026-12-21",
    "detail": "RECOVERY → なし",
    "kind": "SETUP",
    "label": "Price Setup解消",
@@ -533,5 +520,5 @@
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOVK"
   }
  ],
- "updatedAt": "2026-12-28T21:24:09+09:00"
+ "updatedAt": "2026-12-29T16:40:56+09:00"
 }

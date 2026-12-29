@@ -49,22 +49,24 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-25",
-  "buyBalance": 14800,
-  "buyChangePct": -4.5,
-  "labels": [],
-  "ratio": 3.89,
-  "sellBalance": 3800,
-  "sellChangePct": -2.6
+  "asOf": "2026-12-28",
+  "buyBalance": 14600,
+  "buyChangePct": -0.7,
+  "labels": [
+   "信用倍率改善"
+  ],
+  "ratio": 3.74,
+  "sellBalance": 3900,
+  "sellChangePct": 11.4
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 1.5,
-  "currentPrice": 5600.0,
+  "benchReturn": 2.7,
+  "currentPrice": 5660.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 8,
+   "pendingDays": 6,
    "stockReturn": null
   },
   "d5": {
@@ -76,37 +78,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 48,
+   "pendingDays": 46,
    "stockReturn": null
   },
-  "excessReturn": 5.0,
+  "excessReturn": 4.9,
   "initialDate": "2026-12-09",
   "initialPrice": 5260.0,
-  "stockReturn": 6.5
+  "stockReturn": 7.6
  },
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "atrState": "低ボラ",
   "distFrom52wHigh": 0.01,
   "labels": [
    "20日線の上",
-   "60日レンジ上位5%",
+   "60日レンジ上位3%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 5417.0,
-  "ma200": 4997.4,
-  "ma60": 5222.6,
-  "rangePos60": 0.95,
-  "rel20": 4.1,
-  "rel60": 12.6,
-  "volumeRatio20": 0.56
+  "ma20": 5435.5,
+  "ma200": 5002.4,
+  "ma60": 5231.9,
+  "rangePos60": 0.97,
+  "rel20": 5.4,
+  "rel60": 14.9,
+  "volumeRatio20": 0.61
  },
  "reasons": [
   "4pt買い増し 33.6%→37.7%",
-  "60日レンジ上位5%",
+  "60日レンジ上位3%",
   "20日線上向き",
-  "TOPIX連動ETF比 +4.1pt（20日）"
+  "TOPIX連動ETF比 +5.4pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -130,7 +132,14 @@
    "kind": "EVENT",
    "label": "保有割合の減少",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPZS"
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-28T21:24:09+09:00"
+ "updatedAt": "2026-12-29T16:40:56+09:00"
 }

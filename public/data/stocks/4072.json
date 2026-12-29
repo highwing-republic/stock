@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T04:53:21+09:00",
+  "updatedAt": "2026-12-29T16:39:31+09:00",
   "company": {
     "securityCode": "4072",
     "ticker": "4072.T",
@@ -19,21 +19,22 @@
       "holdingChange": 1.24,
       "purpose": "当該有価証券は、グループの資産運用および管理機能に関連して保有されているものです。 / 当該有価証券は、当社の投資運用および資産管理機能に関連して保有されています。 / 信託契約および投資一任契約に基づき顧客資産を運用する目的で保有。当該証券の名義は当社ではなく、顧客指定のカストディアンバンクの名義となります。",
       "importantProposal": false,
-      "priceChange": null,
-      "volumeRatio": 1.2,
-      "marketExcessReturn": null,
-      "signalScore": 20,
+      "priceChange": 2.57,
+      "volumeRatio": 1.52,
+      "marketExcessReturn": 1.01,
+      "signalScore": 30,
       "signalReasons": [
-        "1pt以上買い増し"
+        "1pt以上買い増し",
+        "株価未反応"
       ],
-      "stockUnreacted": false,
+      "stockUnreacted": true,
       "metrics": {
-        "return1d": -0.43,
-        "return5d": null,
+        "return1d": -1.81,
+        "return5d": 2.57,
         "return20d": null,
-        "returnCurrent": 2.14,
-        "volumeRatio": 1.2,
-        "marketExcessReturn": null
+        "returnCurrent": 2.57,
+        "volumeRatio": 1.52,
+        "marketExcessReturn": 1.01
       }
     },
     {
@@ -62,7 +63,7 @@
         "return1d": 2.3,
         "return5d": 2.3,
         "return20d": 8.7,
-        "returnCurrent": 17.41,
+        "returnCurrent": 17.9,
         "volumeRatio": 0.72,
         "marketExcessReturn": -3.44
       }
@@ -94,7 +95,7 @@
         "return1d": -0.32,
         "return5d": 2.69,
         "return20d": -3.79,
-        "returnCurrent": 12.95,
+        "returnCurrent": 13.43,
         "volumeRatio": 1.18,
         "marketExcessReturn": 7.1
       }
@@ -3278,7 +3279,7 @@
       "high": 3530.0,
       "low": 3465.0,
       "close": 3485.0,
-      "adj_close": 3485.0,
+      "adj_close": 3436.59716796875,
       "volume": 36300
     },
     {
@@ -3288,7 +3289,7 @@
       "high": 3515.0,
       "low": 3475.0,
       "close": 3490.0,
-      "adj_close": 3490.0,
+      "adj_close": 3441.52783203125,
       "volume": 34000
     },
     {
@@ -3298,7 +3299,7 @@
       "high": 3580.0,
       "low": 3515.0,
       "close": 3575.0,
-      "adj_close": 3575.0,
+      "adj_close": 3525.34716796875,
       "volume": 53200
     },
     {
@@ -3307,9 +3308,19 @@
       "open": 3585.0,
       "high": 3600.0,
       "low": 3555.0,
-      "close": null,
-      "adj_close": null,
+      "close": 3600.0,
+      "adj_close": 3550.0,
       "volume": 75500
+    },
+    {
+      "ticker": "4072.T",
+      "trade_date": "2026-12-29",
+      "open": 3555.0,
+      "high": 3635.0,
+      "low": 3525.0,
+      "close": 3590.0,
+      "adj_close": 3590.0,
+      "volume": 63200
     }
   ],
   "benchmark": [
@@ -7662,6 +7673,16 @@
       "close": 412.5,
       "adj_close": 412.5,
       "volume": 23635510
+    },
+    {
+      "ticker": "1306.T",
+      "trade_date": "2026-12-29",
+      "open": 414.1000061035156,
+      "high": 417.5,
+      "low": 413.3999938964844,
+      "close": 417.5,
+      "adj_close": 417.5,
+      "volume": 11705400
     }
   ],
   "benchmarkLabel": "TOPIX連動ETF（1306）"

@@ -6,42 +6,42 @@
  },
  "episode": {
   "closeReason": "BROKEN",
-  "closedAt": "2026-12-24",
-  "id": "6383-2026-12-22",
+  "closedAt": "2026-12-23",
+  "id": "6383-2026-12-21",
   "overextended": false,
   "setupType": "RECOVERY",
   "setups": [
    "RECOVERY"
   ],
-  "startedAt": "2026-12-22",
+  "startedAt": "2026-12-21",
   "status": "CLOSED",
   "statusHistory": [
    {
-    "date": "2026-12-22",
+    "date": "2026-12-21",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
    },
    {
-    "date": "2026-12-22",
+    "date": "2026-12-21",
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
    },
    {
-    "date": "2026-12-23",
+    "date": "2026-12-22",
     "from": "WATCH",
     "reason_code": "BELOW_MA60",
     "to": "BROKEN"
    },
    {
-    "date": "2026-12-24",
+    "date": "2026-12-23",
     "from": "BROKEN",
     "reason_code": "BROKEN",
     "to": "CLOSED"
    }
   ],
-  "watchStartedAt": "2026-12-22"
+  "watchStartedAt": "2026-12-21"
  },
  "eventReactions": [
   {
@@ -66,21 +66,24 @@
    "excess5": 0.1
   },
   {
-   "d1": -1.6,
+   "d1": 2.5,
    "d20": null,
-   "d5": -3.3,
+   "d5": -1.2,
    "eventId": "edinet:S100ZORO",
-   "excess5": null
+   "excess5": -2.9
   }
  ],
  "margin": {
-  "asOf": "2026-12-25",
-  "buyBalance": 638900,
-  "buyChangePct": 5.7,
-  "labels": [],
-  "ratio": 27.54,
-  "sellBalance": 23200,
-  "sellChangePct": 13.2
+  "asOf": "2026-12-28",
+  "buyBalance": 629500,
+  "buyChangePct": 4.2,
+  "labels": [
+   "信用倍率改善",
+   "売残増加"
+  ],
+  "ratio": 6.46,
+  "sellBalance": 97400,
+  "sellChangePct": 331.0
  },
  "pastEpisodes": [
   {
@@ -92,51 +95,51 @@
   }
  ],
  "performance": {
-  "benchReturn": 0.1,
-  "currentPrice": 4780.0,
+  "benchReturn": -0.4,
+  "currentPrice": 4625.2,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 16,
+   "pendingDays": 14,
    "stockReturn": null
   },
   "d5": {
-   "benchReturn": null,
-   "excessReturn": null,
-   "pendingDays": 1,
-   "stockReturn": null
+   "benchReturn": 0.3,
+   "excessReturn": -3.6,
+   "pendingDays": 0,
+   "stockReturn": -3.3
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 56,
+   "pendingDays": 54,
    "stockReturn": null
   },
-  "excessReturn": 0.0,
-  "initialDate": "2026-12-22",
-  "initialPrice": 4776.0,
-  "stockReturn": 0.1
+  "excessReturn": -3.3,
+  "initialDate": "2026-12-21",
+  "initialPrice": 4804.3,
+  "stockReturn": -3.7
  },
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "atrState": "通常",
-  "distFrom52wHigh": 0.4,
+  "distFrom52wHigh": 0.39,
   "labels": [
    "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 4626.0,
-  "ma200": 5906.6,
-  "ma60": 4937.6,
-  "rangePos60": 0.33,
-  "rel20": 3.2,
-  "rel60": -15.0,
-  "volumeRatio20": 0.4
+  "ma20": 4590.7,
+  "ma200": 5839.1,
+  "ma60": 4867.8,
+  "rangePos60": 0.38,
+  "rel20": 4.7,
+  "rel60": -14.0,
+  "volumeRatio20": 0.55
  },
  "reasons": [
   "1.1pt買い増し 8.9%→10%",
   "20日線上向き",
-  "TOPIX連動ETF比 +3.2pt（20日）"
+  "TOPIX連動ETF比 +4.7pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -169,26 +172,26 @@
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZORO"
   },
   {
-   "date": "2026-12-22",
+   "date": "2026-12-21",
    "detail": "Price Setupが成立",
    "kind": "STATUS",
    "label": "WATCH",
    "sourceUrl": null
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-22",
    "detail": "60日線を下回った",
    "kind": "STATUS",
    "label": "BROKEN",
    "sourceUrl": null
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-23",
    "detail": "Price Setupが崩れた",
    "kind": "STATUS",
    "label": "CLOSED",
    "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-28T21:23:00+09:00"
+ "updatedAt": "2026-12-29T16:39:48+09:00"
 }
