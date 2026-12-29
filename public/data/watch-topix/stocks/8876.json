@@ -10,9 +10,7 @@
   "id": "8876-2026-12-02",
   "overextended": false,
   "setupType": "TREND",
-  "setups": [
-   "TREND"
-  ],
+  "setups": [],
   "startedAt": "2026-12-02",
   "status": "STRENGTHENING",
   "statusHistory": [
@@ -47,7 +45,7 @@
   },
   {
    "d1": 8.0,
-   "d20": 8.4,
+   "d20": null,
    "d5": 6.1,
    "eventId": "edinet:S100ZKKQ",
    "excess5": 6.4
@@ -80,12 +78,12 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 1.4,
-  "currentPrice": 2622.0,
+  "benchReturn": 0.1,
+  "currentPrice": 2604.5,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 1,
+   "pendingDays": 2,
    "stockReturn": null
   },
   "d5": {
@@ -97,37 +95,36 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 41,
+   "pendingDays": 42,
    "stockReturn": null
   },
-  "excessReturn": -1.0,
+  "excessReturn": -0.3,
   "initialDate": "2026-12-02",
   "initialPrice": 2611.0,
-  "stockReturn": 0.4
+  "stockReturn": -0.2
  },
  "priceSetup": {
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-28",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.04,
+  "distFrom52wHigh": 0.05,
   "labels": [
-   "20日線の上",
-   "60日レンジ上位22%",
+   "60日レンジ上位25%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 2614.9,
-  "ma200": 2125.3,
-  "ma60": 2474.1,
-  "rangePos60": 0.78,
+  "ma20": 2604.7,
+  "ma200": 2121.3,
+  "ma60": 2468.6,
+  "rangePos60": 0.75,
   "rel20": 6.9,
-  "rel60": 18.5,
-  "volumeRatio20": 0.67
+  "rel60": 19.0,
+  "volumeRatio20": 0.79
  },
  "reasons": [
   "新規大量保有 5%（ダルトン　インベストメンツ　インク）",
-  "60日レンジ上位22%",
-  "20日線を回復",
-  "TOPIX連動ETF比 +6.9pt（20日）"
+  "60日レンジ上位25%",
+  "TOPIX連動ETF比 +6.9pt（20日）",
+  "52週高値まで5%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -214,21 +211,7 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-29",
-   "detail": "なし → TREND",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-29",
-   "detail": "20日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-29T20:39:12+09:00"
+ "updatedAt": "2026-12-30T00:29:06+09:00"
 }

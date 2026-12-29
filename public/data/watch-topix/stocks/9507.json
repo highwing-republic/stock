@@ -10,7 +10,9 @@
   "id": "9507-2026-07-21",
   "overextended": true,
   "setupType": "RECOVERY",
-  "setups": [],
+  "setups": [
+   "RECOVERY"
+  ],
   "startedAt": "2026-07-21",
   "status": "REACTED",
   "statusHistory": [
@@ -116,8 +118,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -0.2,
-  "currentPrice": 2017.5,
+  "benchReturn": -1.4,
+  "currentPrice": 2008.0,
   "d20": {
    "benchReturn": -0.2,
    "excessReturn": 18.8,
@@ -136,13 +138,13 @@
    "pendingDays": 0,
    "stockReturn": 42.4
   },
-  "excessReturn": 34.7,
+  "excessReturn": 35.2,
   "initialDate": "2026-07-21",
   "initialPrice": 1500.2,
-  "stockReturn": 34.5
+  "stockReturn": 33.8
  },
  "priceSetup": {
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-28",
   "atrState": "低ボラ",
   "distFrom52wHigh": 0.12,
   "labels": [
@@ -150,12 +152,12 @@
    "20日線が上向き"
   ],
   "ma20": 1967.1,
-  "ma200": 1782.2,
-  "ma60": 2027.1,
-  "rangePos60": 0.37,
-  "rel20": -1.6,
-  "rel60": -1.7,
-  "volumeRatio20": 0.78
+  "ma200": 1780.1,
+  "ma60": 2029.1,
+  "rangePos60": 0.34,
+  "rel20": -0.9,
+  "rel60": -3.6,
+  "volumeRatio20": 0.65
  },
  "reasons": [
   "1.1pt買い増し 12.3%→13.4%",
@@ -165,6 +167,13 @@
  ],
  "schemaVersion": 1,
  "timeline": [
+  {
+   "date": "2026-07-21",
+   "detail": "8.14% → 9.16%（株式会社伊予鉄グループ）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YQFY"
+  },
   {
    "date": "2026-07-21",
    "detail": "Price Setupが成立",
@@ -577,14 +586,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-29",
-   "detail": "RECOVERY → なし",
-   "kind": "SETUP",
-   "label": "Price Setup解消",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-29T20:39:12+09:00"
+ "updatedAt": "2026-12-30T00:29:06+09:00"
 }

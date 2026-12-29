@@ -15,7 +15,7 @@
    "TREND"
   ],
   "startedAt": "2026-11-24",
-  "status": "CONFIRMED",
+  "status": "WATCH",
   "statusHistory": [
    {
     "date": "2026-11-24",
@@ -28,12 +28,6 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
-   },
-   {
-    "date": "2026-12-29",
-    "from": "WATCH",
-    "reason_code": "NEW_HIGH60_VOLUME",
-    "to": "CONFIRMED"
    }
   ],
   "watchStartedAt": "2026-12-17"
@@ -82,12 +76,12 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 4.2,
-  "currentPrice": 5460.0,
+  "benchReturn": 2.9,
+  "currentPrice": 5440.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 12,
+   "pendingDays": 13,
    "stockReturn": null
   },
   "d5": {
@@ -99,37 +93,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 52,
+   "pendingDays": 53,
    "stockReturn": null
   },
-  "excessReturn": 0.5,
+  "excessReturn": 1.5,
   "initialDate": "2026-12-17",
   "initialPrice": 5212.5,
-  "stockReturn": 4.7
+  "stockReturn": 4.4
  },
  "priceSetup": {
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-28",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.01,
+  "distFrom52wHigh": 0.0,
   "labels": [
    "20日線の上",
-   "60日レンジ上位4%",
+   "60日レンジ上位1%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 5163.6,
-  "ma200": 4500.8,
-  "ma60": 4999.9,
-  "rangePos60": 0.96,
-  "rel20": 6.7,
-  "rel60": 12.1,
-  "volumeRatio20": 1.51
+  "ma20": 5142.8,
+  "ma200": 4493.6,
+  "ma60": 4993.0,
+  "rangePos60": 0.99,
+  "rel20": 6.9,
+  "rel60": 12.5,
+  "volumeRatio20": 0.85
  },
  "reasons": [
   "新規大量保有 5.1%（株式会社ストラテジックキャピタル）",
-  "出来高 1.5倍で60日高値更新",
-  "60日レンジ上位4%",
-  "20日線上向き"
+  "60日レンジ上位1%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +6.9pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -223,21 +217,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-29",
-   "detail": "60日高値を更新",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-29",
-   "detail": "60日高値を出来高増で更新",
-   "kind": "STATUS",
-   "label": "CONFIRMED",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-29T20:39:12+09:00"
+ "updatedAt": "2026-12-30T00:29:06+09:00"
 }

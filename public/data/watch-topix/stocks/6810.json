@@ -10,11 +10,9 @@
   "id": "6810-2026-12-22",
   "overextended": false,
   "setupType": "RECOVERY",
-  "setups": [
-   "RECOVERY"
-  ],
+  "setups": [],
   "startedAt": "2026-12-22",
-  "status": "STRENGTHENING",
+  "status": "WATCH",
   "statusHistory": [
    {
     "date": "2026-12-22",
@@ -27,12 +25,6 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
-   },
-   {
-    "date": "2026-12-29",
-    "from": "WATCH",
-    "reason_code": "SETUP_IMPROVED",
-    "to": "STRENGTHENING"
    }
   ],
   "watchStartedAt": "2026-12-22"
@@ -93,52 +85,51 @@
   }
  ],
  "performance": {
-  "benchReturn": 1.3,
-  "currentPrice": 2362.0,
+  "benchReturn": 0.0,
+  "currentPrice": 2285.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 15,
+   "pendingDays": 16,
    "stockReturn": null
   },
   "d5": {
-   "benchReturn": 1.3,
-   "excessReturn": 1.5,
-   "pendingDays": 0,
-   "stockReturn": 2.8
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 1,
+   "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 55,
+   "pendingDays": 56,
    "stockReturn": null
   },
-  "excessReturn": 1.5,
+  "excessReturn": -0.6,
   "initialDate": "2026-12-22",
   "initialPrice": 2298.0,
-  "stockReturn": 2.8
+  "stockReturn": -0.6
  },
  "priceSetup": {
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-28",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.12,
+  "distFrom52wHigh": 0.15,
   "labels": [
    "20日線の上",
-   "20日線が上向き",
-   "60日線の上"
+   "20日線が上向き"
   ],
-  "ma20": 2240.1,
-  "ma200": 2207.8,
-  "ma60": 2298.9,
-  "rangePos60": 0.56,
-  "rel20": 6.5,
-  "rel60": -5.4,
-  "volumeRatio20": 0.6
+  "ma20": 2231.2,
+  "ma200": 2206.2,
+  "ma60": 2302.9,
+  "rangePos60": 0.45,
+  "rel20": 4.6,
+  "rel60": -7.1,
+  "volumeRatio20": 0.53
  },
  "reasons": [
   "新規大量保有 5.8%（ＳＭＢＣ日興証券株式会社）",
   "20日線上向き",
-  "TOPIX連動ETF比 +6.5pt（20日）"
+  "TOPIX連動ETF比 +4.6pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -190,28 +181,7 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-29",
-   "detail": "なし → RECOVERY",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-29",
-   "detail": "60日線を回復",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-29",
-   "detail": "Price Setupが改善",
-   "kind": "STATUS",
-   "label": "STRENGTHENING",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-29T20:39:12+09:00"
+ "updatedAt": "2026-12-30T00:29:06+09:00"
 }

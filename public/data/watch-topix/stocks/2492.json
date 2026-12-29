@@ -7,54 +7,41 @@
  "episode": {
   "closeReason": null,
   "closedAt": null,
-  "id": "2492-2026-07-03",
+  "id": "2492-2026-07-23",
   "overextended": true,
   "setupType": "TREND",
   "setups": [],
-  "startedAt": "2026-07-03",
+  "startedAt": "2026-07-23",
   "status": "REACTED",
   "statusHistory": [
    {
-    "date": "2026-07-03",
+    "date": "2026-07-23",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
    },
    {
-    "date": "2026-07-13",
+    "date": "2026-07-23",
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
    },
    {
-    "date": "2026-07-17",
+    "date": "2026-07-27",
     "from": "WATCH",
-    "reason_code": "SETUP_IMPROVED",
-    "to": "STRENGTHENING"
-   },
-   {
-    "date": "2026-07-21",
-    "from": "STRENGTHENING",
     "reason_code": "NEW_HIGH60_VOLUME",
     "to": "CONFIRMED"
    },
    {
-    "date": "2026-07-22",
+    "date": "2026-07-28",
     "from": "CONFIRMED",
     "reason_code": "EXCESS_THRESHOLD",
     "to": "REACTED"
    }
   ],
-  "watchStartedAt": "2026-07-13"
+  "watchStartedAt": "2026-07-23"
  },
  "eventReactions": [
-  {
-   "d1": 19.7,
-   "d20": 42.3,
-   "d5": 24.2,
-   "eventId": "edinet:S100YMTO",
-   "excess5": 25.9
-  },
   {
    "d1": -4.4,
    "d20": 15.2,
@@ -238,60 +225,59 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -0.1,
-  "currentPrice": 772.0,
+  "benchReturn": -2.3,
+  "currentPrice": 754.7,
   "d20": {
-   "benchReturn": 3.4,
-   "excessReturn": 22.6,
+   "benchReturn": 0.5,
+   "excessReturn": 17.0,
    "pendingDays": 0,
-   "stockReturn": 26.0
+   "stockReturn": 17.5
   },
   "d5": {
-   "benchReturn": 0.1,
-   "excessReturn": 13.1,
+   "benchReturn": -2.2,
+   "excessReturn": 15.1,
    "pendingDays": 0,
-   "stockReturn": 13.2
+   "stockReturn": 12.9
   },
   "d60": {
-   "benchReturn": 3.5,
-   "excessReturn": 52.2,
+   "benchReturn": -0.4,
+   "excessReturn": 55.2,
    "pendingDays": 0,
-   "stockReturn": 55.7
+   "stockReturn": 54.8
   },
-  "excessReturn": 65.4,
-  "initialDate": "2026-07-13",
-  "initialPrice": 467.0,
-  "stockReturn": 65.3
+  "excessReturn": 53.3,
+  "initialDate": "2026-07-23",
+  "initialPrice": 499.8,
+  "stockReturn": 51.0
  },
  "priceSetup": {
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-28",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.08,
+  "distFrom52wHigh": 0.1,
   "labels": [
    "20日線の上",
    "60日線の上"
   ],
-  "ma20": 737.3,
-  "ma200": 563.6,
-  "ma60": 742.8,
-  "rangePos60": 0.62,
-  "rel20": -3.1,
-  "rel60": 11.6,
-  "volumeRatio20": 0.98
+  "ma20": 737.9,
+  "ma200": 561.7,
+  "ma60": 741.8,
+  "rangePos60": 0.52,
+  "rel20": -9.4,
+  "rel60": 9.7,
+  "volumeRatio20": 0.58
  },
  "reasons": [
   "1.1pt買い増し 23.6%→24.7%",
   "30日以内に2回買い増し",
-  "52週高値まで8%",
   "信用買残 -13%"
  ],
  "schemaVersion": 1,
  "timeline": [
   {
-   "date": "2026-07-27",
-   "detail": "60日高値を更新",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
+   "date": "2026-07-28",
+   "detail": "TOPIX連動ETFとの差が大きくなった",
+   "kind": "STATUS",
+   "label": "REACTED",
    "sourceUrl": null
   },
   {
@@ -708,5 +694,5 @@
    "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-29T20:39:12+09:00"
+ "updatedAt": "2026-12-30T00:29:06+09:00"
 }
