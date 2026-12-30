@@ -9,11 +9,9 @@
   "closedAt": null,
   "id": "9409-2026-10-23",
   "overextended": false,
-  "setupType": "BREAKOUT",
+  "setupType": "TREND",
   "setups": [
-   "BREAKOUT",
-   "TREND",
-   "RECOVERY"
+   "TREND"
   ],
   "startedAt": "2026-10-23",
   "status": "REACTED",
@@ -61,8 +59,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.7,
-  "currentPrice": 3580.0,
+  "benchReturn": 0.3,
+  "currentPrice": 3565.0,
   "d20": {
    "benchReturn": -4.9,
    "excessReturn": 8.9,
@@ -78,37 +76,35 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 14,
+   "pendingDays": 15,
    "stockReturn": null
   },
   "excessReturn": 4.6,
   "initialDate": "2026-10-23",
   "initialPrice": 3400.0,
-  "stockReturn": 5.3
+  "stockReturn": 4.9
  },
  "priceSetup": {
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-29",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.03,
+  "distFrom52wHigh": 0.04,
   "labels": [
    "20日線の上",
-   "60日レンジ上位10%",
-   "20日線が上向き",
+   "60日レンジ上位12%",
    "60日線の上"
   ],
-  "ma20": 3496.8,
-  "ma200": 3222.4,
-  "ma60": 3391.1,
-  "rangePos60": 0.9,
-  "rel20": -0.8,
-  "rel60": 22.5,
-  "volumeRatio20": 0.63
+  "ma20": 3495.0,
+  "ma200": 3220.6,
+  "ma60": 3381.1,
+  "rangePos60": 0.88,
+  "rel20": -1.2,
+  "rel60": 23.3,
+  "volumeRatio20": 0.51
  },
  "reasons": [
   "新規大量保有 5.1%（株式会社シティインデックスイレブンス）",
-  "60日レンジ上位10%",
-  "20日線上向き",
-  "52週高値まで3%"
+  "60日レンジ上位12%",
+  "52週高値まで4%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -202,14 +198,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-30",
-   "detail": "TREND → BREAKOUT",
-   "kind": "SETUP",
-   "label": "Price Setup変化",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-30T23:48:32+09:00"
+ "updatedAt": "2026-12-31T01:58:26+09:00"
 }

@@ -75,7 +75,7 @@
   },
   {
    "d1": 4.6,
-   "d20": 20.0,
+   "d20": null,
    "d5": -0.7,
    "eventId": "edinet:S100ZLG1",
    "excess5": 0.6
@@ -103,12 +103,12 @@
   }
  ],
  "performance": {
-  "benchReturn": 0.1,
-  "currentPrice": 1644.0,
+  "benchReturn": -0.3,
+  "currentPrice": 1640.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 1,
+   "pendingDays": 2,
    "stockReturn": null
   },
   "d5": {
@@ -120,37 +120,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 41,
+   "pendingDays": 42,
    "stockReturn": null
   },
-  "excessReturn": 14.7,
+  "excessReturn": 14.8,
   "initialDate": "2026-12-03",
   "initialPrice": 1432.5,
-  "stockReturn": 14.8
+  "stockReturn": 14.5
  },
  "priceSetup": {
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-29",
   "atrState": "低ボラ",
   "distFrom52wHigh": 0.25,
   "labels": [
    "20日線の上",
-   "60日レンジ上位3%",
+   "60日レンジ上位0%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1473.3,
-  "ma200": 1554.0,
-  "ma60": 1395.9,
-  "rangePos60": 0.97,
-  "rel20": 18.2,
-  "rel60": 16.0,
-  "volumeRatio20": 0.87
+  "ma20": 1459.6,
+  "ma200": 1555.0,
+  "ma60": 1392.7,
+  "rangePos60": 1.0,
+  "rel20": 17.3,
+  "rel60": 15.3,
+  "volumeRatio20": 0.92
  },
  "reasons": [
   "1pt買い増し 5.5%→6.6%",
-  "60日レンジ上位3%",
+  "60日レンジ上位0%",
   "20日線上向き",
-  "TOPIX連動ETF比 +18.2pt（20日）"
+  "TOPIX連動ETF比 +17.3pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -307,14 +307,7 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-30",
-   "detail": "60日高値を更新",
-   "kind": "SETUP",
-   "label": "Price Setup更新",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-30T23:48:32+09:00"
+ "updatedAt": "2026-12-31T01:58:26+09:00"
 }

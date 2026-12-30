@@ -40,13 +40,6 @@
  },
  "eventReactions": [
   {
-   "d1": 3.3,
-   "d20": 14.0,
-   "d5": 8.8,
-   "eventId": "edinet:S100YOGP",
-   "excess5": 10.5
-  },
-  {
    "d1": 7.2,
    "d20": 12.9,
    "d5": 9.6,
@@ -83,7 +76,7 @@
   },
   {
    "d1": 3.7,
-   "d20": 4.4,
+   "d20": null,
    "d5": -1.5,
    "eventId": "edinet:S100ZLG4",
    "excess5": -0.2
@@ -124,64 +117,57 @@
   }
  ],
  "performance": {
-  "benchReturn": 2.4,
-  "currentPrice": 8512.0,
+  "benchReturn": 2.0,
+  "currentPrice": 8574.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 15,
+   "pendingDays": 16,
    "stockReturn": null
   },
   "d5": {
-   "benchReturn": 2.4,
-   "excessReturn": 3.1,
-   "pendingDays": 0,
-   "stockReturn": 5.5
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 1,
+   "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 55,
+   "pendingDays": 56,
    "stockReturn": null
   },
-  "excessReturn": 3.1,
+  "excessReturn": 4.3,
   "initialDate": "2026-12-23",
   "initialPrice": 8065.3,
-  "stockReturn": 5.5
+  "stockReturn": 6.3
  },
  "priceSetup": {
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-29",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.48,
+  "distFrom52wHigh": 0.47,
   "labels": [
    "20日線の上",
-   "60日レンジ上位14%",
+   "60日レンジ上位10%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 8053.6,
-  "ma200": 10065.1,
-  "ma60": 8030.4,
-  "rangePos60": 0.86,
-  "rel20": 2.6,
-  "rel60": 1.4,
-  "volumeRatio20": 0.82
+  "ma20": 8035.7,
+  "ma200": 10083.3,
+  "ma60": 8032.0,
+  "rangePos60": 0.9,
+  "rel20": 2.9,
+  "rel60": 3.0,
+  "volumeRatio20": 0.85
  },
  "reasons": [
   "2.3pt買い増し 6.8%→9.1%",
   "30日以内に2回買い増し",
-  "60日レンジ上位14%",
+  "60日レンジ上位10%",
   "20日線上向き"
  ],
  "schemaVersion": 1,
  "timeline": [
-  {
-   "date": "2026-07-03",
-   "detail": "7.89% → 7.34%（ＪＰモルガン・アセット・マネジメント株式会社）",
-   "kind": "EVENT",
-   "label": "保有割合の減少",
-   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YOGP"
-  },
   {
    "date": "2026-07-21",
    "detail": "7.34% → 5.82%（ＪＰモルガン・アセット・マネジメント株式会社）",
@@ -288,5 +274,5 @@
    "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-30T23:47:32+09:00"
+ "updatedAt": "2026-12-31T01:57:10+09:00"
 }

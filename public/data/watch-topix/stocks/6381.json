@@ -9,12 +9,10 @@
   "closedAt": null,
   "id": "6381-2026-11-04",
   "overextended": false,
-  "setupType": "BREAKOUT",
-  "setups": [
-   "BREAKOUT"
-  ],
+  "setupType": "RECOVERY",
+  "setups": [],
   "startedAt": "2026-11-04",
-  "status": "STRENGTHENING",
+  "status": "WATCH",
   "statusHistory": [
    {
     "date": "2026-11-04",
@@ -27,12 +25,6 @@
     "from": "CANDIDATE",
     "reason_code": "SETUP_OK",
     "to": "WATCH"
-   },
-   {
-    "date": "2026-12-30",
-    "from": "WATCH",
-    "reason_code": "SETUP_IMPROVED",
-    "to": "STRENGTHENING"
    }
   ],
   "watchStartedAt": "2026-12-03"
@@ -66,12 +58,12 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.1,
-  "currentPrice": 1842.0,
+  "benchReturn": -0.3,
+  "currentPrice": 1854.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 1,
+   "pendingDays": 2,
    "stockReturn": null
   },
   "d5": {
@@ -83,37 +75,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 41,
+   "pendingDays": 42,
    "stockReturn": null
   },
-  "excessReturn": 3.3,
+  "excessReturn": 4.4,
   "initialDate": "2026-12-03",
   "initialPrice": 1781.0,
-  "stockReturn": 3.4
+  "stockReturn": 4.1
  },
  "priceSetup": {
-  "asOf": "2026-12-30",
-  "atrState": "低ボラ",
-  "distFrom52wHigh": 0.07,
+  "asOf": "2026-12-29",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.06,
   "labels": [
    "20日線の上",
-   "60日レンジ上位18%",
+   "60日レンジ上位14%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1828.8,
-  "ma200": 1718.9,
-  "ma60": 1770.6,
-  "rangePos60": 0.82,
-  "rel20": 3.4,
-  "rel60": 2.3,
-  "volumeRatio20": 0.49
+  "ma20": 1824.2,
+  "ma200": 1717.6,
+  "ma60": 1770.7,
+  "rangePos60": 0.86,
+  "rel20": 5.0,
+  "rel60": 1.8,
+  "volumeRatio20": 0.67
  },
  "reasons": [
   "新規大量保有 5%（脇　伸一郎）",
-  "60日レンジ上位18%",
+  "60日レンジ上位14%",
   "20日線上向き",
-  "TOPIX連動ETF比 +3.4pt（20日）"
+  "TOPIX連動ETF比 +5pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -172,21 +164,7 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
-  },
-  {
-   "date": "2026-12-30",
-   "detail": "なし → BREAKOUT",
-   "kind": "SETUP",
-   "label": "Price Setup改善",
-   "sourceUrl": null
-  },
-  {
-   "date": "2026-12-30",
-   "detail": "Price Setupが改善",
-   "kind": "STATUS",
-   "label": "STRENGTHENING",
-   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-30T23:48:32+09:00"
+ "updatedAt": "2026-12-31T01:58:26+09:00"
 }
