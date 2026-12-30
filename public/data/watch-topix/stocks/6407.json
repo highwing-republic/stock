@@ -81,15 +81,15 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-28",
-  "buyBalance": 370400,
-  "buyChangePct": 3.4,
+  "asOf": "2026-12-29",
+  "buyBalance": 361500,
+  "buyChangePct": -4.4,
   "labels": [
    "信用倍率悪化"
   ],
-  "ratio": 30.61,
-  "sellBalance": 12100,
-  "sellChangePct": -44.0
+  "ratio": 26.39,
+  "sellBalance": 13700,
+  "sellChangePct": -39.4
  },
  "pastEpisodes": [],
  "performance": {
@@ -98,19 +98,19 @@
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 17,
+   "pendingDays": 15,
    "stockReturn": null
   },
   "d5": {
-   "benchReturn": null,
-   "excessReturn": null,
-   "pendingDays": 2,
-   "stockReturn": null
+   "benchReturn": 2.4,
+   "excessReturn": -0.4,
+   "pendingDays": 0,
+   "stockReturn": 2.0
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 57,
+   "pendingDays": 55,
    "stockReturn": null
   },
   "excessReturn": -2.9,
@@ -119,22 +119,25 @@
   "stockReturn": -2.5
  },
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-30",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.5,
+  "distFrom52wHigh": 0.48,
   "labels": [
+   "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 4179.4,
-  "ma200": 5487.3,
-  "ma60": 4453.9,
-  "rangePos60": 0.26,
-  "rel20": -0.6,
-  "rel60": -19.7,
-  "volumeRatio20": 0.73
+  "ma20": 4192.2,
+  "ma200": 5481.7,
+  "ma60": 4409.3,
+  "rangePos60": 0.33,
+  "rel20": -1.0,
+  "rel60": -22.3,
+  "volumeRatio20": 0.72
  },
  "reasons": [
-  "新規大量保有 5%（三井住友ＤＳアセットマネジメント株式会社）"
+  "新規大量保有 5%（三井住友ＤＳアセットマネジメント株式会社）",
+  "20日線上向き",
+  "信用買残 -4%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -214,7 +217,35 @@
    "kind": "STATUS",
    "label": "CLOSED",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "なし → RECOVERY",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-30",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-30T02:06:24+09:00"
+ "updatedAt": "2026-12-30T16:06:02+09:00"
 }

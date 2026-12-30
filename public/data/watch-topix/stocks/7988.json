@@ -1,0 +1,196 @@
+{
+ "company": {
+  "name": "ニフコ",
+  "securityCode": "7988",
+  "tradingViewSymbol": "TSE:7988"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "7988-2026-12-29",
+  "overextended": false,
+  "setupType": "BREAKOUT",
+  "setups": [
+   "BREAKOUT",
+   "TREND"
+  ],
+  "startedAt": "2026-12-29",
+  "status": "WATCH",
+  "statusHistory": [
+   {
+    "date": "2026-12-29",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-29",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
+   }
+  ],
+  "watchStartedAt": "2026-12-29"
+ },
+ "eventReactions": [
+  {
+   "d1": -0.8,
+   "d20": -2.4,
+   "d5": -3.8,
+   "eventId": "edinet:S100YZJZ",
+   "excess5": -2.7
+  },
+  {
+   "d1": 0.3,
+   "d20": 3.8,
+   "d5": 0.5,
+   "eventId": "edinet:S100Z41Y",
+   "excess5": -1.8
+  },
+  {
+   "d1": 0.9,
+   "d20": 4.7,
+   "d5": 5.8,
+   "eventId": "edinet:S100Z6PV",
+   "excess5": 7.9
+  },
+  {
+   "d1": -3.3,
+   "d20": 0.2,
+   "d5": -0.9,
+   "eventId": "edinet:S100ZJ7G",
+   "excess5": -0.7
+  },
+  {
+   "d1": 4.4,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZQQS",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-29",
+  "buyBalance": 136700,
+  "buyChangePct": 31.7,
+  "labels": [
+   "信用買残急増",
+   "売残増加"
+  ],
+  "ratio": 3.25,
+  "sellBalance": 42100,
+  "sellChangePct": 31.6
+ },
+ "pastEpisodes": [
+  {
+   "closeReason": "BROKEN",
+   "closedAt": "2026-10-29",
+   "id": "7988-2026-09-25",
+   "setupType": "TREND",
+   "startedAt": "2026-09-25"
+  }
+ ],
+ "performance": {
+  "benchReturn": 0.4,
+  "currentPrice": 2700.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 19,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 4,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 59,
+   "stockReturn": null
+  },
+  "excessReturn": -0.5,
+  "initialDate": "2026-12-29",
+  "initialPrice": 2702.0,
+  "stockReturn": -0.1
+ },
+ "priceSetup": {
+  "asOf": "2026-12-30",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.02,
+  "labels": [
+   "20日線の上",
+   "60日レンジ上位11%",
+   "20日線が上向き",
+   "60日線の上"
+  ],
+  "ma20": 2574.0,
+  "ma200": 2383.8,
+  "ma60": 2529.5,
+  "rangePos60": 0.89,
+  "rel20": 3.7,
+  "rel60": 15.2,
+  "volumeRatio20": 1.1
+ },
+ "reasons": [
+  "新規大量保有 5%（Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ．）",
+  "60日レンジ上位11%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +3.7pt（20日）"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-09-04",
+   "detail": "5.53% → 0.07%（オガサワラコーエルティーディー）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YZJZ"
+  },
+  {
+   "date": "2026-09-25",
+   "detail": "5.16% → 6.42%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "大幅な買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z41Y"
+  },
+  {
+   "date": "2026-10-07",
+   "detail": "6.42% → 6.45%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "連続の買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z6PV"
+  },
+  {
+   "date": "2026-11-20",
+   "detail": "6.45% → 6.41%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZJ7G"
+  },
+  {
+   "date": "2026-12-28",
+   "detail": "保有割合 5%（Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ．）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQQS"
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-30T16:06:02+09:00"
+}

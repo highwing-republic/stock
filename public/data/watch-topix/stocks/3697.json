@@ -9,8 +9,9 @@
   "closedAt": null,
   "id": "3697-2026-12-21",
   "overextended": false,
-  "setupType": "TREND",
+  "setupType": "BREAKOUT",
   "setups": [
+   "BREAKOUT",
    "TREND",
    "RECOVERY"
   ],
@@ -133,13 +134,13 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-28",
-  "buyBalance": 3754500,
-  "buyChangePct": 1.1,
+  "asOf": "2026-12-29",
+  "buyBalance": 3744400,
+  "buyChangePct": -0.6,
   "labels": [],
-  "ratio": 9.34,
-  "sellBalance": 401900,
-  "sellChangePct": -6.6
+  "ratio": 9.22,
+  "sellBalance": 406100,
+  "sellChangePct": 8.2
  },
  "pastEpisodes": [
   {
@@ -151,12 +152,12 @@
   }
  ],
  "performance": {
-  "benchReturn": 0.3,
-  "currentPrice": 1305.0,
+  "benchReturn": 2.0,
+  "currentPrice": 1394.5,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 15,
+   "pendingDays": 13,
    "stockReturn": null
   },
   "d5": {
@@ -168,37 +169,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 55,
+   "pendingDays": 53,
    "stockReturn": null
   },
-  "excessReturn": 1.2,
+  "excessReturn": 6.5,
   "initialDate": "2026-12-21",
   "initialPrice": 1285.5,
-  "stockReturn": 1.5
+  "stockReturn": 8.5
  },
  "priceSetup": {
-  "asOf": "2026-12-28",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.03,
+  "asOf": "2026-12-30",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.0,
   "labels": [
    "20日線の上",
-   "60日レンジ上位8%",
+   "60日レンジ上位0%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 1222.1,
-  "ma200": 850.2,
-  "ma60": 1108.3,
-  "rangePos60": 0.92,
-  "rel20": 11.6,
-  "rel60": 57.9,
-  "volumeRatio20": 0.54
+  "ma20": 1245.2,
+  "ma200": 856.6,
+  "ma60": 1124.4,
+  "rangePos60": 1.0,
+  "rel20": 21.6,
+  "rel60": 59.1,
+  "volumeRatio20": 1.19
  },
  "reasons": [
   "1.1pt買い増し 5.5%→6.6%",
-  "60日レンジ上位8%",
+  "60日レンジ上位0%",
   "20日線上向き",
-  "TOPIX連動ETF比 +11.6pt（20日）"
+  "TOPIX連動ETF比 +21.6pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -327,7 +328,21 @@
    "kind": "SETUP",
    "label": "Price Setup変化",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "TREND → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup変化",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-30",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-30T02:06:24+09:00"
+ "updatedAt": "2026-12-30T16:06:02+09:00"
 }

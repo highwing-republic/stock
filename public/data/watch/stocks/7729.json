@@ -1,0 +1,237 @@
+{
+ "company": {
+  "name": "東京精密",
+  "securityCode": "7729",
+  "tradingViewSymbol": "TSE:7729"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "7729-2026-12-29",
+  "overextended": false,
+  "setupType": "RECOVERY",
+  "setups": [],
+  "startedAt": "2026-12-29",
+  "status": "BROKEN",
+  "statusHistory": [
+   {
+    "date": "2026-12-29",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-29",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
+   },
+   {
+    "date": "2026-12-30",
+    "from": "WATCH",
+    "reason_code": "BELOW_MA60",
+    "to": "BROKEN"
+   }
+  ],
+  "watchStartedAt": "2026-12-29"
+ },
+ "eventReactions": [
+  {
+   "d1": 1.0,
+   "d20": -5.0,
+   "d5": -19.1,
+   "eventId": "edinet:S100YRWS",
+   "excess5": -17.8
+  },
+  {
+   "d1": 4.6,
+   "d20": 23.9,
+   "d5": 27.1,
+   "eventId": "edinet:S100YSU2",
+   "excess5": 25.6
+  },
+  {
+   "d1": -3.4,
+   "d20": -6.3,
+   "d5": 6.4,
+   "eventId": "edinet:S100YVAH",
+   "excess5": 3.1
+  },
+  {
+   "d1": -0.2,
+   "d20": -6.8,
+   "d5": 8.5,
+   "eventId": "edinet:S100Z2OB",
+   "excess5": 7.3
+  },
+  {
+   "d1": -6.3,
+   "d20": -28.8,
+   "d5": -4.4,
+   "eventId": "edinet:S100Z99L",
+   "excess5": -3.1
+  },
+  {
+   "d1": 5.9,
+   "d20": 5.9,
+   "d5": -1.4,
+   "eventId": "edinet:S100ZBOD",
+   "excess5": -3.6
+  },
+  {
+   "d1": -0.5,
+   "d20": null,
+   "d5": -4.0,
+   "eventId": "edinet:S100ZMB3",
+   "excess5": -0.5
+  },
+  {
+   "d1": 5.8,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZQN2",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-29",
+  "buyBalance": 139000,
+  "buyChangePct": 0.3,
+  "labels": [
+   "信用倍率改善",
+   "売残増加"
+  ],
+  "ratio": 8.42,
+  "sellBalance": 16500,
+  "sellChangePct": 21.3
+ },
+ "pastEpisodes": [],
+ "performance": {
+  "benchReturn": 0.4,
+  "currentPrice": 13855.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 19,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 4,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 59,
+   "stockReturn": null
+  },
+  "excessReturn": -2.3,
+  "initialDate": "2026-12-29",
+  "initialPrice": 14125.0,
+  "stockReturn": -1.9
+ },
+ "priceSetup": {
+  "asOf": "2026-12-30",
+  "atrState": "通常",
+  "distFrom52wHigh": 0.34,
+  "labels": [
+   "20日線の上",
+   "20日線が上向き"
+  ],
+  "ma20": 13104.2,
+  "ma200": 16253.5,
+  "ma60": 14373.2,
+  "rangePos60": 0.37,
+  "rel20": 8.3,
+  "rel60": -25.3,
+  "volumeRatio20": 0.76
+ },
+ "reasons": [
+  "新規大量保有 7.6%（ＶａｌｕｅＡｃｔ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ，　Ｌ．Ｐ．）",
+  "20日線上向き",
+  "TOPIX連動ETF比 +8.3pt（20日）"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-07-23",
+   "detail": "8.96% → 7.93%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YRWS"
+  },
+  {
+   "date": "2026-07-30",
+   "detail": "11.54% → 10.45%（株式会社みずほ銀行）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YSU2"
+  },
+  {
+   "date": "2026-08-07",
+   "detail": "7.93% → 8.73%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YVAH"
+  },
+  {
+   "date": "2026-09-24",
+   "detail": "5.22% → 4.14%（三井住友トラスト・アセットマネジメント株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z2OB"
+  },
+  {
+   "date": "2026-10-22",
+   "detail": "10.45% → 9.53%（株式会社みずほ銀行）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z99L"
+  },
+  {
+   "date": "2026-11-09",
+   "detail": "6.53% → 5.33%（ティー・ロウ・プライス・ジャパン株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZBOD"
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "9.53% → 7.75%（株式会社みずほ銀行）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMB3"
+  },
+  {
+   "date": "2026-12-28",
+   "detail": "保有割合 7.58%（ＶａｌｕｅＡｃｔ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ，　Ｌ．Ｐ．）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQN2"
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-30",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-30",
+   "detail": "60日線を下回った",
+   "kind": "STATUS",
+   "label": "BROKEN",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-30T16:05:22+09:00"
+}

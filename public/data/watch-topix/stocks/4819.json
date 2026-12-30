@@ -5,14 +5,14 @@
   "tradingViewSymbol": "TSE:4819"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "EXPIRED",
+  "closedAt": "2026-12-29",
   "id": "4819-2026-09-01",
   "overextended": false,
   "setupType": "BREAKOUT",
   "setups": [],
   "startedAt": "2026-09-01",
-  "status": "REACTED",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-09-01",
@@ -37,6 +37,12 @@
     "from": "STRENGTHENING",
     "reason_code": "EXCESS_THRESHOLD",
     "to": "REACTED"
+   },
+   {
+    "date": "2026-12-29",
+    "from": "REACTED",
+    "reason_code": "EXPIRED",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": "2026-09-16"
@@ -72,15 +78,15 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-28",
-  "buyBalance": 281400,
-  "buyChangePct": -12.5,
+  "asOf": "2026-12-29",
+  "buyBalance": 276500,
+  "buyChangePct": -12.2,
   "labels": [
    "信用買残減少",
    "信用倍率悪化"
   ],
-  "ratio": 14.21,
-  "sellBalance": 19800,
+  "ratio": 14.55,
+  "sellBalance": 19000,
   "sellChangePct": -79.1
  },
  "pastEpisodes": [
@@ -93,8 +99,8 @@
   }
  ],
  "performance": {
-  "benchReturn": -2.7,
-  "currentPrice": 1894.0,
+  "benchReturn": -1.5,
+  "currentPrice": 1905.0,
   "d20": {
    "benchReturn": -0.5,
    "excessReturn": 10.3,
@@ -113,27 +119,30 @@
    "pendingDays": 0,
    "stockReturn": -22.7
   },
-  "excessReturn": -15.8,
+  "excessReturn": -16.5,
   "initialDate": "2026-09-16",
   "initialPrice": 2323.0,
-  "stockReturn": -18.5
+  "stockReturn": -18.0
  },
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-30",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.34,
-  "labels": [],
-  "ma20": 1934.5,
-  "ma200": 2186.1,
-  "ma60": 2200.5,
-  "rangePos60": 0.23,
-  "rel20": -12.9,
-  "rel60": -18.8,
-  "volumeRatio20": 0.72
+  "distFrom52wHigh": 0.32,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 1919.0,
+  "ma200": 2185.2,
+  "ma60": 2183.3,
+  "rangePos60": 0.28,
+  "rel20": -9.2,
+  "rel60": -18.5,
+  "volumeRatio20": 0.84
  },
  "reasons": [
   "1pt買い増し 7.3%→8.3%",
   "30日以内に2回買い増し",
+  "20日線を回復",
   "信用買残 -12%"
  ],
  "schemaVersion": 1,
@@ -256,7 +265,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "観察期限に到達",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-30",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-30T02:06:24+09:00"
+ "updatedAt": "2026-12-30T16:06:02+09:00"
 }

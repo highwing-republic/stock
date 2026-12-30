@@ -5,20 +5,26 @@
   "tradingViewSymbol": "TSE:166A"
  },
  "episode": {
-  "closeReason": null,
-  "closedAt": null,
+  "closeReason": "NO_SETUP",
+  "closedAt": "2026-12-30",
   "id": "166A-2026-12-02",
   "overextended": false,
   "setupType": null,
   "setups": [],
   "startedAt": "2026-12-02",
-  "status": "CANDIDATE",
+  "status": "CLOSED",
   "statusHistory": [
    {
     "date": "2026-12-02",
     "from": null,
     "reason_code": "TRIGGER_EVENT",
     "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-30",
+    "from": "CANDIDATE",
+    "reason_code": "NO_SETUP",
+    "to": "CLOSED"
    }
   ],
   "watchStartedAt": null
@@ -26,7 +32,7 @@
  "eventReactions": [
   {
    "d1": -2.2,
-   "d20": null,
+   "d20": -1.2,
    "d5": -0.9,
    "eventId": "edinet:S100ZJ9B",
    "excess5": -0.6
@@ -40,7 +46,7 @@
   },
   {
    "d1": -2.2,
-   "d20": null,
+   "d20": -1.2,
    "d5": -0.9,
    "eventId": "edinet:S100ZKQ2",
    "excess5": -0.6
@@ -54,30 +60,32 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-28",
-  "buyBalance": 2445400,
-  "buyChangePct": -4.0,
+  "asOf": "2026-12-29",
+  "buyBalance": 2387900,
+  "buyChangePct": -4.5,
   "labels": [
    "信用倍率改善"
   ],
-  "ratio": 8.25,
-  "sellBalance": 296400,
-  "sellChangePct": 15.4
+  "ratio": 7.73,
+  "sellBalance": 308800,
+  "sellChangePct": 13.0
  },
  "pastEpisodes": [],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-30",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.19,
-  "labels": [],
-  "ma20": 978.2,
-  "ma200": 977.8,
-  "ma60": 1014.8,
-  "rangePos60": 0.13,
-  "rel20": -5.0,
-  "rel60": 0.4,
-  "volumeRatio20": 1.03
+  "distFrom52wHigh": 0.17,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 978.0,
+  "ma200": 979.4,
+  "ma60": 1015.1,
+  "rangePos60": 0.27,
+  "rel20": -1.0,
+  "rel60": 5.0,
+  "volumeRatio20": 0.69
  },
  "reasons": [
   "新規大量保有 21.1%（株式会社ＮＡＮＫＡＩ）",
@@ -112,7 +120,21 @@
    "kind": "EVENT",
    "label": "保有割合の減少",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZM3N"
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-30",
+   "detail": "期限内にPrice Setupが成立しなかった",
+   "kind": "STATUS",
+   "label": "CLOSED",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-30T02:06:24+09:00"
+ "updatedAt": "2026-12-30T16:06:02+09:00"
 }

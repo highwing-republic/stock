@@ -9,8 +9,9 @@
   "closedAt": null,
   "id": "9201-2026-12-21",
   "overextended": false,
-  "setupType": "TREND",
+  "setupType": "BREAKOUT",
   "setups": [
+   "BREAKOUT",
    "TREND"
   ],
   "startedAt": "2026-12-21",
@@ -54,22 +55,22 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-28",
-  "buyBalance": 455200,
-  "buyChangePct": -1.0,
+  "asOf": "2026-12-29",
+  "buyBalance": 453300,
+  "buyChangePct": 0.4,
   "labels": [],
-  "ratio": 1.57,
-  "sellBalance": 290000,
-  "sellChangePct": -14.4
+  "ratio": 1.55,
+  "sellBalance": 292000,
+  "sellChangePct": -14.0
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 0.3,
-  "currentPrice": 3698.0,
+  "benchReturn": 2.0,
+  "currentPrice": 3757.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 15,
+   "pendingDays": 13,
    "stockReturn": null
   },
   "d5": {
@@ -81,37 +82,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 55,
+   "pendingDays": 53,
    "stockReturn": null
   },
-  "excessReturn": -0.5,
+  "excessReturn": -0.6,
   "initialDate": "2026-12-21",
   "initialPrice": 3704.0,
-  "stockReturn": -0.2
+  "stockReturn": 1.4
  },
  "priceSetup": {
-  "asOf": "2026-12-28",
-  "atrState": "通常",
-  "distFrom52wHigh": 0.02,
+  "asOf": "2026-12-30",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.01,
   "labels": [
    "20日線の上",
-   "60日レンジ上位9%",
+   "60日レンジ上位2%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 3619.7,
-  "ma200": 2923.7,
-  "ma60": 3344.2,
-  "rangePos60": 0.91,
-  "rel20": 3.5,
-  "rel60": 24.9,
-  "volumeRatio20": 0.44
+  "ma20": 3640.8,
+  "ma200": 2934.8,
+  "ma60": 3368.7,
+  "rangePos60": 0.98,
+  "rel20": 4.5,
+  "rel60": 28.2,
+  "volumeRatio20": 0.79
  },
  "reasons": [
   "新規大量保有 5%（三井住友トラスト・アセットマネジメント株式会社）",
-  "60日レンジ上位9%",
+  "60日レンジ上位2%",
   "20日線上向き",
-  "TOPIX連動ETF比 +3.5pt（20日）"
+  "TOPIX連動ETF比 +4.5pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -156,7 +157,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-30",
+   "detail": "TREND → BREAKOUT",
+   "kind": "SETUP",
+   "label": "Price Setup変化",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-30T02:06:24+09:00"
+ "updatedAt": "2026-12-30T16:06:02+09:00"
 }

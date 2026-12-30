@@ -1,0 +1,223 @@
+{
+ "company": {
+  "name": "名村造船所",
+  "securityCode": "7014",
+  "tradingViewSymbol": "TSE:7014"
+ },
+ "episode": {
+  "closeReason": null,
+  "closedAt": null,
+  "id": "7014-2026-12-29",
+  "overextended": false,
+  "setupType": "RECOVERY",
+  "setups": [
+   "RECOVERY"
+  ],
+  "startedAt": "2026-12-29",
+  "status": "WATCH",
+  "statusHistory": [
+   {
+    "date": "2026-12-29",
+    "from": null,
+    "reason_code": "TRIGGER_EVENT",
+    "to": "CANDIDATE"
+   },
+   {
+    "date": "2026-12-29",
+    "from": "CANDIDATE",
+    "reason_code": "SETUP_OK",
+    "to": "WATCH"
+   }
+  ],
+  "watchStartedAt": "2026-12-29"
+ },
+ "eventReactions": [
+  {
+   "d1": 1.9,
+   "d20": 10.2,
+   "d5": -0.6,
+   "eventId": "edinet:S100YRUN",
+   "excess5": 0.7
+  },
+  {
+   "d1": -7.1,
+   "d20": 2.8,
+   "d5": -1.5,
+   "eventId": "edinet:S100YXNH",
+   "excess5": -0.5
+  },
+  {
+   "d1": -0.5,
+   "d20": -15.1,
+   "d5": -2.9,
+   "eventId": "edinet:S100Z3TM",
+   "excess5": -5.2
+  },
+  {
+   "d1": -3.5,
+   "d20": -23.1,
+   "d5": -2.8,
+   "eventId": "edinet:S100Z9JP",
+   "excess5": -1.5
+  },
+  {
+   "d1": 3.5,
+   "d20": -2.9,
+   "d5": -0.7,
+   "eventId": "edinet:S100ZD8A",
+   "excess5": -7.6
+  },
+  {
+   "d1": -0.3,
+   "d20": null,
+   "d5": 2.5,
+   "eventId": "edinet:S100ZMDI",
+   "excess5": 6.0
+  },
+  {
+   "d1": 16.0,
+   "d20": null,
+   "d5": null,
+   "eventId": "edinet:S100ZQRP",
+   "excess5": null
+  }
+ ],
+ "margin": {
+  "asOf": "2026-12-29",
+  "buyBalance": 974500,
+  "buyChangePct": -6.8,
+  "labels": [
+   "信用倍率改善",
+   "売残増加"
+  ],
+  "ratio": 6.74,
+  "sellBalance": 144600,
+  "sellChangePct": 174.9
+ },
+ "pastEpisodes": [
+  {
+   "closeReason": "BROKEN",
+   "closedAt": "2026-10-08",
+   "id": "7014-2026-09-25",
+   "setupType": "BREAKOUT",
+   "startedAt": "2026-09-25"
+  }
+ ],
+ "performance": {
+  "benchReturn": 0.4,
+  "currentPrice": 4450.0,
+  "d20": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 19,
+   "stockReturn": null
+  },
+  "d5": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 4,
+   "stockReturn": null
+  },
+  "d60": {
+   "benchReturn": null,
+   "excessReturn": null,
+   "pendingDays": 59,
+   "stockReturn": null
+  },
+  "excessReturn": -0.8,
+  "initialDate": "2026-12-29",
+  "initialPrice": 4470.0,
+  "stockReturn": -0.4
+ },
+ "priceSetup": {
+  "asOf": "2026-12-30",
+  "atrState": "低ボラ",
+  "distFrom52wHigh": 0.25,
+  "labels": [
+   "20日線の上",
+   "60日レンジ上位23%",
+   "20日線が上向き",
+   "60日線の上"
+  ],
+  "ma20": 3788.2,
+  "ma200": 4106.0,
+  "ma60": 3890.8,
+  "rangePos60": 0.77,
+  "rel20": 23.0,
+  "rel60": -4.5,
+  "volumeRatio20": 1.66
+ },
+ "reasons": [
+  "新規大量保有 5.2%（Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ．）",
+  "60日レンジ上位23%",
+  "20日線上向き",
+  "TOPIX連動ETF比 +23pt（20日）"
+ ],
+ "schemaVersion": 1,
+ "timeline": [
+  {
+   "date": "2026-07-23",
+   "detail": "保有割合 5.46%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YRUN"
+  },
+  {
+   "date": "2026-08-19",
+   "detail": "5.46% → 4.68%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YXNH"
+  },
+  {
+   "date": "2026-09-25",
+   "detail": "保有割合 5.28%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z3TM"
+  },
+  {
+   "date": "2026-10-22",
+   "detail": "5.28% → 5.58%（野村アセットマネジメント株式会社）",
+   "kind": "EVENT",
+   "label": "買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z9JP"
+  },
+  {
+   "date": "2026-11-09",
+   "detail": "5.58% → 5.59%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "買い増し",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZD8A"
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "5.59% → 4.88%（野村證券株式会社）",
+   "kind": "EVENT",
+   "label": "保有割合の減少",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZMDI"
+  },
+  {
+   "date": "2026-12-28",
+   "detail": "保有割合 5.15%（Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ．）",
+   "kind": "EVENT",
+   "label": "新規大量保有",
+   "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQRP"
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "60日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "Price Setupが成立",
+   "kind": "STATUS",
+   "label": "WATCH",
+   "sourceUrl": null
+  }
+ ],
+ "updatedAt": "2026-12-30T16:05:22+09:00"
+}

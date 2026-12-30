@@ -43,30 +43,28 @@
   {
    "d1": 0.9,
    "d20": null,
-   "d5": null,
+   "d5": 1.6,
    "eventId": "edinet:S100ZPZS",
-   "excess5": null
+   "excess5": -0.8
   }
  ],
  "margin": {
-  "asOf": "2026-12-28",
-  "buyBalance": 14600,
-  "buyChangePct": -0.7,
-  "labels": [
-   "信用倍率改善"
-  ],
-  "ratio": 3.74,
-  "sellBalance": 3900,
-  "sellChangePct": 11.4
+  "asOf": "2026-12-29",
+  "buyBalance": 15100,
+  "buyChangePct": 0.7,
+  "labels": [],
+  "ratio": 3.77,
+  "sellBalance": 4000,
+  "sellChangePct": -2.4
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 1.5,
-  "currentPrice": 5600.0,
+  "benchReturn": 3.1,
+  "currentPrice": 5610.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 7,
+   "pendingDays": 5,
    "stockReturn": null
   },
   "d5": {
@@ -78,37 +76,37 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 47,
+   "pendingDays": 45,
    "stockReturn": null
   },
-  "excessReturn": 5.0,
+  "excessReturn": 3.6,
   "initialDate": "2026-12-09",
   "initialPrice": 5260.0,
-  "stockReturn": 6.5
+  "stockReturn": 6.7
  },
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-30",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.01,
+  "distFrom52wHigh": 0.02,
   "labels": [
    "20日線の上",
-   "60日レンジ上位5%",
+   "60日レンジ上位12%",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 5417.0,
-  "ma200": 4997.4,
-  "ma60": 5222.6,
-  "rangePos60": 0.95,
-  "rel20": 5.7,
-  "rel60": 14.0,
-  "volumeRatio20": 0.56
+  "ma20": 5450.0,
+  "ma200": 5007.5,
+  "ma60": 5240.8,
+  "rangePos60": 0.88,
+  "rel20": 3.7,
+  "rel60": 13.0,
+  "volumeRatio20": 0.84
  },
  "reasons": [
   "4pt買い増し 33.6%→37.7%",
-  "60日レンジ上位5%",
+  "60日レンジ上位12%",
   "20日線上向き",
-  "TOPIX連動ETF比 +5.7pt（20日）"
+  "TOPIX連動ETF比 +3.7pt（20日）"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -132,7 +130,14 @@
    "kind": "EVENT",
    "label": "保有割合の減少",
    "sourceUrl": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPZS"
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "60日高値を更新",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-30T02:06:24+09:00"
+ "updatedAt": "2026-12-30T16:06:02+09:00"
 }

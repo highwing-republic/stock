@@ -10,9 +10,7 @@
   "id": "4078-2026-12-22",
   "overextended": false,
   "setupType": "RECOVERY",
-  "setups": [
-   "RECOVERY"
-  ],
+  "setups": [],
   "startedAt": "2026-12-22",
   "status": "WATCH",
   "statusHistory": [
@@ -167,15 +165,15 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-28",
-  "buyBalance": 418500,
+  "asOf": "2026-12-29",
+  "buyBalance": 414400,
   "buyChangePct": -3.5,
   "labels": [
    "信用倍率悪化"
   ],
-  "ratio": 22.99,
-  "sellBalance": 18200,
-  "sellChangePct": -25.7
+  "ratio": 24.96,
+  "sellBalance": 16600,
+  "sellChangePct": -30.3
  },
  "pastEpisodes": [
   {
@@ -187,52 +185,52 @@
   }
  ],
  "performance": {
-  "benchReturn": 0.7,
-  "currentPrice": 3370.0,
+  "benchReturn": 2.4,
+  "currentPrice": 3400.0,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 17,
+   "pendingDays": 15,
    "stockReturn": null
   },
   "d5": {
-   "benchReturn": null,
-   "excessReturn": null,
-   "pendingDays": 2,
-   "stockReturn": null
+   "benchReturn": 2.4,
+   "excessReturn": -0.5,
+   "pendingDays": 0,
+   "stockReturn": 1.9
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 57,
+   "pendingDays": 55,
    "stockReturn": null
   },
-  "excessReturn": 0.3,
+  "excessReturn": -0.5,
   "initialDate": "2026-12-23",
   "initialPrice": 3335.0,
-  "stockReturn": 1.0
+  "stockReturn": 1.9
  },
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-30",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.48,
+  "distFrom52wHigh": 0.47,
   "labels": [
    "20日線の上",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 3294.2,
-  "ma200": 3748.8,
-  "ma60": 3362.8,
-  "rangePos60": 0.51,
-  "rel20": 2.1,
-  "rel60": -4.4,
-  "volumeRatio20": 0.56
+  "ma20": 3309.5,
+  "ma200": 3745.7,
+  "ma60": 3354.0,
+  "rangePos60": 0.54,
+  "rel20": 2.7,
+  "rel60": -3.9,
+  "volumeRatio20": 0.53
  },
  "reasons": [
   "1.1pt買い増し 5.1%→6.2%",
   "20日線上向き",
-  "TOPIX連動ETF比 +2.1pt（20日）",
+  "TOPIX連動ETF比 +2.7pt（20日）",
   "信用買残 -4%"
  ],
  "schemaVersion": 1,
@@ -404,7 +402,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-30T02:06:24+09:00"
+ "updatedAt": "2026-12-30T16:06:02+09:00"
 }

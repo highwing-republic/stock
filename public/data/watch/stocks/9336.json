@@ -52,20 +52,21 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-28",
-  "buyBalance": 31400,
-  "buyChangePct": -2.8,
+  "asOf": "2026-12-29",
+  "buyBalance": 30800,
+  "buyChangePct": -21.2,
   "labels": [
+   "信用買残減少",
    "信用倍率改善"
   ],
-  "ratio": 1.79,
-  "sellBalance": 17500,
-  "sellChangePct": 15.1
+  "ratio": 1.77,
+  "sellBalance": 17400,
+  "sellChangePct": 14.5
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -4.4,
-  "currentPrice": 3660.0,
+  "benchReturn": -2.8,
+  "currentPrice": 3755.0,
   "d20": {
    "benchReturn": -3.9,
    "excessReturn": 8.6,
@@ -81,30 +82,33 @@
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 9,
+   "pendingDays": 7,
    "stockReturn": null
   },
-  "excessReturn": -0.2,
+  "excessReturn": 0.7,
   "initialDate": "2026-10-14",
   "initialPrice": 3835.0,
-  "stockReturn": -4.6
+  "stockReturn": -2.1
  },
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-30",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.17,
-  "labels": [],
-  "ma20": 3664.5,
-  "ma200": 3805.7,
-  "ma60": 3819.9,
-  "rangePos60": 0.2,
-  "rel20": -2.9,
-  "rel60": 6.2,
-  "volumeRatio20": 0.33
+  "distFrom52wHigh": 0.14,
+  "labels": [
+   "20日線の上"
+  ],
+  "ma20": 3671.2,
+  "ma200": 3805.1,
+  "ma60": 3825.5,
+  "rangePos60": 0.31,
+  "rel20": 0.7,
+  "rel60": 9.8,
+  "volumeRatio20": 0.5
  },
  "reasons": [
   "新規大量保有 5.1%（ＦＩＡＭ　ＬＬＣ）",
-  "信用買残 -3%"
+  "TOPIX連動ETF比 +0.7pt（20日）",
+  "信用買残 -21%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -254,7 +258,21 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-30",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-30T02:05:40+09:00"
+ "updatedAt": "2026-12-30T16:05:22+09:00"
 }

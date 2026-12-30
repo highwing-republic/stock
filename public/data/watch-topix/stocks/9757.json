@@ -47,17 +47,16 @@
   }
  ],
  "margin": {
-  "asOf": "2026-12-28",
-  "buyBalance": 171800,
-  "buyChangePct": -12.2,
+  "asOf": "2026-12-29",
+  "buyBalance": 130000,
+  "buyChangePct": -33.4,
   "labels": [
    "信用買残減少",
-   "信用倍率改善",
-   "売残増加"
+   "信用倍率悪化"
   ],
-  "ratio": 0.03,
-  "sellBalance": 5914700,
-  "sellChangePct": 26.9
+  "ratio": 0.5,
+  "sellBalance": 261500,
+  "sellChangePct": -94.6
  },
  "pastEpisodes": [
   {
@@ -70,25 +69,26 @@
  ],
  "performance": null,
  "priceSetup": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-30",
   "atrState": "低ボラ",
   "distFrom52wHigh": 0.07,
   "labels": [
-   "20日線の上"
+   "20日線の上",
+   "20日線が上向き"
   ],
-  "ma20": 1136.7,
-  "ma200": 1108.9,
-  "ma60": 1160.6,
+  "ma20": 1139.6,
+  "ma200": 1109.6,
+  "ma60": 1161.1,
   "rangePos60": 0.36,
-  "rel20": 0.4,
-  "rel60": 5.1,
-  "volumeRatio20": 2.45
+  "rel20": 0.1,
+  "rel60": 3.7,
+  "volumeRatio20": 0.52
  },
  "reasons": [
   "新規大量保有 6.6%（三井住友ＤＳアセットマネジメント株式会社）",
-  "TOPIX連動ETF比 +0.4pt（20日）",
-  "52週高値まで7%",
-  "信用買残 -12%"
+  "20日線上向き",
+  "TOPIX連動ETF比 +0.1pt（20日）",
+  "52週高値まで7%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -126,7 +126,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "60日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-30T02:06:24+09:00"
+ "updatedAt": "2026-12-30T16:06:02+09:00"
 }
