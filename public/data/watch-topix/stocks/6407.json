@@ -98,19 +98,19 @@
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 16,
+   "pendingDays": 15,
    "stockReturn": null
   },
   "d5": {
-   "benchReturn": null,
-   "excessReturn": null,
-   "pendingDays": 1,
-   "stockReturn": null
+   "benchReturn": 2.4,
+   "excessReturn": -0.4,
+   "pendingDays": 0,
+   "stockReturn": 2.0
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 56,
+   "pendingDays": 55,
    "stockReturn": null
   },
   "excessReturn": -2.9,
@@ -119,25 +119,24 @@
   "stockReturn": -2.5
  },
  "priceSetup": {
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "atrState": "低ボラ",
-  "distFrom52wHigh": 0.47,
+  "distFrom52wHigh": 0.48,
   "labels": [
    "20日線の上",
    "20日線が上向き"
   ],
-  "ma20": 4190.5,
-  "ma200": 5484.5,
-  "ma60": 4433.0,
-  "rangePos60": 0.36,
-  "rel20": 3.8,
-  "rel60": -18.3,
-  "volumeRatio20": 0.78
+  "ma20": 4192.2,
+  "ma200": 5481.7,
+  "ma60": 4409.3,
+  "rangePos60": 0.33,
+  "rel20": -1.0,
+  "rel60": -22.3,
+  "volumeRatio20": 0.72
  },
  "reasons": [
   "新規大量保有 5%（三井住友ＤＳアセットマネジメント株式会社）",
-  "20日線を回復",
-  "TOPIX連動ETF比 +3.8pt（20日）",
+  "20日線上向き",
   "信用買残 -4%"
  ],
  "schemaVersion": 1,
@@ -239,7 +238,14 @@
    "kind": "SETUP",
    "label": "Price Setup更新",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-30",
+   "detail": "RECOVERY → なし",
+   "kind": "SETUP",
+   "label": "Price Setup解消",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-31T01:58:26+09:00"
+ "updatedAt": "2026-12-31T16:10:57+09:00"
 }

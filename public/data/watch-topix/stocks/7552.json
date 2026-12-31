@@ -10,7 +10,9 @@
   "id": "7552-2026-09-17",
   "overextended": true,
   "setupType": "TREND",
-  "setups": [],
+  "setups": [
+   "TREND"
+  ],
   "startedAt": "2026-09-17",
   "status": "REACTED",
   "statusHistory": [
@@ -58,7 +60,7 @@
   },
   {
    "d1": -1.8,
-   "d20": null,
+   "d20": 0.7,
    "d5": -5.2,
    "eventId": "edinet:S100ZLGO",
    "excess5": -3.9
@@ -78,8 +80,8 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": -2.3,
-  "currentPrice": 6570.0,
+  "benchReturn": -1.9,
+  "currentPrice": 6810.0,
   "d20": {
    "benchReturn": -0.4,
    "excessReturn": 42.8,
@@ -98,28 +100,33 @@
    "pendingDays": 0,
    "stockReturn": 64.1
   },
-  "excessReturn": 64.7,
+  "excessReturn": 70.2,
   "initialDate": "2026-09-17",
   "initialPrice": 4045.8,
-  "stockReturn": 62.4
+  "stockReturn": 68.3
  },
  "priceSetup": {
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "atrState": "高ボラ",
-  "distFrom52wHigh": 0.1,
+  "distFrom52wHigh": 0.07,
   "labels": [
+   "20日線の上",
+   "60日レンジ上位20%",
    "60日線の上"
   ],
-  "ma20": 6671.5,
-  "ma200": 4063.8,
-  "ma60": 6316.8,
-  "rangePos60": 0.7,
-  "rel20": -6.1,
-  "rel60": 32.5,
-  "volumeRatio20": 0.64
+  "ma20": 6674.0,
+  "ma200": 4082.5,
+  "ma60": 6347.8,
+  "rangePos60": 0.8,
+  "rel20": -1.1,
+  "rel60": 40.1,
+  "volumeRatio20": 0.77
  },
  "reasons": [
-  "2.2pt買い増し 11.4%→13.7%"
+  "2.2pt買い増し 11.4%→13.7%",
+  "60日レンジ上位20%",
+  "20日線を回復",
+  "52週高値まで7%"
  ],
  "schemaVersion": 1,
  "timeline": [
@@ -318,7 +325,21 @@
    "kind": "SETUP",
    "label": "Price Setup解消",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-30",
+   "detail": "なし → TREND",
+   "kind": "SETUP",
+   "label": "Price Setup改善",
+   "sourceUrl": null
+  },
+  {
+   "date": "2026-12-30",
+   "detail": "20日線を回復",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-31T01:58:26+09:00"
+ "updatedAt": "2026-12-31T16:10:57+09:00"
 }

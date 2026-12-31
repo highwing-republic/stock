@@ -40,7 +40,7 @@
  "eventReactions": [
   {
    "d1": 1.5,
-   "d20": null,
+   "d20": 9.3,
    "d5": -4.2,
    "eventId": "edinet:S100ZLFU",
    "excess5": -2.9
@@ -59,51 +59,52 @@
  },
  "pastEpisodes": [],
  "performance": {
-  "benchReturn": 1.5,
-  "currentPrice": 268.3,
+  "benchReturn": 2.0,
+  "currentPrice": 271.3,
   "d20": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 18,
+   "pendingDays": 17,
    "stockReturn": null
   },
   "d5": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 3,
+   "pendingDays": 2,
    "stockReturn": null
   },
   "d60": {
    "benchReturn": null,
    "excessReturn": null,
-   "pendingDays": 58,
+   "pendingDays": 57,
    "stockReturn": null
   },
-  "excessReturn": -6.1,
+  "excessReturn": -5.6,
   "initialDate": "2026-12-25",
   "initialPrice": 281.3,
-  "stockReturn": -4.6
+  "stockReturn": -3.6
  },
  "priceSetup": {
-  "asOf": "2026-12-29",
-  "atrState": "高ボラ",
+  "asOf": "2026-12-30",
+  "atrState": "通常",
   "distFrom52wHigh": 0.42,
   "labels": [
    "20日線の上",
    "20日線が上向き",
    "60日線の上"
   ],
-  "ma20": 248.3,
-  "ma200": 316.4,
-  "ma60": 264.4,
-  "rangePos60": 0.63,
-  "rel20": -2.1,
-  "rel60": -5.4,
-  "volumeRatio20": 0.6
+  "ma20": 249.5,
+  "ma200": 315.8,
+  "ma60": 264.2,
+  "rangePos60": 0.68,
+  "rel20": 7.5,
+  "rel60": -0.9,
+  "volumeRatio20": 0.58
  },
  "reasons": [
   "新規大量保有 5%（ＪＰモルガン証券株式会社）",
   "20日線上向き",
+  "TOPIX連動ETF比 +7.5pt（20日）",
   "信用買残 -8%"
  ],
  "schemaVersion": 1,
@@ -177,7 +178,14 @@
    "kind": "STATUS",
    "label": "STRENGTHENING",
    "sourceUrl": null
+  },
+  {
+   "date": "2026-12-30",
+   "detail": "TOPIX連動ETFを上回りに転換",
+   "kind": "SETUP",
+   "label": "Price Setup更新",
+   "sourceUrl": null
   }
  ],
- "updatedAt": "2026-12-31T01:58:26+09:00"
+ "updatedAt": "2026-12-31T16:10:57+09:00"
 }
